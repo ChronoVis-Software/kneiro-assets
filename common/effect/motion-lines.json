@@ -1,0 +1,258 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "motion-lines",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "ダッシュ",
+  "en": "Dash",
+  "ar": "اندفاعة",
+  "de": "Sprint",
+  "es": "Acelerón",
+  "ko": "대시",
+  "pt-BR": "Arrancada",
+  "zh-TW": "衝刺"
+ },
+ "tags": {
+  "ja": [
+   "演出",
+   "ダッシュ"
+  ],
+  "en": [
+   "effect",
+   "dash"
+  ],
+  "ar": [
+   "مؤثر",
+   "اندفاع"
+  ],
+  "de": [
+   "Effekt",
+   "Sprint"
+  ],
+  "es": [
+   "efecto",
+   "acelerón"
+  ],
+  "ko": [
+   "효과",
+   "대시"
+  ],
+  "pt-BR": [
+   "efeito",
+   "arrancada"
+  ],
+  "zh-TW": [
+   "特效",
+   "衝刺"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-26",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 55,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        60,
+        190
+       ],
+       [
+        790,
+        175
+       ],
+       [
+        820,
+        190
+       ],
+       [
+        790,
+        205
+       ]
+      ],
+      "color": "#3a4a63",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        260,
+        300
+       ],
+       [
+        894,
+        277
+       ],
+       [
+        940,
+        300
+       ],
+       [
+        894,
+        323
+       ]
+      ],
+      "color": "#3a4a63",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        20,
+        410
+       ],
+       [
+        676,
+        398
+       ],
+       [
+        700,
+        410
+       ],
+       [
+        676,
+        422
+       ]
+      ],
+      "color": "#3a4a63",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        180,
+        520
+       ],
+       [
+        906,
+        493
+       ],
+       [
+        960,
+        520
+       ],
+       [
+        906,
+        547
+       ]
+      ],
+      "color": "#3a4a63",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        90,
+        640
+       ],
+       [
+        730,
+        625
+       ],
+       [
+        760,
+        640
+       ],
+       [
+        730,
+        655
+       ]
+      ],
+      "color": "#3a4a63",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        330,
+        740
+       ],
+       [
+        860,
+        720
+       ],
+       [
+        900,
+        740
+       ],
+       [
+        860,
+        760
+       ]
+      ],
+      "color": "#3a4a63",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 17,
+      "cy": 82,
+      "size_percent": 17,
+      "color": "#cdb89a",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 28,
+      "cy": 85,
+      "size_percent": 12,
+      "color": "#cdb89a",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 8,
+      "cy": 86,
+      "size_percent": 11,
+      "color": "#cdb89a",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 37,
+      "cy": 87,
+      "size_percent": 7,
+      "color": "#cdb89a",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 22,
+      "cy": 75,
+      "size_percent": 9,
+      "color": "#cdb89a",
+      "stroke": false
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,364 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "smoke-puff",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "煙のもこもこ",
+  "en": "Smoke puff",
+  "ar": "سحابة دخان",
+  "de": "Rauchwolke",
+  "es": "Bocanada de humo",
+  "ko": "뭉게뭉게 연기",
+  "pt-BR": "Baforada de fumaça",
+  "zh-TW": "一團煙霧"
+ },
+ "tags": {
+  "ja": [
+   "演出",
+   "煙"
+  ],
+  "en": [
+   "effect",
+   "smoke"
+  ],
+  "ar": [
+   "مؤثر",
+   "دخان"
+  ],
+  "de": [
+   "Effekt",
+   "Rauch"
+  ],
+  "es": [
+   "efecto",
+   "humo"
+  ],
+  "ko": [
+   "효과",
+   "연기"
+  ],
+  "pt-BR": [
+   "efeito",
+   "fumaça"
+  ],
+  "zh-TW": [
+   "特效",
+   "煙霧"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-26",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 45,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 92,
+      "size_percent": 11,
+      "color": "#5d6577",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 46,
+      "cy": 84,
+      "size_percent": 15,
+      "color": "#5d6577",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 54,
+      "cy": 75,
+      "size_percent": 20,
+      "color": "#5d6577",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 44,
+      "cy": 64,
+      "size_percent": 26,
+      "color": "#5d6577",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 60,
+      "cy": 54,
+      "size_percent": 29,
+      "color": "#5d6577",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 36,
+      "cy": 40,
+      "size_percent": 33,
+      "color": "#5d6577",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 66,
+      "cy": 30,
+      "size_percent": 35,
+      "color": "#5d6577",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 43,
+      "cy": 21,
+      "size_percent": 33,
+      "color": "#5d6577",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 55,
+      "cy": 38,
+      "size_percent": 31,
+      "color": "#5d6577",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 92,
+      "size_percent": 8,
+      "color": "#b9bec9",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 46,
+      "cy": 84,
+      "size_percent": 12,
+      "color": "#b9bec9",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 54,
+      "cy": 75,
+      "size_percent": 17,
+      "color": "#b9bec9",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 44,
+      "cy": 64,
+      "size_percent": 23,
+      "color": "#cdd1da",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 60,
+      "cy": 54,
+      "size_percent": 26,
+      "color": "#cdd1da",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 36,
+      "cy": 40,
+      "size_percent": 30,
+      "color": "#e3e6ec",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 66,
+      "cy": 30,
+      "size_percent": 32,
+      "color": "#e3e6ec",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 43,
+      "cy": 21,
+      "size_percent": 30,
+      "color": "#e3e6ec",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 55,
+      "cy": 38,
+      "size_percent": 28,
+      "color": "#e3e6ec",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        506,
+        304
+       ],
+       [
+        518,
+        232
+       ],
+       [
+        572,
+        193
+       ],
+       [
+        631,
+        204
+       ],
+       [
+        660,
+        248
+       ],
+       [
+        650,
+        293
+       ],
+       [
+        616,
+        313
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#8d94a5",
+       "width": 5
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        522,
+        639
+       ],
+       [
+        491,
+        665
+       ],
+       [
+        455,
+        662
+       ],
+       [
+        434,
+        637
+       ],
+       [
+        437,
+        608
+       ],
+       [
+        457,
+        593
+       ],
+       [
+        479,
+        596
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#8d94a5",
+       "width": 4
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        400,
+        940
+       ],
+       [
+        310,
+        830
+       ],
+       [
+        300,
+        720
+       ],
+       [
+        220,
+        640
+       ],
+       [
+        190,
+        550
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#aab0bf",
+       "width": 5
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        620,
+        900
+       ],
+       [
+        720,
+        800
+       ],
+       [
+        720,
+        690
+       ],
+       [
+        800,
+        600
+       ],
+       [
+        820,
+        500
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#aab0bf",
+       "width": 5
+      },
+      "smooth": true
+     }
+    ]
+   }
+  ]
+ }
+}

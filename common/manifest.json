@@ -3,6 +3,59 @@
  "kit_sha256": "3147b6eae9a70cd360c6b5672999290354a7caf82d11f19aca7da7083bff977f",
  "items": [
   {
+   "id": "anger-mark",
+   "path": "effect/anger-mark.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "怒りマーク",
+    "en": "Anger mark",
+    "ar": "علامة الغضب",
+    "de": "Wutzeichen",
+    "es": "Marca de enfado",
+    "ko": "화남 표시",
+    "pt-BR": "Marca de raiva",
+    "zh-TW": "生氣符號"
+   },
+   "tags": {
+    "ja": [
+     "演出",
+     "怒り"
+    ],
+    "en": [
+     "effect",
+     "anger"
+    ],
+    "ar": [
+     "مؤثر",
+     "غضب"
+    ],
+    "de": [
+     "Effekt",
+     "Wut"
+    ],
+    "es": [
+     "efecto",
+     "enfado"
+    ],
+    "ko": [
+     "효과",
+     "분노"
+    ],
+    "pt-BR": [
+     "efeito",
+     "raiva"
+    ],
+    "zh-TW": [
+     "特效",
+     "憤怒"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "bare-tree",
    "path": "prop/bare-tree.json",
    "kind": "shape_composite",
@@ -117,6 +170,59 @@
      "道具",
      "書本",
      "藍色"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "blush-lines",
+   "path": "effect/blush-lines.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "照れの斜線",
+    "en": "Blush lines",
+    "ar": "خطوط الخجل",
+    "de": "Errötungsstriche",
+    "es": "Líneas de rubor",
+    "ko": "부끄러움 빗금",
+    "pt-BR": "Riscos de rubor",
+    "zh-TW": "害羞斜線"
+   },
+   "tags": {
+    "ja": [
+     "演出",
+     "照れ"
+    ],
+    "en": [
+     "effect",
+     "blush"
+    ],
+    "ar": [
+     "مؤثر",
+     "خجل"
+    ],
+    "de": [
+     "Effekt",
+     "Erröten"
+    ],
+    "es": [
+     "efecto",
+     "rubor"
+    ],
+    "ko": [
+     "효과",
+     "수줍음"
+    ],
+    "pt-BR": [
+     "efeito",
+     "rubor"
+    ],
+    "zh-TW": [
+     "特效",
+     "害羞"
     ]
    },
    "author": "chronovis",
@@ -811,6 +917,59 @@
    "fit": "cover"
   },
   {
+   "id": "dizzy-swirl",
+   "path": "effect/dizzy-swirl.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ぐるぐる（めまい）",
+    "en": "Dizzy swirl",
+    "ar": "دوامة الدوار",
+    "de": "Schwindelwirbel",
+    "es": "Espiral de mareo",
+    "ko": "빙글빙글 어지러움",
+    "pt-BR": "Espiral de tontura",
+    "zh-TW": "暈眩漩渦"
+   },
+   "tags": {
+    "ja": [
+     "演出",
+     "めまい"
+    ],
+    "en": [
+     "effect",
+     "dizzy"
+    ],
+    "ar": [
+     "مؤثر",
+     "دوار"
+    ],
+    "de": [
+     "Effekt",
+     "Schwindel"
+    ],
+    "es": [
+     "efecto",
+     "mareo"
+    ],
+    "ko": [
+     "효과",
+     "어지러움"
+    ],
+    "pt-BR": [
+     "efeito",
+     "tontura"
+    ],
+    "zh-TW": [
+     "特效",
+     "暈眩"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "dog",
    "path": "character/dog.json",
    "kind": "shape_composite",
@@ -1010,6 +1169,67 @@
    "duration_ms": 5000
   },
   {
+   "id": "flower-frame",
+   "path": "effect/flower-frame.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "花の飾り枠",
+    "en": "Flower frame",
+    "ar": "إطار من الزهور",
+    "de": "Blumenrahmen",
+    "es": "Marco de flores",
+    "ko": "꽃 장식 테두리",
+    "pt-BR": "Moldura de flores",
+    "zh-TW": "花飾邊框"
+   },
+   "tags": {
+    "ja": [
+     "演出",
+     "花",
+     "枠"
+    ],
+    "en": [
+     "effect",
+     "flower",
+     "frame"
+    ],
+    "ar": [
+     "مؤثر",
+     "زهرة",
+     "إطار"
+    ],
+    "de": [
+     "Effekt",
+     "Blume",
+     "Rahmen"
+    ],
+    "es": [
+     "efecto",
+     "flor",
+     "marco"
+    ],
+    "ko": [
+     "효과",
+     "꽃",
+     "테두리"
+    ],
+    "pt-BR": [
+     "efeito",
+     "flor",
+     "moldura"
+    ],
+    "zh-TW": [
+     "特效",
+     "花",
+     "邊框"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "folktale-house",
    "path": "prop/folktale-house.json",
    "kind": "shape_composite",
@@ -1124,6 +1344,59 @@
      "道具",
      "法槌",
      "法庭"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "gloom-lines",
+   "path": "effect/gloom-lines.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "どんより縦線",
+    "en": "Gloomy lines",
+    "ar": "خطوط الكآبة",
+    "de": "Trübsinn-Linien",
+    "es": "Líneas de abatimiento",
+    "ko": "우울한 세로선",
+    "pt-BR": "Linhas de desânimo",
+    "zh-TW": "陰鬱豎線"
+   },
+   "tags": {
+    "ja": [
+     "演出",
+     "落ち込み"
+    ],
+    "en": [
+     "effect",
+     "gloom"
+    ],
+    "ar": [
+     "مؤثر",
+     "كآبة"
+    ],
+    "de": [
+     "Effekt",
+     "Trübsinn"
+    ],
+    "es": [
+     "efecto",
+     "abatimiento"
+    ],
+    "ko": [
+     "효과",
+     "우울"
+    ],
+    "pt-BR": [
+     "efeito",
+     "desânimo"
+    ],
+    "zh-TW": [
+     "特效",
+     "沮喪"
     ]
    },
    "author": "chronovis",
@@ -1262,6 +1535,59 @@
      "角色",
      "老爺爺",
      "人物"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "halo-rays",
+   "path": "effect/halo-rays.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "後光",
+    "en": "Halo rays",
+    "ar": "هالة من الأشعة",
+    "de": "Strahlenkranz",
+    "es": "Aureola de rayos",
+    "ko": "후광",
+    "pt-BR": "Auréola de raios",
+    "zh-TW": "背後光芒"
+   },
+   "tags": {
+    "ja": [
+     "演出",
+     "光"
+    ],
+    "en": [
+     "effect",
+     "light"
+    ],
+    "ar": [
+     "مؤثر",
+     "ضوء"
+    ],
+    "de": [
+     "Effekt",
+     "Licht"
+    ],
+    "es": [
+     "efecto",
+     "luz"
+    ],
+    "ko": [
+     "효과",
+     "빛"
+    ],
+    "pt-BR": [
+     "efeito",
+     "luz"
+    ],
+    "zh-TW": [
+     "特效",
+     "光"
     ]
    },
    "author": "chronovis",
@@ -1792,6 +2118,59 @@
    "license": "CC0-1.0",
    "duration_ms": 5000,
    "fit": "cover"
+  },
+  {
+   "id": "motion-lines",
+   "path": "effect/motion-lines.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ダッシュ",
+    "en": "Dash",
+    "ar": "اندفاعة",
+    "de": "Sprint",
+    "es": "Acelerón",
+    "ko": "대시",
+    "pt-BR": "Arrancada",
+    "zh-TW": "衝刺"
+   },
+   "tags": {
+    "ja": [
+     "演出",
+     "ダッシュ"
+    ],
+    "en": [
+     "effect",
+     "dash"
+    ],
+    "ar": [
+     "مؤثر",
+     "اندفاع"
+    ],
+    "de": [
+     "Effekt",
+     "Sprint"
+    ],
+    "es": [
+     "efecto",
+     "acelerón"
+    ],
+    "ko": [
+     "효과",
+     "대시"
+    ],
+    "pt-BR": [
+     "efeito",
+     "arrancada"
+    ],
+    "zh-TW": [
+     "特效",
+     "衝刺"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
   },
   {
    "id": "mountain-road-backdrop",
@@ -2421,6 +2800,59 @@
    "duration_ms": 5000
   },
   {
+   "id": "radial-marks",
+   "path": "effect/radial-marks.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "放射マーク",
+    "en": "Radiating marks",
+    "ar": "علامات إشعاعية",
+    "de": "Strahlende Linien",
+    "es": "Marcas radiales",
+    "ko": "방사형 표시",
+    "pt-BR": "Marcas radiais",
+    "zh-TW": "放射狀標記"
+   },
+   "tags": {
+    "ja": [
+     "演出",
+     "放射"
+    ],
+    "en": [
+     "effect",
+     "radial"
+    ],
+    "ar": [
+     "مؤثر",
+     "شعاعي"
+    ],
+    "de": [
+     "Effekt",
+     "Strahlen"
+    ],
+    "es": [
+     "efecto",
+     "radial"
+    ],
+    "ko": [
+     "효과",
+     "방사"
+    ],
+    "pt-BR": [
+     "efeito",
+     "radial"
+    ],
+    "zh-TW": [
+     "特效",
+     "放射"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "rainbow",
    "path": "effect/rainbow.json",
    "kind": "shape_composite",
@@ -2744,6 +3176,59 @@
    "duration_ms": 5000
   },
   {
+   "id": "smoke-puff",
+   "path": "effect/smoke-puff.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "煙のもこもこ",
+    "en": "Smoke puff",
+    "ar": "سحابة دخان",
+    "de": "Rauchwolke",
+    "es": "Bocanada de humo",
+    "ko": "뭉게뭉게 연기",
+    "pt-BR": "Baforada de fumaça",
+    "zh-TW": "一團煙霧"
+   },
+   "tags": {
+    "ja": [
+     "演出",
+     "煙"
+    ],
+    "en": [
+     "effect",
+     "smoke"
+    ],
+    "ar": [
+     "مؤثر",
+     "دخان"
+    ],
+    "de": [
+     "Effekt",
+     "Rauch"
+    ],
+    "es": [
+     "efecto",
+     "humo"
+    ],
+    "ko": [
+     "효과",
+     "연기"
+    ],
+    "pt-BR": [
+     "efeito",
+     "fumaça"
+    ],
+    "zh-TW": [
+     "特效",
+     "煙霧"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "snowy-house",
    "path": "prop/snowy-house.json",
    "kind": "shape_composite",
@@ -2890,6 +3375,120 @@
    "duration_ms": 5000
   },
   {
+   "id": "sparkles",
+   "path": "effect/sparkles.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "キラキラ",
+    "en": "Sparkles",
+    "ar": "بريق متلألئ",
+    "de": "Funkeln",
+    "es": "Destellos",
+    "ko": "반짝반짝",
+    "pt-BR": "Brilhos",
+    "zh-TW": "閃閃發亮"
+   },
+   "tags": {
+    "ja": [
+     "演出",
+     "キラキラ"
+    ],
+    "en": [
+     "effect",
+     "sparkle"
+    ],
+    "ar": [
+     "مؤثر",
+     "بريق"
+    ],
+    "de": [
+     "Effekt",
+     "Funkeln"
+    ],
+    "es": [
+     "efecto",
+     "brillo"
+    ],
+    "ko": [
+     "효과",
+     "반짝임"
+    ],
+    "pt-BR": [
+     "efeito",
+     "brilho"
+    ],
+    "zh-TW": [
+     "特效",
+     "閃亮"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "spotlight",
+   "path": "effect/spotlight.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "スポットライト",
+    "en": "Spotlight",
+    "ar": "ضوء كاشف",
+    "de": "Scheinwerfer",
+    "es": "Foco",
+    "ko": "스포트라이트",
+    "pt-BR": "Holofote",
+    "zh-TW": "聚光燈"
+   },
+   "tags": {
+    "ja": [
+     "演出",
+     "光",
+     "舞台"
+    ],
+    "en": [
+     "effect",
+     "light",
+     "stage"
+    ],
+    "ar": [
+     "مؤثر",
+     "ضوء",
+     "مسرح"
+    ],
+    "de": [
+     "Effekt",
+     "Licht",
+     "Bühne"
+    ],
+    "es": [
+     "efecto",
+     "luz",
+     "escenario"
+    ],
+    "ko": [
+     "효과",
+     "빛",
+     "무대"
+    ],
+    "pt-BR": [
+     "efeito",
+     "luz",
+     "palco"
+    ],
+    "zh-TW": [
+     "特效",
+     "光",
+     "舞台"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "street-lamp",
    "path": "prop/street-lamp.json",
    "kind": "shape_composite",
@@ -3028,6 +3627,59 @@
    "license": "CC0-1.0",
    "duration_ms": 5000,
    "fit": "cover"
+  },
+  {
+   "id": "sweat-drops",
+   "path": "effect/sweat-drops.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "汗",
+    "en": "Sweat drops",
+    "ar": "قطرات العرق",
+    "de": "Schweißtropfen",
+    "es": "Gotas de sudor",
+    "ko": "땀방울",
+    "pt-BR": "Gotas de suor",
+    "zh-TW": "汗滴"
+   },
+   "tags": {
+    "ja": [
+     "演出",
+     "汗"
+    ],
+    "en": [
+     "effect",
+     "sweat"
+    ],
+    "ar": [
+     "مؤثر",
+     "عرق"
+    ],
+    "de": [
+     "Effekt",
+     "Schweiß"
+    ],
+    "es": [
+     "efecto",
+     "sudor"
+    ],
+    "ko": [
+     "효과",
+     "땀"
+    ],
+    "pt-BR": [
+     "efeito",
+     "suor"
+    ],
+    "zh-TW": [
+     "特效",
+     "汗水"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
   },
   {
    "id": "toy-poodle",
