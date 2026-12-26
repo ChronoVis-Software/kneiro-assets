@@ -1,0 +1,437 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "maple-leaf",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "もみじ",
+  "en": "Maple leaf",
+  "ar": "ورقة القيقب",
+  "de": "Ahornblatt",
+  "es": "Hoja de arce",
+  "ko": "단풍잎",
+  "pt-BR": "Folha de bordo",
+  "zh-TW": "楓葉"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "季節",
+   "もみじ",
+   "秋"
+  ],
+  "en": [
+   "prop",
+   "season",
+   "maple",
+   "autumn"
+  ],
+  "ar": [
+   "غرض",
+   "موسم",
+   "قيقب",
+   "خريف"
+  ],
+  "de": [
+   "Requisite",
+   "Jahreszeit",
+   "Ahorn",
+   "Herbst"
+  ],
+  "es": [
+   "accesorio",
+   "estación",
+   "arce",
+   "otoño"
+  ],
+  "ko": [
+   "소품",
+   "계절",
+   "단풍",
+   "가을"
+  ],
+  "pt-BR": [
+   "objeto",
+   "estação",
+   "bordo",
+   "outono"
+  ],
+  "zh-TW": [
+   "道具",
+   "季節",
+   "楓葉",
+   "秋天"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-26",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 40,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        600
+       ],
+       [
+        500,
+        800
+       ],
+       [
+        550,
+        960
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#8a2a10",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        640
+       ],
+       [
+        422,
+        700
+       ],
+       [
+        395,
+        709
+       ],
+       [
+        324,
+        748
+       ],
+       [
+        374,
+        685
+       ],
+       [
+        388,
+        659
+       ],
+       [
+        386,
+        636
+       ],
+       [
+        282,
+        627
+       ],
+       [
+        236,
+        605
+       ],
+       [
+        102,
+        565
+       ],
+       [
+        241,
+        550
+       ],
+       [
+        290,
+        536
+       ],
+       [
+        392,
+        548
+       ],
+       [
+        277,
+        449
+       ],
+       [
+        252,
+        392
+       ],
+       [
+        160,
+        248
+       ],
+       [
+        301,
+        345
+       ],
+       [
+        357,
+        371
+       ],
+       [
+        455,
+        489
+       ],
+       [
+        438,
+        307
+       ],
+       [
+        462,
+        242
+       ],
+       [
+        500,
+        55
+       ],
+       [
+        538,
+        242
+       ],
+       [
+        562,
+        307
+       ],
+       [
+        545,
+        489
+       ],
+       [
+        643,
+        371
+       ],
+       [
+        699,
+        345
+       ],
+       [
+        840,
+        248
+       ],
+       [
+        748,
+        392
+       ],
+       [
+        723,
+        449
+       ],
+       [
+        608,
+        548
+       ],
+       [
+        710,
+        536
+       ],
+       [
+        759,
+        550
+       ],
+       [
+        898,
+        565
+       ],
+       [
+        764,
+        605
+       ],
+       [
+        718,
+        627
+       ],
+       [
+        614,
+        636
+       ],
+       [
+        612,
+        659
+       ],
+       [
+        626,
+        685
+       ],
+       [
+        676,
+        748
+       ],
+       [
+        605,
+        709
+       ],
+       [
+        578,
+        700
+       ]
+      ],
+      "color": "#e0431f",
+      "stroke": {
+       "color": "#9c2a0e",
+       "width": 1
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        600
+       ],
+       [
+        359,
+        718
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#f8a24a",
+       "width": 1
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        600
+       ],
+       [
+        181,
+        572
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#f8a24a",
+       "width": 1
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        600
+       ],
+       [
+        228,
+        318
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#f8a24a",
+       "width": 1
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        600
+       ],
+       [
+        500,
+        164
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#f8a24a",
+       "width": 1
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        600
+       ],
+       [
+        772,
+        318
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#f8a24a",
+       "width": 1
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        600
+       ],
+       [
+        819,
+        572
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#f8a24a",
+       "width": 1
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        600
+       ],
+       [
+        641,
+        718
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#f8a24a",
+       "width": 1
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

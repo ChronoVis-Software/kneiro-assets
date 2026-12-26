@@ -1,0 +1,650 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "cherry-blossom",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "桜の花",
+  "en": "Cherry blossom",
+  "ar": "زهرة الكرز",
+  "de": "Kirschblüte",
+  "es": "Flor de cerezo",
+  "ko": "벚꽃",
+  "pt-BR": "Flor de cerejeira",
+  "zh-TW": "櫻花"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "季節",
+   "花",
+   "桜",
+   "春"
+  ],
+  "en": [
+   "prop",
+   "season",
+   "flower",
+   "sakura",
+   "spring"
+  ],
+  "ar": [
+   "غرض",
+   "موسم",
+   "زهرة",
+   "ساكورا",
+   "ربيع"
+  ],
+  "de": [
+   "Requisite",
+   "Jahreszeit",
+   "Blume",
+   "Sakura",
+   "Frühling"
+  ],
+  "es": [
+   "accesorio",
+   "estación",
+   "flor",
+   "sakura",
+   "primavera"
+  ],
+  "ko": [
+   "소품",
+   "계절",
+   "꽃",
+   "벚꽃",
+   "봄"
+  ],
+  "pt-BR": [
+   "objeto",
+   "estação",
+   "flor",
+   "cerejeira",
+   "primavera"
+  ],
+  "zh-TW": [
+   "道具",
+   "季節",
+   "花",
+   "櫻花",
+   "春天"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-26",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 45,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        472
+       ],
+       [
+        415,
+        364
+       ],
+       [
+        337,
+        258
+       ],
+       [
+        338,
+        119
+       ],
+       [
+        410,
+        39
+       ],
+       [
+        500,
+        105
+       ],
+       [
+        590,
+        39
+       ],
+       [
+        662,
+        119
+       ],
+       [
+        663,
+        258
+       ],
+       [
+        585,
+        364
+       ]
+      ],
+      "color": "#ffc1d6",
+      "stroke": {
+       "color": "#e8739b",
+       "width": 1
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        527,
+        491
+       ],
+       [
+        603,
+        378
+       ],
+       [
+        679,
+        270
+       ],
+       [
+        812,
+        229
+       ],
+       [
+        911,
+        272
+       ],
+       [
+        875,
+        378
+       ],
+       [
+        966,
+        443
+       ],
+       [
+        912,
+        536
+       ],
+       [
+        780,
+        580
+       ],
+       [
+        655,
+        539
+       ]
+      ],
+      "color": "#ffc1d6",
+      "stroke": {
+       "color": "#e8739b",
+       "width": 1
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        517,
+        523
+       ],
+       [
+        648,
+        560
+       ],
+       [
+        774,
+        600
+       ],
+       [
+        855,
+        713
+       ],
+       [
+        844,
+        821
+       ],
+       [
+        732,
+        819
+       ],
+       [
+        699,
+        926
+       ],
+       [
+        593,
+        903
+       ],
+       [
+        510,
+        791
+       ],
+       [
+        511,
+        659
+       ]
+      ],
+      "color": "#ffc1d6",
+      "stroke": {
+       "color": "#e8739b",
+       "width": 1
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        483,
+        523
+       ],
+       [
+        489,
+        659
+       ],
+       [
+        490,
+        791
+       ],
+       [
+        407,
+        903
+       ],
+       [
+        301,
+        926
+       ],
+       [
+        268,
+        819
+       ],
+       [
+        156,
+        821
+       ],
+       [
+        145,
+        713
+       ],
+       [
+        226,
+        600
+       ],
+       [
+        352,
+        560
+       ]
+      ],
+      "color": "#ffc1d6",
+      "stroke": {
+       "color": "#e8739b",
+       "width": 1
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        473,
+        491
+       ],
+       [
+        345,
+        539
+       ],
+       [
+        220,
+        580
+       ],
+       [
+        88,
+        536
+       ],
+       [
+        34,
+        443
+       ],
+       [
+        125,
+        378
+       ],
+       [
+        89,
+        272
+       ],
+       [
+        188,
+        229
+       ],
+       [
+        321,
+        270
+       ],
+       [
+        397,
+        378
+       ]
+      ],
+      "color": "#ffc1d6",
+      "stroke": {
+       "color": "#e8739b",
+       "width": 1
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        470
+       ],
+       [
+        500,
+        310
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#d6336c",
+       "width": 1
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 31,
+      "size_percent": 4,
+      "color": "#ffd43b",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        518,
+        476
+       ],
+       [
+        576,
+        395
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#d6336c",
+       "width": 1
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 58,
+      "cy": 40,
+      "size_percent": 4,
+      "color": "#ffd43b",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        529,
+        491
+       ],
+       [
+        681,
+        441
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#d6336c",
+       "width": 1
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 68,
+      "cy": 44,
+      "size_percent": 4,
+      "color": "#ffd43b",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        529,
+        509
+       ],
+       [
+        624,
+        540
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#d6336c",
+       "width": 1
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 62,
+      "cy": 54,
+      "size_percent": 4,
+      "color": "#ffd43b",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        518,
+        524
+       ],
+       [
+        612,
+        654
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#d6336c",
+       "width": 1
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 61,
+      "cy": 65,
+      "size_percent": 4,
+      "color": "#ffd43b",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        530
+       ],
+       [
+        500,
+        630
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#d6336c",
+       "width": 1
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 63,
+      "size_percent": 4,
+      "color": "#ffd43b",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        482,
+        524
+       ],
+       [
+        388,
+        654
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#d6336c",
+       "width": 1
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 39,
+      "cy": 65,
+      "size_percent": 4,
+      "color": "#ffd43b",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        471,
+        509
+       ],
+       [
+        376,
+        540
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#d6336c",
+       "width": 1
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 38,
+      "cy": 54,
+      "size_percent": 4,
+      "color": "#ffd43b",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        471,
+        491
+       ],
+       [
+        319,
+        441
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#d6336c",
+       "width": 1
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 32,
+      "cy": 44,
+      "size_percent": 4,
+      "color": "#ffd43b",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        482,
+        476
+       ],
+       [
+        424,
+        395
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#d6336c",
+       "width": 1
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 42,
+      "cy": 40,
+      "size_percent": 4,
+      "color": "#ffd43b",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 9,
+      "color": "#e8739b",
+      "stroke": false
+     }
+    ]
+   }
+  ]
+ }
+}

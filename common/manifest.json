@@ -655,6 +655,237 @@
    "duration_ms": 5000
   },
   {
+   "id": "cherry-blossom",
+   "path": "prop/cherry-blossom.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "桜の花",
+    "en": "Cherry blossom",
+    "ar": "زهرة الكرز",
+    "de": "Kirschblüte",
+    "es": "Flor de cerezo",
+    "ko": "벚꽃",
+    "pt-BR": "Flor de cerejeira",
+    "zh-TW": "櫻花"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "季節",
+     "花",
+     "桜",
+     "春"
+    ],
+    "en": [
+     "prop",
+     "season",
+     "flower",
+     "sakura",
+     "spring"
+    ],
+    "ar": [
+     "غرض",
+     "موسم",
+     "زهرة",
+     "ساكورا",
+     "ربيع"
+    ],
+    "de": [
+     "Requisite",
+     "Jahreszeit",
+     "Blume",
+     "Sakura",
+     "Frühling"
+    ],
+    "es": [
+     "accesorio",
+     "estación",
+     "flor",
+     "sakura",
+     "primavera"
+    ],
+    "ko": [
+     "소품",
+     "계절",
+     "꽃",
+     "벚꽃",
+     "봄"
+    ],
+    "pt-BR": [
+     "objeto",
+     "estação",
+     "flor",
+     "cerejeira",
+     "primavera"
+    ],
+    "zh-TW": [
+     "道具",
+     "季節",
+     "花",
+     "櫻花",
+     "春天"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "cherry-tree",
+   "path": "prop/cherry-tree.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "桜の木",
+    "en": "Cherry tree",
+    "ar": "شجرة الكرز",
+    "de": "Kirschbaum",
+    "es": "Cerezo",
+    "ko": "벚나무",
+    "pt-BR": "Cerejeira",
+    "zh-TW": "櫻花樹"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "季節",
+     "木",
+     "桜",
+     "春"
+    ],
+    "en": [
+     "prop",
+     "season",
+     "tree",
+     "sakura",
+     "spring"
+    ],
+    "ar": [
+     "غرض",
+     "موسم",
+     "شجرة",
+     "ساكورا",
+     "ربيع"
+    ],
+    "de": [
+     "Requisite",
+     "Jahreszeit",
+     "Baum",
+     "Sakura",
+     "Frühling"
+    ],
+    "es": [
+     "accesorio",
+     "estación",
+     "árbol",
+     "sakura",
+     "primavera"
+    ],
+    "ko": [
+     "소품",
+     "계절",
+     "나무",
+     "벚꽃",
+     "봄"
+    ],
+    "pt-BR": [
+     "objeto",
+     "estação",
+     "árvore",
+     "cerejeira",
+     "primavera"
+    ],
+    "zh-TW": [
+     "道具",
+     "季節",
+     "樹",
+     "櫻花",
+     "春天"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "christmas-tree",
+   "path": "prop/christmas-tree.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "クリスマスツリー",
+    "en": "Christmas tree",
+    "ar": "شجرة عيد الميلاد",
+    "de": "Weihnachtsbaum",
+    "es": "Árbol de Navidad",
+    "ko": "크리스마스트리",
+    "pt-BR": "Árvore de Natal",
+    "zh-TW": "聖誕樹"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "行事",
+     "木",
+     "冬",
+     "クリスマス"
+    ],
+    "en": [
+     "prop",
+     "event",
+     "tree",
+     "winter",
+     "christmas"
+    ],
+    "ar": [
+     "غرض",
+     "مناسبة",
+     "شجرة",
+     "شتاء",
+     "عيد الميلاد"
+    ],
+    "de": [
+     "Requisite",
+     "Anlass",
+     "Baum",
+     "Winter",
+     "Weihnachten"
+    ],
+    "es": [
+     "accesorio",
+     "evento",
+     "árbol",
+     "invierno",
+     "navidad"
+    ],
+    "ko": [
+     "소품",
+     "행사",
+     "나무",
+     "겨울",
+     "크리스마스"
+    ],
+    "pt-BR": [
+     "objeto",
+     "evento",
+     "árvore",
+     "inverno",
+     "natal"
+    ],
+    "zh-TW": [
+     "道具",
+     "節慶",
+     "樹",
+     "冬天",
+     "聖誕節"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "curry-plate",
    "path": "prop/curry-plate.json",
    "kind": "shape_composite",
@@ -1352,6 +1583,136 @@
    "duration_ms": 5000
   },
   {
+   "id": "gift-box",
+   "path": "prop/gift-box.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "プレゼント箱",
+    "en": "Gift box",
+    "ar": "علبة هدية",
+    "de": "Geschenkbox",
+    "es": "Caja de regalo",
+    "ko": "선물 상자",
+    "pt-BR": "Caixa de presente",
+    "zh-TW": "禮物盒"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "行事",
+     "プレゼント"
+    ],
+    "en": [
+     "prop",
+     "event",
+     "present"
+    ],
+    "ar": [
+     "غرض",
+     "مناسبة",
+     "هدية"
+    ],
+    "de": [
+     "Requisite",
+     "Anlass",
+     "Geschenk"
+    ],
+    "es": [
+     "accesorio",
+     "evento",
+     "regalo"
+    ],
+    "ko": [
+     "소품",
+     "행사",
+     "선물"
+    ],
+    "pt-BR": [
+     "objeto",
+     "evento",
+     "presente"
+    ],
+    "zh-TW": [
+     "道具",
+     "節慶",
+     "禮物"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "ginkgo-leaf",
+   "path": "prop/ginkgo-leaf.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "いちょう",
+    "en": "Ginkgo leaf",
+    "ar": "ورقة الجنكة",
+    "de": "Ginkgoblatt",
+    "es": "Hoja de ginkgo",
+    "ko": "은행잎",
+    "pt-BR": "Folha de ginkgo",
+    "zh-TW": "銀杏葉"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "季節",
+     "いちょう",
+     "秋"
+    ],
+    "en": [
+     "prop",
+     "season",
+     "ginkgo",
+     "autumn"
+    ],
+    "ar": [
+     "غرض",
+     "موسم",
+     "جنكة",
+     "خريف"
+    ],
+    "de": [
+     "Requisite",
+     "Jahreszeit",
+     "Ginkgo",
+     "Herbst"
+    ],
+    "es": [
+     "accesorio",
+     "estación",
+     "ginkgo",
+     "otoño"
+    ],
+    "ko": [
+     "소품",
+     "계절",
+     "은행잎",
+     "가을"
+    ],
+    "pt-BR": [
+     "objeto",
+     "estação",
+     "ginkgo",
+     "outono"
+    ],
+    "zh-TW": [
+     "道具",
+     "季節",
+     "銀杏",
+     "秋天"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "gloom-lines",
    "path": "effect/gloom-lines.json",
    "kind": "shape_composite",
@@ -1535,6 +1896,83 @@
      "角色",
      "老爺爺",
      "人物"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "halloween-pumpkin",
+   "path": "prop/halloween-pumpkin.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ハロウィンのかぼちゃ",
+    "en": "Jack-o-lantern",
+    "ar": "فانوس اليقطين",
+    "de": "Kürbislaterne",
+    "es": "Calabaza de Halloween",
+    "ko": "핼러윈 호박",
+    "pt-BR": "Abóbora de Halloween",
+    "zh-TW": "南瓜燈"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "行事",
+     "秋",
+     "ハロウィン",
+     "かぼちゃ"
+    ],
+    "en": [
+     "prop",
+     "event",
+     "autumn",
+     "halloween",
+     "pumpkin"
+    ],
+    "ar": [
+     "غرض",
+     "مناسبة",
+     "خريف",
+     "هالوين",
+     "يقطين"
+    ],
+    "de": [
+     "Requisite",
+     "Anlass",
+     "Herbst",
+     "Halloween",
+     "Kürbis"
+    ],
+    "es": [
+     "accesorio",
+     "evento",
+     "otoño",
+     "halloween",
+     "calabaza"
+    ],
+    "ko": [
+     "소품",
+     "행사",
+     "가을",
+     "핼러윈",
+     "호박"
+    ],
+    "pt-BR": [
+     "objeto",
+     "evento",
+     "outono",
+     "halloween",
+     "abóbora"
+    ],
+    "zh-TW": [
+     "道具",
+     "節慶",
+     "秋天",
+     "萬聖節",
+     "南瓜"
     ]
    },
    "author": "chronovis",
@@ -1781,6 +2219,144 @@
    "fit": "cover"
   },
   {
+   "id": "kadomatsu",
+   "path": "prop/kadomatsu.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "門松",
+    "en": "Kadomatsu",
+    "ar": "كادوماتسو",
+    "de": "Kadomatsu",
+    "es": "Kadomatsu",
+    "ko": "가도마쓰",
+    "pt-BR": "Kadomatsu",
+    "zh-TW": "門松"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "行事",
+     "正月",
+     "竹"
+    ],
+    "en": [
+     "prop",
+     "event",
+     "new-year",
+     "bamboo"
+    ],
+    "ar": [
+     "غرض",
+     "مناسبة",
+     "رأس السنة",
+     "خيزران"
+    ],
+    "de": [
+     "Requisite",
+     "Anlass",
+     "Neujahr",
+     "Bambus"
+    ],
+    "es": [
+     "accesorio",
+     "evento",
+     "año nuevo",
+     "bambú"
+    ],
+    "ko": [
+     "소품",
+     "행사",
+     "새해",
+     "대나무"
+    ],
+    "pt-BR": [
+     "objeto",
+     "evento",
+     "ano novo",
+     "bambu"
+    ],
+    "zh-TW": [
+     "道具",
+     "節慶",
+     "新年",
+     "竹"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "kagami-mochi",
+   "path": "prop/kagami-mochi.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "鏡餅",
+    "en": "Kagami mochi",
+    "ar": "كاغامي موتشي",
+    "de": "Kagami-Mochi",
+    "es": "Kagami mochi",
+    "ko": "가가미모치",
+    "pt-BR": "Kagami mochi",
+    "zh-TW": "鏡餅"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "行事",
+     "正月",
+     "鏡餅"
+    ],
+    "en": [
+     "prop",
+     "event",
+     "new-year",
+     "kagami-mochi"
+    ],
+    "ar": [
+     "غرض",
+     "مناسبة",
+     "رأس السنة",
+     "كاغامي موتشي"
+    ],
+    "de": [
+     "Requisite",
+     "Anlass",
+     "Neujahr",
+     "Kagami-Mochi"
+    ],
+    "es": [
+     "accesorio",
+     "evento",
+     "año nuevo",
+     "kagami-mochi"
+    ],
+    "ko": [
+     "소품",
+     "행사",
+     "새해",
+     "가가미모치"
+    ],
+    "pt-BR": [
+     "objeto",
+     "evento",
+     "ano novo",
+     "kagami-mochi"
+    ],
+    "zh-TW": [
+     "道具",
+     "節慶",
+     "新年",
+     "鏡餅"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "katsudon",
    "path": "prop/katsudon.json",
    "kind": "shape_composite",
@@ -1834,6 +2410,67 @@
      "道具",
      "炸豬排丼",
      "食物"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "koinobori",
+   "path": "prop/koinobori.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "こいのぼり",
+    "en": "Carp streamers",
+    "ar": "أعلام سمك الشبوط",
+    "de": "Karpfenfahnen",
+    "es": "Banderines de carpa",
+    "ko": "잉어 깃발",
+    "pt-BR": "Bandeiras de carpa",
+    "zh-TW": "鯉魚旗"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "行事",
+     "こいのぼり"
+    ],
+    "en": [
+     "prop",
+     "event",
+     "koinobori"
+    ],
+    "ar": [
+     "غرض",
+     "مناسبة",
+     "كوينوبوري"
+    ],
+    "de": [
+     "Requisite",
+     "Anlass",
+     "Koinobori"
+    ],
+    "es": [
+     "accesorio",
+     "evento",
+     "koinobori"
+    ],
+    "ko": [
+     "소품",
+     "행사",
+     "고이노보리"
+    ],
+    "pt-BR": [
+     "objeto",
+     "evento",
+     "koinobori"
+    ],
+    "zh-TW": [
+     "道具",
+     "節慶",
+     "鯉魚旗"
     ]
    },
    "author": "chronovis",
@@ -1903,6 +2540,75 @@
      "定食",
      "托盤",
      "食物"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "maple-leaf",
+   "path": "prop/maple-leaf.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "もみじ",
+    "en": "Maple leaf",
+    "ar": "ورقة القيقب",
+    "de": "Ahornblatt",
+    "es": "Hoja de arce",
+    "ko": "단풍잎",
+    "pt-BR": "Folha de bordo",
+    "zh-TW": "楓葉"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "季節",
+     "もみじ",
+     "秋"
+    ],
+    "en": [
+     "prop",
+     "season",
+     "maple",
+     "autumn"
+    ],
+    "ar": [
+     "غرض",
+     "موسم",
+     "قيقب",
+     "خريف"
+    ],
+    "de": [
+     "Requisite",
+     "Jahreszeit",
+     "Ahorn",
+     "Herbst"
+    ],
+    "es": [
+     "accesorio",
+     "estación",
+     "arce",
+     "otoño"
+    ],
+    "ko": [
+     "소품",
+     "계절",
+     "단풍",
+     "가을"
+    ],
+    "pt-BR": [
+     "objeto",
+     "estação",
+     "bordo",
+     "outono"
+    ],
+    "zh-TW": [
+     "道具",
+     "季節",
+     "楓葉",
+     "秋天"
     ]
    },
    "author": "chronovis",
@@ -3229,6 +3935,83 @@
    "duration_ms": 5000
   },
   {
+   "id": "snowman",
+   "path": "prop/snowman.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "雪だるま",
+    "en": "Snowman",
+    "ar": "رجل الثلج",
+    "de": "Schneemann",
+    "es": "Muñeco de nieve",
+    "ko": "눈사람",
+    "pt-BR": "Boneco de neve",
+    "zh-TW": "雪人"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "季節",
+     "冬",
+     "雪",
+     "雪だるま"
+    ],
+    "en": [
+     "prop",
+     "season",
+     "winter",
+     "snow",
+     "snowman"
+    ],
+    "ar": [
+     "غرض",
+     "موسم",
+     "شتاء",
+     "ثلج",
+     "رجل الثلج"
+    ],
+    "de": [
+     "Requisite",
+     "Jahreszeit",
+     "Winter",
+     "Schnee",
+     "Schneemann"
+    ],
+    "es": [
+     "accesorio",
+     "estación",
+     "invierno",
+     "nieve",
+     "muñeco de nieve"
+    ],
+    "ko": [
+     "소품",
+     "계절",
+     "겨울",
+     "눈",
+     "눈사람"
+    ],
+    "pt-BR": [
+     "objeto",
+     "estação",
+     "inverno",
+     "neve",
+     "boneco de neve"
+    ],
+    "zh-TW": [
+     "道具",
+     "季節",
+     "冬天",
+     "雪",
+     "雪人"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "snowy-house",
    "path": "prop/snowy-house.json",
    "kind": "shape_composite",
@@ -3550,6 +4333,83 @@
    "duration_ms": 5000
   },
   {
+   "id": "sunflower",
+   "path": "prop/sunflower.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ひまわり",
+    "en": "Sunflower",
+    "ar": "دوار الشمس",
+    "de": "Sonnenblume",
+    "es": "Girasol",
+    "ko": "해바라기",
+    "pt-BR": "Girassol",
+    "zh-TW": "向日葵"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "季節",
+     "花",
+     "ひまわり",
+     "夏"
+    ],
+    "en": [
+     "prop",
+     "season",
+     "flower",
+     "sunflower",
+     "summer"
+    ],
+    "ar": [
+     "غرض",
+     "موسم",
+     "زهرة",
+     "دوار الشمس",
+     "صيف"
+    ],
+    "de": [
+     "Requisite",
+     "Jahreszeit",
+     "Blume",
+     "Sonnenblume",
+     "Sommer"
+    ],
+    "es": [
+     "accesorio",
+     "estación",
+     "flor",
+     "girasol",
+     "verano"
+    ],
+    "ko": [
+     "소품",
+     "계절",
+     "꽃",
+     "해바라기",
+     "여름"
+    ],
+    "pt-BR": [
+     "objeto",
+     "estação",
+     "flor",
+     "girassol",
+     "verão"
+    ],
+    "zh-TW": [
+     "道具",
+     "季節",
+     "花",
+     "向日葵",
+     "夏天"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "sunrise-mountains-backdrop",
    "path": "backdrop/sunrise-mountains-backdrop.json",
    "kind": "shape_composite",
@@ -3682,6 +4542,75 @@
    "duration_ms": 5000
   },
   {
+   "id": "tanabata-bamboo",
+   "path": "prop/tanabata-bamboo.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "七夕の笹飾り",
+    "en": "Tanabata tree",
+    "ar": "شجرة تاناباتا",
+    "de": "Tanabata-Baum",
+    "es": "Árbol de Tanabata",
+    "ko": "칠석 대나무 장식",
+    "pt-BR": "Árvore de Tanabata",
+    "zh-TW": "七夕竹飾"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "行事",
+     "七夕",
+     "夏"
+    ],
+    "en": [
+     "prop",
+     "event",
+     "tanabata",
+     "summer"
+    ],
+    "ar": [
+     "غرض",
+     "مناسبة",
+     "تاناباتا",
+     "صيف"
+    ],
+    "de": [
+     "Requisite",
+     "Anlass",
+     "Tanabata",
+     "Sommer"
+    ],
+    "es": [
+     "accesorio",
+     "evento",
+     "tanabata",
+     "verano"
+    ],
+    "ko": [
+     "소품",
+     "행사",
+     "칠석",
+     "여름"
+    ],
+    "pt-BR": [
+     "objeto",
+     "evento",
+     "tanabata",
+     "verão"
+    ],
+    "zh-TW": [
+     "道具",
+     "節慶",
+     "七夕",
+     "夏天"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "toy-poodle",
    "path": "character/toy-poodle.json",
    "kind": "shape_composite",
@@ -3743,6 +4672,83 @@
      "玩具貴賓",
      "狗",
      "動物"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "tsukimi-dango",
+   "path": "prop/tsukimi-dango.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "月見団子",
+    "en": "Moon-viewing dango",
+    "ar": "دانغو مشاهدة القمر",
+    "de": "Dango zur Mondbetrachtung",
+    "es": "Dango para contemplar la luna",
+    "ko": "달맞이 경단",
+    "pt-BR": "Dango da lua",
+    "zh-TW": "賞月糰子"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "行事",
+     "秋",
+     "食べ物",
+     "月見"
+    ],
+    "en": [
+     "prop",
+     "event",
+     "autumn",
+     "food",
+     "moon-viewing"
+    ],
+    "ar": [
+     "غرض",
+     "مناسبة",
+     "خريف",
+     "طعام",
+     "مشاهدة القمر"
+    ],
+    "de": [
+     "Requisite",
+     "Anlass",
+     "Herbst",
+     "Essen",
+     "Mondbetrachtung"
+    ],
+    "es": [
+     "accesorio",
+     "evento",
+     "otoño",
+     "comida",
+     "contemplación de la luna"
+    ],
+    "ko": [
+     "소품",
+     "행사",
+     "가을",
+     "음식",
+     "달맞이"
+    ],
+    "pt-BR": [
+     "objeto",
+     "evento",
+     "outono",
+     "comida",
+     "contemplação da lua"
+    ],
+    "zh-TW": [
+     "道具",
+     "節慶",
+     "秋天",
+     "食物",
+     "賞月"
     ]
    },
    "author": "chronovis",

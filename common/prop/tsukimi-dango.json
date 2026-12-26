@@ -1,0 +1,313 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "tsukimi-dango",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "月見団子",
+  "en": "Moon-viewing dango",
+  "ar": "دانغو مشاهدة القمر",
+  "de": "Dango zur Mondbetrachtung",
+  "es": "Dango para contemplar la luna",
+  "ko": "달맞이 경단",
+  "pt-BR": "Dango da lua",
+  "zh-TW": "賞月糰子"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "行事",
+   "秋",
+   "食べ物",
+   "月見"
+  ],
+  "en": [
+   "prop",
+   "event",
+   "autumn",
+   "food",
+   "moon-viewing"
+  ],
+  "ar": [
+   "غرض",
+   "مناسبة",
+   "خريف",
+   "طعام",
+   "مشاهدة القمر"
+  ],
+  "de": [
+   "Requisite",
+   "Anlass",
+   "Herbst",
+   "Essen",
+   "Mondbetrachtung"
+  ],
+  "es": [
+   "accesorio",
+   "evento",
+   "otoño",
+   "comida",
+   "contemplación de la luna"
+  ],
+  "ko": [
+   "소품",
+   "행사",
+   "가을",
+   "음식",
+   "달맞이"
+  ],
+  "pt-BR": [
+   "objeto",
+   "evento",
+   "outono",
+   "comida",
+   "contemplação da lua"
+  ],
+  "zh-TW": [
+   "道具",
+   "節慶",
+   "秋天",
+   "食物",
+   "賞月"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-26",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 45,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        330,
+        750
+       ],
+       [
+        670,
+        750
+       ],
+       [
+        730,
+        960
+       ],
+       [
+        270,
+        960
+       ]
+      ],
+      "color": "#d9a866",
+      "stroke": {
+       "color": "#8a5a2b",
+       "width": 2
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        170,
+        690
+       ],
+       [
+        830,
+        690
+       ],
+       [
+        830,
+        760
+       ],
+       [
+        170,
+        760
+       ]
+      ],
+      "color": "#e8bd7c",
+      "stroke": {
+       "color": "#8a5a2b",
+       "width": 1
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 24,
+      "cy": 62,
+      "size_percent": 14,
+      "color": "#fffaf0",
+      "stroke": {
+       "color": "#a8977a",
+       "width": 3
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 37,
+      "cy": 62,
+      "size_percent": 14,
+      "color": "#fffaf0",
+      "stroke": {
+       "color": "#a8977a",
+       "width": 3
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 62,
+      "size_percent": 14,
+      "color": "#fffaf0",
+      "stroke": {
+       "color": "#a8977a",
+       "width": 3
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 63,
+      "cy": 62,
+      "size_percent": 14,
+      "color": "#fffaf0",
+      "stroke": {
+       "color": "#a8977a",
+       "width": 3
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 76,
+      "cy": 62,
+      "size_percent": 14,
+      "color": "#fffaf0",
+      "stroke": {
+       "color": "#a8977a",
+       "width": 3
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 31,
+      "cy": 51,
+      "size_percent": 14,
+      "color": "#fffaf0",
+      "stroke": {
+       "color": "#a8977a",
+       "width": 3
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 44,
+      "cy": 51,
+      "size_percent": 14,
+      "color": "#fffaf0",
+      "stroke": {
+       "color": "#a8977a",
+       "width": 3
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 56,
+      "cy": 51,
+      "size_percent": 14,
+      "color": "#fffaf0",
+      "stroke": {
+       "color": "#a8977a",
+       "width": 3
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 69,
+      "cy": 51,
+      "size_percent": 14,
+      "color": "#fffaf0",
+      "stroke": {
+       "color": "#a8977a",
+       "width": 3
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 37,
+      "cy": 39,
+      "size_percent": 14,
+      "color": "#fffaf0",
+      "stroke": {
+       "color": "#a8977a",
+       "width": 3
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 39,
+      "size_percent": 14,
+      "color": "#fffaf0",
+      "stroke": {
+       "color": "#a8977a",
+       "width": 3
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 63,
+      "cy": 39,
+      "size_percent": 14,
+      "color": "#fffaf0",
+      "stroke": {
+       "color": "#a8977a",
+       "width": 3
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 44,
+      "cy": 28,
+      "size_percent": 14,
+      "color": "#fffaf0",
+      "stroke": {
+       "color": "#a8977a",
+       "width": 3
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 56,
+      "cy": 28,
+      "size_percent": 14,
+      "color": "#fffaf0",
+      "stroke": {
+       "color": "#a8977a",
+       "width": 3
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 16,
+      "size_percent": 14,
+      "color": "#fffaf0",
+      "stroke": {
+       "color": "#a8977a",
+       "width": 3
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

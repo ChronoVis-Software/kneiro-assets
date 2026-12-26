@@ -1,0 +1,312 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "ginkgo-leaf",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "いちょう",
+  "en": "Ginkgo leaf",
+  "ar": "ورقة الجنكة",
+  "de": "Ginkgoblatt",
+  "es": "Hoja de ginkgo",
+  "ko": "은행잎",
+  "pt-BR": "Folha de ginkgo",
+  "zh-TW": "銀杏葉"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "季節",
+   "いちょう",
+   "秋"
+  ],
+  "en": [
+   "prop",
+   "season",
+   "ginkgo",
+   "autumn"
+  ],
+  "ar": [
+   "غرض",
+   "موسم",
+   "جنكة",
+   "خريف"
+  ],
+  "de": [
+   "Requisite",
+   "Jahreszeit",
+   "Ginkgo",
+   "Herbst"
+  ],
+  "es": [
+   "accesorio",
+   "estación",
+   "ginkgo",
+   "otoño"
+  ],
+  "ko": [
+   "소품",
+   "계절",
+   "은행잎",
+   "가을"
+  ],
+  "pt-BR": [
+   "objeto",
+   "estação",
+   "ginkgo",
+   "outono"
+  ],
+  "zh-TW": [
+   "道具",
+   "季節",
+   "銀杏",
+   "秋天"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-26",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 40,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        700
+       ],
+       [
+        495,
+        850
+       ],
+       [
+        440,
+        975
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#a8790a",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        740
+       ],
+       [
+        330,
+        610
+       ],
+       [
+        80,
+        480
+       ],
+       [
+        60,
+        330
+       ],
+       [
+        150,
+        190
+       ],
+       [
+        290,
+        90
+       ],
+       [
+        420,
+        80
+       ],
+       [
+        470,
+        130
+       ],
+       [
+        500,
+        340
+       ],
+       [
+        530,
+        130
+       ],
+       [
+        580,
+        80
+       ],
+       [
+        710,
+        90
+       ],
+       [
+        850,
+        190
+       ],
+       [
+        940,
+        330
+       ],
+       [
+        920,
+        480
+       ],
+       [
+        670,
+        610
+       ]
+      ],
+      "color": "#ffcf1f",
+      "stroke": {
+       "color": "#b98900",
+       "width": 1
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        710
+       ],
+       [
+        120,
+        370
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#e0a800",
+       "width": 1
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        710
+       ],
+       [
+        210,
+        220
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#e0a800",
+       "width": 1
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        710
+       ],
+       [
+        360,
+        140
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#e0a800",
+       "width": 1
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        710
+       ],
+       [
+        640,
+        140
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#e0a800",
+       "width": 1
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        710
+       ],
+       [
+        790,
+        220
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#e0a800",
+       "width": 1
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        710
+       ],
+       [
+        880,
+        370
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#e0a800",
+       "width": 1
+      }
+     }
+    ]
+   }
+  ]
+ }
+}
