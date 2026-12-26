@@ -99,16 +99,21 @@ if (argv[0] === 'apply') {
   const ops = JSON.parse(readFileSync(at('--ops'), 'utf8')).ops;
   log({ cmd: 'apply', proj: argv[1], ops });
   if (mode === 'apply-ng') say({ ok: false }, 0);
+  if (mode === 'cover-ng' && ops[0].op === 'set_transform') say({ ok: false, error: { reason: 'value_invalid', op_index: 0 } }, 1);
+  const bad = ops.findIndex((o) => o.bad); // 本物と同じ 0 始まりの添字
+  if (bad >= 0) say({ ok: false, error: { reason: 'value_invalid', field: 'parts.1', ...(ops[bad].bad === 'none' ? {} : { op_index: ({ zero: 0, over: ops.length })[ops[bad].bad] ?? bad }) } }, 1);
   const n = ops.filter((o) => o.op.startsWith('add_')).length - (mode === 'short-ids' ? 1 : 0);
   say({ ok: true, data: { new_ids: Array.from({ length: n }, (_, i) => 'id' + i), diff: { entries: [{ warnings: mode === 'warn' ? ['fake-warning'] : [] }] } } });
 }
+if (mode === 'get-ng') say({ ok: false, error: { reason: 'internal' } }, 1);
 const added = calls().filter((c) => c.cmd === 'apply' && c.proj === argv[2]).pop().ops.filter((o) => o.op.startsWith('add_'));
 // 並びを逆にして返す（id で対応させていることを確かめる）
 say({ ok: true, data: { objects: added.map((o, i) => ({ id: 'id' + i, geometry: { width: 100, height: o.wide ? 50 : 100 } })).reverse() } });
 `);
   writeFileSync(join(dir, 'kneiro-render.mjs'), common + `
 log({ cmd: 'render', proj: argv[1], atMs: at('--at-ms'), cols: at('--cols') });
-if (mode === 'render-ng') say({ ok: false }, 1);
+// 本物の失敗は標準出力が空で、標準エラーに1行
+if (mode === 'render-ng' || (mode === 'render-ng-2nd' && argv[1].endsWith('sheet1.kneiro'))) { process.stderr.write('kneiro-render: failed (reason: internal)\\n'); process.exit(1); }
 writeFileSync(at('-o'), 'png');
 say({ ok: true, data: {} });
 `);
@@ -151,6 +156,42 @@ test('CLI の失敗・件数の不一致・非正方形の拡大は非0で終わ
       assert.equal(r.status, 1, mode);
       assert.match(r.stderr, pattern);
       assert.ok(!existsSync(join(out, 'index.tsv')), mode);
+    });
+  }
+});
+
+/** 15件（2シート目は s12〜s14）を下見し、marks の番号の op に印を足して、失敗の出力を返す */
+const failRun = (dir, mode, marks = {}, cover) => {
+  fakeCli(dir, mode);
+  const files = Array.from({ length: 15 }, (_, i) => put(dir, `s${String(i).padStart(2, '0')}.json`, env({ ...shapeOp, ...marks[i] })));
+  const r = preview([...files, '--out', join(dir, 'out'), '--cli', dir, ...(cover ? ['--cover', cover] : [])]);
+  assert.equal(r.status, 1, r.stderr);
+  return r.stderr;
+};
+
+test('CLI の失敗: 追加の apply が指した添字の作品の id を先頭に出し、CLI の本文も残す', () => withTmp((dir) => {
+  const err = failRun(dir, '', { 13: { bad: true } });
+  assert.match(err, /^NG 作品 s13: CLI が失敗しました（kneiro\.mjs apply）/);
+  assert.match(err, /"field":"parts\.1".*"op_index":2/);
+  assert.doesNotMatch(err, /s12|s14|の作品:/);
+}));
+
+test('CLI の失敗: 作品を特定できないときは、そのシートの作品の id だけを並べる', () => {
+  const cases = [
+    ['添字0', '', { 13: { bad: 'zero' } }],
+    ['添字なし', '', { 13: { bad: 'none' } }],
+    ['添字が範囲外', '', { 13: { bad: 'over' } }],
+    ['get objects', 'get-ng', {}, 's13'],
+    ['拡大の apply', 'cover-ng', {}, 's13'],
+    ['render', 'render-ng-2nd', {}],
+  ];
+  for (const [label, mode, marks, cover] of cases) {
+    withTmp((dir) => {
+      const err = failRun(dir, mode, marks, cover);
+      assert.match(err, /^NG CLI が失敗しました/, label);
+      assert.match(err, /sheet-02 の作品: s12, s13, s14\n/, label);
+      assert.doesNotMatch(err, /s00|作品 s\d+:/, label);
+      if (mode === 'render-ng-2nd') assert.match(err, /reason: internal\) sheet-02 の作品/); // 一覧は CLI の本文と同じ行
     });
   }
 });

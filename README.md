@@ -128,7 +128,7 @@ node --test "scripts/test/*.test.mjs"
 node scripts/preview.mjs <ops.json|作品.json>... --out <git 管理外のフォルダ> --cli <kneiro.mjs のあるフォルダ> [--meta <題名のフォルダ>] [--cover <id,...>]
 ```
 
-図形・線の作品や登録前の候補を、KiraNeiro の CLI で 1080×1920 のプロジェクト（中間色の背景）に取り込み、1枚12件以下の一覧画像 `sheet-NN.png` と対応表 `index.tsv` を出す。`fit: "cover"` の作品と `--cover` の候補は、背景の拡大までして描く。`--cli` のフォルダには `kneiro.mjs`・`kneiro-render.mjs` と `@napi-rs/canvas`（`npm install --prefix . @napi-rs/canvas@1.2.1`）が要る。効果音は対象外。
+図形・線の作品や登録前の候補を、KiraNeiro の CLI で 1080×1920 のプロジェクト（中間色の背景）に取り込み、1枚12件以下の一覧画像 `sheet-NN.png` と対応表 `index.tsv` を出す。`fit: "cover"` の作品と `--cover` の候補は、背景の拡大までして描く。`--cli` のフォルダには `kneiro.mjs`・`kneiro-render.mjs` と `@napi-rs/canvas`（`npm install --prefix . @napi-rs/canvas@1.2.1`）が要る。効果音は対象外。CLI が失敗したときは、原因の作品の id（特定できなければ、そのシートの作品の id の一覧）も表示する。
 
 ## ビューアの核を作り直す（メンテナ専用）
 

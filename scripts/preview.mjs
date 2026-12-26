@@ -127,11 +127,35 @@ export function coverPlan(items, frames) {
   return { op, rejected };
 }
 
+/** CLI の失敗。opIndex は CLI が指した op の添字、work は特定できた作品の id */
+class CliFailure extends Error {
+  constructor(message, opIndex) {
+    super(message);
+    this.opIndex = opIndex;
+  }
+}
+
+const sheetName = (n) => `sheet-${String(n + 1).padStart(2, '0')}`;
+
+/** シート n の処理を実行し、CLI の失敗には原因の作品（特定できなければシートの全作品）を足す */
+function inSheet(sheet, n, fn) {
+  try {
+    return fn();
+  } catch (e) {
+    if (e instanceof CliFailure) {
+      e.message = e.work
+        ? `作品 ${e.work}: ${e.message}`
+        : `${e.message} ${sheetName(n)} の作品: ${sheet.items.map((i) => i.id).join(', ')}`;
+    }
+    throw e;
+  }
+}
+
 function runCli(script, args) {
   const r = spawnSync(process.execPath, [script, ...args], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
   let out;
   try { out = JSON.parse(r.stdout); } catch { /* 下で失敗にする */ }
-  if (r.status !== 0 || out?.ok !== true) throw new Error(`CLI が失敗しました（${basename(script)} ${args[0]}）: ${(r.stdout || r.stderr || String(r.error)).slice(0, 600)}`);
+  if (r.status !== 0 || out?.ok !== true) throw new CliFailure(`CLI が失敗しました（${basename(script)} ${args[0]}）: ${(r.stdout || r.stderr || String(r.error)).trim().slice(0, 600)}`, out?.error?.op_index);
   if (r.stderr.trim()) console.warn(r.stderr.trim());
   const warnings = [...(out.data?.warnings ?? []), ...(out.data?.diff?.entries ?? []).flatMap((e) => e.warnings ?? [])];
   for (const w of warnings) console.warn('warning:', JSON.stringify(w));
@@ -152,7 +176,7 @@ export function main(argv) {
   const rows = [['no', 'sheet', 'id', 'title']];
   const rejected = [];
   try {
-    const projects = sheets.map((sheet, n) => {
+    const projects = sheets.map((sheet, n) => inSheet(sheet, n, () => {
       const proj = join(tmp, `sheet${n}.kneiro`);
       const apply = (ops) => {
         const file = join(tmp, 'ops.json');
@@ -160,7 +184,13 @@ export function main(argv) {
         return runCli(kneiro, ['apply', proj, '--ops', file, '--yes']);
       };
       runCli(kneiro, ['new', proj, '--size', `${CANVAS.width}x${CANVAS.height}`, '--yes']);
-      const newIds = apply([{ op: 'set_canvas_background', color: BG_COLOR }, ...sheet.ops]).new_ids;
+      let newIds;
+      try {
+        newIds = apply([{ op: 'set_canvas_background', color: BG_COLOR }, ...sheet.ops]).new_ids;
+      } catch (e) {
+        e.work = sheet.items[e.opIndex - 1]?.id; // 添字0は背景色で、作品は1から並ぶ
+        throw e;
+      }
       if (newIds?.length !== sheet.items.length) throw new Error(`追加した件数が合いません: ${newIds?.length} / ${sheet.items.length}`);
       if (sheet.items.some((i) => i.cover)) {
         const objects = runCli(kneiro, ['get', 'objects', proj]).objects;
@@ -173,12 +203,12 @@ export function main(argv) {
         if (plan.op) apply([plan.op]);
       }
       return proj;
-    });
+    }));
     if (rejected.length) throw new Error(`枠が正方形でないため拡大できません（アプリの取り込みでも拡大されません）: ${rejected.join(', ')}`);
     let no = 0;
     sheets.forEach((sheet, n) => {
-      const name = `sheet-${String(n + 1).padStart(2, '0')}.png`;
-      runCli(render, ['frame', projects[n], '--at-ms', sheet.atMs.join(','), '-o', join(out, name), '--sheet', '--cols', String(sheet.cols), '--scale', String(SCALE), '--force']);
+      const name = `${sheetName(n)}.png`;
+      inSheet(sheet, n, () => runCli(render, ['frame', projects[n], '--at-ms', sheet.atMs.join(','), '-o', join(out, name), '--sheet', '--cols', String(sheet.cols), '--scale', String(SCALE), '--force']));
       for (const input of sheet.items) rows.push([String(++no), name, input.id, input.title ?? '']);
     });
   } finally { rmSync(tmp, { recursive: true, force: true }); }
