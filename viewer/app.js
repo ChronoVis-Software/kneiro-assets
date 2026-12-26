@@ -1,14 +1,19 @@
 // ビューア本体。依存なし。作品由来の文字列は textContent のみで出す（innerHTML は使わない）。
+// 作品は埋め込まない。同じ配信元の common/manifest.json で一覧を作り、作品ファイルはカードが画面に近づいたときに取得する。
 (function () {
   'use strict';
   var grid = document.getElementById('grid');
   var bar = document.getElementById('bar');
   var countEl = document.getElementById('count');
   var items = [];
-  try {
-    var parsed = JSON.parse(document.getElementById('data').textContent);
-    if (Array.isArray(parsed)) items = parsed.filter(function (x) { return x && typeof x === 'object' && x.ops && Array.isArray(x.ops.ops); });
-  } catch (e) { showError('作品データを読めませんでした'); }
+
+  // 配信規約（README「利用側の約束」）: 知らない schema の目録は失敗、不正な項目は1件ずつ飛ばす
+  var MANIFEST_SCHEMA = 'kneiro-asset-manifest/1';
+  var ITEM_SCHEMA = 'kneiro-asset/1';
+  var PATH_RE = /^[a-z]+\/[a-z0-9]+(-[a-z0-9]+)*\.json$/;
+  var ID_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+  var KIND_OP = Object.assign(Object.create(null), { shape: 'add_shape', shape_composite: 'add_shape_composite', line: 'add_line', line_composite: 'add_line_composite', sound: 'add_sound' });
+  var TIMEOUT_MS = 15000;
 
   // 端末の言語を作品の8言語に寄せる: 完全一致 → 主言語が同じコード → en（大文字・小文字は区別しない）
   var LANGS = ['ja', 'en', 'ar', 'de', 'es', 'ko', 'pt-BR', 'zh-TW'];
@@ -26,11 +31,15 @@
     var found = [lang, 'en', 'ja'].filter(function (l) { return valid(d[l]); })[0];
     return found ? { value: d[found], lang: found } : null;
   }
+  function isWord(v) { return typeof v === 'string' && v !== ''; }
   function titleOf(it) {
-    return pick(it.title, function (v) { return typeof v === 'string' && v !== ''; }) || { value: String(it.id || '(untitled)'), lang: '' };
+    return pick(it.title, isWord) || { value: it.id, lang: '' };
   }
+  // 表示言語の語の並び（文字列でない語と重複は除く）
   function tagsOf(it) {
-    return pick(it.tags, Array.isArray) || { value: [], lang: '' };
+    var found = pick(it.tags, function (v) { return Array.isArray(v) && v.some(isWord); });
+    if (!found) return { value: [], lang: '' };
+    return { value: found.value.filter(function (t, i, a) { return isWord(t) && a.indexOf(t) === i; }), lang: found.lang };
   }
   // 作品由来の文字にだけ、言語と文字の向きを付ける（画面の文言は日本語のまま）
   function mark(e, l) {
@@ -45,6 +54,52 @@
     return e;
   }
   function showError(msg) { var p = el('p', 'err', msg); grid.parentNode.insertBefore(p, grid); }
+
+  function isObj(v) { return v !== null && typeof v === 'object' && !Array.isArray(v); }
+  function getJson(url) {
+    var ac = new AbortController();
+    var timer = setTimeout(function () { ac.abort(); }, TIMEOUT_MS);
+    var done = function () { clearTimeout(timer); };
+    return fetch(url, { cache: 'no-cache', redirect: 'error', signal: ac.signal }).then(function (r) {
+      if (!r.ok) throw new Error('http ' + r.status);
+      return r.json();
+    }).then(function (v) { done(); return v; }, function (e) { done(); throw e; });
+  }
+
+  function readManifest(json) {
+    if (!isObj(json) || json.schema !== MANIFEST_SCHEMA || !Array.isArray(json.items)) throw new Error('manifest');
+    var seen = new Set();
+    return json.items.filter(function (x) {
+      var ok = isObj(x) && typeof x.id === 'string' && ID_RE.test(x.id) && !seen.has(x.id)
+        && typeof x.path === 'string' && PATH_RE.test(x.path)
+        && typeof x.kind === 'string' && x.kind in KIND_OP
+        && isObj(x.title) && LANGS.some(function (l) { return isWord(x.title[l]); })
+        && Number.isSafeInteger(x.duration_ms) && x.duration_ms > 0 && isWord(x.license);
+      if (ok) seen.add(x.id);
+      return ok;
+    });
+  }
+  // 作品ファイルは目録の項目と一致し、その kind の追加 op が1件だけのものを受け付ける
+  function readWork(json, it) {
+    var env = isObj(json) && json.schema === ITEM_SCHEMA && json.id === it.id && json.kind === it.kind ? json.ops : null;
+    if (!isObj(env) || env.version !== 1 || !Array.isArray(env.ops) || env.ops.length !== 1 || !isObj(env.ops[0]) || env.ops[0].op !== KIND_OP[it.kind]) throw new Error('work');
+    return env;
+  }
+
+  // 取れた作品は保持し、id ごとに1回だけ取得する。失敗は保持しない（絞り込みの切替で再試行される）
+  var works = new Map(), pending = new Map();
+  function loadWork(it) {
+    if (!pending.has(it.id)) {
+      var p = getJson('common/' + it.path).then(function (json) {
+        var env = readWork(json, it);
+        works.set(it.id, env);
+        return env;
+      });
+      p.catch(function () { pending.delete(it.id); });
+      pending.set(it.id, p);
+    }
+    return pending.get(it.id);
+  }
 
   var KIND_LABEL = Object.assign(Object.create(null), { shape: '図形', shape_composite: '図形（組み合わせ）', line: '線', line_composite: '線（組み合わせ）', sound: '効果音' });
   var filter = { kind: '', tag: '' };
@@ -68,21 +123,29 @@
       b.setAttribute('aria-pressed', String(filter[b.dataset.group] === b.dataset.value));
     });
   }
-  var kinds = [], tags = [], tagLang = Object.create(null);
-  items.forEach(function (it) {
-    if (kinds.indexOf(it.kind) < 0) kinds.push(it.kind);
-    var own = tagsOf(it);
-    own.value.forEach(function (t) { if (tags.indexOf(t) < 0) { tags.push(t); tagLang[t] = own.lang; } });
-  });
-  kinds.forEach(function (k) { chip(KIND_LABEL[k] || String(k), 'kind', k); });
-  tags.sort().forEach(function (t) { mark(chip('#' + t, 'tag', t), tagLang[t]); });
+  // タグのボタンは、表示言語で2件以上の作品が使う語だけ（カード内には全部出す）
+  function buildBar() {
+    var kinds = [], uses = new Map(), tagLang = new Map();
+    items.forEach(function (it) {
+      if (kinds.indexOf(it.kind) < 0) kinds.push(it.kind);
+      var own = tagsOf(it);
+      own.value.forEach(function (t) {
+        uses.set(t, (uses.get(t) || 0) + 1);
+        if (!tagLang.has(t)) tagLang.set(t, own.lang);
+      });
+    });
+    kinds.forEach(function (k) { chip(KIND_LABEL[k], 'kind', k); });
+    Array.from(uses.keys()).filter(function (t) { return uses.get(t) >= 2; }).sort().forEach(function (t) {
+      mark(chip('#' + t, 'tag', t), tagLang.get(t));
+    });
+  }
 
   var audioCtx = null;
-  function play(it, btn) {
+  function play(env, btn) {
     btn.disabled = true;
     var label = btn.textContent;
     btn.textContent = '生成中…';
-    KN.renderPcm(it.ops.ops[0]).then(function (r) {
+    KN.renderPcm(env.ops[0]).then(function (r) {
       var AC = window.AudioContext || window.webkitAudioContext;
       audioCtx = audioCtx || new AC();
       var n = r.channels[0].length;
@@ -109,34 +172,34 @@
     }
   }
 
+  // カードと、作品を取得できたときの反映（load）を作る。コピー・試聴は取得できるまで押せない
   function card(it) {
     var c = el('article', 'card');
     var title = titleOf(it);
-    c.appendChild(mark(el('h2', '', String(title.value)), title.lang));
+    c.appendChild(mark(el('h2', '', title.value), title.lang));
     var meta = el('div', 'meta');
-    meta.appendChild(el('span', '', KIND_LABEL[it.kind] || String(it.kind)));
-    meta.appendChild(el('span', '', (Math.round(Number(it.duration_ms) / 100) / 10) + ' 秒'));
+    meta.appendChild(el('span', '', KIND_LABEL[it.kind]));
+    meta.appendChild(el('span', '', (Math.round(it.duration_ms / 100) / 10) + ' 秒'));
     meta.appendChild(el('span', '', 'license: ' + it.license));
     if (it.fit) meta.appendChild(el('span', 'fit', '追加後に拡大が必要'));
     c.appendChild(meta);
     var stage = el('div', 'stage');
     c.appendChild(stage);
     var acts = el('div', 'acts');
+    var isShape = it.kind === 'shape' || it.kind === 'shape_composite';
+    var env = null, pb = null;
     if (it.kind === 'sound') {
-      var pb = el('button', 'primary', '▶ 試聴'); pb.type = 'button';
-      pb.addEventListener('click', function () { play(it, pb); });
+      pb = el('button', 'primary', '▶ 試聴'); pb.type = 'button'; pb.disabled = true;
+      pb.addEventListener('click', function () { play(env, pb); });
       acts.appendChild(pb);
       stage.appendChild(el('div', 'note', '「試聴」で生成して再生します（seed 固定。毎回同じ音）'));
-    } else if (it.kind === 'shape' || it.kind === 'shape_composite') {
-      var cv = document.createElement('canvas');
-      stage.appendChild(cv);
-      try { KN.drawShape(cv, it.kind, it.ops.ops[0], 480); } catch (e) { stage.removeChild(cv); stage.appendChild(el('div', 'note err', '描画できません')); }
+    } else if (isShape) {
+      stage.appendChild(el('div', 'note loading', '読み込み中…'));
     } else {
       stage.appendChild(el('div', 'note', 'この種類はプレビュー未対応です（JSON は使えます）'));
     }
-    var json = JSON.stringify(it.ops, null, 1);
-    var cb = el('button', '', 'ops JSON をコピー'); cb.type = 'button'; cb.dataset.label = cb.textContent;
-    cb.addEventListener('click', function () { copyText(json, cb); });
+    var cb = el('button', '', 'ops JSON をコピー'); cb.type = 'button'; cb.disabled = true; cb.dataset.label = cb.textContent;
+    cb.addEventListener('click', function () { copyText(JSON.stringify(env, null, 1), cb); });
     acts.appendChild(cb);
     c.appendChild(acts);
     var tg = el('div', 'meta');
@@ -147,18 +210,66 @@
     d.appendChild(el('summary', '', 'CLI で追加する'));
     d.appendChild(el('pre', '', '# 上でコピーした JSON を ops.json に保存して:\nnode kneiro.mjs apply my.kneiro --ops ops.json --dry-run\nnode kneiro.mjs apply my.kneiro --ops ops.json\n# 取り込み後の長さ・位置は apply 後に set_* で調整（時刻は 0 起点で入っています）'));
     c.appendChild(d);
-    return c;
+
+    function show(work) {
+      env = work;
+      cb.disabled = false;
+      if (pb) pb.disabled = false;
+      if (!isShape) return;
+      stage.textContent = '';
+      var cv = document.createElement('canvas');
+      stage.appendChild(cv);
+      try { KN.drawShape(cv, it.kind, work.ops[0], 480); } catch (e) { stage.removeChild(cv); stage.appendChild(el('div', 'note err', '描画できません')); }
+    }
+    function fail() {
+      stage.textContent = '';
+      stage.appendChild(el('div', 'note err', '作品を読み込めませんでした。再読み込みしてください'));
+    }
+    return { el: c, show: show, load: function () { loadWork(it).then(show, fail); } };
   }
 
+  var observer = null;
   function render() {
+    if (observer) observer.disconnect();
+    var loaders = new Map();
+    observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        observer.unobserve(e.target);
+        loaders.get(e.target)();
+      });
+    }, { rootMargin: '200px' });
     while (grid.firstChild) grid.removeChild(grid.firstChild);
     var shown = items.filter(function (it) {
       return (!filter.kind || it.kind === filter.kind) && (!filter.tag || tagsOf(it).value.indexOf(filter.tag) >= 0);
     });
     shown.forEach(function (it) {
-      try { grid.appendChild(card(it)); } catch (e) { /* 壊れた作品は飛ばす */ }
+      try {
+        var c = card(it);
+        grid.appendChild(c.el);
+        if (works.has(it.id)) c.show(works.get(it.id));
+        else {
+          loaders.set(c.el, c.load);
+          observer.observe(c.el);
+        }
+      } catch (e) { /* 壊れた作品は飛ばす */ }
     });
     countEl.textContent = shown.length + ' / ' + items.length + ' 件';
   }
-  render();
+
+  if (location.protocol === 'file:') {
+    showError('ファイルを直接開くと作品を読み込めません。公開ページを開くか、HTTP サーバー経由で開いてください（例: このフォルダで python -m http.server --bind 127.0.0.1）');
+    return;
+  }
+  var loading = el('p', 'sub', '読み込み中…');
+  grid.parentNode.insertBefore(loading, grid);
+  getJson('common/manifest.json').then(function (json) {
+    items = readManifest(json);
+    loading.remove();
+    buildBar();
+    render();
+  }).catch(function () {
+    loading.remove();
+    showError('作品の目録を読み込めませんでした。通信を確認して、再読み込みしてください');
+  });
 })();

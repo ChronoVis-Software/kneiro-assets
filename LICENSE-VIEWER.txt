@@ -11,7 +11,7 @@ Copyright (c) ChronoVis Software. All rights reserved.
   - viewer/kit.js, viewer/kit.meta.json, viewer/entry.ts, scripts/build-kit.mjs
   - これらを埋め込んだ生成物 index.html（全体）
 本ビューアは KiraNeiro 本体コード（ソース非公開）の派生物です。
-作品データ（common/**、および index.html に埋め込まれた作品）は
+作品データ（common/**）は
 本書の対象ではなく、CC0-1.0 です（LICENSE 参照）。
 本ビューアを入手・実行した時点で、本書に同意したものとみなします。
 日本語版と英語版に差異がある場合は、日本語版が優先します。
@@ -21,9 +21,9 @@ This document sets out the terms of use for the kneiro-assets viewer (the
   - viewer/kit.js, viewer/kit.meta.json, viewer/entry.ts, scripts/build-kit.mjs
   - the generated index.html that embeds them (as a whole)
 The Viewer is derived from the KiraNeiro app code, whose source is not
-published. The works (common/**, and the works embedded in
-index.html) are NOT covered by this document; they are CC0-1.0 (see
-LICENSE). By obtaining or running the Viewer, you agree to these terms.
+published. The works (common/**) are NOT covered by this document; they
+are CC0-1.0 (see LICENSE). By obtaining or running the Viewer, you agree
+to these terms.
 If the Japanese and English versions differ, the Japanese version prevails.
 
 ----------------------------------------------------------------------
@@ -95,11 +95,16 @@ you have no right to request it. The works are governed by CC0-1.0.
 ----------------------------------------------------------------------
 4. ネットワーク通信 / Network
 ----------------------------------------------------------------------
-本ビューアは、ネットワーク通信を行わず、データをどこにも送信しません
-（作品は index.html に埋め込まれています）。
+本ビューアは、同じ配信元から作品の目録と作品ファイルを取得して表示します。
+同じ配信元以外とは通信せず、あなたのデータを送信しません。配信元（公式の
+公開ページでは GitHub Pages）には、通常のアクセス情報（IP アドレスなど）が
+届きます。
 
-The Viewer performs no network communication and sends no data anywhere
-(the works are embedded in index.html).
+The Viewer fetches the catalogue and work files from the same origin in
+order to display them. It does not communicate with any other origin and
+does not send your data. The server it is served from (GitHub Pages for
+the official public page) receives ordinary access information such as
+your IP address.
 
 ----------------------------------------------------------------------
 5. 第三者部品 / Third-Party Components

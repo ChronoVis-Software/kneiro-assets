@@ -20,7 +20,7 @@ KiraNeiro の CLI（`kneiro apply` / `kneiro shape`）で作った図形を、**
 
 ## 見る・聴く
 
-`index.html` をブラウザで開く（`file://` でそのまま動く。ビルド不要・外部通信なし）。図形は Canvas で表示する（効果音の作品があれば WebAudio で試聴できる）。kind・タグで絞り込み、ops JSON のコピーと CLI での取り込み例が出る。題名とタグはブラウザの言語（下の「言語」）で表示し、画面の文言は日本語。
+公開ページ <https://chronovis-software.github.io/kneiro-assets/> を開く。手元の複製を見るときは、このリポジトリのフォルダで `python -m http.server --bind 127.0.0.1` を実行して <http://127.0.0.1:8000/> を開く（`--bind` を指定しないと同じネットワークの他の端末にも公開される）。`index.html` を `file://` で直接開くと作品は読み込めない。ビューアは同じ配信元の `common/manifest.json` と作品ファイルを取得して表示し、ほかの配信元とは通信しない。図形は Canvas で表示する（効果音の作品があれば WebAudio で試聴できる）。kind・タグで絞り込み、ops JSON のコピーと CLI での取り込み例が出る。題名とタグはブラウザの言語（下の「言語」）で表示し、画面の文言は日本語。
 
 描画と音の生成は KiraNeiro 本体と**同じコード**（図形生成・効果音生成）をバンドルして使うので、CLI の `kneiro shape` が出す PNG と画素が一致する（最初の4件で確認）。
 
@@ -118,7 +118,7 @@ node --test "scripts/test/*.test.mjs"
 
 検査は構造（id・kind と op の一致・封筒・時刻の正規化など）に加えて、KiraNeiro 本体の正規化・検証関数（`normalizeShapeSpec`・`normalizeCompositeSpec`・`validateSoundSpec`）を通す。本体の文法が変わって古い作品が受理されなくなったら、ここで検出される。
 
-`index.html` は作品を `<script type="application/json">` として埋め込む（fetch なし）。作品由来の文字列は `textContent` だけで表示する。
+`index.html` は作品を埋め込まず、`common/manifest.json` で一覧を作り、作品ファイルはカードが画面に近づいたときに取得する。作品由来の文字列は `textContent` だけで表示する。
 
 ## ビューアの核を作り直す（メンテナ専用）
 

@@ -252,14 +252,22 @@ test('作品が0件でも common/manifest.json を出す', () => {
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
 
-test('index.html: タイトルに </script> があっても埋め込みを壊さない', () => {
-  const { items } = collect(ROOT, kit);
-  const evil = clone(items);
-  evil[0].title = { ja: '</script><script>window.__x=1</script>' };
-  const html = makeHtml(ROOT, evil, { a_projects_head: 'x' });
-  const dataBlock = html.slice(html.indexOf('id="data">') + 10, html.indexOf('</script>', html.indexOf('id="data">')));
-  assert.ok(!dataBlock.includes('<'));
-  assert.equal(JSON.parse(dataBlock)[0].title.ja, evil[0].title.ja);
+test('index.html は作品を埋め込まない（作品を足して生成しても変わらない）', () => {
+  const dir = sandbox();
+  try {
+    assert.equal(run(dir).status, 0);
+    const before = readFileSync(join(dir, 'index.html'), 'utf8');
+    const it = peach();
+    it.id = 'zzqx-embed-marker';
+    it.title = same('zzqx埋め込み目印');
+    put(dir, `common/prop/${it.id}.json`, it);
+    const r = run(dir);
+    assert.equal(r.status, 0, r.stderr);
+    const after = readFileSync(join(dir, 'index.html'), 'utf8');
+    assert.ok(readFileSync(join(dir, 'common/manifest.json'), 'utf8').includes(it.id));
+    assert.ok(!after.includes('zzqx'));
+    assert.equal(after, before);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
 });
 
 test('manifest は id 昇順で、path と作品の欄を持つ（fit・orientation は背景だけ）', () => {
@@ -287,19 +295,12 @@ test('kit.js が kit.meta.json の sha256 と合わなければ build-index は�
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
 
-test('index.html: U+2028 を含む title も埋め込みに生で残らない', () => {
-  const { items } = collect(ROOT, kit);
-  const evil = clone(items);
-  evil[0].title = { ja: 'a\u2028b\u2029c' };
-  const html = makeHtml(ROOT, evil, { a_projects_head: 'x' });
-  const block = html.slice(html.indexOf('id="data">') + 10, html.indexOf('</script>', html.indexOf('id="data">')));
-  assert.ok(!block.includes('\u2028') && !block.includes('\u2029'));
-  assert.equal(JSON.parse(block)[0].title.ja, evil[0].title.ja);
-});
+const KIT_META = () => JSON.parse(readFileSync(join(ROOT, 'viewer/kit.meta.json'), 'utf8'));
 
-test('index.html の埋め込みは </script を生で含まない（kit・app も）', () => {
-  const html = makeHtml(ROOT, collect(ROOT, kit).items, { a_projects_head: 'x' });
-  assert.equal(html.split(/<\/script/i).length - 1, 3); // 構造上の3つ（data・kit・app）だけ
+test('index.html の script は kit と app の2つだけで、通信は同じ配信元だけ', () => {
+  const html = makeHtml(ROOT, KIT_META());
+  assert.equal(html.split(/<\/script/i).length - 1, 2); // 構造上の2つ（kit・app）だけ
+  assert.match(html, /http-equiv="Content-Security-Policy" content="default-src 'none';[^"]*; connect-src 'self'"/);
 });
 
 // ---- add-item ----
@@ -383,8 +384,7 @@ test('全初期作品の license は CC0-1.0', () => {
 });
 
 test('index.html の先頭コメント（header）に権利表示とMIT全文が入る（単体で保存されても残る）', () => {
-  const { items } = collect(ROOT, kit);
-  const html = makeHtml(ROOT, items, JSON.parse(readFileSync(join(ROOT, 'viewer/kit.meta.json'), 'utf8')));
+  const html = makeHtml(ROOT, KIT_META());
   // フッターなど本文の文言で満たされないよう、<html> より前の header コメントだけを検査する
   const header = html.slice(0, html.indexOf('<html'));
   for (const needle of ['Copyright (c) ChronoVis Software', 'LICENSE-VIEWER.txt', 'CC0-1.0', 'perfect-freehand', 'MIT License - Copyright (c) 2021 Stephen Ruiz Ltd', 'Permission is hereby granted', 'The above copyright notice and this permission notice shall be included', 'THE SOFTWARE IS PROVIDED "AS IS"']) {

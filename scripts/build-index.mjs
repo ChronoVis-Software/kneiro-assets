@@ -1,5 +1,5 @@
 /**
- * build-index.mjs: common/<genre>/*.json を検査し、common/manifest.json と index.html（ビューア。作品を埋め込み）を生成する。Node 標準のみ。
+ * build-index.mjs: common/<genre>/*.json を検査し、common/manifest.json と index.html（ビューア。作品は埋め込まない）を生成する。Node 標準のみ。
  *   node scripts/build-index.mjs           検査して生成物を書く
  *   node scripts/build-index.mjs --check   検査し、生成物がディスクと一致しなければ失敗（書かない）
  * 終了コード: 0=合格 / 1=検査不合格または生成物が古い。
@@ -22,7 +22,7 @@ if (problems.length) {
 }
 const outputs = {
   'common/manifest.json': JSON.stringify(makeManifest(items, paths, kitMeta), null, 1) + '\n',
-  'index.html': makeHtml(ROOT, items, kitMeta),
+  'index.html': makeHtml(ROOT, kitMeta),
 };
 let stale = false;
 if (!check) mkdirSync(join(ROOT, 'common'), { recursive: true });

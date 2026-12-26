@@ -9,13 +9,11 @@ The files in this repository are under different licenses, depending on the scop
 1. Works / 作品: CC0-1.0
    common/**, scripts/test/fixtures/**
    Public domain dedication (CC0 1.0 Universal). Full text: LICENSES/CC0-1.0.txt
-   Works embedded in index.html remain CC0-1.0.
    パブリックドメイン相当の権利放棄（CC0 1.0）。全文は LICENSES/CC0-1.0.txt。
-   index.html に埋め込まれた作品データも CC0-1.0 のままです。
 
 2. Viewer / ビューア: LICENSE-VIEWER.txt (proprietary, view-and-use only / 閲覧・利用のみの独自許諾)
    viewer/kit.js, viewer/kit.meta.json, viewer/entry.ts, scripts/build-kit.mjs,
-   index.html (as a whole; its embedded works are CC0-1.0 / 全体。ただし作品データ部分は CC0-1.0)
+   index.html (as a whole / 全体)
    These derive from the KiraNeiro app code, whose source is not published.
    KiraNeiro 本体コード（ソース非公開）の派生物です。
    Third-party component inside kit.js: perfect-freehand (MIT). See THIRD_PARTY_NOTICES.md.
