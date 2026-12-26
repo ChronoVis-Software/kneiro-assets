@@ -59,7 +59,7 @@ test('list は1作品1行で、言語の欠けは en → ja、語とジャンル
 test('未知の schema の目録は読まない', (t) => {
   const { root } = sandbox(t);
   writeFileSync(join(root, 'common/manifest.json'), JSON.stringify({ schema: 'kneiro-asset-manifest/2', items: [] }));
-  assert.throws(() => listLines(root), /形が違います/);
+  assert.throws(() => listLines(root), /unexpected format/);
 });
 
 test('不正な作品は読み込まない', (t) => {
@@ -78,7 +78,7 @@ test('不正な作品は読み込まない', (t) => {
   const { root } = sandbox(t);
   assert.equal(loadItem(root, 'prop/ball.json').id, 'ball');
   for (const path of ['../prop/ball.json', 'prop/../prop/ball.json', 'prop\\ball.json', '/prop/ball.json', 'manifest.json', 'zzz/ball.json', 'https://example.com/a.json']) {
-    assert.throws(() => loadItem(root, path), /path は/, path);
+    assert.throws(() => loadItem(root, path), /path must be/, path);
   }
 });
 
@@ -144,7 +144,7 @@ test('背景は画面比が対応外・--canvas なし・位置指定・不正�
   for (const canvas of ['1080x1920', '1000x1938']) assert.doesNotThrow(() => build({ canvas }), canvas);
   for (const canvas of ['1920x1080', '1080x1350', '1080x2340', '1080', '0x0']) assert.throws(() => build({ canvas }), canvas);
   assert.throws(() => build({}), /--canvas/);
-  assert.throws(() => build({ canvas: '1080x1920', size: '50' }), /使えません/);
+  assert.throws(() => build({ canvas: '1080x1920', size: '50' }), /cannot be used/);
   assert.throws(() => build({ canvas: '1080x1920', ref: '1a' }), /--ref/);
   assert.throws(() => build({ canvas: '1080x1920', ref: 'a'.repeat(33) }), /--ref/);
 });
@@ -152,17 +152,17 @@ test('背景は画面比が対応外・--canvas なし・位置指定・不正�
 test('get は外にだけ書き、失敗したときは何も書かない', (t) => {
   const { root, out } = sandbox(t);
   const file = join(out, 'ops.json');
-  assert.throws(() => main(['get', 'prop/ball.json', '--out', join(root, 'ops.json')], root), /外にしてください/);
-  assert.throws(() => main(['get', 'prop/ball.json', '--out', join(root, 'common/ops.json')], root), /外にしてください/);
+  assert.throws(() => main(['get', 'prop/ball.json', '--out', join(root, 'ops.json')], root), /must be outside/);
+  assert.throws(() => main(['get', 'prop/ball.json', '--out', join(root, 'common/ops.json')], root), /must be outside/);
   assert.equal(existsSync(join(root, 'ops.json')), false);
-  assert.throws(() => main(['get', 'prop/ball.json', '--out', '\\\\host\\share\\ops.json'], root), /ネットワークパス/);
-  assert.throws(() => main(['get', 'prop/ball.json', 'x', '--out', file], root), /1つ/);
-  assert.throws(() => main(['get', 'prop/ball.json', '--out', file, '--color', '123456=000000'], root), /無い色/);
+  assert.throws(() => main(['get', 'prop/ball.json', '--out', '\\\\host\\share\\ops.json'], root), /network path/);
+  assert.throws(() => main(['get', 'prop/ball.json', 'x', '--out', file], root), /exactly one path/);
+  assert.throws(() => main(['get', 'prop/ball.json', '--out', file, '--color', '123456=000000'], root), /color not used/);
   assert.equal(existsSync(file), false);
-  assert.throws(() => main(['get', 'prop/ball.json', '--out', join(out, 'none/ops.json')], root), /フォルダがありません/);
+  assert.throws(() => main(['get', 'prop/ball.json', '--out', join(out, 'none/ops.json')], root), /does not exist/);
   main(['get', 'prop/ball.json', '--out', file], root);
   assert.equal(JSON.parse(readFileSync(file, 'utf8')).ops.length, 1);
-  assert.throws(() => main(['get', 'prop/ball.json', '--out', file], root), /既にあります/);
+  assert.throws(() => main(['get', 'prop/ball.json', '--out', file], root), /already exists/);
   assert.equal(insideDir(root, join(root, '..x.json')), true);
 });
 
@@ -183,4 +183,29 @@ test('コマンドとして実行できる: 収録作品を全部 ops にでき�
   assert.equal(existsSync(join(ROOT, 'ops.json')), false);
   const ng = run('get', 'prop/no-such.json', '--out', join(out, 'x.json'));
   assert.equal(ng.status, 1);
+});
+
+test('出力は ASCII だけで、OK の行に時刻・背景・色が出る（配布 AI-GUIDE が依存する）', (t) => {
+  const { out } = sandbox(t);
+  const run = (...args) => spawnSync(process.execPath, [SCRIPT, ...args], { encoding: 'utf8' });
+  const ascii = /^[\x20-\x7e\n]*$/;
+  const listed = run('list', '--lang', 'en');
+  const paths = listed.stdout.trim().split('\n').map((l) => l.split(' | ')[0]);
+  const cover = paths.find((p) => loadItem(ROOT, p).fit === 'cover');
+  const file = join(out, 'bg.json');
+  const ok = run('get', cover, '--out', file, '--canvas', '1080x1920', '--start', '1000', '--end', '3000');
+  assert.equal(ok.status, 0, ok.stderr);
+  const line = ok.stdout.replace(file, 'bg.json');
+  assert.match(line, ascii);
+  assert.match(line, /^OK bg\.json \(1000-3000ms, background; colors: [0-9a-f]{6}( [0-9a-f]{6})*\)\n$/);
+  const prop = paths.find((p) => p.startsWith('prop/'));
+  const plain = join(out, 'prop.json');
+  assert.match(run('get', prop, '--out', plain).stdout.replace(plain, 'prop.json'), /^OK prop\.json \(0-\d+ms; colors: [0-9a-f ]+\)\n$/);
+  assert.equal(run('list', 'no-such-word-zzz').stdout, 'no matching items\n');
+  for (const args of [[], ['list', '--lang', 'fr'], ['list', '--genre', 'x'], ['get', 'prop/no-such.json', '--out', 'x.json'], ['get', cover, '--out', join(out, 'y.json')], ['get', cover, '--out', join(out, 'y.json'), '--color', '1']]) {
+    const ng = run(...args);
+    assert.equal(ng.status, 1, args.join(' '));
+    assert.match(ng.stderr, /^NG /);
+    assert.match(ng.stderr, ascii, args.join(' '));
+  }
 });

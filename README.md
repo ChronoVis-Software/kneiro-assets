@@ -37,6 +37,8 @@ common/<genre>/<id>.json        1作品＝1ファイル
 
 作品ファイル `common/<genre>/<id>.json` の `ops` が、そのまま `kneiro apply --ops` に渡せる封筒（`{"version":1,"ops":[ちょうど1個の add_*]}`）。
 
+配布している KiraNeiro の CLI の AI-GUIDE がこのスクリプトを使うため、引数と出力の形は後方互換に保つ。
+
 **探して取り出す（`scripts/use-item.mjs`。Node 標準のみ・通信なし。手元の複製の `common/` を読む）**:
 
 ```sh
