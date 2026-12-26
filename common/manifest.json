@@ -1323,6 +1323,67 @@
    "duration_ms": 5000
   },
   {
+   "id": "idea-light-bulb",
+   "path": "effect/idea-light-bulb.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ひらめき電球",
+    "en": "Idea light bulb",
+    "ar": "مصباح الفكرة",
+    "de": "Geistesblitz-Glühbirne",
+    "es": "Bombilla de una idea",
+    "ko": "아이디어 전구",
+    "pt-BR": "Lâmpada de ideia",
+    "zh-TW": "靈感燈泡"
+   },
+   "tags": {
+    "ja": [
+     "演出",
+     "電球",
+     "ひらめき"
+    ],
+    "en": [
+     "effect",
+     "light-bulb",
+     "idea"
+    ],
+    "ar": [
+     "مؤثر",
+     "مصباح كهربائي",
+     "فكرة"
+    ],
+    "de": [
+     "Effekt",
+     "Glühbirne",
+     "Idee"
+    ],
+    "es": [
+     "efecto",
+     "bombilla",
+     "idea"
+    ],
+    "ko": [
+     "효과",
+     "전구",
+     "아이디어"
+    ],
+    "pt-BR": [
+     "efeito",
+     "lâmpada",
+     "ideia"
+    ],
+    "zh-TW": [
+     "特效",
+     "燈泡",
+     "靈感"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "interrogation-room-backdrop",
    "path": "backdrop/interrogation-room-backdrop.json",
    "kind": "shape_composite",
@@ -2352,6 +2413,67 @@
      "道具",
      "帽子",
      "警察"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "rainbow",
+   "path": "effect/rainbow.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "虹",
+    "en": "Rainbow",
+    "ar": "قوس قزح",
+    "de": "Regenbogen",
+    "es": "Arcoíris",
+    "ko": "무지개",
+    "pt-BR": "Arco-íris",
+    "zh-TW": "彩虹"
+   },
+   "tags": {
+    "ja": [
+     "演出",
+     "虹",
+     "雲"
+    ],
+    "en": [
+     "effect",
+     "rainbow",
+     "cloud"
+    ],
+    "ar": [
+     "مؤثر",
+     "قوس قزح",
+     "سحابة"
+    ],
+    "de": [
+     "Effekt",
+     "Regenbogen",
+     "Wolke"
+    ],
+    "es": [
+     "efecto",
+     "arcoíris",
+     "nube"
+    ],
+    "ko": [
+     "효과",
+     "무지개",
+     "구름"
+    ],
+    "pt-BR": [
+     "efeito",
+     "arco-íris",
+     "nuvem"
+    ],
+    "zh-TW": [
+     "特效",
+     "彩虹",
+     "雲"
     ]
    },
    "author": "chronovis",

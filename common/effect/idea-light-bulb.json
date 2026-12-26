@@ -1,0 +1,383 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "idea-light-bulb",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "ひらめき電球",
+  "en": "Idea light bulb",
+  "ar": "مصباح الفكرة",
+  "de": "Geistesblitz-Glühbirne",
+  "es": "Bombilla de una idea",
+  "ko": "아이디어 전구",
+  "pt-BR": "Lâmpada de ideia",
+  "zh-TW": "靈感燈泡"
+ },
+ "tags": {
+  "ja": [
+   "演出",
+   "電球",
+   "ひらめき"
+  ],
+  "en": [
+   "effect",
+   "light-bulb",
+   "idea"
+  ],
+  "ar": [
+   "مؤثر",
+   "مصباح كهربائي",
+   "فكرة"
+  ],
+  "de": [
+   "Effekt",
+   "Glühbirne",
+   "Idee"
+  ],
+  "es": [
+   "efecto",
+   "bombilla",
+   "idea"
+  ],
+  "ko": [
+   "효과",
+   "전구",
+   "아이디어"
+  ],
+  "pt-BR": [
+   "efeito",
+   "lâmpada",
+   "ideia"
+  ],
+  "zh-TW": [
+   "特效",
+   "燈泡",
+   "靈感"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-26",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 45,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        820,
+        458
+       ],
+       [
+        940,
+        458
+       ],
+       [
+        940,
+        502
+       ],
+       [
+        820,
+        502
+       ]
+      ],
+      "color": "#ffc933",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        710,
+        238
+       ],
+       [
+        795,
+        153
+       ],
+       [
+        827,
+        185
+       ],
+       [
+        742,
+        270
+       ]
+      ],
+      "color": "#ffc933",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        478,
+        160
+       ],
+       [
+        478,
+        40
+       ],
+       [
+        522,
+        40
+       ],
+       [
+        522,
+        160
+       ]
+      ],
+      "color": "#ffc933",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        258,
+        270
+       ],
+       [
+        173,
+        185
+       ],
+       [
+        205,
+        153
+       ],
+       [
+        290,
+        238
+       ]
+      ],
+      "color": "#ffc933",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        180,
+        502
+       ],
+       [
+        60,
+        502
+       ],
+       [
+        60,
+        458
+       ],
+       [
+        180,
+        458
+       ]
+      ],
+      "color": "#ffc933",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 48,
+      "size_percent": 37,
+      "color": "#ffe066",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        370,
+        580
+       ],
+       [
+        630,
+        580
+       ],
+       [
+        580,
+        780
+       ],
+       [
+        420,
+        780
+       ]
+      ],
+      "color": "#ffe066",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        420,
+        770
+       ],
+       [
+        580,
+        770
+       ],
+       [
+        580,
+        820
+       ],
+       [
+        420,
+        820
+       ]
+      ],
+      "color": "#9aa3b2",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        430,
+        832
+       ],
+       [
+        570,
+        832
+       ],
+       [
+        570,
+        872
+       ],
+       [
+        430,
+        872
+       ]
+      ],
+      "color": "#9aa3b2",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        445,
+        884
+       ],
+       [
+        555,
+        884
+       ],
+       [
+        555,
+        924
+       ],
+       [
+        445,
+        924
+       ]
+      ],
+      "color": "#7c8496",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        465,
+        930
+       ],
+       [
+        535,
+        930
+       ],
+       [
+        515,
+        960
+       ],
+       [
+        485,
+        960
+       ]
+      ],
+      "color": "#5c6273",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        455,
+        770
+       ],
+       [
+        455,
+        580
+       ],
+       [
+        420,
+        500
+       ],
+       [
+        470,
+        535
+       ],
+       [
+        500,
+        490
+       ],
+       [
+        530,
+        535
+       ],
+       [
+        580,
+        500
+       ],
+       [
+        545,
+        580
+       ],
+       [
+        545,
+        770
+       ]
+      ],
+      "stroke": {
+       "color": "#c77700",
+       "width": 3
+      },
+      "closed": false,
+      "fill": false
+     }
+    ]
+   }
+  ]
+ }
+}
