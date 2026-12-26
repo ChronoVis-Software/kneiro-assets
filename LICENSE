@@ -1,0 +1,34 @@
+kneiro-assets — licenses by scope / 範囲ごとのライセンス
+
+Copyright (c) ChronoVis Software.
+(Works are published under the author name "chronovis" = ChronoVis Software.)
+
+The files in this repository are under different licenses, depending on the scope below.
+このリポジトリのファイルは、下の範囲ごとに異なるライセンスです。
+
+1. Works / 作品: CC0-1.0
+   common/**, scripts/test/fixtures/**
+   Public domain dedication (CC0 1.0 Universal). Full text: LICENSES/CC0-1.0.txt
+   Works embedded in index.html remain CC0-1.0.
+   パブリックドメイン相当の権利放棄（CC0 1.0）。全文は LICENSES/CC0-1.0.txt。
+   index.html に埋め込まれた作品データも CC0-1.0 のままです。
+
+2. Viewer / ビューア: LICENSE-VIEWER.txt (proprietary, view-and-use only / 閲覧・利用のみの独自許諾)
+   viewer/kit.js, viewer/kit.meta.json, viewer/entry.ts, scripts/build-kit.mjs,
+   index.html (as a whole; its embedded works are CC0-1.0 / 全体。ただし作品データ部分は CC0-1.0)
+   These derive from the KiraNeiro app code, whose source is not published.
+   KiraNeiro 本体コード（ソース非公開）の派生物です。
+   Third-party component inside kit.js: perfect-freehand (MIT). See THIRD_PARTY_NOTICES.md.
+
+3. Everything else / それ以外: MIT License (below)
+   scripts/ (except scripts/build-kit.mjs and scripts/test/fixtures/), viewer/app.js, viewer/template.html, README.md, other files
+
+MIT License
+
+Copyright (c) ChronoVis Software
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

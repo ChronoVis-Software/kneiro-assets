@@ -1,0 +1,118 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "street-lamp",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "街灯",
+  "en": "Street lamp",
+  "ar": "مصباح شارع",
+  "de": "Straßenlaterne",
+  "es": "Farola",
+  "ko": "가로등",
+  "pt-BR": "Poste de luz",
+  "zh-TW": "路燈"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "街灯",
+   "夜"
+  ],
+  "en": [
+   "prop",
+   "street-lamp",
+   "night"
+  ],
+  "ar": [
+   "غرض",
+   "مصباح شارع",
+   "ليل"
+  ],
+  "de": [
+   "Requisite",
+   "Straßenlaterne",
+   "Nacht"
+  ],
+  "es": [
+   "accesorio",
+   "farola",
+   "noche"
+  ],
+  "ko": [
+   "소품",
+   "가로등",
+   "밤"
+  ],
+  "pt-BR": [
+   "objeto",
+   "poste de luz",
+   "noite"
+  ],
+  "zh-TW": [
+   "道具",
+   "路燈",
+   "夜晚"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-26",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 31,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "stroke": false,
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 57,
+      "size_percent": 18,
+      "color": "#ffe9a8",
+      "opacity": 0.22
+     },
+     {
+      "path": [
+       [
+        475,
+        0
+       ],
+       [
+        525,
+        0
+       ],
+       [
+        525,
+        1000
+       ],
+       [
+        475,
+        1000
+       ]
+      ],
+      "cx": 50,
+      "cy": 66,
+      "size_percent": 24,
+      "color": "#2b3042",
+      "stroke": false
+     },
+     {
+      "stroke": false,
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 55,
+      "size_percent": 5,
+      "color": "#ffe08a"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "fixture-sound",
+ "kind": "sound",
+ "title": {
+  "ja": "fixture sound",
+  "en": "fixture sound",
+  "ar": "fixture sound",
+  "de": "fixture sound",
+  "es": "fixture sound",
+  "ko": "fixture sound",
+  "pt-BR": "fixture sound",
+  "zh-TW": "fixture sound"
+ },
+ "tags": {
+  "ja": [
+   "小物"
+  ],
+  "en": [
+   "prop"
+  ],
+  "ar": [
+   "غرض"
+  ],
+  "de": [
+   "Requisite"
+  ],
+  "es": [
+   "accesorio"
+  ],
+  "ko": [
+   "소품"
+  ],
+  "pt-BR": [
+   "objeto"
+  ],
+  "zh-TW": [
+   "道具"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-26",
+ "duration_ms": 1135,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_sound",
+    "track": "main",
+    "start_time_ms": 0,
+    "name": "Crack",
+    "spec": {
+     "sound_id": "punch",
+     "params": {
+      "decay_sec": 0.4,
+      "pitch": 2,
+      "noise": 0.6,
+      "repeat": 1,
+      "repeat_gap": 0.3
+     },
+     "style": {
+      "space": "room",
+      "volume": 0.6,
+      "brightness": 1,
+      "stereo_width": 1
+     },
+     "seed": 1
+    }
+   }
+  ]
+ }
+}

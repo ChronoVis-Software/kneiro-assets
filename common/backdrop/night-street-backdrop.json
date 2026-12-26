@@ -1,0 +1,1697 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "night-street-backdrop",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "夜の街路の背景",
+  "en": "Night street backdrop",
+  "ar": "خلفية شارع في الليل",
+  "de": "Hintergrund: Straße bei Nacht",
+  "es": "Fondo de calle nocturna",
+  "ko": "밤거리 배경",
+  "pt-BR": "Fundo de rua à noite",
+  "zh-TW": "夜晚街道背景"
+ },
+ "tags": {
+  "ja": [
+   "背景",
+   "縦長",
+   "夜",
+   "街路"
+  ],
+  "en": [
+   "backdrop",
+   "portrait",
+   "night",
+   "street"
+  ],
+  "ar": [
+   "خلفية",
+   "طولي",
+   "ليل",
+   "شارع"
+  ],
+  "de": [
+   "Hintergrund",
+   "Hochformat",
+   "Nacht",
+   "Straße"
+  ],
+  "es": [
+   "fondo",
+   "vertical",
+   "noche",
+   "calle"
+  ],
+  "ko": [
+   "배경",
+   "세로",
+   "밤",
+   "거리"
+  ],
+  "pt-BR": [
+   "fundo",
+   "vertical",
+   "noite",
+   "rua"
+  ],
+  "zh-TW": [
+   "背景",
+   "直向",
+   "夜晚",
+   "街道"
+  ]
+ },
+ "orientation": "portrait",
+ "fit": "cover",
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-26",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 100,
+    "parts": [
+     {
+      "path": [
+       [
+        219,
+        0
+       ],
+       [
+        781,
+        0
+       ],
+       [
+        781,
+        1000
+       ],
+       [
+        219,
+        1000
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "fill": {
+       "from": "#10153a",
+       "to": "#2a2a58",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "ellipse",
+      "cx": 26,
+      "cy": 5,
+      "size_percent": 1,
+      "aspect": 1,
+      "color": "#fff6c9",
+      "stroke": false,
+      "opacity": 0.85
+     },
+     {
+      "shape_id": "ellipse",
+      "cx": 34,
+      "cy": 11,
+      "size_percent": 1,
+      "aspect": 1,
+      "color": "#fff6c9",
+      "stroke": false,
+      "opacity": 0.85
+     },
+     {
+      "shape_id": "ellipse",
+      "cx": 42,
+      "cy": 4,
+      "size_percent": 2,
+      "aspect": 1,
+      "color": "#fff6c9",
+      "stroke": false,
+      "opacity": 0.85
+     },
+     {
+      "shape_id": "ellipse",
+      "cx": 53,
+      "cy": 7,
+      "size_percent": 1,
+      "aspect": 1,
+      "color": "#fff6c9",
+      "stroke": false,
+      "opacity": 0.85
+     },
+     {
+      "shape_id": "ellipse",
+      "cx": 70,
+      "cy": 6,
+      "size_percent": 2,
+      "aspect": 1,
+      "color": "#fff6c9",
+      "stroke": false,
+      "opacity": 0.85
+     },
+     {
+      "shape_id": "ellipse",
+      "cx": 74,
+      "cy": 22,
+      "size_percent": 1,
+      "aspect": 1,
+      "color": "#fff6c9",
+      "stroke": false,
+      "opacity": 0.85
+     },
+     {
+      "shape_id": "ellipse",
+      "cx": 30,
+      "cy": 26,
+      "size_percent": 1,
+      "aspect": 1,
+      "color": "#fff6c9",
+      "stroke": false,
+      "opacity": 0.85
+     },
+     {
+      "shape_id": "ellipse",
+      "cx": 65,
+      "cy": 15,
+      "size_percent": 1,
+      "aspect": 1,
+      "color": "#fff6c9",
+      "stroke": false,
+      "opacity": 0.85
+     },
+     {
+      "shape_id": "ellipse",
+      "cx": 56,
+      "cy": 12,
+      "size_percent": 28,
+      "aspect": 1.08,
+      "color": "#fff3c0",
+      "stroke": false,
+      "opacity": 0.07
+     },
+     {
+      "shape_id": "ellipse",
+      "cx": 56,
+      "cy": 12,
+      "size_percent": 17,
+      "aspect": 1,
+      "stroke": false,
+      "fill": {
+       "from": "#fff4c8",
+       "to": "#dcd1a6",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "ellipse",
+      "cx": 59,
+      "cy": 15,
+      "size_percent": 8,
+      "aspect": 1.18,
+      "color": "#cfc080",
+      "stroke": false,
+      "opacity": 0.25
+     },
+     {
+      "path": [
+       [
+        40,
+        860
+       ],
+       [
+        40,
+        380
+       ],
+       [
+        176,
+        380
+       ],
+       [
+        176,
+        140
+       ],
+       [
+        356,
+        140
+       ],
+       [
+        356,
+        460
+       ],
+       [
+        536,
+        460
+       ],
+       [
+        536,
+        300
+       ],
+       [
+        984,
+        300
+       ],
+       [
+        984,
+        860
+       ]
+      ],
+      "cx": 66,
+      "cy": 43,
+      "size_percent": 25,
+      "fill": {
+       "from": "#353a5b",
+       "to": "#161b3b",
+       "angle": 90
+      }
+     },
+     {
+      "path": [
+       [
+        500,
+        0
+       ],
+       [
+        850,
+        0
+       ],
+       [
+        850,
+        700
+       ],
+       [
+        500,
+        700
+       ]
+      ],
+      "cx": 59,
+      "cy": 37,
+      "size_percent": 2,
+      "color": "#ffd36a",
+      "opacity": 0.55
+     },
+     {
+      "path": [
+       [
+        200,
+        0
+       ],
+       [
+        550,
+        0
+       ],
+       [
+        550,
+        700
+       ],
+       [
+        200,
+        700
+       ]
+      ],
+      "cx": 61,
+      "cy": 37,
+      "size_percent": 2,
+      "color": "#ffd36a",
+      "opacity": 0.55
+     },
+     {
+      "path": [
+       [
+        500,
+        0
+       ],
+       [
+        850,
+        0
+       ],
+       [
+        850,
+        700
+       ],
+       [
+        500,
+        700
+       ]
+      ],
+      "cx": 68,
+      "cy": 41,
+      "size_percent": 2,
+      "color": "#ffd36a",
+      "opacity": 0.55
+     },
+     {
+      "path": [
+       [
+        200,
+        0
+       ],
+       [
+        500,
+        0
+       ],
+       [
+        500,
+        700
+       ],
+       [
+        200,
+        700
+       ]
+      ],
+      "cx": 72,
+      "cy": 41,
+      "size_percent": 2,
+      "color": "#ffd36a",
+      "opacity": 0.55
+     },
+     {
+      "path": [
+       [
+        350,
+        0
+       ],
+       [
+        700,
+        0
+       ],
+       [
+        700,
+        700
+       ],
+       [
+        350,
+        700
+       ]
+      ],
+      "cx": 75,
+      "cy": 41,
+      "size_percent": 2,
+      "color": "#ffd36a",
+      "opacity": 0.55
+     },
+     {
+      "path": [
+       [
+        26,
+        0
+       ],
+       [
+        985,
+        0
+       ],
+       [
+        985,
+        1000
+       ],
+       [
+        26,
+        1000
+       ]
+      ],
+      "cx": 38,
+      "cy": 35,
+      "size_percent": 34,
+      "fill": {
+       "from": "#3a2f4a",
+       "to": "#2d2440",
+       "angle": 90
+      }
+     },
+     {
+      "path": [
+       [
+        497,
+        0
+       ],
+       [
+        509,
+        0
+       ],
+       [
+        509,
+        1000
+       ],
+       [
+        497,
+        1000
+       ]
+      ],
+      "cx": 22,
+      "cy": 35,
+      "size_percent": 34,
+      "color": "#6a5a80",
+      "opacity": 0.6
+     },
+     {
+      "path": [
+       [
+        16,
+        371
+       ],
+       [
+        997,
+        371
+       ],
+       [
+        997,
+        597
+       ],
+       [
+        16,
+        597
+       ]
+      ],
+      "cx": 38,
+      "cy": 24,
+      "size_percent": 31,
+      "fill": {
+       "from": "#8a3544",
+       "to": "#6a2634",
+       "angle": 90
+      }
+     },
+     {
+      "path": [
+       [
+        375,
+        0
+       ],
+       [
+        538,
+        0
+       ],
+       [
+        538,
+        875
+       ],
+       [
+        375,
+        875
+       ]
+      ],
+      "cx": 24,
+      "cy": 24,
+      "size_percent": 8,
+      "color": "#5a1c28",
+      "opacity": 0.25
+     },
+     {
+      "path": [
+       [
+        450,
+        0
+       ],
+       [
+        613,
+        0
+       ],
+       [
+        613,
+        875
+       ],
+       [
+        450,
+        875
+       ]
+      ],
+      "cx": 26,
+      "cy": 24,
+      "size_percent": 8,
+      "color": "#a64456",
+      "opacity": 0.5
+     },
+     {
+      "path": [
+       [
+        400,
+        0
+       ],
+       [
+        563,
+        0
+       ],
+       [
+        563,
+        875
+       ],
+       [
+        400,
+        875
+       ]
+      ],
+      "cx": 29,
+      "cy": 24,
+      "size_percent": 8,
+      "color": "#5a1c28",
+      "opacity": 0.25
+     },
+     {
+      "path": [
+       [
+        475,
+        0
+       ],
+       [
+        638,
+        0
+       ],
+       [
+        638,
+        875
+       ],
+       [
+        475,
+        875
+       ]
+      ],
+      "cx": 31,
+      "cy": 24,
+      "size_percent": 8,
+      "color": "#a64456",
+      "opacity": 0.5
+     },
+     {
+      "path": [
+       [
+        425,
+        0
+       ],
+       [
+        588,
+        0
+       ],
+       [
+        588,
+        875
+       ],
+       [
+        425,
+        875
+       ]
+      ],
+      "cx": 34,
+      "cy": 24,
+      "size_percent": 8,
+      "color": "#5a1c28",
+      "opacity": 0.25
+     },
+     {
+      "path": [
+       [
+        375,
+        0
+       ],
+       [
+        525,
+        0
+       ],
+       [
+        525,
+        875
+       ],
+       [
+        375,
+        875
+       ]
+      ],
+      "cx": 37,
+      "cy": 24,
+      "size_percent": 8,
+      "color": "#a64456",
+      "opacity": 0.5
+     },
+     {
+      "path": [
+       [
+        438,
+        0
+       ],
+       [
+        600,
+        0
+       ],
+       [
+        600,
+        875
+       ],
+       [
+        438,
+        875
+       ]
+      ],
+      "cx": 39,
+      "cy": 24,
+      "size_percent": 8,
+      "color": "#5a1c28",
+      "opacity": 0.25
+     },
+     {
+      "path": [
+       [
+        388,
+        0
+       ],
+       [
+        550,
+        0
+       ],
+       [
+        550,
+        875
+       ],
+       [
+        388,
+        875
+       ]
+      ],
+      "cx": 42,
+      "cy": 24,
+      "size_percent": 8,
+      "color": "#a64456",
+      "opacity": 0.5
+     },
+     {
+      "path": [
+       [
+        463,
+        0
+       ],
+       [
+        625,
+        0
+       ],
+       [
+        625,
+        875
+       ],
+       [
+        463,
+        875
+       ]
+      ],
+      "cx": 44,
+      "cy": 24,
+      "size_percent": 8,
+      "color": "#5a1c28",
+      "opacity": 0.25
+     },
+     {
+      "path": [
+       [
+        413,
+        0
+       ],
+       [
+        575,
+        0
+       ],
+       [
+        575,
+        875
+       ],
+       [
+        413,
+        875
+       ]
+      ],
+      "cx": 47,
+      "cy": 24,
+      "size_percent": 8,
+      "color": "#a64456",
+      "opacity": 0.5
+     },
+     {
+      "path": [
+       [
+        363,
+        0
+       ],
+       [
+        525,
+        0
+       ],
+       [
+        525,
+        875
+       ],
+       [
+        363,
+        875
+       ]
+      ],
+      "cx": 50,
+      "cy": 24,
+      "size_percent": 8,
+      "color": "#5a1c28",
+      "opacity": 0.25
+     },
+     {
+      "path": [
+       [
+        438,
+        0
+       ],
+       [
+        600,
+        0
+       ],
+       [
+        600,
+        875
+       ],
+       [
+        438,
+        875
+       ]
+      ],
+      "cx": 52,
+      "cy": 24,
+      "size_percent": 8,
+      "color": "#a64456",
+      "opacity": 0.5
+     },
+     {
+      "path": [
+       [
+        16,
+        481
+       ],
+       [
+        997,
+        481
+       ],
+       [
+        997,
+        500
+       ],
+       [
+        16,
+        500
+       ]
+      ],
+      "cx": 38,
+      "cy": 27,
+      "size_percent": 31,
+      "color": "#3a1018",
+      "opacity": 0.6
+     },
+     {
+      "path": [
+       [
+        23,
+        409
+       ],
+       [
+        995,
+        409
+       ],
+       [
+        995,
+        545
+       ],
+       [
+        23,
+        545
+       ]
+      ],
+      "cx": 38,
+      "cy": 24,
+      "size_percent": 22,
+      "color": "#ffe9b0",
+      "opacity": 0.85
+     },
+     {
+      "path": [
+       [
+        33,
+        333
+       ],
+       [
+        967,
+        333
+       ],
+       [
+        967,
+        500
+       ],
+       [
+        33,
+        500
+       ]
+      ],
+      "cx": 32,
+      "cy": 24,
+      "size_percent": 6,
+      "color": "#8a5a2a",
+      "opacity": 0.6
+     },
+     {
+      "path": [
+       [
+        111,
+        389
+       ],
+       [
+        989,
+        389
+       ],
+       [
+        989,
+        500
+       ],
+       [
+        111,
+        500
+       ]
+      ],
+      "cx": 40,
+      "cy": 24,
+      "size_percent": 9,
+      "color": "#8a5a2a",
+      "opacity": 0.6
+     },
+     {
+      "path": [
+       [
+        0,
+        167
+       ],
+       [
+        767,
+        167
+       ],
+       [
+        767,
+        500
+       ],
+       [
+        0,
+        500
+       ]
+      ],
+      "cx": 47,
+      "cy": 24,
+      "size_percent": 3,
+      "color": "#8a5a2a",
+      "opacity": 0.6
+     },
+     {
+      "path": [
+       [
+        25,
+        107
+       ],
+       [
+        989,
+        107
+       ],
+       [
+        989,
+        857
+       ],
+       [
+        25,
+        857
+       ]
+      ],
+      "cx": 38,
+      "cy": 41,
+      "size_percent": 28,
+      "fill": {
+       "from": "#3e374b",
+       "to": "#1f182b",
+       "angle": 90
+      }
+     },
+     {
+      "path": [
+       [
+        30,
+        130
+       ],
+       [
+        985,
+        130
+       ],
+       [
+        985,
+        833
+       ],
+       [
+        30,
+        833
+       ]
+      ],
+      "cx": 38,
+      "cy": 41,
+      "size_percent": 27,
+      "fill": {
+       "from": "#ffe0a0",
+       "to": "#f2b868",
+       "angle": 90
+      },
+      "opacity": 0.88
+     },
+     {
+      "shape_id": "rect",
+      "cx": 39,
+      "cy": 40,
+      "size_percent": 23,
+      "aspect": 5,
+      "stroke": false,
+      "fill": {
+       "from": "#604c40",
+       "to": "#402d21",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "rect",
+      "cx": 27,
+      "cy": 37,
+      "size_percent": 5,
+      "aspect": 0.22,
+      "stroke": false,
+      "fill": {
+       "from": "#cf6960",
+       "to": "#ad4940",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "rect",
+      "cx": 29,
+      "cy": 36,
+      "size_percent": 7,
+      "aspect": 0.22,
+      "stroke": false,
+      "fill": {
+       "from": "#6088c1",
+       "to": "#40679f",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "rect",
+      "cx": 31,
+      "cy": 37,
+      "size_percent": 6,
+      "aspect": 0.22,
+      "stroke": false,
+      "fill": {
+       "from": "#ebe4d6",
+       "to": "#c8c1b3",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "rect",
+      "cx": 33,
+      "cy": 37,
+      "size_percent": 5,
+      "aspect": 0.22,
+      "stroke": false,
+      "fill": {
+       "from": "#6ea67c",
+       "to": "#4e855b",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "rect",
+      "cx": 35,
+      "cy": 37,
+      "size_percent": 5,
+      "aspect": 0.22,
+      "stroke": false,
+      "fill": {
+       "from": "#986eb2",
+       "to": "#774e91",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "rect",
+      "cx": 37,
+      "cy": 36,
+      "size_percent": 7,
+      "aspect": 0.22,
+      "stroke": false,
+      "fill": {
+       "from": "#cf6960",
+       "to": "#ad4940",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "rect",
+      "cx": 39,
+      "cy": 37,
+      "size_percent": 6,
+      "aspect": 0.22,
+      "stroke": false,
+      "fill": {
+       "from": "#6088c1",
+       "to": "#40679f",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "rect",
+      "cx": 41,
+      "cy": 37,
+      "size_percent": 5,
+      "aspect": 0.22,
+      "stroke": false,
+      "fill": {
+       "from": "#ebe4d6",
+       "to": "#c8c1b3",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "rect",
+      "cx": 43,
+      "cy": 37,
+      "size_percent": 5,
+      "aspect": 0.22,
+      "stroke": false,
+      "fill": {
+       "from": "#6ea67c",
+       "to": "#4e855b",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "rect",
+      "cx": 45,
+      "cy": 36,
+      "size_percent": 7,
+      "aspect": 0.22,
+      "stroke": false,
+      "fill": {
+       "from": "#986eb2",
+       "to": "#774e91",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "rect",
+      "cx": 47,
+      "cy": 37,
+      "size_percent": 6,
+      "aspect": 0.22,
+      "stroke": false,
+      "fill": {
+       "from": "#cf6960",
+       "to": "#ad4940",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "rect",
+      "cx": 49,
+      "cy": 37,
+      "size_percent": 5,
+      "aspect": 0.22,
+      "stroke": false,
+      "fill": {
+       "from": "#6088c1",
+       "to": "#40679f",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "rect",
+      "cx": 39,
+      "cy": 48,
+      "size_percent": 23,
+      "aspect": 5,
+      "stroke": false,
+      "fill": {
+       "from": "#604c40",
+       "to": "#402d21",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "rect",
+      "cx": 27,
+      "cy": 44,
+      "size_percent": 7,
+      "aspect": 0.22,
+      "stroke": false,
+      "fill": {
+       "from": "#ebe4d6",
+       "to": "#c8c1b3",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "rect",
+      "cx": 29,
+      "cy": 44,
+      "size_percent": 6,
+      "aspect": 0.22,
+      "stroke": false,
+      "fill": {
+       "from": "#6ea67c",
+       "to": "#4e855b",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "rect",
+      "cx": 31,
+      "cy": 45,
+      "size_percent": 5,
+      "aspect": 0.22,
+      "stroke": false,
+      "fill": {
+       "from": "#986eb2",
+       "to": "#774e91",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "rect",
+      "cx": 33,
+      "cy": 45,
+      "size_percent": 5,
+      "aspect": 0.22,
+      "stroke": false,
+      "fill": {
+       "from": "#cf6960",
+       "to": "#ad4940",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "rect",
+      "cx": 35,
+      "cy": 44,
+      "size_percent": 7,
+      "aspect": 0.22,
+      "stroke": false,
+      "fill": {
+       "from": "#6088c1",
+       "to": "#40679f",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "rect",
+      "cx": 37,
+      "cy": 44,
+      "size_percent": 6,
+      "aspect": 0.22,
+      "stroke": false,
+      "fill": {
+       "from": "#ebe4d6",
+       "to": "#c8c1b3",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "rect",
+      "cx": 39,
+      "cy": 45,
+      "size_percent": 5,
+      "aspect": 0.22,
+      "stroke": false,
+      "fill": {
+       "from": "#6ea67c",
+       "to": "#4e855b",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "rect",
+      "cx": 41,
+      "cy": 45,
+      "size_percent": 5,
+      "aspect": 0.22,
+      "stroke": false,
+      "fill": {
+       "from": "#986eb2",
+       "to": "#774e91",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "rect",
+      "cx": 43,
+      "cy": 44,
+      "size_percent": 7,
+      "aspect": 0.22,
+      "stroke": false,
+      "fill": {
+       "from": "#cf6960",
+       "to": "#ad4940",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "rect",
+      "cx": 45,
+      "cy": 44,
+      "size_percent": 6,
+      "aspect": 0.22,
+      "stroke": false,
+      "fill": {
+       "from": "#6088c1",
+       "to": "#40679f",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "rect",
+      "cx": 47,
+      "cy": 45,
+      "size_percent": 5,
+      "aspect": 0.22,
+      "stroke": false,
+      "fill": {
+       "from": "#ebe4d6",
+       "to": "#c8c1b3",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "rect",
+      "cx": 49,
+      "cy": 45,
+      "size_percent": 5,
+      "aspect": 0.22,
+      "stroke": false,
+      "fill": {
+       "from": "#6ea67c",
+       "to": "#4e855b",
+       "angle": 90
+      }
+     },
+     {
+      "path": [
+       [
+        505,
+        0
+       ],
+       [
+        520,
+        0
+       ],
+       [
+        520,
+        950
+       ],
+       [
+        505,
+        950
+       ]
+      ],
+      "cx": 38,
+      "cy": 41,
+      "size_percent": 20,
+      "fill": {
+       "from": "#3e374b",
+       "to": "#1f182b",
+       "angle": 90
+      }
+     },
+     {
+      "path": [
+       [
+        30,
+        463
+       ],
+       [
+        985,
+        463
+       ],
+       [
+        985,
+        515
+       ],
+       [
+        30,
+        515
+       ]
+      ],
+      "cx": 38,
+      "cy": 32,
+      "size_percent": 27,
+      "color": "#14101c",
+      "opacity": 0.3
+     },
+     {
+      "path": [
+       [
+        488,
+        0
+       ],
+       [
+        517,
+        0
+       ],
+       [
+        517,
+        1000
+       ],
+       [
+        488,
+        1000
+       ]
+      ],
+      "cx": 73,
+      "cy": 42,
+      "size_percent": 24,
+      "fill": {
+       "from": "#444453",
+       "to": "#242434",
+       "angle": 90
+      }
+     },
+     {
+      "path": [
+       [
+        488,
+        0
+       ],
+       [
+        496,
+        0
+       ],
+       [
+        496,
+        1000
+       ],
+       [
+        488,
+        1000
+       ]
+      ],
+      "cx": 73,
+      "cy": 42,
+      "size_percent": 24,
+      "color": "#5a5a7a",
+      "opacity": 0.6
+     },
+     {
+      "path": [
+       [
+        33,
+        733
+       ],
+       [
+        983,
+        733
+       ],
+       [
+        783,
+        167
+       ],
+       [
+        233,
+        167
+       ]
+      ],
+      "cx": 73,
+      "cy": 29,
+      "size_percent": 6,
+      "fill": {
+       "from": "#4a4a60",
+       "to": "#2a2a3c",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "ellipse",
+      "cx": 73,
+      "cy": 34,
+      "size_percent": 8,
+      "aspect": 2.71,
+      "stroke": false,
+      "fill": {
+       "from": "#ffe498",
+       "to": "#dcc177",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "ellipse",
+      "cx": 73,
+      "cy": 31,
+      "size_percent": 18,
+      "aspect": 1.13,
+      "color": "#ffe08a",
+      "stroke": false,
+      "opacity": 0.12
+     },
+     {
+      "path": [
+       [
+        7,
+        430
+       ],
+       [
+        993,
+        430
+       ],
+       [
+        993,
+        570
+       ],
+       [
+        7,
+        570
+       ]
+      ],
+      "cx": 50,
+      "cy": 56,
+      "size_percent": 57,
+      "fill": {
+       "from": "#1c2040",
+       "to": "#151838",
+       "angle": 90
+      }
+     },
+     {
+      "path": [
+       [
+        7,
+        482
+       ],
+       [
+        993,
+        482
+       ],
+       [
+        993,
+        500
+       ],
+       [
+        7,
+        500
+       ]
+      ],
+      "cx": 50,
+      "cy": 53,
+      "size_percent": 57,
+      "fill": {
+       "from": "#525678",
+       "to": "#323658",
+       "angle": 90
+      }
+     },
+     {
+      "path": [
+       [
+        7,
+        500
+       ],
+       [
+        993,
+        500
+       ],
+       [
+        993,
+        507
+       ],
+       [
+        7,
+        507
+       ]
+      ],
+      "cx": 50,
+      "cy": 52,
+      "size_percent": 57,
+      "color": "#6a70a0",
+      "opacity": 0.6
+     },
+     {
+      "path": [
+       [
+        100,
+        500
+       ],
+       [
+        950,
+        500
+       ],
+       [
+        950,
+        650
+       ],
+       [
+        100,
+        650
+       ]
+      ],
+      "cx": 28,
+      "cy": 55,
+      "size_percent": 4,
+      "color": "#3a3f66",
+      "opacity": 0.45
+     },
+     {
+      "path": [
+       [
+        75,
+        500
+       ],
+       [
+        900,
+        500
+       ],
+       [
+        900,
+        650
+       ],
+       [
+        75,
+        650
+       ]
+      ],
+      "cx": 36,
+      "cy": 55,
+      "size_percent": 4,
+      "color": "#3a3f66",
+      "opacity": 0.45
+     },
+     {
+      "path": [
+       [
+        25,
+        500
+       ],
+       [
+        875,
+        500
+       ],
+       [
+        875,
+        650
+       ],
+       [
+        25,
+        650
+       ]
+      ],
+      "cx": 44,
+      "cy": 55,
+      "size_percent": 4,
+      "color": "#3a3f66",
+      "opacity": 0.45
+     },
+     {
+      "path": [
+       [
+        300,
+        0
+       ],
+       [
+        713,
+        0
+       ],
+       [
+        1000,
+        875
+       ],
+       [
+        13,
+        875
+       ]
+      ],
+      "cx": 73,
+      "cy": 57,
+      "size_percent": 8,
+      "color": "#ffe08a",
+      "opacity": 0.1
+     },
+     {
+      "path": [
+       [
+        113,
+        367
+       ],
+       [
+        863,
+        367
+       ],
+       [
+        973,
+        600
+       ],
+       [
+        0,
+        600
+       ]
+      ],
+      "cx": 38,
+      "cy": 57,
+      "size_percent": 30,
+      "color": "#ffd990",
+      "opacity": 0.08
+     },
+     {
+      "path": [
+       [
+        7,
+        149
+       ],
+       [
+        993,
+        149
+       ],
+       [
+        993,
+        851
+       ],
+       [
+        7,
+        851
+       ]
+      ],
+      "cx": 50,
+      "cy": 80,
+      "size_percent": 57,
+      "fill": {
+       "from": "#2a2d49",
+       "to": "#0b0e29",
+       "angle": 90
+      }
+     }
+    ],
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "frame": "square"
+   }
+  ]
+ }
+}

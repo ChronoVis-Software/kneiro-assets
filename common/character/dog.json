@@ -1,0 +1,753 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "dog",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "犬",
+  "en": "Dog",
+  "ar": "كلب",
+  "de": "Hund",
+  "es": "Perro",
+  "ko": "개",
+  "pt-BR": "Cachorro",
+  "zh-TW": "狗"
+ },
+ "tags": {
+  "ja": [
+   "桃太郎",
+   "キャラ",
+   "犬",
+   "動物"
+  ],
+  "en": [
+   "momotaro",
+   "character",
+   "dog",
+   "animal"
+  ],
+  "ar": [
+   "موموتارو",
+   "شخصية",
+   "كلب",
+   "حيوان"
+  ],
+  "de": [
+   "Momotaro",
+   "Figur",
+   "Hund",
+   "Tier"
+  ],
+  "es": [
+   "momotaro",
+   "personaje",
+   "perro",
+   "animal"
+  ],
+  "ko": [
+   "모모타로",
+   "캐릭터",
+   "개",
+   "동물"
+  ],
+  "pt-BR": [
+   "momotaro",
+   "personagem",
+   "cachorro",
+   "animal"
+  ],
+  "zh-TW": [
+   "桃太郎",
+   "角色",
+   "狗",
+   "動物"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-26",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 50,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "path": [
+       [
+        680,
+        830
+       ],
+       [
+        810,
+        790
+       ],
+       [
+        850,
+        660
+       ],
+       [
+        905,
+        700
+       ],
+       [
+        880,
+        840
+       ],
+       [
+        740,
+        930
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "color": "#D9984F",
+      "stroke": {
+       "color": "#4A2C28",
+       "width": 1
+      },
+      "smooth": true
+     },
+     {
+      "path": [
+       [
+        500,
+        600
+       ],
+       [
+        650,
+        660
+       ],
+       [
+        730,
+        850
+       ],
+       [
+        720,
+        950
+       ],
+       [
+        500,
+        970
+       ],
+       [
+        280,
+        950
+       ],
+       [
+        270,
+        850
+       ],
+       [
+        350,
+        660
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "color": "#E3A85F",
+      "stroke": {
+       "color": "#4A2C28",
+       "width": 1
+      },
+      "smooth": true
+     },
+     {
+      "shape_id": "ellipse",
+      "cx": 50,
+      "cy": 83,
+      "size_percent": 28,
+      "aspect": 0.86,
+      "color": "#FFF0D6",
+      "stroke": false
+     },
+     {
+      "shape_id": "ellipse",
+      "cx": 36,
+      "cy": 94,
+      "size_percent": 16,
+      "aspect": 1.78,
+      "color": "#FFF0D6",
+      "stroke": {
+       "color": "#4A2C28",
+       "width": 6
+      }
+     },
+     {
+      "path": [
+       [
+        340,
+        920
+       ],
+       [
+        340,
+        960
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "closed": false,
+      "fill": false,
+      "smooth": false,
+      "stroke": {
+       "color": "#4A2C28",
+       "width": 1
+      }
+     },
+     {
+      "path": [
+       [
+        385,
+        920
+       ],
+       [
+        385,
+        960
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "closed": false,
+      "fill": false,
+      "smooth": false,
+      "stroke": {
+       "color": "#4A2C28",
+       "width": 1
+      }
+     },
+     {
+      "shape_id": "ellipse",
+      "cx": 64,
+      "cy": 94,
+      "size_percent": 16,
+      "aspect": 1.78,
+      "color": "#FFF0D6",
+      "stroke": {
+       "color": "#4A2C28",
+       "width": 6
+      }
+     },
+     {
+      "path": [
+       [
+        660,
+        920
+       ],
+       [
+        660,
+        960
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "closed": false,
+      "fill": false,
+      "smooth": false,
+      "stroke": {
+       "color": "#4A2C28",
+       "width": 1
+      }
+     },
+     {
+      "path": [
+       [
+        615,
+        920
+       ],
+       [
+        615,
+        960
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "closed": false,
+      "fill": false,
+      "smooth": false,
+      "stroke": {
+       "color": "#4A2C28",
+       "width": 1
+      }
+     },
+     {
+      "path": [
+       [
+        310,
+        640
+       ],
+       [
+        500,
+        700
+       ],
+       [
+        690,
+        640
+       ],
+       [
+        700,
+        690
+       ],
+       [
+        500,
+        750
+       ],
+       [
+        300,
+        690
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "color": "#D8443C",
+      "stroke": {
+       "color": "#4A2C28",
+       "width": 1
+      },
+      "smooth": true
+     },
+     {
+      "shape_id": "ellipse",
+      "cx": 50,
+      "cy": 75,
+      "size_percent": 8,
+      "aspect": 1,
+      "color": "#FFD43B",
+      "stroke": {
+       "color": "#4A2C28",
+       "width": 10
+      }
+     },
+     {
+      "path": [
+       [
+        500,
+        180
+       ],
+       [
+        690,
+        240
+       ],
+       [
+        770,
+        430
+       ],
+       [
+        730,
+        600
+       ],
+       [
+        500,
+        680
+       ],
+       [
+        270,
+        600
+       ],
+       [
+        230,
+        430
+       ],
+       [
+        310,
+        240
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "color": "#E3A85F",
+      "stroke": {
+       "color": "#4A2C28",
+       "width": 1
+      },
+      "smooth": true
+     },
+     {
+      "path": [
+       [
+        320,
+        220
+       ],
+       [
+        190,
+        240
+       ],
+       [
+        120,
+        380
+       ],
+       [
+        135,
+        540
+       ],
+       [
+        215,
+        560
+       ],
+       [
+        265,
+        420
+       ],
+       [
+        345,
+        290
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "color": "#8B5A32",
+      "stroke": {
+       "color": "#4A2C28",
+       "width": 1
+      },
+      "smooth": true
+     },
+     {
+      "path": [
+       [
+        680,
+        220
+       ],
+       [
+        810,
+        240
+       ],
+       [
+        880,
+        380
+       ],
+       [
+        865,
+        540
+       ],
+       [
+        785,
+        560
+       ],
+       [
+        735,
+        420
+       ],
+       [
+        655,
+        290
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "color": "#8B5A32",
+      "stroke": {
+       "color": "#4A2C28",
+       "width": 1
+      },
+      "smooth": true
+     },
+     {
+      "path": [
+       [
+        500,
+        260
+       ],
+       [
+        545,
+        360
+       ],
+       [
+        640,
+        480
+       ],
+       [
+        650,
+        590
+       ],
+       [
+        500,
+        655
+       ],
+       [
+        350,
+        590
+       ],
+       [
+        360,
+        480
+       ],
+       [
+        455,
+        360
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "color": "#FFF0D6",
+      "smooth": true
+     },
+     {
+      "shape_id": "ellipse",
+      "cx": 39,
+      "cy": 35,
+      "size_percent": 8,
+      "aspect": 1.67,
+      "color": "#F6D9AE",
+      "stroke": false
+     },
+     {
+      "shape_id": "ellipse",
+      "cx": 61,
+      "cy": 35,
+      "size_percent": 8,
+      "aspect": 1.67,
+      "color": "#F6D9AE",
+      "stroke": false
+     },
+     {
+      "shape_id": "ellipse",
+      "cx": 39,
+      "cy": 42,
+      "size_percent": 9,
+      "aspect": 0.8,
+      "color": "#4A2C28",
+      "stroke": false
+     },
+     {
+      "shape_id": "ellipse",
+      "cx": 40,
+      "cy": 40,
+      "size_percent": 3,
+      "aspect": 1,
+      "color": "#FFFFFF",
+      "stroke": false
+     },
+     {
+      "shape_id": "ellipse",
+      "cx": 38,
+      "cy": 44,
+      "size_percent": 2,
+      "aspect": 1,
+      "color": "#FFFFFF",
+      "stroke": false
+     },
+     {
+      "shape_id": "ellipse",
+      "cx": 61,
+      "cy": 42,
+      "size_percent": 9,
+      "aspect": 0.8,
+      "color": "#4A2C28",
+      "stroke": false
+     },
+     {
+      "shape_id": "ellipse",
+      "cx": 60,
+      "cy": 40,
+      "size_percent": 3,
+      "aspect": 1,
+      "color": "#FFFFFF",
+      "stroke": false
+     },
+     {
+      "shape_id": "ellipse",
+      "cx": 62,
+      "cy": 44,
+      "size_percent": 2,
+      "aspect": 1,
+      "color": "#FFFFFF",
+      "stroke": false
+     },
+     {
+      "path": [
+       [
+        455,
+        495
+       ],
+       [
+        500,
+        480
+       ],
+       [
+        545,
+        495
+       ],
+       [
+        525,
+        535
+       ],
+       [
+        500,
+        548
+       ],
+       [
+        475,
+        535
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "color": "#2B2430",
+      "stroke": {
+       "color": "#4A2C28",
+       "width": 1
+      },
+      "smooth": true
+     },
+     {
+      "shape_id": "ellipse",
+      "cx": 48,
+      "cy": 50,
+      "size_percent": 2,
+      "aspect": 1,
+      "color": "#FFFFFF",
+      "stroke": false
+     },
+     {
+      "path": [
+       [
+        500,
+        548
+       ],
+       [
+        500,
+        580
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "closed": false,
+      "fill": false,
+      "smooth": false,
+      "stroke": {
+       "color": "#4A2C28",
+       "width": 1
+      }
+     },
+     {
+      "path": [
+       [
+        500,
+        580
+       ],
+       [
+        465,
+        600
+       ],
+       [
+        430,
+        578
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "closed": false,
+      "fill": false,
+      "smooth": true,
+      "stroke": {
+       "color": "#4A2C28",
+       "width": 1
+      }
+     },
+     {
+      "path": [
+       [
+        500,
+        580
+       ],
+       [
+        535,
+        600
+       ],
+       [
+        570,
+        578
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "closed": false,
+      "fill": false,
+      "smooth": true,
+      "stroke": {
+       "color": "#4A2C28",
+       "width": 1
+      }
+     },
+     {
+      "path": [
+       [
+        472,
+        596
+       ],
+       [
+        500,
+        602
+       ],
+       [
+        528,
+        596
+       ],
+       [
+        522,
+        645
+       ],
+       [
+        500,
+        660
+       ],
+       [
+        478,
+        645
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "color": "#FF7C8A",
+      "stroke": {
+       "color": "#4A2C28",
+       "width": 1
+      },
+      "smooth": true
+     },
+     {
+      "shape_id": "ellipse",
+      "cx": 32,
+      "cy": 53,
+      "size_percent": 9,
+      "aspect": 1.61,
+      "color": "#FF8F8F",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "ellipse",
+      "cx": 68,
+      "cy": 53,
+      "size_percent": 9,
+      "aspect": 1.61,
+      "color": "#FF8F8F",
+      "stroke": false,
+      "opacity": 0.55
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "snowy-house",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "雪の家",
+  "en": "Snowy house",
+  "ar": "منزل مغطى بالثلج",
+  "de": "Verschneites Haus",
+  "es": "Casa nevada",
+  "ko": "눈 덮인 집",
+  "pt-BR": "Casa nevada",
+  "zh-TW": "積雪的房屋"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "家",
+   "雪",
+   "冬"
+  ],
+  "en": [
+   "prop",
+   "house",
+   "snow",
+   "winter"
+  ],
+  "ar": [
+   "غرض",
+   "منزل",
+   "ثلج",
+   "شتاء"
+  ],
+  "de": [
+   "Requisite",
+   "Haus",
+   "Schnee",
+   "Winter"
+  ],
+  "es": [
+   "accesorio",
+   "casa",
+   "nieve",
+   "invierno"
+  ],
+  "ko": [
+   "소품",
+   "집",
+   "눈",
+   "겨울"
+  ],
+  "pt-BR": [
+   "objeto",
+   "casa",
+   "neve",
+   "inverno"
+  ],
+  "zh-TW": [
+   "道具",
+   "房屋",
+   "雪",
+   "冬天"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-26",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 31,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "stroke": false,
+      "shape_id": "rect",
+      "cx": 50,
+      "cy": 71,
+      "size_percent": 17,
+      "aspect": 1.1,
+      "color": "#5d6f98"
+     },
+     {
+      "stroke": false,
+      "shape_id": "triangle",
+      "cx": 50,
+      "cy": 55,
+      "size_percent": 19,
+      "aspect": 1.1,
+      "color": "#e9eef7"
+     },
+     {
+      "stroke": false,
+      "shape_id": "rect",
+      "cx": 47,
+      "cy": 70,
+      "size_percent": 4,
+      "color": "#ffe3a0"
+     },
+     {
+      "stroke": false,
+      "shape_id": "rect",
+      "cx": 54,
+      "cy": 70,
+      "size_percent": 4,
+      "color": "#ffe3a0"
+     }
+    ]
+   }
+  ]
+ }
+}

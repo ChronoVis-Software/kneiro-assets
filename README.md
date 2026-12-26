@@ -1,0 +1,159 @@
+# kneiro-assets
+
+KiraNeiro の CLI（`kneiro apply` / `kneiro shape`）で作った図形を、**テキスト（ops JSON）だけ**で溜めて、見て・再利用するための超軽量ギャラリー。
+
+> KiraNeiro の動画ギャラリーとは別物です。こちらは「部品（図形など）」の置き場です。
+
+## ライセンス
+
+範囲ごとに異なります。詳細は [`LICENSE`](LICENSE)。
+
+| 範囲 | ライセンス |
+|---|---|
+| 作品（`common/**`）とテスト用の最小作品（`scripts/test/fixtures/**`） | **CC0-1.0**（[`LICENSES/CC0-1.0.txt`](LICENSES/CC0-1.0.txt)）。自由に使えます |
+| ビューア（`viewer/kit.js`・`index.html` など。KiraNeiro 本体コードの派生物） | [`LICENSE-VIEWER.txt`](LICENSE-VIEWER.txt)（閲覧・試聴・ローカル利用のみ。再配布・改変・リバース禁止） |
+| それ以外（`scripts/`〔fixtures を除く〕・`viewer/app.js` など） | MIT（`LICENSE`） |
+
+第三者部品は [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)。
+
+**外部からの Pull Request・作品の投稿は当面受け付けません**（検査が `viewer/kit.js` を実行するため。「既知の限界」参照）。
+
+## 見る・聴く
+
+`index.html` をブラウザで開く（`file://` でそのまま動く。ビルド不要・外部通信なし）。図形は Canvas で表示する（効果音の作品があれば WebAudio で試聴できる）。kind・タグで絞り込み、ops JSON のコピーと CLI での取り込み例が出る。題名とタグはブラウザの言語（下の「言語」）で表示し、画面の文言は日本語。
+
+描画と音の生成は KiraNeiro 本体と**同じコード**（図形生成・効果音生成）をバンドルして使うので、CLI の `kneiro shape` が出す PNG と画素が一致する（最初の4件で確認）。
+
+## 構成
+
+```
+common/manifest.json            作品の一覧（生成物）
+common/<genre>/<id>.json        1作品＝1ファイル
+```
+
+`genre` は `backdrop`・`prop`・`character`・`effect`（迷うものは `prop`）。`common/` は言語に依存しない作品の置き場。言語に依存する作品はまだ無い（足すときは `LICENSE` の範囲と検査も直す）。
+
+## 使う（取り込む）
+
+作品ファイル `common/<genre>/<id>.json` の `ops` が、そのまま `kneiro apply --ops` に渡せる封筒（`{"version":1,"ops":[ちょうど1個の add_*]}`）。
+
+```sh
+node -e "process.stdout.write(JSON.stringify(require('./common/prop/peach.json').ops))" > ops.json
+node kneiro.mjs apply my.kneiro --ops ops.json --dry-run
+node kneiro.mjs apply my.kneiro --ops ops.json
+```
+
+### 背景の拡大（`fit: "cover"`）
+
+`fit: "cover"` の作品（背景）は、取り込んだだけでは画面を埋めないので、追加した後に拡大する。**縦長の画面（9:16 〜 約1:1.94。一辺が画面の幅の2倍以内になる範囲）専用**。絵が正方形の枠の中央部分にしか無く、拡大の上限が画面の2倍なので、横長や、それより細長い画面（9:19.5 など）は覆えない。この範囲の外（4:5・横長・より細長い画面）では自動で拡大しない。
+
+意味は「一辺が画面の高さの約1.03倍の正方形を中央に置く」。1080x1920 の場合:
+
+```sh
+node kneiro.mjs apply my.kneiro --ops ops.json          # 1. 追加する
+node kneiro.mjs get objects my.kneiro                  # 2. 追加した図形の id を調べる
+```
+
+```json
+{"version":1,"ops":[{"op":"set_transform","ids":["<図形の id>"],"x":-450,"y":-30,"width":1980,"height":1980}]}
+```
+
+この JSON を `fit.json` に保存し、`node kneiro.mjs apply my.kneiro --ops fit.json` を実行する（3.）。`x`・`y` も必ず指定する。`apply` は確認を求めるので、対話でない環境では `--yes` を付ける。
+
+### 利用側の約束
+
+- 一覧は `common/manifest.json`（`kneiro-asset-manifest/1`）から取得し、各項目の `path`（`common/` 内の相対パス。`..` と絶対 URL は拒否する）をたどる。作品ファイルの直接 URL は保証しない。
+- 知らない `schema` の manifest は、取得失敗と同じに扱う。不正な項目は1件ずつ飛ばす。
+
+**時刻は取り込み側で調整する**: 作品の時刻は正規化してある（`start_time_ms=0`、図形は `end_time_ms=duration_ms`、効果音は `end_time_ms` なし・`track: "main"`）。長さ 3 分近くの元の時刻をそのまま持たないので、通常のプロジェクト（既定 120 秒）では `time_invalid` にならない。ただし
+
+- プロジェクトより長い図形（例: 5 秒の図形を 1 秒のプロジェクトへ）は `time_invalid`（実測）。`end_time_ms` を書き換える。
+- 同じトラックに効果音を重ねて足すと `audio_overlap`（実測。エラーに `bgm` レーンの案内が出る）。足す前に `start_time_ms`（必要なら `track`）を書き換える。
+
+図形の表示時間・位置も、取り込み時に好みの値へ直す。
+
+## 作品の形式（schema `kneiro-asset/1`）
+
+1作品＝1ファイル `common/<genre>/<id>.json`。
+
+| フィールド | 内容 |
+|---|---|
+| `schema` | `"kneiro-asset/1"`（互換のための版） |
+| `id` | 英小文字・数字・`-`、64 字以内。ファイル名（拡張子除く）と一致。全体で一意（`manifest` は使えない） |
+| `kind` | `shape` / `shape_composite` / `line` / `line_composite` / `sound` |
+| `title` | 8言語の辞書。各80字以内 |
+| `tags` | 8言語それぞれの配列。件数は言語間でそろえて1〜10件、各30字以内、言語内で重複なし。`en` は小文字英数字と `-`。**同じ順番で対応させる**（n 番目はどの言語でも同じ意味） |
+| `orientation` | `portrait` / `landscape` / `square`。`backdrop` は必須、他は任意 |
+| `fit` | 任意。`"cover"` だけ。図形で `orientation` が `portrait` の作品のみ |
+| `author` / `license` / `created` | 作者・作品ごとの利用条件・作成日（`YYYY-MM-DD`） |
+| `duration_ms` | 作品の長さ。効果音は実際の尺と一致が必須 |
+| `kneiro_cli_min` | 任意。作った時点の CLI 版 |
+| `ops` | apply 互換の封筒（上記） |
+
+**向きのタグ**: `orientation` のある作品は、各言語のタグに下の語を同じ位置に入れる。これらは予約語で、欄のない作品のタグには使えない。向きの判定はタグでなく `orientation` を見る。横長・正方形の作品の拡大指定は、その作品を足すときに決める。
+
+| 値 | ja | en | ar | de | es | ko | pt-BR | zh-TW |
+|---|---|---|---|---|---|---|---|---|
+| `portrait` | 縦長 | portrait | طولي | Hochformat | vertical | 세로 | vertical | 直向 |
+| `landscape` | 横長 | landscape | عرضي | Querformat | horizontal | 가로 | horizontal | 橫向 |
+| `square` | 正方形 | square | مربع | quadratisch | cuadrado | 정사각형 | quadrado | 正方形 |
+
+**言語**: `ja`・`en`・`ar`・`de`・`es`・`ko`・`pt-BR`・`zh-TW`。端末の言語は、(1) 完全一致 (2) 主言語が同じコード（`ja-JP`→`ja`、`es-419`→`es`、`zh-*`→`zh-TW`、`pt-*`→`pt-BR`） (3) どれでもなければ `en`、の順で寄せる（大文字・小文字は区別しない）。欠けた言語は `en` → `ja` で代える。
+
+`common/manifest.json` は生成物（`kit_sha256` と、各作品の id・`path`・kind・title・tags・orientation・author・created・license・duration_ms・fit。id 順。0件でも置く）。
+
+プレビュー: `shape`・`shape_composite`・`sound` は描画・試聴できる。`line` 系は JSON の検査（構造のみ）とコピーだけ（プレビュー未対応）。
+
+## 作品を足す・検査する（Node 20 以上・標準ライブラリのみ）
+
+作品の追加・検査・`index.html` の再生成は、ローカルで自分の確認のために行う用途です（`LICENSE-VIEWER.txt` 第1条）。再生成した `index.html` は他者へ配布しないでください。
+
+動画づくりで使った ops から作る: `node scripts/add-item.mjs --from <ops.json> [--index N] --id <id> --genre <genre> --meta <meta.json> [--orientation portrait] [--fit cover]`（時刻を正規化して `common/<genre>/<id>.json` を作る。`license` は `CC0-1.0`）。`meta.json` は `{"title":{8言語},"tags":{8言語の配列}}`。作ったあとに下を実行する。
+
+```sh
+node scripts/build-index.mjs          # common/ を検査 → common/manifest.json と index.html を生成
+node scripts/build-index.mjs --check  # 生成物が最新か（古ければ失敗）
+node --test "scripts/test/*.test.mjs"
+```
+
+検査は構造（id・kind と op の一致・封筒・時刻の正規化など）に加えて、KiraNeiro 本体の正規化・検証関数（`normalizeShapeSpec`・`normalizeCompositeSpec`・`validateSoundSpec`）を通す。本体の文法が変わって古い作品が受理されなくなったら、ここで検出される。
+
+`index.html` は作品を `<script type="application/json">` として埋め込む（fetch なし）。作品由来の文字列は `textContent` だけで表示する。
+
+## ビューアの核を作り直す（メンテナ専用）
+
+```sh
+node scripts/build-kit.mjs   # viewer/entry.ts → viewer/kit.js（rolldown。生成元の commit を kit.meta.json に記録）
+node scripts/build-index.mjs
+```
+
+`viewer/entry.ts` は chronovis 内の KiraNeiro のソースを相対 import するため、**このリポジトリ単体では `kit.js` を再生成できない**（生成済みの `viewer/kit.js` があれば、作品の追加・検査・`index.html` 生成は単体で動く）。バンドルに入る外部パッケージは `perfect-freehand` のみ（`kit.meta.json`）。`kit.js` は本体コードの派生物で、`LICENSE-VIEWER.txt` の許諾のもとにある。単体で実行すると、`build-kit.mjs` は理由を示して終了コード 2 で終わる。
+
+**キーを足すときは schema の版を上げる**（`kneiro-asset/2`）。現行の検査は未知の最上位キーを拒否するので、無断で足すと旧ツールが全作品を拒否する。`license` は SPDX 識別子で、現在受け付けるのは `CC0-1.0` だけ（`scripts/lib.mjs` の `ALLOWED_LICENSES`）。CC0 以外の作品を受けるときは検査と LICENSE を直す。`kneiro_cli_min` は任意（CLI が版を出すようになったら必須化を再検討する）。
+
+## 本体との apply 互換の確認（メンテナ専用）
+
+```sh
+node scripts/verify-apply.mjs   # 全作品を kneiro apply --dry-run に通す
+```
+
+`build-index` の検査は図形・効果音の spec を本体の関数に通すが、op 直下のキー・値の全部は見ない（line 系は構造のみ）。apply できることの最終確認はこちら。作品を足す・直したときは両方を実行する。このリポジトリには CI を置いていない（下記）。ここは手元（メンテナの環境）でだけ行う。
+
+## 既知の限界
+
+- `viewer/kit.js` は minify 済みで人が読めない。`build-index` は `kit.meta.json` の sha256 と照合する（差し替え検出）が、検査は `vm` で kit.js を実行する。そのため**外部の PR は受け付けず、CI も置かない**。受け付けるようにするときは、kit.js の変更を CODEOWNERS 管理にし、CI では信頼できるハッシュ固定の版だけを使うように設計し直す。
+- 試聴の実再生（WebAudio）は未自動化（PCM 生成のみ自動確認）。
+- 作品内の音は seed 固定でも、本体の生成アルゴリズムが変われば変わりうる（`kit.meta.json` の `a_projects_head` が生成元）。
+
+## 収録基準
+
+次をすべて満たす作品だけを収録する（人が判断して守る。検査では強制しない）。
+
+1. 自作で、第三者の素材・個人情報・文字（台詞・字幕・宛先）を含まない。
+2. 既存のキャラや作品の模写、ロゴ・ブランドのマスコット（KiraNeiro 自身のものを含む）、特定の自作小説などのキャラは入れない。
+3. 特定の動画の外でも、単体で意味が通る。
+4. 組み込みの図形・線・効果音を1つ呼ぶだけではない（部品1個の組み合わせは入れない）。このため効果音（`add_sound`）は当面収録しない。
+5. CC0 で手放してよい。
+6. 実際に取り込んだ結果を、人が見て（音は聴いて）確認した。
+
+PNG・WAV は置かない（ops から再生成できる。サイズと権利のため）。

@@ -1,0 +1,192 @@
+======================================================================
+kneiro-assets ビューア 利用許諾書
+kneiro-assets Viewer - License Agreement
+======================================================================
+
+Copyright (c) ChronoVis Software. All rights reserved.
+著作権表示: Copyright (c) ChronoVis Software. 無断転載を禁じます。
+
+本書は、ChronoVis Software（以下「許諾者」）が提供する kneiro-assets の
+ビューア（次の「本ビューア」）の利用条件を定めます。
+  - viewer/kit.js, viewer/kit.meta.json, viewer/entry.ts, scripts/build-kit.mjs
+  - これらを埋め込んだ生成物 index.html（全体）
+本ビューアは KiraNeiro 本体コード（ソース非公開）の派生物です。
+作品データ（common/**、および index.html に埋め込まれた作品）は
+本書の対象ではなく、CC0-1.0 です（LICENSE 参照）。
+本ビューアを入手・実行した時点で、本書に同意したものとみなします。
+日本語版と英語版に差異がある場合は、日本語版が優先します。
+
+This document sets out the terms of use for the kneiro-assets viewer (the
+"Viewer") provided by ChronoVis Software (the "Licensor"):
+  - viewer/kit.js, viewer/kit.meta.json, viewer/entry.ts, scripts/build-kit.mjs
+  - the generated index.html that embeds them (as a whole)
+The Viewer is derived from the KiraNeiro app code, whose source is not
+published. The works (common/**, and the works embedded in
+index.html) are NOT covered by this document; they are CC0-1.0 (see
+LICENSE). By obtaining or running the Viewer, you agree to these terms.
+If the Japanese and English versions differ, the Japanese version prevails.
+
+----------------------------------------------------------------------
+1. 利用許諾 / Grant of Use
+----------------------------------------------------------------------
+許諾者は、あなたに対し、本ビューアを無償で利用する非独占的・譲渡不能な
+権利を許諾します。個人利用・商用利用のいずれも可能です。利用の範囲は
+次のとおりです。
+(1) 公式の公開ページまたはローカルに取得した複製で、作品を閲覧・試聴・
+    コピーし、KiraNeiro の CLI（kneiro apply）で取り込むこと
+(2) ローカルでの実行・検査・作品追加（このリポジトリの scripts/ が kit.js を
+    実行して作品を検査すること、作品を追加して index.html を再生成すること、
+    およびそのテストを含む）。再生成した index.html は、あなた自身の確認用の
+    ローカルな利用に限り、第2条により他者へ配布しない
+本ビューアで生成・表示した画像や音の利用は制限しません。
+
+The Licensor grants you a free, non-exclusive, non-transferable right to
+use the Viewer, for personal or commercial purposes, within this scope:
+(1) viewing, auditioning and copying works, and importing them with the
+    KiraNeiro CLI (kneiro apply), on the official public page or a local copy;
+(2) running, verifying and adding works locally (including the scripts/ in
+    this repository running kit.js to verify works, regenerating index.html
+    after adding works, and their tests). A regenerated index.html is for your
+    own local use and must not be distributed to others (Section 2).
+Your use of the images and sounds generated or displayed with the Viewer is
+not restricted.
+
+----------------------------------------------------------------------
+2. 禁止事項 / Restrictions
+----------------------------------------------------------------------
+次の行為は、第5条の第三者部品に関するものと、本条末尾の「GitHub 上の例外」を除き、禁止
+します。
+(1) 本ビューアの再配布（複製の提供、転載、他の製品・サイトへの組み込み、
+    ダウンロード用ミラーの設置を含む）
+(2) 本ビューアの改変、翻案、派生物の作成
+(3) リバースエンジニアリング、逆コンパイル、逆アセンブル、その他
+    ソースコードを抽出しようとする行為（著作権法その他の法令が、契約
+    によっても制限できないものとして許す範囲を除く）
+(4) 本ビューアを使った KiraNeiro 本体の機能の再実装・複製
+[GitHub 上の例外] GitHub 上で、GitHub の利用規約が認める範囲でリポジトリの
+閲覧・フォークを行うことは、本条の禁止の対象としません。
+
+Except as to the third-party components in Section 5, and except as set
+out in the "GitHub exception" at the end of this Section, you must not:
+(1) redistribute the Viewer (including providing copies, republishing,
+    embedding it in other products or sites, or hosting download mirrors);
+(2) modify or adapt the Viewer, or create derivative works;
+(3) reverse engineer, decompile, disassemble, or otherwise attempt to
+    extract the source code (except to the extent that copyright law or
+    other applicable law permits it and does not allow that permission to
+    be restricted by contract); or
+(4) use the Viewer to re-implement or copy features of the KiraNeiro app.
+[GitHub exception] Viewing and forking the repository on GitHub within what the
+   GitHub Terms of Service allow is not prohibited by this Section.
+
+----------------------------------------------------------------------
+3. 権利の帰属 / Ownership
+----------------------------------------------------------------------
+本ビューアに関する権利は、第5条の第三者部品を除き、許諾者が保有します。
+本書は、明示した利用権以外の権利を許諾しません。KiraNeiro 本体のソース
+コードは公開されておらず、その開示を請求する権利も生じません。
+作品データの権利は CC0-1.0 に従います。
+
+Except for the third-party components in Section 5, the Licensor owns all
+rights in the Viewer. No rights are granted other than the use rights
+stated here. The source code of the KiraNeiro app is not published, and
+you have no right to request it. The works are governed by CC0-1.0.
+
+----------------------------------------------------------------------
+4. ネットワーク通信 / Network
+----------------------------------------------------------------------
+本ビューアは、ネットワーク通信を行わず、データをどこにも送信しません
+（作品は index.html に埋め込まれています）。
+
+The Viewer performs no network communication and sends no data anywhere
+(the works are embedded in index.html).
+
+----------------------------------------------------------------------
+5. 第三者部品 / Third-Party Components
+----------------------------------------------------------------------
+本ビューアには、次の第三者部品（MIT ライセンス）が含まれます。
+  - perfect-freehand
+これには、第2条の禁止事項は及びません。その条件は、THIRD_PARTY_NOTICES.md
+に記載のライセンスによります。
+
+The Viewer includes the following third-party component, under the MIT
+License: perfect-freehand. The restrictions in Section 2 do not apply to
+it. Its terms are those of the license in THIRD_PARTY_NOTICES.md.
+
+----------------------------------------------------------------------
+6. 無保証 / Disclaimer of Warranty
+----------------------------------------------------------------------
+本ビューアは「現状のまま（AS IS）」で提供されます。許諾者は、商品性、
+特定目的への適合性、正確性、継続的な動作、権利を侵害しないことを含め、
+明示・黙示を問わず、いかなる保証も行いません。ただし、本条は、第7条
+第1項ただし書および第3項の定めを妨げません。
+
+THE VIEWER IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, ACCURACY, CONTINUED OPERATION, OR NON-INFRINGEMENT.
+This Section does not affect the proviso to paragraph 1 and paragraph 3 of
+Section 7.
+
+----------------------------------------------------------------------
+7. 責任の制限 / Limitation of Liability
+----------------------------------------------------------------------
+1. 許諾者は、本ビューアの利用または利用不能により生じた損害（逸失利益、
+   間接損害、特別損害を含む）について、責任を負いません。ただし、次の
+   いずれかに当たる場合は、この限りではありません。
+   (1) 許諾者（その代表者または使用する者を含む）に故意または重大な
+       過失がある場合
+   (2) 人の生命または身体に生じた損害の場合
+   (3) その他、法令により責任を免除できない場合
+2. あなたが法人その他の団体である場合、または個人が事業として、もしく
+   は事業のために本書の契約当事者となる場合（消費者契約法上の「事業者」
+   に当たる場合）は、前項の定めを適用します。
+3. あなたが個人であり、事業として、または事業のために本書の契約当事者
+   となるものではない場合（消費者契約法上の「消費者」に当たる場合）は、
+   第1項本文は適用しません。この場合、許諾者に故意または重大な過失
+   がないときの許諾者の損害賠償責任は、あなたに現実に生じた通常の損害
+   （特別の事情によって生じた損害を除く）に限られます。許諾者に故意
+   または重大な過失がある場合、および第1項ただし書(2)または(3)に当た
+   る場合は、この項による制限を受けません。
+
+1. The Licensor is not liable for any damages arising from use of, or
+   inability to use, the Viewer (including lost profits, and indirect or
+   special damages). This does not apply in any of the following cases:
+   (1) the Licensor (including its representatives and the persons it
+       uses) acts intentionally or with gross negligence;
+   (2) damages for death or bodily injury; or
+   (3) any other case where liability cannot be excluded by law.
+2. If you are a corporation or other organization, or an individual who
+   enters into this document in the course of, or for the purposes of, a
+   business (that is, you are a "business operator" under the Consumer
+   Contract Act of Japan), paragraph 1 applies as written.
+3. If you are an individual and do not enter into this document in the
+   course of, or for the purposes of, a business (that is, you are a
+   "consumer" under the Consumer Contract Act of Japan), the main
+   sentence of paragraph 1 does not apply. In that case, where the
+   Licensor has neither acted intentionally nor with gross negligence,
+   the Licensor's liability for damages is limited to ordinary damages you
+   actually incurred (excluding damages arising from special
+   circumstances). The Licensor is not protected by this paragraph where
+   it acts intentionally or with gross negligence, or in a case described
+   in paragraph 1 (2) or (3).
+
+----------------------------------------------------------------------
+8. 終了 / Termination
+----------------------------------------------------------------------
+あなたが本書に違反した場合、本書に基づく許諾は、通知なく直ちに終了し
+ます。終了後は、本ビューアの利用を止め、保有する複製を削除してください。
+第2条、第3条、第6条から第9条は、終了後も有効です。
+
+If you breach these terms, the license under this document ends
+immediately without notice. After termination, stop using the Viewer and
+delete your copies. Sections 2, 3 and 6 to 9 survive termination.
+
+----------------------------------------------------------------------
+9. 準拠法・管轄 / Governing Law and Jurisdiction
+----------------------------------------------------------------------
+本書は日本法に準拠し、日本法に従って解釈されます。本書に関して生じた
+紛争は、東京地方裁判所を第一審の専属的合意管轄裁判所とします。
+
+This document is governed by and construed under the laws of Japan. The
+Tokyo District Court has exclusive jurisdiction as the court of first
+instance over any dispute arising out of this document.

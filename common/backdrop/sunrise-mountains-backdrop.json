@@ -1,0 +1,551 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "sunrise-mountains-backdrop",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "朝焼けの山の背景",
+  "en": "Sunrise mountains backdrop",
+  "ar": "خلفية جبال عند الشروق",
+  "de": "Hintergrund: Berge bei Sonnenaufgang",
+  "es": "Fondo de montañas al amanecer",
+  "ko": "일출의 산 배경",
+  "pt-BR": "Fundo de montanhas ao amanhecer",
+  "zh-TW": "日出山景背景"
+ },
+ "tags": {
+  "ja": [
+   "桃太郎",
+   "背景",
+   "縦長",
+   "朝焼け",
+   "山"
+  ],
+  "en": [
+   "momotaro",
+   "backdrop",
+   "portrait",
+   "sunrise",
+   "mountain"
+  ],
+  "ar": [
+   "موموتارو",
+   "خلفية",
+   "طولي",
+   "شروق",
+   "جبل"
+  ],
+  "de": [
+   "Momotaro",
+   "Hintergrund",
+   "Hochformat",
+   "Sonnenaufgang",
+   "Berg"
+  ],
+  "es": [
+   "momotaro",
+   "fondo",
+   "vertical",
+   "amanecer",
+   "montaña"
+  ],
+  "ko": [
+   "모모타로",
+   "배경",
+   "세로",
+   "일출",
+   "산"
+  ],
+  "pt-BR": [
+   "momotaro",
+   "fundo",
+   "vertical",
+   "amanhecer",
+   "montanha"
+  ],
+  "zh-TW": [
+   "桃太郎",
+   "背景",
+   "直向",
+   "日出",
+   "山"
+  ]
+ },
+ "orientation": "portrait",
+ "fit": "cover",
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-26",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 100,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "path": [
+       [
+        219,
+        0
+       ],
+       [
+        781,
+        0
+       ],
+       [
+        781,
+        1000
+       ],
+       [
+        219,
+        1000
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "fill": {
+       "from": "#2D2A6E",
+       "to": "#E9787A",
+       "angle": 90
+      }
+     },
+     {
+      "path": [
+       [
+        500,
+        680
+       ],
+       [
+        219,
+        300
+       ],
+       [
+        219,
+        300
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "color": "#FFD27A",
+      "opacity": 0.12
+     },
+     {
+      "path": [
+       [
+        500,
+        680
+       ],
+       [
+        219,
+        300
+       ],
+       [
+        264,
+        300
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "color": "#FFD27A",
+      "opacity": 0.12
+     },
+     {
+      "path": [
+       [
+        500,
+        680
+       ],
+       [
+        331,
+        300
+       ],
+       [
+        399,
+        300
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "color": "#FFD27A",
+      "opacity": 0.12
+     },
+     {
+      "path": [
+       [
+        500,
+        680
+       ],
+       [
+        466,
+        300
+       ],
+       [
+        534,
+        300
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "color": "#FFD27A",
+      "opacity": 0.12
+     },
+     {
+      "path": [
+       [
+        500,
+        680
+       ],
+       [
+        601,
+        300
+       ],
+       [
+        669,
+        300
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "color": "#FFD27A",
+      "opacity": 0.12
+     },
+     {
+      "path": [
+       [
+        500,
+        680
+       ],
+       [
+        736,
+        300
+       ],
+       [
+        781,
+        300
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "color": "#FFD27A",
+      "opacity": 0.12
+     },
+     {
+      "path": [
+       [
+        500,
+        680
+       ],
+       [
+        781,
+        300
+       ],
+       [
+        781,
+        300
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "color": "#FFD27A",
+      "opacity": 0.12
+     },
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 68,
+      "size_percent": 20,
+      "color": "#FFD66B",
+      "stroke": false
+     },
+     {
+      "path": [
+       [
+        219,
+        660
+       ],
+       [
+        250,
+        650
+       ],
+       [
+        281,
+        625
+       ],
+       [
+        312,
+        600
+       ],
+       [
+        343,
+        590
+       ],
+       [
+        374,
+        606
+       ],
+       [
+        404,
+        645
+       ],
+       [
+        435,
+        684
+       ],
+       [
+        466,
+        700
+       ],
+       [
+        483,
+        700
+       ],
+       [
+        500,
+        700
+       ],
+       [
+        517,
+        700
+       ],
+       [
+        534,
+        700
+       ],
+       [
+        567,
+        682
+       ],
+       [
+        601,
+        640
+       ],
+       [
+        635,
+        598
+       ],
+       [
+        669,
+        580
+       ],
+       [
+        697,
+        590
+       ],
+       [
+        725,
+        615
+       ],
+       [
+        753,
+        640
+       ],
+       [
+        781,
+        650
+       ],
+       [
+        781,
+        1000
+       ],
+       [
+        219,
+        1000
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "color": "#6B3F76"
+     },
+     {
+      "path": [
+       [
+        219,
+        750
+       ],
+       [
+        261,
+        743
+       ],
+       [
+        303,
+        725
+       ],
+       [
+        345,
+        707
+       ],
+       [
+        388,
+        700
+       ],
+       [
+        423,
+        709
+       ],
+       [
+        458,
+        730
+       ],
+       [
+        493,
+        751
+       ],
+       [
+        528,
+        760
+       ],
+       [
+        563,
+        753
+       ],
+       [
+        598,
+        735
+       ],
+       [
+        633,
+        717
+       ],
+       [
+        669,
+        710
+       ],
+       [
+        697,
+        716
+       ],
+       [
+        725,
+        730
+       ],
+       [
+        753,
+        744
+       ],
+       [
+        781,
+        750
+       ],
+       [
+        781,
+        1000
+       ],
+       [
+        219,
+        1000
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "color": "#3D2F63"
+     },
+     {
+      "shape_id": "flower",
+      "cx": 26,
+      "cy": 8,
+      "size_percent": 3,
+      "color": "#FFB7D0",
+      "stroke": false,
+      "opacity": 0.9
+     },
+     {
+      "shape_id": "flower",
+      "cx": 35,
+      "cy": 30,
+      "size_percent": 3,
+      "color": "#FFB7D0",
+      "stroke": false,
+      "opacity": 0.9
+     },
+     {
+      "shape_id": "flower",
+      "cx": 71,
+      "cy": 12,
+      "size_percent": 3,
+      "color": "#FFB7D0",
+      "stroke": false,
+      "opacity": 0.9
+     },
+     {
+      "shape_id": "flower",
+      "cx": 62,
+      "cy": 36,
+      "size_percent": 3,
+      "color": "#FFB7D0",
+      "stroke": false,
+      "opacity": 0.9
+     },
+     {
+      "shape_id": "flower",
+      "cx": 74,
+      "cy": 48,
+      "size_percent": 3,
+      "color": "#FFB7D0",
+      "stroke": false,
+      "opacity": 0.9
+     },
+     {
+      "shape_id": "flower",
+      "cx": 25,
+      "cy": 56,
+      "size_percent": 3,
+      "color": "#FFB7D0",
+      "stroke": false,
+      "opacity": 0.9
+     },
+     {
+      "shape_id": "flower",
+      "cx": 44,
+      "cy": 92,
+      "size_percent": 3,
+      "color": "#FFB7D0",
+      "stroke": false,
+      "opacity": 0.9
+     },
+     {
+      "shape_id": "flower",
+      "cx": 61,
+      "cy": 95,
+      "size_percent": 3,
+      "color": "#FFB7D0",
+      "stroke": false,
+      "opacity": 0.9
+     },
+     {
+      "shape_id": "flower",
+      "cx": 32,
+      "cy": 86,
+      "size_percent": 3,
+      "color": "#FFB7D0",
+      "stroke": false,
+      "opacity": 0.9
+     },
+     {
+      "shape_id": "flower",
+      "cx": 70,
+      "cy": 84,
+      "size_percent": 3,
+      "color": "#FFB7D0",
+      "stroke": false,
+      "opacity": 0.9
+     }
+    ]
+   }
+  ]
+ }
+}

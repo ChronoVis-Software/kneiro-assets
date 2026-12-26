@@ -1,0 +1,116 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "fallen-leaves",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "落ち葉",
+  "en": "Fallen leaves",
+  "ar": "أوراق متساقطة",
+  "de": "Herbstlaub",
+  "es": "Hojas caídas",
+  "ko": "낙엽",
+  "pt-BR": "Folhas caídas",
+  "zh-TW": "落葉"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "落ち葉",
+   "秋"
+  ],
+  "en": [
+   "prop",
+   "fallen-leaves",
+   "autumn"
+  ],
+  "ar": [
+   "غرض",
+   "أوراق متساقطة",
+   "خريف"
+  ],
+  "de": [
+   "Requisite",
+   "Laub",
+   "Herbst"
+  ],
+  "es": [
+   "accesorio",
+   "hojas caídas",
+   "otoño"
+  ],
+  "ko": [
+   "소품",
+   "낙엽",
+   "가을"
+  ],
+  "pt-BR": [
+   "objeto",
+   "folhas caídas",
+   "outono"
+  ],
+  "zh-TW": [
+   "道具",
+   "落葉",
+   "秋天"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-26",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 31,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "stroke": false,
+      "shape_id": "ellipse",
+      "cx": 46,
+      "cy": 81,
+      "size_percent": 5,
+      "aspect": 1.8,
+      "color": "#d9822b",
+      "rotation_deg": -30
+     },
+     {
+      "stroke": false,
+      "shape_id": "ellipse",
+      "cx": 50,
+      "cy": 81,
+      "size_percent": 5,
+      "aspect": 1.8,
+      "color": "#b8591f",
+      "rotation_deg": -5
+     },
+     {
+      "stroke": false,
+      "shape_id": "ellipse",
+      "cx": 54,
+      "cy": 81,
+      "size_percent": 5,
+      "aspect": 1.8,
+      "color": "#e29a3c",
+      "rotation_deg": 20
+     },
+     {
+      "stroke": false,
+      "shape_id": "ellipse",
+      "cx": 58,
+      "cy": 81,
+      "size_percent": 5,
+      "aspect": 1.8,
+      "color": "#c26b22",
+      "rotation_deg": 45
+     }
+    ]
+   }
+  ]
+ }
+}

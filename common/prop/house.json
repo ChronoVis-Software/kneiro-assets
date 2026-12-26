@@ -1,0 +1,102 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "house",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "家",
+  "en": "House",
+  "ar": "منزل",
+  "de": "Haus",
+  "es": "Casa",
+  "ko": "집",
+  "pt-BR": "Casa",
+  "zh-TW": "房屋"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "家"
+  ],
+  "en": [
+   "prop",
+   "house"
+  ],
+  "ar": [
+   "غرض",
+   "منزل"
+  ],
+  "de": [
+   "Requisite",
+   "Haus"
+  ],
+  "es": [
+   "accesorio",
+   "casa"
+  ],
+  "ko": [
+   "소품",
+   "집"
+  ],
+  "pt-BR": [
+   "objeto",
+   "casa"
+  ],
+  "zh-TW": [
+   "道具",
+   "房屋"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-26",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 31,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "stroke": false,
+      "shape_id": "rect",
+      "cx": 50,
+      "cy": 71,
+      "size_percent": 17,
+      "aspect": 1.1,
+      "color": "#5a5f8c"
+     },
+     {
+      "stroke": false,
+      "shape_id": "triangle",
+      "cx": 50,
+      "cy": 55,
+      "size_percent": 19,
+      "aspect": 1.1,
+      "color": "#8a5448"
+     },
+     {
+      "stroke": false,
+      "shape_id": "rect",
+      "cx": 47,
+      "cy": 70,
+      "size_percent": 4,
+      "color": "#ffd98a"
+     },
+     {
+      "stroke": false,
+      "shape_id": "rect",
+      "cx": 54,
+      "cy": 70,
+      "size_percent": 4,
+      "color": "#ffd98a"
+     }
+    ]
+   }
+  ]
+ }
+}

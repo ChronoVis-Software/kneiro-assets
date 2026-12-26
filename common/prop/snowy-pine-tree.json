@@ -1,0 +1,165 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "snowy-pine-tree",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "雪の針葉樹",
+  "en": "Snowy conifer",
+  "ar": "شجرة صنوبر مغطاة بالثلج",
+  "de": "Verschneite Tanne",
+  "es": "Pino nevado",
+  "ko": "눈 덮인 침엽수",
+  "pt-BR": "Pinheiro nevado",
+  "zh-TW": "積雪的針葉樹"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "木",
+   "針葉樹",
+   "雪",
+   "冬"
+  ],
+  "en": [
+   "prop",
+   "tree",
+   "conifer",
+   "snow",
+   "winter"
+  ],
+  "ar": [
+   "غرض",
+   "شجرة",
+   "صنوبريات",
+   "ثلج",
+   "شتاء"
+  ],
+  "de": [
+   "Requisite",
+   "Baum",
+   "Nadelbaum",
+   "Schnee",
+   "Winter"
+  ],
+  "es": [
+   "accesorio",
+   "árbol",
+   "conífera",
+   "nieve",
+   "invierno"
+  ],
+  "ko": [
+   "소품",
+   "나무",
+   "침엽수",
+   "눈",
+   "겨울"
+  ],
+  "pt-BR": [
+   "objeto",
+   "árvore",
+   "conífera",
+   "neve",
+   "inverno"
+  ],
+  "zh-TW": [
+   "道具",
+   "樹",
+   "針葉樹",
+   "雪",
+   "冬天"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-26",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 31,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "path": [
+       [
+        367,
+        0
+       ],
+       [
+        633,
+        0
+       ],
+       [
+        633,
+        1000
+       ],
+       [
+        367,
+        1000
+       ]
+      ],
+      "cx": 50,
+      "cy": 75,
+      "size_percent": 6,
+      "color": "#4b3b35",
+      "stroke": false
+     },
+     {
+      "stroke": false,
+      "shape_id": "triangle",
+      "cx": 50,
+      "cy": 69,
+      "size_percent": 15,
+      "color": "#3f7a6a"
+     },
+     {
+      "stroke": false,
+      "shape_id": "triangle",
+      "cx": 50,
+      "cy": 65,
+      "size_percent": 8,
+      "color": "#f6fbff"
+     },
+     {
+      "stroke": false,
+      "shape_id": "triangle",
+      "cx": 50,
+      "cy": 63,
+      "size_percent": 13,
+      "color": "#3f7a6a"
+     },
+     {
+      "stroke": false,
+      "shape_id": "triangle",
+      "cx": 50,
+      "cy": 60,
+      "size_percent": 7,
+      "color": "#f6fbff"
+     },
+     {
+      "stroke": false,
+      "shape_id": "triangle",
+      "cx": 50,
+      "cy": 57,
+      "size_percent": 10,
+      "color": "#3f7a6a"
+     },
+     {
+      "stroke": false,
+      "shape_id": "triangle",
+      "cx": 50,
+      "cy": 55,
+      "size_percent": 5,
+      "color": "#f6fbff"
+     }
+    ]
+   }
+  ]
+ }
+}

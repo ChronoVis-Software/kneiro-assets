@@ -1,0 +1,3118 @@
+{
+ "schema": "kneiro-asset-manifest/1",
+ "kit_sha256": "3147b6eae9a70cd360c6b5672999290354a7caf82d11f19aca7da7083bff977f",
+ "items": [
+  {
+   "id": "bare-tree",
+   "path": "prop/bare-tree.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "枯れ木",
+    "en": "Bare tree",
+    "ar": "شجرة عارية",
+    "de": "Kahler Baum",
+    "es": "Árbol sin hojas",
+    "ko": "앙상한 나무",
+    "pt-BR": "Árvore sem folhas",
+    "zh-TW": "枯樹"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "木",
+     "冬"
+    ],
+    "en": [
+     "prop",
+     "tree",
+     "winter"
+    ],
+    "ar": [
+     "غرض",
+     "شجرة",
+     "شتاء"
+    ],
+    "de": [
+     "Requisite",
+     "Baum",
+     "Winter"
+    ],
+    "es": [
+     "accesorio",
+     "árbol",
+     "invierno"
+    ],
+    "ko": [
+     "소품",
+     "나무",
+     "겨울"
+    ],
+    "pt-BR": [
+     "objeto",
+     "árvore",
+     "inverno"
+    ],
+    "zh-TW": [
+     "道具",
+     "樹",
+     "冬天"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "blue-book",
+   "path": "prop/blue-book.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "青い本",
+    "en": "Blue book",
+    "ar": "كتاب أزرق",
+    "de": "Blaues Buch",
+    "es": "Libro azul",
+    "ko": "파란 책",
+    "pt-BR": "Livro azul",
+    "zh-TW": "藍色的書"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "本",
+     "青"
+    ],
+    "en": [
+     "prop",
+     "book",
+     "blue"
+    ],
+    "ar": [
+     "غرض",
+     "كتاب",
+     "أزرق"
+    ],
+    "de": [
+     "Requisite",
+     "Buch",
+     "blau"
+    ],
+    "es": [
+     "accesorio",
+     "libro",
+     "azul"
+    ],
+    "ko": [
+     "소품",
+     "책",
+     "파랑"
+    ],
+    "pt-BR": [
+     "objeto",
+     "livro",
+     "azul"
+    ],
+    "zh-TW": [
+     "道具",
+     "書本",
+     "藍色"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "bookshop-dusk-backdrop",
+   "path": "backdrop/bookshop-dusk-backdrop.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "夕暮れの本屋の背景",
+    "en": "Bookshop at dusk backdrop",
+    "ar": "خلفية مكتبة عند الغسق",
+    "de": "Hintergrund: Buchladen in der Abenddämmerung",
+    "es": "Fondo de librería al atardecer",
+    "ko": "해 질 녘 서점 배경",
+    "pt-BR": "Fundo de livraria ao entardecer",
+    "zh-TW": "黃昏書店背景"
+   },
+   "tags": {
+    "ja": [
+     "背景",
+     "縦長",
+     "本屋",
+     "夕暮れ"
+    ],
+    "en": [
+     "backdrop",
+     "portrait",
+     "bookshop",
+     "dusk"
+    ],
+    "ar": [
+     "خلفية",
+     "طولي",
+     "مكتبة",
+     "غسق"
+    ],
+    "de": [
+     "Hintergrund",
+     "Hochformat",
+     "Buchladen",
+     "Abenddämmerung"
+    ],
+    "es": [
+     "fondo",
+     "vertical",
+     "librería",
+     "atardecer"
+    ],
+    "ko": [
+     "배경",
+     "세로",
+     "서점",
+     "해 질 녘"
+    ],
+    "pt-BR": [
+     "fundo",
+     "vertical",
+     "livraria",
+     "entardecer"
+    ],
+    "zh-TW": [
+     "背景",
+     "直向",
+     "書店",
+     "黃昏"
+    ]
+   },
+   "orientation": "portrait",
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000,
+   "fit": "cover"
+  },
+  {
+   "id": "bookshop-interior-backdrop",
+   "path": "backdrop/bookshop-interior-backdrop.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "本屋の店内の背景",
+    "en": "Bookshop interior backdrop",
+    "ar": "خلفية داخل مكتبة",
+    "de": "Hintergrund: Im Buchladen",
+    "es": "Fondo del interior de una librería",
+    "ko": "서점 내부 배경",
+    "pt-BR": "Fundo do interior de uma livraria",
+    "zh-TW": "書店內部背景"
+   },
+   "tags": {
+    "ja": [
+     "背景",
+     "縦長",
+     "本屋",
+     "室内"
+    ],
+    "en": [
+     "backdrop",
+     "portrait",
+     "bookshop",
+     "indoor"
+    ],
+    "ar": [
+     "خلفية",
+     "طولي",
+     "مكتبة",
+     "داخلي"
+    ],
+    "de": [
+     "Hintergrund",
+     "Hochformat",
+     "Buchladen",
+     "Innenraum"
+    ],
+    "es": [
+     "fondo",
+     "vertical",
+     "librería",
+     "interior"
+    ],
+    "ko": [
+     "배경",
+     "세로",
+     "서점",
+     "실내"
+    ],
+    "pt-BR": [
+     "fundo",
+     "vertical",
+     "livraria",
+     "interior"
+    ],
+    "zh-TW": [
+     "背景",
+     "直向",
+     "書店",
+     "室內"
+    ]
+   },
+   "orientation": "portrait",
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000,
+   "fit": "cover"
+  },
+  {
+   "id": "burning-castle-backdrop",
+   "path": "backdrop/burning-castle-backdrop.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "炎上する城の背景",
+    "en": "Burning castle backdrop",
+    "ar": "خلفية قلعة تحترق",
+    "de": "Hintergrund: Brennende Burg",
+    "es": "Fondo de castillo en llamas",
+    "ko": "불타는 성 배경",
+    "pt-BR": "Fundo de castelo em chamas",
+    "zh-TW": "燃燒的城堡背景"
+   },
+   "tags": {
+    "ja": [
+     "桃太郎",
+     "背景",
+     "縦長",
+     "城",
+     "炎"
+    ],
+    "en": [
+     "momotaro",
+     "backdrop",
+     "portrait",
+     "castle",
+     "fire"
+    ],
+    "ar": [
+     "موموتارو",
+     "خلفية",
+     "طولي",
+     "قلعة",
+     "نار"
+    ],
+    "de": [
+     "Momotaro",
+     "Hintergrund",
+     "Hochformat",
+     "Burg",
+     "Feuer"
+    ],
+    "es": [
+     "momotaro",
+     "fondo",
+     "vertical",
+     "castillo",
+     "fuego"
+    ],
+    "ko": [
+     "모모타로",
+     "배경",
+     "세로",
+     "성",
+     "불"
+    ],
+    "pt-BR": [
+     "momotaro",
+     "fundo",
+     "vertical",
+     "castelo",
+     "fogo"
+    ],
+    "zh-TW": [
+     "桃太郎",
+     "背景",
+     "直向",
+     "城堡",
+     "火焰"
+    ]
+   },
+   "orientation": "portrait",
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000,
+   "fit": "cover"
+  },
+  {
+   "id": "cafeteria-counter-backdrop",
+   "path": "backdrop/cafeteria-counter-backdrop.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "食堂のカウンターの背景",
+    "en": "Cafeteria counter backdrop",
+    "ar": "خلفية منضدة المقصف",
+    "de": "Hintergrund: Mensatheke",
+    "es": "Fondo de mostrador de comedor",
+    "ko": "구내식당 배식대 배경",
+    "pt-BR": "Fundo de balcão de refeitório",
+    "zh-TW": "餐廳櫃檯背景"
+   },
+   "tags": {
+    "ja": [
+     "背景",
+     "縦長",
+     "食堂",
+     "カウンター"
+    ],
+    "en": [
+     "backdrop",
+     "portrait",
+     "cafeteria",
+     "counter"
+    ],
+    "ar": [
+     "خلفية",
+     "طولي",
+     "مقصف",
+     "منضدة"
+    ],
+    "de": [
+     "Hintergrund",
+     "Hochformat",
+     "Mensa",
+     "Theke"
+    ],
+    "es": [
+     "fondo",
+     "vertical",
+     "comedor",
+     "mostrador"
+    ],
+    "ko": [
+     "배경",
+     "세로",
+     "구내식당",
+     "카운터"
+    ],
+    "pt-BR": [
+     "fundo",
+     "vertical",
+     "refeitório",
+     "balcão"
+    ],
+    "zh-TW": [
+     "背景",
+     "直向",
+     "餐廳",
+     "櫃檯"
+    ]
+   },
+   "orientation": "portrait",
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000,
+   "fit": "cover"
+  },
+  {
+   "id": "cafeteria-table-backdrop",
+   "path": "backdrop/cafeteria-table-backdrop.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "食堂の席の背景",
+    "en": "Cafeteria table backdrop",
+    "ar": "خلفية طاولة المقصف",
+    "de": "Hintergrund: Mensatisch",
+    "es": "Fondo de mesa de comedor",
+    "ko": "구내식당 테이블 배경",
+    "pt-BR": "Fundo de mesa de refeitório",
+    "zh-TW": "餐廳座位背景"
+   },
+   "tags": {
+    "ja": [
+     "背景",
+     "縦長",
+     "食堂",
+     "テーブル"
+    ],
+    "en": [
+     "backdrop",
+     "portrait",
+     "cafeteria",
+     "table"
+    ],
+    "ar": [
+     "خلفية",
+     "طولي",
+     "مقصف",
+     "طاولة"
+    ],
+    "de": [
+     "Hintergrund",
+     "Hochformat",
+     "Mensa",
+     "Tisch"
+    ],
+    "es": [
+     "fondo",
+     "vertical",
+     "comedor",
+     "mesa"
+    ],
+    "ko": [
+     "배경",
+     "세로",
+     "구내식당",
+     "테이블"
+    ],
+    "pt-BR": [
+     "fundo",
+     "vertical",
+     "refeitório",
+     "mesa"
+    ],
+    "zh-TW": [
+     "背景",
+     "直向",
+     "餐廳",
+     "餐桌"
+    ]
+   },
+   "orientation": "portrait",
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000,
+   "fit": "cover"
+  },
+  {
+   "id": "cash-register",
+   "path": "prop/cash-register.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "レジ",
+    "en": "Cash register",
+    "ar": "آلة تسجيل النقد",
+    "de": "Registrierkasse",
+    "es": "Caja registradora",
+    "ko": "금전 등록기",
+    "pt-BR": "Caixa registradora",
+    "zh-TW": "收銀機"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "レジ",
+     "店"
+    ],
+    "en": [
+     "prop",
+     "cash-register",
+     "shop"
+    ],
+    "ar": [
+     "غرض",
+     "ماكينة الكاشير",
+     "متجر"
+    ],
+    "de": [
+     "Requisite",
+     "Kasse",
+     "Geschäft"
+    ],
+    "es": [
+     "accesorio",
+     "caja registradora",
+     "tienda"
+    ],
+    "ko": [
+     "소품",
+     "계산대",
+     "가게"
+    ],
+    "pt-BR": [
+     "objeto",
+     "caixa registradora",
+     "loja"
+    ],
+    "zh-TW": [
+     "道具",
+     "收銀機",
+     "商店"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "curry-plate",
+   "path": "prop/curry-plate.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "カレー",
+    "en": "Curry plate",
+    "ar": "طبق كاري",
+    "de": "Curryteller",
+    "es": "Plato de curry",
+    "ko": "카레 접시",
+    "pt-BR": "Prato de curry",
+    "zh-TW": "咖哩飯"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "カレー",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "curry",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "كاري",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Curry",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "curry",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "카레",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "curry",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "咖哩",
+     "食物"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "curry-tray",
+   "path": "prop/curry-tray.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "カレーのトレー",
+    "en": "Curry tray",
+    "ar": "صينية كاري",
+    "de": "Curry-Tablett",
+    "es": "Bandeja de curry",
+    "ko": "카레 쟁반",
+    "pt-BR": "Bandeja de curry",
+    "zh-TW": "咖哩托盤"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "カレー",
+     "トレー",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "curry",
+     "tray",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "كاري",
+     "صينية",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Curry",
+     "Tablett",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "curry",
+     "bandeja",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "카레",
+     "쟁반",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "curry",
+     "bandeja",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "咖哩",
+     "托盤",
+     "食物"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "desk-lamp",
+   "path": "prop/desk-lamp.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "机のスタンドライト",
+    "en": "Desk lamp",
+    "ar": "مصباح مكتب",
+    "de": "Schreibtischlampe",
+    "es": "Lámpara de escritorio",
+    "ko": "책상 스탠드",
+    "pt-BR": "Luminária de mesa",
+    "zh-TW": "桌上檯燈"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "ライト",
+     "机"
+    ],
+    "en": [
+     "prop",
+     "lamp",
+     "desk"
+    ],
+    "ar": [
+     "غرض",
+     "مصباح",
+     "مكتب"
+    ],
+    "de": [
+     "Requisite",
+     "Lampe",
+     "Schreibtisch"
+    ],
+    "es": [
+     "accesorio",
+     "lámpara",
+     "escritorio"
+    ],
+    "ko": [
+     "소품",
+     "조명",
+     "책상"
+    ],
+    "pt-BR": [
+     "objeto",
+     "luminária",
+     "escrivaninha"
+    ],
+    "zh-TW": [
+     "道具",
+     "檯燈",
+     "書桌"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "diner-counter-backdrop",
+   "path": "backdrop/diner-counter-backdrop.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "飲食店のカウンターの背景",
+    "en": "Diner counter backdrop",
+    "ar": "خلفية منضدة مطعم",
+    "de": "Hintergrund: Imbisstheke",
+    "es": "Fondo de barra de restaurante",
+    "ko": "음식점 카운터 배경",
+    "pt-BR": "Fundo de balcão de restaurante",
+    "zh-TW": "餐館吧檯背景"
+   },
+   "tags": {
+    "ja": [
+     "背景",
+     "縦長",
+     "飲食店",
+     "カウンター"
+    ],
+    "en": [
+     "backdrop",
+     "portrait",
+     "restaurant",
+     "counter"
+    ],
+    "ar": [
+     "خلفية",
+     "طولي",
+     "مطعم",
+     "منضدة"
+    ],
+    "de": [
+     "Hintergrund",
+     "Hochformat",
+     "Restaurant",
+     "Theke"
+    ],
+    "es": [
+     "fondo",
+     "vertical",
+     "restaurante",
+     "mostrador"
+    ],
+    "ko": [
+     "배경",
+     "세로",
+     "음식점",
+     "카운터"
+    ],
+    "pt-BR": [
+     "fundo",
+     "vertical",
+     "restaurante",
+     "balcão"
+    ],
+    "zh-TW": [
+     "背景",
+     "直向",
+     "餐館",
+     "櫃檯"
+    ]
+   },
+   "orientation": "portrait",
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000,
+   "fit": "cover"
+  },
+  {
+   "id": "dog",
+   "path": "character/dog.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "犬",
+    "en": "Dog",
+    "ar": "كلب",
+    "de": "Hund",
+    "es": "Perro",
+    "ko": "개",
+    "pt-BR": "Cachorro",
+    "zh-TW": "狗"
+   },
+   "tags": {
+    "ja": [
+     "桃太郎",
+     "キャラ",
+     "犬",
+     "動物"
+    ],
+    "en": [
+     "momotaro",
+     "character",
+     "dog",
+     "animal"
+    ],
+    "ar": [
+     "موموتارو",
+     "شخصية",
+     "كلب",
+     "حيوان"
+    ],
+    "de": [
+     "Momotaro",
+     "Figur",
+     "Hund",
+     "Tier"
+    ],
+    "es": [
+     "momotaro",
+     "personaje",
+     "perro",
+     "animal"
+    ],
+    "ko": [
+     "모모타로",
+     "캐릭터",
+     "개",
+     "동물"
+    ],
+    "pt-BR": [
+     "momotaro",
+     "personagem",
+     "cachorro",
+     "animal"
+    ],
+    "zh-TW": [
+     "桃太郎",
+     "角色",
+     "狗",
+     "動物"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "fallen-leaves",
+   "path": "prop/fallen-leaves.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "落ち葉",
+    "en": "Fallen leaves",
+    "ar": "أوراق متساقطة",
+    "de": "Herbstlaub",
+    "es": "Hojas caídas",
+    "ko": "낙엽",
+    "pt-BR": "Folhas caídas",
+    "zh-TW": "落葉"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "落ち葉",
+     "秋"
+    ],
+    "en": [
+     "prop",
+     "fallen-leaves",
+     "autumn"
+    ],
+    "ar": [
+     "غرض",
+     "أوراق متساقطة",
+     "خريف"
+    ],
+    "de": [
+     "Requisite",
+     "Laub",
+     "Herbst"
+    ],
+    "es": [
+     "accesorio",
+     "hojas caídas",
+     "otoño"
+    ],
+    "ko": [
+     "소품",
+     "낙엽",
+     "가을"
+    ],
+    "pt-BR": [
+     "objeto",
+     "folhas caídas",
+     "outono"
+    ],
+    "zh-TW": [
+     "道具",
+     "落葉",
+     "秋天"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "fallen-leaves-ground",
+   "path": "prop/fallen-leaves-ground.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "落ち葉の地面",
+    "en": "Ground of fallen leaves",
+    "ar": "أرض مغطاة بأوراق متساقطة",
+    "de": "Boden mit Herbstlaub",
+    "es": "Suelo cubierto de hojas",
+    "ko": "낙엽이 깔린 땅",
+    "pt-BR": "Chão coberto de folhas",
+    "zh-TW": "落葉地面"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "落ち葉",
+     "地面",
+     "秋"
+    ],
+    "en": [
+     "prop",
+     "fallen-leaves",
+     "ground",
+     "autumn"
+    ],
+    "ar": [
+     "غرض",
+     "أوراق متساقطة",
+     "أرض",
+     "خريف"
+    ],
+    "de": [
+     "Requisite",
+     "Laub",
+     "Boden",
+     "Herbst"
+    ],
+    "es": [
+     "accesorio",
+     "hojas caídas",
+     "suelo",
+     "otoño"
+    ],
+    "ko": [
+     "소품",
+     "낙엽",
+     "땅",
+     "가을"
+    ],
+    "pt-BR": [
+     "objeto",
+     "folhas caídas",
+     "chão",
+     "outono"
+    ],
+    "zh-TW": [
+     "道具",
+     "落葉",
+     "地面",
+     "秋天"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "folktale-house",
+   "path": "prop/folktale-house.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "昔話の家",
+    "en": "Folktale house",
+    "ar": "منزل الحكايات",
+    "de": "Märchenhaus",
+    "es": "Casa de cuento",
+    "ko": "옛이야기 집",
+    "pt-BR": "Casa de contos de fadas",
+    "zh-TW": "民間故事小屋"
+   },
+   "tags": {
+    "ja": [
+     "桃太郎",
+     "小物",
+     "家"
+    ],
+    "en": [
+     "momotaro",
+     "prop",
+     "house"
+    ],
+    "ar": [
+     "موموتارو",
+     "غرض",
+     "منزل"
+    ],
+    "de": [
+     "Momotaro",
+     "Requisite",
+     "Haus"
+    ],
+    "es": [
+     "momotaro",
+     "accesorio",
+     "casa"
+    ],
+    "ko": [
+     "모모타로",
+     "소품",
+     "집"
+    ],
+    "pt-BR": [
+     "momotaro",
+     "objeto",
+     "casa"
+    ],
+    "zh-TW": [
+     "桃太郎",
+     "道具",
+     "房屋"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "gavel",
+   "path": "prop/gavel.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "木槌",
+    "en": "Gavel",
+    "ar": "مطرقة القاضي",
+    "de": "Richterhammer",
+    "es": "Mazo de juez",
+    "ko": "법봉",
+    "pt-BR": "Martelo de juiz",
+    "zh-TW": "法槌"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "木槌",
+     "裁判"
+    ],
+    "en": [
+     "prop",
+     "gavel",
+     "court"
+    ],
+    "ar": [
+     "غرض",
+     "مطرقة",
+     "محكمة"
+    ],
+    "de": [
+     "Requisite",
+     "Richterhammer",
+     "Gericht"
+    ],
+    "es": [
+     "accesorio",
+     "mazo",
+     "juicio"
+    ],
+    "ko": [
+     "소품",
+     "법봉",
+     "재판"
+    ],
+    "pt-BR": [
+     "objeto",
+     "martelo",
+     "tribunal"
+    ],
+    "zh-TW": [
+     "道具",
+     "法槌",
+     "法庭"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "grandma",
+   "path": "character/grandma.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "おばあさん",
+    "en": "Grandma",
+    "ar": "الجدة",
+    "de": "Oma",
+    "es": "Abuela",
+    "ko": "할머니",
+    "pt-BR": "Vovó",
+    "zh-TW": "老奶奶"
+   },
+   "tags": {
+    "ja": [
+     "桃太郎",
+     "キャラ",
+     "おばあさん",
+     "人物"
+    ],
+    "en": [
+     "momotaro",
+     "character",
+     "grandma",
+     "person"
+    ],
+    "ar": [
+     "موموتارو",
+     "شخصية",
+     "جدة",
+     "إنسان"
+    ],
+    "de": [
+     "Momotaro",
+     "Figur",
+     "Oma",
+     "Person"
+    ],
+    "es": [
+     "momotaro",
+     "personaje",
+     "abuela",
+     "persona"
+    ],
+    "ko": [
+     "모모타로",
+     "캐릭터",
+     "할머니",
+     "사람"
+    ],
+    "pt-BR": [
+     "momotaro",
+     "personagem",
+     "vovó",
+     "pessoa"
+    ],
+    "zh-TW": [
+     "桃太郎",
+     "角色",
+     "老奶奶",
+     "人物"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "grandpa",
+   "path": "character/grandpa.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "おじいさん",
+    "en": "Grandpa",
+    "ar": "الجد",
+    "de": "Opa",
+    "es": "Abuelo",
+    "ko": "할아버지",
+    "pt-BR": "Vovô",
+    "zh-TW": "老爺爺"
+   },
+   "tags": {
+    "ja": [
+     "桃太郎",
+     "キャラ",
+     "おじいさん",
+     "人物"
+    ],
+    "en": [
+     "momotaro",
+     "character",
+     "grandpa",
+     "person"
+    ],
+    "ar": [
+     "موموتارو",
+     "شخصية",
+     "جد",
+     "إنسان"
+    ],
+    "de": [
+     "Momotaro",
+     "Figur",
+     "Opa",
+     "Person"
+    ],
+    "es": [
+     "momotaro",
+     "personaje",
+     "abuelo",
+     "persona"
+    ],
+    "ko": [
+     "모모타로",
+     "캐릭터",
+     "할아버지",
+     "사람"
+    ],
+    "pt-BR": [
+     "momotaro",
+     "personagem",
+     "vovô",
+     "pessoa"
+    ],
+    "zh-TW": [
+     "桃太郎",
+     "角色",
+     "老爺爺",
+     "人物"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "house",
+   "path": "prop/house.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "家",
+    "en": "House",
+    "ar": "منزل",
+    "de": "Haus",
+    "es": "Casa",
+    "ko": "집",
+    "pt-BR": "Casa",
+    "zh-TW": "房屋"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "家"
+    ],
+    "en": [
+     "prop",
+     "house"
+    ],
+    "ar": [
+     "غرض",
+     "منزل"
+    ],
+    "de": [
+     "Requisite",
+     "Haus"
+    ],
+    "es": [
+     "accesorio",
+     "casa"
+    ],
+    "ko": [
+     "소품",
+     "집"
+    ],
+    "pt-BR": [
+     "objeto",
+     "casa"
+    ],
+    "zh-TW": [
+     "道具",
+     "房屋"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "interrogation-room-backdrop",
+   "path": "backdrop/interrogation-room-backdrop.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "尋問室の背景",
+    "en": "Interrogation room backdrop",
+    "ar": "خلفية غرفة التحقيق",
+    "de": "Hintergrund: Verhörraum",
+    "es": "Fondo de sala de interrogatorios",
+    "ko": "취조실 배경",
+    "pt-BR": "Fundo de sala de interrogatório",
+    "zh-TW": "偵訊室背景"
+   },
+   "tags": {
+    "ja": [
+     "背景",
+     "縦長",
+     "尋問室",
+     "室内"
+    ],
+    "en": [
+     "backdrop",
+     "portrait",
+     "interrogation-room",
+     "indoor"
+    ],
+    "ar": [
+     "خلفية",
+     "طولي",
+     "غرفة التحقيق",
+     "داخلي"
+    ],
+    "de": [
+     "Hintergrund",
+     "Hochformat",
+     "Verhörraum",
+     "Innenraum"
+    ],
+    "es": [
+     "fondo",
+     "vertical",
+     "sala de interrogatorios",
+     "interior"
+    ],
+    "ko": [
+     "배경",
+     "세로",
+     "취조실",
+     "실내"
+    ],
+    "pt-BR": [
+     "fundo",
+     "vertical",
+     "sala de interrogatório",
+     "interior"
+    ],
+    "zh-TW": [
+     "背景",
+     "直向",
+     "偵訊室",
+     "室內"
+    ]
+   },
+   "orientation": "portrait",
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000,
+   "fit": "cover"
+  },
+  {
+   "id": "katsudon",
+   "path": "prop/katsudon.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "カツ丼",
+    "en": "Katsudon",
+    "ar": "كاتسودون",
+    "de": "Katsudon",
+    "es": "Katsudon",
+    "ko": "돈가스덮밥",
+    "pt-BR": "Katsudon",
+    "zh-TW": "炸豬排丼"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "カツ丼",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "katsudon",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "كاتسودون",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Katsudon",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "katsudon",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "돈가스덮밥",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "katsudon",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "炸豬排丼",
+     "食物"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "lunch-tray",
+   "path": "prop/lunch-tray.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "定食のトレー",
+    "en": "Lunch tray",
+    "ar": "صينية الغداء",
+    "de": "Mittagstablett",
+    "es": "Bandeja de almuerzo",
+    "ko": "정식 쟁반",
+    "pt-BR": "Bandeja de almoço",
+    "zh-TW": "定食托盤"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "定食",
+     "トレー",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "set-meal",
+     "tray",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "وجبة كاملة",
+     "صينية",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Menü",
+     "Tablett",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "menú",
+     "bandeja",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "정식",
+     "쟁반",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "prato feito",
+     "bandeja",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "定食",
+     "托盤",
+     "食物"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "momotaro",
+   "path": "character/momotaro.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "桃太郎",
+    "en": "Momotaro",
+    "ar": "موموتارو",
+    "de": "Momotaro",
+    "es": "Momotaro",
+    "ko": "모모타로",
+    "pt-BR": "Momotaro",
+    "zh-TW": "桃太郎"
+   },
+   "tags": {
+    "ja": [
+     "桃太郎",
+     "キャラ",
+     "男の子",
+     "人物"
+    ],
+    "en": [
+     "momotaro",
+     "character",
+     "boy",
+     "person"
+    ],
+    "ar": [
+     "موموتارو",
+     "شخصية",
+     "صبي",
+     "إنسان"
+    ],
+    "de": [
+     "Momotaro",
+     "Figur",
+     "Junge",
+     "Person"
+    ],
+    "es": [
+     "momotaro",
+     "personaje",
+     "niño",
+     "persona"
+    ],
+    "ko": [
+     "모모타로",
+     "캐릭터",
+     "남자아이",
+     "사람"
+    ],
+    "pt-BR": [
+     "momotaro",
+     "personagem",
+     "menino",
+     "pessoa"
+    ],
+    "zh-TW": [
+     "桃太郎",
+     "角色",
+     "男孩",
+     "人物"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "monkey",
+   "path": "character/monkey.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "猿",
+    "en": "Monkey",
+    "ar": "قرد",
+    "de": "Affe",
+    "es": "Mono",
+    "ko": "원숭이",
+    "pt-BR": "Macaco",
+    "zh-TW": "猴子"
+   },
+   "tags": {
+    "ja": [
+     "桃太郎",
+     "キャラ",
+     "猿",
+     "動物"
+    ],
+    "en": [
+     "momotaro",
+     "character",
+     "monkey",
+     "animal"
+    ],
+    "ar": [
+     "موموتارو",
+     "شخصية",
+     "قرد",
+     "حيوان"
+    ],
+    "de": [
+     "Momotaro",
+     "Figur",
+     "Affe",
+     "Tier"
+    ],
+    "es": [
+     "momotaro",
+     "personaje",
+     "mono",
+     "animal"
+    ],
+    "ko": [
+     "모모타로",
+     "캐릭터",
+     "원숭이",
+     "동물"
+    ],
+    "pt-BR": [
+     "momotaro",
+     "personagem",
+     "macaco",
+     "animal"
+    ],
+    "zh-TW": [
+     "桃太郎",
+     "角色",
+     "猴子",
+     "動物"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "moonlit-school-backdrop",
+   "path": "backdrop/moonlit-school-backdrop.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "月夜の学校の背景",
+    "en": "Moonlit school backdrop",
+    "ar": "خلفية مدرسة في ضوء القمر",
+    "de": "Hintergrund: Schule im Mondschein",
+    "es": "Fondo de escuela a la luz de la luna",
+    "ko": "달밤의 학교 배경",
+    "pt-BR": "Fundo de escola ao luar",
+    "zh-TW": "月夜學校背景"
+   },
+   "tags": {
+    "ja": [
+     "背景",
+     "縦長",
+     "夜",
+     "学校"
+    ],
+    "en": [
+     "backdrop",
+     "portrait",
+     "night",
+     "school"
+    ],
+    "ar": [
+     "خلفية",
+     "طولي",
+     "ليل",
+     "مدرسة"
+    ],
+    "de": [
+     "Hintergrund",
+     "Hochformat",
+     "Nacht",
+     "Schule"
+    ],
+    "es": [
+     "fondo",
+     "vertical",
+     "noche",
+     "escuela"
+    ],
+    "ko": [
+     "배경",
+     "세로",
+     "밤",
+     "학교"
+    ],
+    "pt-BR": [
+     "fundo",
+     "vertical",
+     "noite",
+     "escola"
+    ],
+    "zh-TW": [
+     "背景",
+     "直向",
+     "夜晚",
+     "學校"
+    ]
+   },
+   "orientation": "portrait",
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000,
+   "fit": "cover"
+  },
+  {
+   "id": "mountain-road-backdrop",
+   "path": "backdrop/mountain-road-backdrop.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "山道の背景",
+    "en": "Mountain road backdrop",
+    "ar": "خلفية طريق جبلي",
+    "de": "Hintergrund: Bergweg",
+    "es": "Fondo de camino de montaña",
+    "ko": "산길 배경",
+    "pt-BR": "Fundo de estrada na montanha",
+    "zh-TW": "山路背景"
+   },
+   "tags": {
+    "ja": [
+     "桃太郎",
+     "背景",
+     "縦長",
+     "山",
+     "道"
+    ],
+    "en": [
+     "momotaro",
+     "backdrop",
+     "portrait",
+     "mountain",
+     "road"
+    ],
+    "ar": [
+     "موموتارو",
+     "خلفية",
+     "طولي",
+     "جبل",
+     "طريق"
+    ],
+    "de": [
+     "Momotaro",
+     "Hintergrund",
+     "Hochformat",
+     "Berg",
+     "Weg"
+    ],
+    "es": [
+     "momotaro",
+     "fondo",
+     "vertical",
+     "montaña",
+     "camino"
+    ],
+    "ko": [
+     "모모타로",
+     "배경",
+     "세로",
+     "산",
+     "길"
+    ],
+    "pt-BR": [
+     "momotaro",
+     "fundo",
+     "vertical",
+     "montanha",
+     "estrada"
+    ],
+    "zh-TW": [
+     "桃太郎",
+     "背景",
+     "直向",
+     "山",
+     "道路"
+    ]
+   },
+   "orientation": "portrait",
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000,
+   "fit": "cover"
+  },
+  {
+   "id": "night-street-backdrop",
+   "path": "backdrop/night-street-backdrop.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "夜の街路の背景",
+    "en": "Night street backdrop",
+    "ar": "خلفية شارع في الليل",
+    "de": "Hintergrund: Straße bei Nacht",
+    "es": "Fondo de calle nocturna",
+    "ko": "밤거리 배경",
+    "pt-BR": "Fundo de rua à noite",
+    "zh-TW": "夜晚街道背景"
+   },
+   "tags": {
+    "ja": [
+     "背景",
+     "縦長",
+     "夜",
+     "街路"
+    ],
+    "en": [
+     "backdrop",
+     "portrait",
+     "night",
+     "street"
+    ],
+    "ar": [
+     "خلفية",
+     "طولي",
+     "ليل",
+     "شارع"
+    ],
+    "de": [
+     "Hintergrund",
+     "Hochformat",
+     "Nacht",
+     "Straße"
+    ],
+    "es": [
+     "fondo",
+     "vertical",
+     "noche",
+     "calle"
+    ],
+    "ko": [
+     "배경",
+     "세로",
+     "밤",
+     "거리"
+    ],
+    "pt-BR": [
+     "fundo",
+     "vertical",
+     "noite",
+     "rua"
+    ],
+    "zh-TW": [
+     "背景",
+     "直向",
+     "夜晚",
+     "街道"
+    ]
+   },
+   "orientation": "portrait",
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000,
+   "fit": "cover"
+  },
+  {
+   "id": "night-village-backdrop",
+   "path": "backdrop/night-village-backdrop.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "夜の村の背景",
+    "en": "Night village backdrop",
+    "ar": "خلفية قرية في الليل",
+    "de": "Hintergrund: Dorf bei Nacht",
+    "es": "Fondo de aldea nocturna",
+    "ko": "밤의 마을 배경",
+    "pt-BR": "Fundo de vila à noite",
+    "zh-TW": "夜晚村莊背景"
+   },
+   "tags": {
+    "ja": [
+     "桃太郎",
+     "背景",
+     "縦長",
+     "夜",
+     "村"
+    ],
+    "en": [
+     "momotaro",
+     "backdrop",
+     "portrait",
+     "night",
+     "village"
+    ],
+    "ar": [
+     "موموتارو",
+     "خلفية",
+     "طولي",
+     "ليل",
+     "قرية"
+    ],
+    "de": [
+     "Momotaro",
+     "Hintergrund",
+     "Hochformat",
+     "Nacht",
+     "Dorf"
+    ],
+    "es": [
+     "momotaro",
+     "fondo",
+     "vertical",
+     "noche",
+     "aldea"
+    ],
+    "ko": [
+     "모모타로",
+     "배경",
+     "세로",
+     "밤",
+     "마을"
+    ],
+    "pt-BR": [
+     "momotaro",
+     "fundo",
+     "vertical",
+     "noite",
+     "vila"
+    ],
+    "zh-TW": [
+     "桃太郎",
+     "背景",
+     "直向",
+     "夜晚",
+     "村莊"
+    ]
+   },
+   "orientation": "portrait",
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000,
+   "fit": "cover"
+  },
+  {
+   "id": "ogre",
+   "path": "character/ogre.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "鬼",
+    "en": "Ogre",
+    "ar": "غول",
+    "de": "Oger",
+    "es": "Ogro",
+    "ko": "도깨비",
+    "pt-BR": "Ogro",
+    "zh-TW": "鬼"
+   },
+   "tags": {
+    "ja": [
+     "桃太郎",
+     "キャラ",
+     "鬼",
+     "怪物"
+    ],
+    "en": [
+     "momotaro",
+     "character",
+     "ogre",
+     "monster"
+    ],
+    "ar": [
+     "موموتارو",
+     "شخصية",
+     "غول",
+     "وحش"
+    ],
+    "de": [
+     "Momotaro",
+     "Figur",
+     "Oger",
+     "Monster"
+    ],
+    "es": [
+     "momotaro",
+     "personaje",
+     "ogro",
+     "monstruo"
+    ],
+    "ko": [
+     "모모타로",
+     "캐릭터",
+     "도깨비",
+     "괴물"
+    ],
+    "pt-BR": [
+     "momotaro",
+     "personagem",
+     "ogro",
+     "monstro"
+    ],
+    "zh-TW": [
+     "桃太郎",
+     "角色",
+     "鬼",
+     "怪物"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "patrol-car",
+   "path": "prop/patrol-car.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "パトカー",
+    "en": "Patrol car",
+    "ar": "سيارة شرطة",
+    "de": "Streifenwagen",
+    "es": "Coche patrulla",
+    "ko": "경찰차",
+    "pt-BR": "Viatura policial",
+    "zh-TW": "警車"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "パトカー",
+     "警察",
+     "乗り物"
+    ],
+    "en": [
+     "prop",
+     "police-car",
+     "police",
+     "vehicle"
+    ],
+    "ar": [
+     "غرض",
+     "سيارة الشرطة",
+     "شرطة",
+     "مركبة"
+    ],
+    "de": [
+     "Requisite",
+     "Streifenwagen",
+     "Polizei",
+     "Fahrzeug"
+    ],
+    "es": [
+     "accesorio",
+     "coche patrulla",
+     "policía",
+     "vehículo"
+    ],
+    "ko": [
+     "소품",
+     "경찰차",
+     "경찰",
+     "탈것"
+    ],
+    "pt-BR": [
+     "objeto",
+     "viatura",
+     "polícia",
+     "veículo"
+    ],
+    "zh-TW": [
+     "道具",
+     "警車",
+     "警察",
+     "交通工具"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "peach",
+   "path": "prop/peach.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "桃",
+    "en": "Peach",
+    "ar": "خوخ",
+    "de": "Pfirsich",
+    "es": "Melocotón",
+    "ko": "복숭아",
+    "pt-BR": "Pêssego",
+    "zh-TW": "桃子"
+   },
+   "tags": {
+    "ja": [
+     "桃太郎",
+     "小物",
+     "桃",
+     "果物"
+    ],
+    "en": [
+     "momotaro",
+     "prop",
+     "peach",
+     "fruit"
+    ],
+    "ar": [
+     "موموتارو",
+     "غرض",
+     "خوخ",
+     "فاكهة"
+    ],
+    "de": [
+     "Momotaro",
+     "Requisite",
+     "Pfirsich",
+     "Obst"
+    ],
+    "es": [
+     "momotaro",
+     "accesorio",
+     "melocotón",
+     "fruta"
+    ],
+    "ko": [
+     "모모타로",
+     "소품",
+     "복숭아",
+     "과일"
+    ],
+    "pt-BR": [
+     "momotaro",
+     "objeto",
+     "pêssego",
+     "fruta"
+    ],
+    "zh-TW": [
+     "桃太郎",
+     "道具",
+     "桃子",
+     "水果"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "pheasant",
+   "path": "character/pheasant.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "きじ",
+    "en": "Pheasant",
+    "ar": "طائر التدرج",
+    "de": "Fasan",
+    "es": "Faisán",
+    "ko": "꿩",
+    "pt-BR": "Faisão",
+    "zh-TW": "雉雞"
+   },
+   "tags": {
+    "ja": [
+     "桃太郎",
+     "キャラ",
+     "きじ",
+     "動物"
+    ],
+    "en": [
+     "momotaro",
+     "character",
+     "pheasant",
+     "animal"
+    ],
+    "ar": [
+     "موموتارو",
+     "شخصية",
+     "تدرج",
+     "حيوان"
+    ],
+    "de": [
+     "Momotaro",
+     "Figur",
+     "Fasan",
+     "Tier"
+    ],
+    "es": [
+     "momotaro",
+     "personaje",
+     "faisán",
+     "animal"
+    ],
+    "ko": [
+     "모모타로",
+     "캐릭터",
+     "꿩",
+     "동물"
+    ],
+    "pt-BR": [
+     "momotaro",
+     "personagem",
+     "faisão",
+     "animal"
+    ],
+    "zh-TW": [
+     "桃太郎",
+     "角色",
+     "雉雞",
+     "動物"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "pine-tree",
+   "path": "prop/pine-tree.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "針葉樹",
+    "en": "Conifer",
+    "ar": "شجرة صنوبر",
+    "de": "Tanne",
+    "es": "Pino",
+    "ko": "침엽수",
+    "pt-BR": "Pinheiro",
+    "zh-TW": "針葉樹"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "木",
+     "針葉樹"
+    ],
+    "en": [
+     "prop",
+     "tree",
+     "conifer"
+    ],
+    "ar": [
+     "غرض",
+     "شجرة",
+     "صنوبريات"
+    ],
+    "de": [
+     "Requisite",
+     "Baum",
+     "Nadelbaum"
+    ],
+    "es": [
+     "accesorio",
+     "árbol",
+     "conífera"
+    ],
+    "ko": [
+     "소품",
+     "나무",
+     "침엽수"
+    ],
+    "pt-BR": [
+     "objeto",
+     "árvore",
+     "conífera"
+    ],
+    "zh-TW": [
+     "道具",
+     "樹",
+     "針葉樹"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "police-cap",
+   "path": "prop/police-cap.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "警察帽",
+    "en": "Police cap",
+    "ar": "قبعة شرطة",
+    "de": "Polizeimütze",
+    "es": "Gorra de policía",
+    "ko": "경찰 모자",
+    "pt-BR": "Quepe de polícia",
+    "zh-TW": "警帽"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "帽子",
+     "警察"
+    ],
+    "en": [
+     "prop",
+     "hat",
+     "police"
+    ],
+    "ar": [
+     "غرض",
+     "قبعة",
+     "شرطة"
+    ],
+    "de": [
+     "Requisite",
+     "Mütze",
+     "Polizei"
+    ],
+    "es": [
+     "accesorio",
+     "gorra",
+     "policía"
+    ],
+    "ko": [
+     "소품",
+     "모자",
+     "경찰"
+    ],
+    "pt-BR": [
+     "objeto",
+     "chapéu",
+     "polícia"
+    ],
+    "zh-TW": [
+     "道具",
+     "帽子",
+     "警察"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "red-flag",
+   "path": "prop/red-flag.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "赤い旗",
+    "en": "Red flag",
+    "ar": "علم أحمر",
+    "de": "Rote Flagge",
+    "es": "Bandera roja",
+    "ko": "빨간 깃발",
+    "pt-BR": "Bandeira vermelha",
+    "zh-TW": "紅色旗子"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "旗",
+     "赤"
+    ],
+    "en": [
+     "prop",
+     "flag",
+     "red"
+    ],
+    "ar": [
+     "غرض",
+     "علم",
+     "أحمر"
+    ],
+    "de": [
+     "Requisite",
+     "Flagge",
+     "rot"
+    ],
+    "es": [
+     "accesorio",
+     "bandera",
+     "rojo"
+    ],
+    "ko": [
+     "소품",
+     "깃발",
+     "빨강"
+    ],
+    "pt-BR": [
+     "objeto",
+     "bandeira",
+     "vermelho"
+    ],
+    "zh-TW": [
+     "道具",
+     "旗子",
+     "紅色"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "river-backdrop",
+   "path": "backdrop/river-backdrop.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "川辺の背景",
+    "en": "Riverside backdrop",
+    "ar": "خلفية ضفة نهر",
+    "de": "Hintergrund: Flussufer",
+    "es": "Fondo de la orilla de un río",
+    "ko": "강가 배경",
+    "pt-BR": "Fundo de beira do rio",
+    "zh-TW": "河邊背景"
+   },
+   "tags": {
+    "ja": [
+     "桃太郎",
+     "背景",
+     "縦長",
+     "川",
+     "山"
+    ],
+    "en": [
+     "momotaro",
+     "backdrop",
+     "portrait",
+     "river",
+     "mountain"
+    ],
+    "ar": [
+     "موموتارو",
+     "خلفية",
+     "طولي",
+     "نهر",
+     "جبل"
+    ],
+    "de": [
+     "Momotaro",
+     "Hintergrund",
+     "Hochformat",
+     "Fluss",
+     "Berg"
+    ],
+    "es": [
+     "momotaro",
+     "fondo",
+     "vertical",
+     "río",
+     "montaña"
+    ],
+    "ko": [
+     "모모타로",
+     "배경",
+     "세로",
+     "강",
+     "산"
+    ],
+    "pt-BR": [
+     "momotaro",
+     "fundo",
+     "vertical",
+     "rio",
+     "montanha"
+    ],
+    "zh-TW": [
+     "桃太郎",
+     "背景",
+     "直向",
+     "河流",
+     "山"
+    ]
+   },
+   "orientation": "portrait",
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000,
+   "fit": "cover"
+  },
+  {
+   "id": "round-tree",
+   "path": "prop/round-tree.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "丸い木",
+    "en": "Round tree",
+    "ar": "شجرة مستديرة",
+    "de": "Runder Baum",
+    "es": "Árbol redondo",
+    "ko": "둥근 나무",
+    "pt-BR": "Árvore redonda",
+    "zh-TW": "圓形的樹"
+   },
+   "tags": {
+    "ja": [
+     "桃太郎",
+     "小物",
+     "木"
+    ],
+    "en": [
+     "momotaro",
+     "prop",
+     "tree"
+    ],
+    "ar": [
+     "موموتارو",
+     "غرض",
+     "شجرة"
+    ],
+    "de": [
+     "Momotaro",
+     "Requisite",
+     "Baum"
+    ],
+    "es": [
+     "momotaro",
+     "accesorio",
+     "árbol"
+    ],
+    "ko": [
+     "모모타로",
+     "소품",
+     "나무"
+    ],
+    "pt-BR": [
+     "momotaro",
+     "objeto",
+     "árvore"
+    ],
+    "zh-TW": [
+     "桃太郎",
+     "道具",
+     "樹"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "security-camera",
+   "path": "prop/security-camera.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "防犯カメラ",
+    "en": "Security camera",
+    "ar": "كاميرا مراقبة",
+    "de": "Überwachungskamera",
+    "es": "Cámara de seguridad",
+    "ko": "방범 카메라",
+    "pt-BR": "Câmera de segurança",
+    "zh-TW": "監視攝影機"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "カメラ",
+     "防犯"
+    ],
+    "en": [
+     "prop",
+     "camera",
+     "security"
+    ],
+    "ar": [
+     "غرض",
+     "كاميرا",
+     "أمن"
+    ],
+    "de": [
+     "Requisite",
+     "Kamera",
+     "Sicherheit"
+    ],
+    "es": [
+     "accesorio",
+     "cámara",
+     "seguridad"
+    ],
+    "ko": [
+     "소품",
+     "카메라",
+     "방범"
+    ],
+    "pt-BR": [
+     "objeto",
+     "câmera",
+     "segurança"
+    ],
+    "zh-TW": [
+     "道具",
+     "攝影機",
+     "監控"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "snowy-house",
+   "path": "prop/snowy-house.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "雪の家",
+    "en": "Snowy house",
+    "ar": "منزل مغطى بالثلج",
+    "de": "Verschneites Haus",
+    "es": "Casa nevada",
+    "ko": "눈 덮인 집",
+    "pt-BR": "Casa nevada",
+    "zh-TW": "積雪的房屋"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "家",
+     "雪",
+     "冬"
+    ],
+    "en": [
+     "prop",
+     "house",
+     "snow",
+     "winter"
+    ],
+    "ar": [
+     "غرض",
+     "منزل",
+     "ثلج",
+     "شتاء"
+    ],
+    "de": [
+     "Requisite",
+     "Haus",
+     "Schnee",
+     "Winter"
+    ],
+    "es": [
+     "accesorio",
+     "casa",
+     "nieve",
+     "invierno"
+    ],
+    "ko": [
+     "소품",
+     "집",
+     "눈",
+     "겨울"
+    ],
+    "pt-BR": [
+     "objeto",
+     "casa",
+     "neve",
+     "inverno"
+    ],
+    "zh-TW": [
+     "道具",
+     "房屋",
+     "雪",
+     "冬天"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "snowy-pine-tree",
+   "path": "prop/snowy-pine-tree.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "雪の針葉樹",
+    "en": "Snowy conifer",
+    "ar": "شجرة صنوبر مغطاة بالثلج",
+    "de": "Verschneite Tanne",
+    "es": "Pino nevado",
+    "ko": "눈 덮인 침엽수",
+    "pt-BR": "Pinheiro nevado",
+    "zh-TW": "積雪的針葉樹"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "木",
+     "針葉樹",
+     "雪",
+     "冬"
+    ],
+    "en": [
+     "prop",
+     "tree",
+     "conifer",
+     "snow",
+     "winter"
+    ],
+    "ar": [
+     "غرض",
+     "شجرة",
+     "صنوبريات",
+     "ثلج",
+     "شتاء"
+    ],
+    "de": [
+     "Requisite",
+     "Baum",
+     "Nadelbaum",
+     "Schnee",
+     "Winter"
+    ],
+    "es": [
+     "accesorio",
+     "árbol",
+     "conífera",
+     "nieve",
+     "invierno"
+    ],
+    "ko": [
+     "소품",
+     "나무",
+     "침엽수",
+     "눈",
+     "겨울"
+    ],
+    "pt-BR": [
+     "objeto",
+     "árvore",
+     "conífera",
+     "neve",
+     "inverno"
+    ],
+    "zh-TW": [
+     "道具",
+     "樹",
+     "針葉樹",
+     "雪",
+     "冬天"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "street-lamp",
+   "path": "prop/street-lamp.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "街灯",
+    "en": "Street lamp",
+    "ar": "مصباح شارع",
+    "de": "Straßenlaterne",
+    "es": "Farola",
+    "ko": "가로등",
+    "pt-BR": "Poste de luz",
+    "zh-TW": "路燈"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "街灯",
+     "夜"
+    ],
+    "en": [
+     "prop",
+     "street-lamp",
+     "night"
+    ],
+    "ar": [
+     "غرض",
+     "مصباح شارع",
+     "ليل"
+    ],
+    "de": [
+     "Requisite",
+     "Straßenlaterne",
+     "Nacht"
+    ],
+    "es": [
+     "accesorio",
+     "farola",
+     "noche"
+    ],
+    "ko": [
+     "소품",
+     "가로등",
+     "밤"
+    ],
+    "pt-BR": [
+     "objeto",
+     "poste de luz",
+     "noite"
+    ],
+    "zh-TW": [
+     "道具",
+     "路燈",
+     "夜晚"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "sunrise-mountains-backdrop",
+   "path": "backdrop/sunrise-mountains-backdrop.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "朝焼けの山の背景",
+    "en": "Sunrise mountains backdrop",
+    "ar": "خلفية جبال عند الشروق",
+    "de": "Hintergrund: Berge bei Sonnenaufgang",
+    "es": "Fondo de montañas al amanecer",
+    "ko": "일출의 산 배경",
+    "pt-BR": "Fundo de montanhas ao amanhecer",
+    "zh-TW": "日出山景背景"
+   },
+   "tags": {
+    "ja": [
+     "桃太郎",
+     "背景",
+     "縦長",
+     "朝焼け",
+     "山"
+    ],
+    "en": [
+     "momotaro",
+     "backdrop",
+     "portrait",
+     "sunrise",
+     "mountain"
+    ],
+    "ar": [
+     "موموتارو",
+     "خلفية",
+     "طولي",
+     "شروق",
+     "جبل"
+    ],
+    "de": [
+     "Momotaro",
+     "Hintergrund",
+     "Hochformat",
+     "Sonnenaufgang",
+     "Berg"
+    ],
+    "es": [
+     "momotaro",
+     "fondo",
+     "vertical",
+     "amanecer",
+     "montaña"
+    ],
+    "ko": [
+     "모모타로",
+     "배경",
+     "세로",
+     "일출",
+     "산"
+    ],
+    "pt-BR": [
+     "momotaro",
+     "fundo",
+     "vertical",
+     "amanhecer",
+     "montanha"
+    ],
+    "zh-TW": [
+     "桃太郎",
+     "背景",
+     "直向",
+     "日出",
+     "山"
+    ]
+   },
+   "orientation": "portrait",
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000,
+   "fit": "cover"
+  },
+  {
+   "id": "toy-poodle",
+   "path": "character/toy-poodle.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "トイプードル",
+    "en": "Toy poodle",
+    "ar": "كلب بودل توي",
+    "de": "Toypudel",
+    "es": "Caniche toy",
+    "ko": "토이 푸들",
+    "pt-BR": "Poodle toy",
+    "zh-TW": "玩具貴賓犬"
+   },
+   "tags": {
+    "ja": [
+     "キャラ",
+     "トイプードル",
+     "犬",
+     "動物"
+    ],
+    "en": [
+     "character",
+     "toy-poodle",
+     "dog",
+     "animal"
+    ],
+    "ar": [
+     "شخصية",
+     "بودل توي",
+     "كلب",
+     "حيوان"
+    ],
+    "de": [
+     "Figur",
+     "Toypudel",
+     "Hund",
+     "Tier"
+    ],
+    "es": [
+     "personaje",
+     "caniche toy",
+     "perro",
+     "animal"
+    ],
+    "ko": [
+     "캐릭터",
+     "토이푸들",
+     "개",
+     "동물"
+    ],
+    "pt-BR": [
+     "personagem",
+     "poodle toy",
+     "cachorro",
+     "animal"
+    ],
+    "zh-TW": [
+     "角色",
+     "玩具貴賓",
+     "狗",
+     "動物"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "winter-boy",
+   "path": "character/winter-boy.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "冬の男の子",
+    "en": "Winter boy",
+    "ar": "صبي في الشتاء",
+    "de": "Junge im Winter",
+    "es": "Niño en invierno",
+    "ko": "겨울 남자아이",
+    "pt-BR": "Menino no inverno",
+    "zh-TW": "冬天的男孩"
+   },
+   "tags": {
+    "ja": [
+     "キャラ",
+     "男の子",
+     "人物",
+     "冬"
+    ],
+    "en": [
+     "character",
+     "boy",
+     "person",
+     "winter"
+    ],
+    "ar": [
+     "شخصية",
+     "صبي",
+     "إنسان",
+     "شتاء"
+    ],
+    "de": [
+     "Figur",
+     "Junge",
+     "Person",
+     "Winter"
+    ],
+    "es": [
+     "personaje",
+     "niño",
+     "persona",
+     "invierno"
+    ],
+    "ko": [
+     "캐릭터",
+     "남자아이",
+     "사람",
+     "겨울"
+    ],
+    "pt-BR": [
+     "personagem",
+     "menino",
+     "pessoa",
+     "inverno"
+    ],
+    "zh-TW": [
+     "角色",
+     "男孩",
+     "人物",
+     "冬天"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "winter-girl",
+   "path": "character/winter-girl.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "冬の女の子",
+    "en": "Winter girl",
+    "ar": "فتاة في الشتاء",
+    "de": "Mädchen im Winter",
+    "es": "Niña en invierno",
+    "ko": "겨울 여자아이",
+    "pt-BR": "Menina no inverno",
+    "zh-TW": "冬天的女孩"
+   },
+   "tags": {
+    "ja": [
+     "キャラ",
+     "女の子",
+     "人物",
+     "冬"
+    ],
+    "en": [
+     "character",
+     "girl",
+     "person",
+     "winter"
+    ],
+    "ar": [
+     "شخصية",
+     "فتاة",
+     "إنسان",
+     "شتاء"
+    ],
+    "de": [
+     "Figur",
+     "Mädchen",
+     "Person",
+     "Winter"
+    ],
+    "es": [
+     "personaje",
+     "niña",
+     "persona",
+     "invierno"
+    ],
+    "ko": [
+     "캐릭터",
+     "여자아이",
+     "사람",
+     "겨울"
+    ],
+    "pt-BR": [
+     "personagem",
+     "menina",
+     "pessoa",
+     "inverno"
+    ],
+    "zh-TW": [
+     "角色",
+     "女孩",
+     "人物",
+     "冬天"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "bare-tree",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "枯れ木",
+  "en": "Bare tree",
+  "ar": "شجرة عارية",
+  "de": "Kahler Baum",
+  "es": "Árbol sin hojas",
+  "ko": "앙상한 나무",
+  "pt-BR": "Árvore sem folhas",
+  "zh-TW": "枯樹"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "木",
+   "冬"
+  ],
+  "en": [
+   "prop",
+   "tree",
+   "winter"
+  ],
+  "ar": [
+   "غرض",
+   "شجرة",
+   "شتاء"
+  ],
+  "de": [
+   "Requisite",
+   "Baum",
+   "Winter"
+  ],
+  "es": [
+   "accesorio",
+   "árbol",
+   "invierno"
+  ],
+  "ko": [
+   "소품",
+   "나무",
+   "겨울"
+  ],
+  "pt-BR": [
+   "objeto",
+   "árvore",
+   "inverno"
+  ],
+  "zh-TW": [
+   "道具",
+   "樹",
+   "冬天"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-26",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 31,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "path": [
+       [
+        461,
+        0
+       ],
+       [
+        539,
+        0
+       ],
+       [
+        539,
+        1000
+       ],
+       [
+        461,
+        1000
+       ]
+      ],
+      "cx": 50,
+      "cy": 68,
+      "size_percent": 18,
+      "color": "#4a3b46",
+      "stroke": false
+     },
+     {
+      "path": [
+       [
+        444,
+        0
+       ],
+       [
+        556,
+        0
+       ],
+       [
+        556,
+        1000
+       ],
+       [
+        444,
+        1000
+       ]
+      ],
+      "cx": 47,
+      "cy": 61,
+      "size_percent": 9,
+      "color": "#4a3b46",
+      "stroke": false,
+      "rotation_deg": -35
+     },
+     {
+      "path": [
+       [
+        450,
+        0
+       ],
+       [
+        550,
+        0
+       ],
+       [
+        550,
+        1000
+       ],
+       [
+        450,
+        1000
+       ]
+      ],
+      "cx": 53,
+      "cy": 59,
+      "size_percent": 10,
+      "color": "#4a3b46",
+      "stroke": false,
+      "rotation_deg": 32
+     },
+     {
+      "path": [
+       [
+        436,
+        0
+       ],
+       [
+        564,
+        0
+       ],
+       [
+        564,
+        1000
+       ],
+       [
+        436,
+        1000
+       ]
+      ],
+      "cx": 51,
+      "cy": 56,
+      "size_percent": 7,
+      "color": "#4a3b46",
+      "stroke": false,
+      "rotation_deg": 10
+     }
+    ]
+   }
+  ]
+ }
+}

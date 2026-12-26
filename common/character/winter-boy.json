@@ -1,0 +1,216 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "winter-boy",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "冬の男の子",
+  "en": "Winter boy",
+  "ar": "صبي في الشتاء",
+  "de": "Junge im Winter",
+  "es": "Niño en invierno",
+  "ko": "겨울 남자아이",
+  "pt-BR": "Menino no inverno",
+  "zh-TW": "冬天的男孩"
+ },
+ "tags": {
+  "ja": [
+   "キャラ",
+   "男の子",
+   "人物",
+   "冬"
+  ],
+  "en": [
+   "character",
+   "boy",
+   "person",
+   "winter"
+  ],
+  "ar": [
+   "شخصية",
+   "صبي",
+   "إنسان",
+   "شتاء"
+  ],
+  "de": [
+   "Figur",
+   "Junge",
+   "Person",
+   "Winter"
+  ],
+  "es": [
+   "personaje",
+   "niño",
+   "persona",
+   "invierno"
+  ],
+  "ko": [
+   "캐릭터",
+   "남자아이",
+   "사람",
+   "겨울"
+  ],
+  "pt-BR": [
+   "personagem",
+   "menino",
+   "pessoa",
+   "inverno"
+  ],
+  "zh-TW": [
+   "角色",
+   "男孩",
+   "人物",
+   "冬天"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-26",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "size_percent": 50,
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "parts": [
+     {
+      "shape_id": "rounded_rect",
+      "cx": 42,
+      "cy": 91,
+      "size_percent": 16,
+      "color": "#1d2233",
+      "stroke": false,
+      "aspect": 0.56
+     },
+     {
+      "shape_id": "rounded_rect",
+      "cx": 56,
+      "cy": 91,
+      "size_percent": 16,
+      "color": "#1d2233",
+      "stroke": false,
+      "aspect": 0.56
+     },
+     {
+      "shape_id": "rounded_rect",
+      "cx": 49,
+      "cy": 66,
+      "size_percent": 44,
+      "color": "#33415f",
+      "stroke": false,
+      "params": {
+       "corner": 0.3
+      },
+      "aspect": 0.77
+     },
+     {
+      "shape_id": "rounded_rect",
+      "cx": 49,
+      "cy": 80,
+      "size_percent": 34,
+      "color": "#27324d",
+      "stroke": false,
+      "params": {
+       "corner": 0.2
+      },
+      "aspect": 2.83
+     },
+     {
+      "shape_id": "rounded_rect",
+      "cx": 62,
+      "cy": 66,
+      "size_percent": 28,
+      "color": "#27324d",
+      "stroke": false,
+      "params": {
+       "corner": 0.5
+      },
+      "aspect": 0.32,
+      "rotation_deg": 8
+     },
+     {
+      "shape_id": "circle",
+      "cx": 52,
+      "cy": 36,
+      "size_percent": 28,
+      "color": "#f6d3b8",
+      "stroke": false
+     },
+     {
+      "shape_id": "rounded_rect",
+      "cx": 50,
+      "cy": 49,
+      "size_percent": 30,
+      "color": "#d6453d",
+      "stroke": false,
+      "params": {
+       "corner": 0.5
+      },
+      "aspect": 3.33
+     },
+     {
+      "shape_id": "rounded_rect",
+      "cx": 40,
+      "cy": 56,
+      "size_percent": 16,
+      "color": "#d6453d",
+      "stroke": false,
+      "params": {
+       "corner": 0.4
+      },
+      "aspect": 0.5,
+      "rotation_deg": -12
+     },
+     {
+      "shape_id": "circle",
+      "cx": 52,
+      "cy": 22,
+      "size_percent": 28,
+      "color": "#8e96a8",
+      "stroke": false
+     },
+     {
+      "shape_id": "rounded_rect",
+      "cx": 52,
+      "cy": 29,
+      "size_percent": 30,
+      "color": "#6f778b",
+      "stroke": false,
+      "params": {
+       "corner": 0.5
+      },
+      "aspect": 5
+     },
+     {
+      "shape_id": "circle",
+      "cx": 52,
+      "cy": 6,
+      "size_percent": 9,
+      "color": "#e8ecf3",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 61,
+      "cy": 40,
+      "size_percent": 3,
+      "color": "#2a2230",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 64,
+      "cy": 46,
+      "size_percent": 4,
+      "color": "#f2a3a0",
+      "stroke": false
+     }
+    ],
+    "cx_percent": 50,
+    "cy_percent": 50
+   }
+  ]
+ }
+}

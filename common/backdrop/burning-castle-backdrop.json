@@ -1,0 +1,461 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "burning-castle-backdrop",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "炎上する城の背景",
+  "en": "Burning castle backdrop",
+  "ar": "خلفية قلعة تحترق",
+  "de": "Hintergrund: Brennende Burg",
+  "es": "Fondo de castillo en llamas",
+  "ko": "불타는 성 배경",
+  "pt-BR": "Fundo de castelo em chamas",
+  "zh-TW": "燃燒的城堡背景"
+ },
+ "tags": {
+  "ja": [
+   "桃太郎",
+   "背景",
+   "縦長",
+   "城",
+   "炎"
+  ],
+  "en": [
+   "momotaro",
+   "backdrop",
+   "portrait",
+   "castle",
+   "fire"
+  ],
+  "ar": [
+   "موموتارو",
+   "خلفية",
+   "طولي",
+   "قلعة",
+   "نار"
+  ],
+  "de": [
+   "Momotaro",
+   "Hintergrund",
+   "Hochformat",
+   "Burg",
+   "Feuer"
+  ],
+  "es": [
+   "momotaro",
+   "fondo",
+   "vertical",
+   "castillo",
+   "fuego"
+  ],
+  "ko": [
+   "모모타로",
+   "배경",
+   "세로",
+   "성",
+   "불"
+  ],
+  "pt-BR": [
+   "momotaro",
+   "fundo",
+   "vertical",
+   "castelo",
+   "fogo"
+  ],
+  "zh-TW": [
+   "桃太郎",
+   "背景",
+   "直向",
+   "城堡",
+   "火焰"
+  ]
+ },
+ "orientation": "portrait",
+ "fit": "cover",
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-26",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 100,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "path": [
+       [
+        219,
+        0
+       ],
+       [
+        781,
+        0
+       ],
+       [
+        781,
+        1000
+       ],
+       [
+        219,
+        1000
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "fill": {
+       "from": "#1F0A18",
+       "to": "#6A1F22",
+       "angle": 90
+      }
+     },
+     {
+      "path": [
+       [
+        219,
+        0
+       ],
+       [
+        781,
+        0
+       ],
+       [
+        781,
+        60
+       ],
+       [
+        702,
+        100
+       ],
+       [
+        624,
+        70
+       ],
+       [
+        567,
+        40
+       ],
+       [
+        500,
+        80
+       ],
+       [
+        444,
+        100
+       ],
+       [
+        388,
+        60
+       ],
+       [
+        331,
+        30
+       ],
+       [
+        264,
+        70
+       ],
+       [
+        219,
+        80
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "color": "#160811",
+      "opacity": 0.8
+     },
+     {
+      "path": [
+       [
+        253,
+        760
+       ],
+       [
+        253,
+        520
+       ],
+       [
+        388,
+        520
+       ],
+       [
+        388,
+        760
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "color": "#2A0F18"
+     },
+     {
+      "path": [
+       [
+        612,
+        730
+       ],
+       [
+        612,
+        490
+       ],
+       [
+        747,
+        490
+       ],
+       [
+        747,
+        730
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "color": "#2A0F18"
+     },
+     {
+      "path": [
+       [
+        219,
+        1000
+       ],
+       [
+        219,
+        840
+       ],
+       [
+        253,
+        720
+       ],
+       [
+        315,
+        840
+       ],
+       [
+        365,
+        780
+       ],
+       [
+        427,
+        840
+       ],
+       [
+        478,
+        720
+       ],
+       [
+        539,
+        840
+       ],
+       [
+        590,
+        780
+       ],
+       [
+        652,
+        840
+       ],
+       [
+        702,
+        720
+       ],
+       [
+        764,
+        840
+       ],
+       [
+        781,
+        1000
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "color": "#B3301F"
+     },
+     {
+      "path": [
+       [
+        219,
+        1000
+       ],
+       [
+        219,
+        900
+       ],
+       [
+        264,
+        800
+       ],
+       [
+        326,
+        900
+       ],
+       [
+        376,
+        850
+       ],
+       [
+        438,
+        900
+       ],
+       [
+        489,
+        800
+       ],
+       [
+        551,
+        900
+       ],
+       [
+        601,
+        850
+       ],
+       [
+        663,
+        900
+       ],
+       [
+        714,
+        800
+       ],
+       [
+        775,
+        900
+       ],
+       [
+        781,
+        1000
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "color": "#E8651F"
+     },
+     {
+      "path": [
+       [
+        219,
+        1000
+       ],
+       [
+        219,
+        970
+       ],
+       [
+        236,
+        890
+       ],
+       [
+        298,
+        970
+       ],
+       [
+        348,
+        930
+       ],
+       [
+        410,
+        970
+       ],
+       [
+        461,
+        890
+       ],
+       [
+        522,
+        970
+       ],
+       [
+        573,
+        930
+       ],
+       [
+        635,
+        970
+       ],
+       [
+        685,
+        890
+       ],
+       [
+        747,
+        970
+       ],
+       [
+        781,
+        1000
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "color": "#F7A72A"
+     },
+     {
+      "shape_id": "circle",
+      "cx": 29,
+      "cy": 62,
+      "size_percent": 1,
+      "color": "#FFB347",
+      "stroke": false,
+      "opacity": 0.8
+     },
+     {
+      "shape_id": "circle",
+      "cx": 70,
+      "cy": 40,
+      "size_percent": 1,
+      "color": "#FFB347",
+      "stroke": false,
+      "opacity": 0.8
+     },
+     {
+      "shape_id": "circle",
+      "cx": 39,
+      "cy": 46,
+      "size_percent": 1,
+      "color": "#FFB347",
+      "stroke": false,
+      "opacity": 0.8
+     },
+     {
+      "shape_id": "circle",
+      "cx": 62,
+      "cy": 66,
+      "size_percent": 1,
+      "color": "#FFB347",
+      "stroke": false,
+      "opacity": 0.8
+     },
+     {
+      "shape_id": "circle",
+      "cx": 74,
+      "cy": 70,
+      "size_percent": 1,
+      "color": "#FFB347",
+      "stroke": false,
+      "opacity": 0.8
+     },
+     {
+      "shape_id": "circle",
+      "cx": 26,
+      "cy": 42,
+      "size_percent": 1,
+      "color": "#FFB347",
+      "stroke": false,
+      "opacity": 0.8
+     }
+    ]
+   }
+  ]
+ }
+}

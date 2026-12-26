@@ -1,0 +1,168 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "folktale-house",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "昔話の家",
+  "en": "Folktale house",
+  "ar": "منزل الحكايات",
+  "de": "Märchenhaus",
+  "es": "Casa de cuento",
+  "ko": "옛이야기 집",
+  "pt-BR": "Casa de contos de fadas",
+  "zh-TW": "民間故事小屋"
+ },
+ "tags": {
+  "ja": [
+   "桃太郎",
+   "小物",
+   "家"
+  ],
+  "en": [
+   "momotaro",
+   "prop",
+   "house"
+  ],
+  "ar": [
+   "موموتارو",
+   "غرض",
+   "منزل"
+  ],
+  "de": [
+   "Momotaro",
+   "Requisite",
+   "Haus"
+  ],
+  "es": [
+   "momotaro",
+   "accesorio",
+   "casa"
+  ],
+  "ko": [
+   "모모타로",
+   "소품",
+   "집"
+  ],
+  "pt-BR": [
+   "momotaro",
+   "objeto",
+   "casa"
+  ],
+  "zh-TW": [
+   "桃太郎",
+   "道具",
+   "房屋"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-26",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 31,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "path": [
+       [
+        113,
+        771
+       ],
+       [
+        113,
+        475
+       ],
+       [
+        887,
+        475
+       ],
+       [
+        887,
+        771
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "color": "#4A3550"
+     },
+     {
+      "path": [
+       [
+        0,
+        525
+       ],
+       [
+        498,
+        229
+       ],
+       [
+        1000,
+        525
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "color": "#7A4A3A"
+     },
+     {
+      "path": [
+       [
+        251,
+        771
+       ],
+       [
+        251,
+        574
+       ],
+       [
+        443,
+        574
+       ],
+       [
+        443,
+        771
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "color": "#FFD46A"
+     },
+     {
+      "path": [
+       [
+        581,
+        672
+       ],
+       [
+        581,
+        574
+       ],
+       [
+        778,
+        574
+       ],
+       [
+        778,
+        672
+       ]
+      ],
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "color": "#FFD46A"
+     }
+    ]
+   }
+  ]
+ }
+}
