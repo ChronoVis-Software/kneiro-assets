@@ -18,6 +18,8 @@ KiraNeiro の CLI（`kneiro apply` / `kneiro shape`）で作った図形を、**
 
 **外部からの Pull Request・作品の投稿は当面受け付けません**（検査が `viewer/kit.js` を実行するため。「既知の限界」参照）。
 
+**We are not accepting pull requests or work submissions from outside contributors for now.**
+
 ## 見る・聴く
 
 公開ページ <https://chronovis-software.github.io/kneiro-assets/> を開く。手元の複製を見るときは、このリポジトリのフォルダで `python -m http.server --bind 127.0.0.1` を実行して <http://127.0.0.1:8000/> を開く（`--bind` を指定しないと同じネットワークの他の端末にも公開される）。`index.html` を `file://` で直接開くと作品は読み込めない。ビューアは同じ配信元の `common/manifest.json` と作品ファイルを取得して表示し、ほかの配信元とは通信しない。図形は Canvas で表示する（効果音の作品があれば WebAudio で試聴できる）。kind・タグで絞り込み、ops JSON のコピーと CLI での取り込み例が出る。題名とタグはブラウザの言語（下の「言語」）で表示し、画面の文言は日本語。
