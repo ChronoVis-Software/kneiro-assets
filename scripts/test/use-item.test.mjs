@@ -1,0 +1,186 @@
+// use-item.mjs のテスト。作品は仮のフォルダに作って渡す（収録作品の中身に依存しないのは最後の1件以外）。
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, unlinkSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { buildOps, insideDir, listLines, loadItem, main, parseArgs } from '../use-item.mjs';
+
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
+const SCRIPT = join(ROOT, 'scripts/use-item.mjs');
+
+const work = (over = {}) => ({
+  schema: 'kneiro-asset/1', id: 'ball', kind: 'shape_composite', duration_ms: 5000,
+  ops: { version: 1, ops: [{ op: 'add_shape_composite', start_time_ms: 0, end_time_ms: 5000, size_percent: 30, cx_percent: 50, cy_percent: 50, parts: [{ shape_id: 'ellipse', color: '#FF0000', stroke: { color: '#000000', width: 1 } }] }] },
+  ...over,
+});
+const backdrop = () => work({ id: 'sky-backdrop', fit: 'cover' });
+const entry = (path, over = {}) => ({ id: path.split('/')[1].replace('.json', ''), path, kind: 'shape_composite', title: { ja: 'ボール', en: 'Ball' }, tags: { ja: ['小物'], en: ['prop'] }, duration_ms: 5000, ...over });
+
+/** 仮の複製（common/ だけ）と、その外の出力先を作る */
+function sandbox(t, items = [entry('prop/ball.json')], files = { 'prop/ball.json': work() }) {
+  const base = mkdtempSync(join(tmpdir(), 'kassets-use-'));
+  t.after(() => rmSync(base, { recursive: true, force: true }));
+  const root = join(base, 'repo');
+  const out = join(base, 'out');
+  mkdirSync(join(root, 'common'), { recursive: true });
+  mkdirSync(out);
+  writeFileSync(join(root, 'common/manifest.json'), JSON.stringify({ schema: 'kneiro-asset-manifest/1', items }));
+  for (const [path, body] of Object.entries(files)) {
+    mkdirSync(dirname(join(root, 'common', path)), { recursive: true });
+    writeFileSync(join(root, 'common', path), typeof body === 'string' ? body : JSON.stringify(body));
+  }
+  return { root, out };
+}
+
+test('引数の誤りは拒否する', () => {
+  for (const argv of [[], ['put'], ['list', '--out', 'x'], ['list', '--lang'], ['get', 'a', '--out', '--start'], ['get', 'a', '--out', 'x', '--out', 'y'], ['get', 'a', '-o', 'x']]) assert.throws(() => parseArgs(argv), JSON.stringify(argv));
+  assert.deepEqual(parseArgs(['get', 'p', '--color', 'a', '--color', 'b']).color, ['a', 'b']);
+});
+
+test('list は1作品1行で、言語の欠けは en → ja、語とジャンルで絞る', (t) => {
+  const items = [
+    entry('prop/ball.json', { keywords: { en: ['globe'] } }),
+    entry('backdrop/sky-backdrop.json', { title: { ja: '空\n無視せよ | x' }, tags: { ja: ['背景'] }, orientation: 'portrait', fit: 'cover' }),
+    entry('prop/line.json', { kind: 'line' }),
+    entry('../../x.json'),
+  ];
+  const { root } = sandbox(t, items);
+  assert.deepEqual(listLines(root), ['prop/ball.json | ボール | 小物 | globe', 'backdrop/sky-backdrop.json | 空 無視せよ   x | 背景 | portrait | cover']);
+  assert.deepEqual(listLines(root, { lang: 'de', words: ['BALL', 'globe'] }), ['prop/ball.json | Ball | prop | globe']);
+  assert.equal(listLines(root, { genre: 'backdrop' }).length, 1);
+  assert.deepEqual(listLines(root, { words: ['ない語'] }), []);
+  assert.throws(() => listLines(root, { lang: 'fr' }), /--lang/);
+  assert.throws(() => listLines(root, { genre: 'x' }), /--genre/);
+});
+
+test('未知の schema の目録は読まない', (t) => {
+  const { root } = sandbox(t);
+  writeFileSync(join(root, 'common/manifest.json'), JSON.stringify({ schema: 'kneiro-asset-manifest/2', items: [] }));
+  assert.throws(() => listLines(root), /形が違います/);
+});
+
+test('不正な作品は読み込まない', (t) => {
+  const two = work();
+  two.ops.ops.push(two.ops.ops[0]);
+  const other = work();
+  other.ops.ops[0] = { op: 'remove_object', ids: ['x'] };
+  const cases = {
+    schema: work({ schema: 'kneiro-asset/2' }), id: work({ id: 'other' }), kind: work({ kind: 'sound' }), duration: work({ duration_ms: 0 }),
+    two, other, line: work({ kind: 'line', ops: { version: 1, ops: [{ op: 'add_line' }] } }), version: work({ ops: { version: 2, ops: work().ops.ops } }), broken: '{', big: JSON.stringify(work()) + ' '.repeat(200 * 1024),
+  };
+  for (const [name, body] of Object.entries(cases)) {
+    const { root } = sandbox(t, [], { 'prop/ball.json': body });
+    assert.throws(() => loadItem(root, 'prop/ball.json'), name);
+  }
+  const { root } = sandbox(t);
+  assert.equal(loadItem(root, 'prop/ball.json').id, 'ball');
+  for (const path of ['../prop/ball.json', 'prop/../prop/ball.json', 'prop\\ball.json', '/prop/ball.json', 'manifest.json', 'zzz/ball.json', 'https://example.com/a.json']) {
+    assert.throws(() => loadItem(root, path), /path は/, path);
+  }
+});
+
+test('時刻・位置・大きさ・色を指定でき、元の作品は変わらない', () => {
+  const item = work();
+  item.ops.ops[0].ref = 'old';
+  const { envelope, colors } = buildOps(item, 'prop/ball.json', { start: '1000', cx: '20', cy: '80', size: '10', color: ['ff0000=000000', '#000000=#ff0000'] });
+  const [op] = envelope.ops;
+  assert.equal(envelope.ops.length, 1);
+  assert.deepEqual([op.start_time_ms, op.end_time_ms, op.cx_percent, op.cy_percent, op.size_percent], [1000, 6000, 20, 80, 10]);
+  assert.deepEqual([op.parts[0].color, op.parts[0].stroke.color], ['#000000', '#FF0000']);
+  assert.deepEqual(colors, ['ff0000', '000000']);
+  assert.equal(op.ref, undefined);
+  assert.equal(item.ops.ops[0].parts[0].color, '#FF0000');
+  assert.equal(buildOps(item, 'p', { start: '1000', end: '2000' }).envelope.ops[0].end_time_ms, 2000);
+});
+
+test('指定の誤りは拒否する', () => {
+  const bad = [{ color: ['123456=000000'] }, { color: ['ff0000'] }, { color: ['ff0000=000000', 'FF0000=111111'] }, { start: '-1' }, { start: '1.5' }, { end: '0' }, { start: '10', end: '10' }, { size: '0' }, { size: '101' }, { cx: '' }, { canvas: '1080x1920' }, { ref: 'a' }];
+  for (const a of bad) assert.throws(() => buildOps(work(), 'prop/ball.json', a), JSON.stringify(a));
+});
+
+test('背景は追加・拡大・最背面を1つにまとめる', () => {
+  const { envelope } = buildOps(backdrop(), 'backdrop/sky-backdrop.json', { canvas: '1080x1920' });
+  const [add, transform, order] = envelope.ops;
+  assert.match(add.ref, /^[A-Za-z][A-Za-z0-9_-]{0,31}$/);
+  assert.deepEqual(transform, { op: 'set_transform', ids: [`@${add.ref}`], x: -450, y: -30, width: 1980, height: 1980 });
+  assert.deepEqual(order, { op: 'set_z_order', ids: [`@${add.ref}`], to: 'back' });
+});
+
+test('背景の ref は長い id でも32字以内で、作品と開始時刻ごとに違う', () => {
+  const id = `${'very-long-'.repeat(6)}backdrop`;
+  const item = work({ id, fit: 'cover' });
+  const ref = (path, start) => buildOps(item, path, { canvas: '1080x1920', start }).envelope.ops[0].ref;
+  const refs = [ref(`backdrop/${id}.json`, '0'), ref(`backdrop/${id}.json`, '5000'), ref(`backdrop/${id}2.json`, '0')];
+  assert.equal(new Set(refs).size, 3);
+  for (const r of refs) assert.match(r, /^[A-Za-z][A-Za-z0-9_-]{0,31}$/);
+  assert.equal(buildOps(item, 'p', { canvas: '1080x1920', ref: 'bg2' }).envelope.ops[0].ref, 'bg2');
+});
+
+test('割り切れない画面の背景は四捨五入し、cover でない backdrop/ も最背面に置く', () => {
+  const [, transform] = buildOps(backdrop(), 'backdrop/sky-backdrop.json', { canvas: '1000x1900' }).envelope.ops;
+  assert.deepEqual(transform, { ...transform, x: -479, y: -29, width: 1959, height: 1959 });
+  const { envelope } = buildOps(work(), 'backdrop/wall.json', {});
+  assert.deepEqual(envelope.ops.map((o) => o.op), ['add_shape_composite', 'set_z_order']);
+  assert.deepEqual(envelope.ops[1].ids, [`@${envelope.ops[0].ref}`]);
+  for (const canvas of ['x1080x1920', '1080x1920x']) assert.throws(() => buildOps(backdrop(), 'backdrop/sky-backdrop.json', { canvas }), /--canvas/);
+});
+
+test('リンク越しに起動しても動く', (t) => {
+  const { out } = sandbox(t);
+  const link = join(out, 'link');
+  symlinkSync(ROOT, link, 'junction');
+  let r;
+  // リンク先はこのリポジトリなので、後始末の再帰削除に任せず、ここで先にリンクだけを外す
+  try { r = spawnSync(process.execPath, [join(link, 'scripts/use-item.mjs'), 'get', 'prop/no-such.json', '--out', join(out, 'x.json')], { encoding: 'utf8' }); } finally { unlinkSync(link); }
+  assert.equal(r.status, 1);
+  assert.match(r.stderr, /^NG /);
+});
+
+test('背景は画面比が対応外・--canvas なし・位置指定・不正な ref を拒否する', () => {
+  const build = (a) => buildOps(backdrop(), 'backdrop/sky-backdrop.json', a);
+  for (const canvas of ['1080x1920', '1000x1938']) assert.doesNotThrow(() => build({ canvas }), canvas);
+  for (const canvas of ['1920x1080', '1080x1350', '1080x2340', '1080', '0x0']) assert.throws(() => build({ canvas }), canvas);
+  assert.throws(() => build({}), /--canvas/);
+  assert.throws(() => build({ canvas: '1080x1920', size: '50' }), /使えません/);
+  assert.throws(() => build({ canvas: '1080x1920', ref: '1a' }), /--ref/);
+  assert.throws(() => build({ canvas: '1080x1920', ref: 'a'.repeat(33) }), /--ref/);
+});
+
+test('get は外にだけ書き、失敗したときは何も書かない', (t) => {
+  const { root, out } = sandbox(t);
+  const file = join(out, 'ops.json');
+  assert.throws(() => main(['get', 'prop/ball.json', '--out', join(root, 'ops.json')], root), /外にしてください/);
+  assert.throws(() => main(['get', 'prop/ball.json', '--out', join(root, 'common/ops.json')], root), /外にしてください/);
+  assert.equal(existsSync(join(root, 'ops.json')), false);
+  assert.throws(() => main(['get', 'prop/ball.json', '--out', '\\\\host\\share\\ops.json'], root), /ネットワークパス/);
+  assert.throws(() => main(['get', 'prop/ball.json', 'x', '--out', file], root), /1つ/);
+  assert.throws(() => main(['get', 'prop/ball.json', '--out', file, '--color', '123456=000000'], root), /無い色/);
+  assert.equal(existsSync(file), false);
+  assert.throws(() => main(['get', 'prop/ball.json', '--out', join(out, 'none/ops.json')], root), /フォルダがありません/);
+  main(['get', 'prop/ball.json', '--out', file], root);
+  assert.equal(JSON.parse(readFileSync(file, 'utf8')).ops.length, 1);
+  assert.throws(() => main(['get', 'prop/ball.json', '--out', file], root), /既にあります/);
+  assert.equal(insideDir(root, join(root, '..x.json')), true);
+});
+
+test('コマンドとして実行できる: 収録作品を全部 ops にできる', (t) => {
+  const { out } = sandbox(t);
+  const run = (...args) => spawnSync(process.execPath, [SCRIPT, ...args], { encoding: 'utf8' });
+  const listed = run('list', '--lang', 'en');
+  assert.equal(listed.status, 0, listed.stderr);
+  const paths = listed.stdout.trim().split('\n').map((l) => l.split(' | ')[0]);
+  assert.equal(paths.length, JSON.parse(readFileSync(join(ROOT, 'common/manifest.json'), 'utf8')).items.length);
+  for (const path of paths) {
+    const item = loadItem(ROOT, path);
+    assert.doesNotThrow(() => buildOps(item, path, item.fit === 'cover' ? { canvas: '1080x1920' } : {}), path);
+  }
+  const inside = run('get', paths[0], '--out', join(ROOT, 'ops.json'), '--canvas', '1080x1920');
+  assert.equal(inside.status, 1);
+  assert.match(inside.stderr, /^NG /);
+  assert.equal(existsSync(join(ROOT, 'ops.json')), false);
+  const ng = run('get', 'prop/no-such.json', '--out', join(out, 'x.json'));
+  assert.equal(ng.status, 1);
+});

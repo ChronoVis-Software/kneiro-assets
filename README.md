@@ -37,6 +37,17 @@ common/<genre>/<id>.json        1作品＝1ファイル
 
 作品ファイル `common/<genre>/<id>.json` の `ops` が、そのまま `kneiro apply --ops` に渡せる封筒（`{"version":1,"ops":[ちょうど1個の add_*]}`）。
 
+**探して取り出す（`scripts/use-item.mjs`。Node 標準のみ・通信なし。手元の複製の `common/` を読む）**:
+
+```sh
+node scripts/use-item.mjs list 冬 --lang ja                          # 1作品1行（path | 題名 | タグ …）。--genre でも絞れる
+node scripts/use-item.mjs get prop/peach.json --out <複製の外>/ops.json  # apply・kneiro shape に渡せる ops ファイルを書く
+```
+
+`get` は `--start`・`--end`（ms）、`--cx`・`--cy`・`--size`、`--color <旧RRGGBB>=<新RRGGBB>`（`#` なし。くり返し可）を受け付け、使っている色を表示する。`fit: "cover"` の背景は `--canvas <幅>x<高さ>` が必須で、下の拡大と最背面への移動まで1ファイルに書く（1ファイル1背景。複数は `--ops` を繰り返して指定する）。`cover` でない `backdrop/` の作品にも最背面への移動を足す。
+
+手で取り出すときは次のようにする。
+
 ```sh
 node -e "process.stdout.write(JSON.stringify(require('./common/prop/peach.json').ops))" > ops.json
 node kneiro.mjs apply my.kneiro --ops ops.json --dry-run
