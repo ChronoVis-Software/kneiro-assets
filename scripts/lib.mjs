@@ -34,7 +34,7 @@ const ITEM_FILE_RE = /^[a-z0-9]+(-[a-z0-9]+)*\.json$/;
 const TAG_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 /** 受け付ける作品の license（SPDX 識別子）。CC0 以外の作品は受けない運用。変えるときは LICENSE・README も直す */
 export const ALLOWED_LICENSES = ['CC0-1.0'];
-const TOP_KEYS = ['schema', 'id', 'kind', 'title', 'tags', 'orientation', 'fit', 'author', 'license', 'created', 'duration_ms', 'kneiro_cli_min', 'ops'];
+const TOP_KEYS = ['schema', 'id', 'kind', 'title', 'tags', 'keywords', 'orientation', 'fit', 'author', 'license', 'created', 'duration_ms', 'kneiro_cli_min', 'ops'];
 const isObj = (x) => x !== null && typeof x === 'object' && !Array.isArray(x);
 /** キーが8言語ちょうどの辞書か */
 const hasAllLangs = (d) => isObj(d) && Object.keys(d).length === LANGS.length && LANGS.every((l) => Object.hasOwn(d, l));
@@ -47,6 +47,14 @@ function tagsOk(tags) {
   if (!lists.every((a) => Array.isArray(a) && a.length >= 1 && a.length <= 10 && a.length === lists[0].length)) return false;
   if (!lists.every((a) => a.every((x) => isText(x, 30)) && new Set(a).size === a.length)) return false;
   return tags.en.every((x) => TAG_RE.test(x));
+}
+
+/** keywords: 検索だけに使う言い換え・読み（任意の欄）。書くなら8言語の配列。各1〜12件・30字以内・同じ言語の中で重複なし。位置の対応はない */
+function keywordsOk(keywords) {
+  return hasAllLangs(keywords) && LANGS.every((l) => {
+    const a = keywords[l];
+    return Array.isArray(a) && a.length >= 1 && a.length <= 12 && a.every((x) => isText(x, 30)) && new Set(a).size === a.length;
+  });
 }
 
 /** 向きの欄とタグの対応。tags が合格しているときだけ呼ぶ */
@@ -87,6 +95,7 @@ export function checkItem(item, fileName, kit, genre) {
   else if (genre === 'backdrop' && item.orientation === undefined) errs.push('orientation_required');
   if (!tagsOk(item.tags)) errs.push('tags');
   else if (orientationKnown) errs.push(...orientationTagErrors(item));
+  if (item.keywords !== undefined && !keywordsOk(item.keywords)) errs.push('keywords');
   // fit は「縦長の画面を覆うように拡大する」指定。横長・正方形の意味は、その作品を足すときに決める
   if (item.fit !== undefined && (item.fit !== 'cover' || !['shape', 'shape_composite'].includes(item.kind) || item.orientation !== 'portrait')) errs.push('fit');
   if (typeof item.author !== 'string' || !item.author.trim()) errs.push('author');
@@ -163,7 +172,7 @@ export function makeManifest(items, paths, kitMeta) {
   return {
     schema: MANIFEST_SCHEMA,
     kit_sha256: kitMeta.sha256,
-    items: items.map((i) => ({ id: i.id, path: paths.get(i.id), kind: i.kind, title: i.title, tags: i.tags, orientation: i.orientation, author: i.author, created: i.created, license: i.license, duration_ms: i.duration_ms, fit: i.fit })),
+    items: items.map((i) => ({ id: i.id, path: paths.get(i.id), kind: i.kind, title: i.title, tags: i.tags, keywords: i.keywords, orientation: i.orientation, author: i.author, created: i.created, license: i.license, duration_ms: i.duration_ms, fit: i.fit })),
   };
 }
 

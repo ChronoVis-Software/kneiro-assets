@@ -1,7 +1,7 @@
 /**
  * add-item.mjs: 動画づくりで使った ops から 1 つの add_* を抜き出し、時刻を正規化して common/<genre>/<id>.json を作る（Node 標準のみ）。
  *   node scripts/add-item.mjs --from <ops.json> [--index N] --id <id> --genre <genre> --meta <meta.json> [--orientation portrait|landscape|square] [--fit cover] [--duration-ms N] [--author chronovis]
- * --meta は題名とタグの8言語の辞書 {"title":{"ja":…},"tags":{"ja":[…]}}。genre は backdrop・prop・character・effect（backdrop は --orientation が必須）。
+ * --meta は題名とタグ（と任意の検索用の語 keywords）の8言語の辞書 {"title":{"ja":…},"tags":{"ja":[…]},"keywords":{"ja":[…]}}。genre は backdrop・prop・character・effect（backdrop は --orientation が必須）。
  * --from は apply 用の ops 封筒 {"version":1,"ops":[...]}。add_shape / add_shape_composite / add_line / add_line_composite / add_sound のうち
  * 対象が 1 個だけならそのまま、複数あるときは --index（ops 配列の 0 起点の位置）で選ぶ。--duration-ms は図形・線の長さ（既定 5000。効果音は実際の尺から自動）。
  * 既存の id は上書きしない。作ったあと node scripts/build-index.mjs と node scripts/verify-apply.mjs を実行する。
@@ -51,9 +51,10 @@ export function buildItem(envelope, a, meta, kit, today = new Date().toISOString
     duration = a['duration-ms'] !== undefined ? Number(a['duration-ms']) : 5000;
     op.end_time_ms = duration;
   }
-  if (!meta || typeof meta !== 'object' || Object.keys(meta).some((k) => k !== 'title' && k !== 'tags')) throw new Error('--meta は {"title":{…},"tags":{…}} だけを持つ JSON です');
+  if (!meta || typeof meta !== 'object' || Object.keys(meta).some((k) => !['title', 'tags', 'keywords'].includes(k))) throw new Error('--meta は {"title":{…},"tags":{…}}（と任意の "keywords":{…}）だけを持つ JSON です');
   return {
     schema: 'kneiro-asset/1', id: a.id, kind, title: meta.title, tags: meta.tags,
+    ...(meta.keywords !== undefined && { keywords: meta.keywords }),
     ...(a.orientation !== undefined && { orientation: a.orientation }),
     ...(a.fit !== undefined && { fit: a.fit }),
     author: a.author ?? 'chronovis', license: 'CC0-1.0', created: today, duration_ms: duration,

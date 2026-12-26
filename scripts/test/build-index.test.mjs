@@ -50,6 +50,24 @@ test('タグは作品間で同じ語なら8言語の組も同じ（絞り込み�
   }
 });
 
+test('収録作品すべてに8言語の keywords があり、目録にも同じ語が出る', () => {
+  const { items, paths } = collect(ROOT, kit);
+  assert.deepEqual(items.filter((i) => !i.keywords).map((i) => i.id), []);
+  const inManifest = new Map(makeManifest(items, paths, KIT_META()).items.map((i) => [i.id, i.keywords]));
+  for (const i of items) assert.deepEqual(inManifest.get(i.id), i.keywords, i.id);
+});
+
+/** 全言語が同じ語の keywords */
+const keywords = (...words) => Object.fromEntries(LANGS.map((l) => [l, [...words]]));
+const nWords = (n) => Array.from({ length: n }, (_, i) => `w${i}`);
+
+test('keywords は欄なしでも、1件・12件・30字・言語間で件数違いでも合格する', () => {
+  assert.equal(shape().keywords, undefined);
+  for (const k of [keywords('a'), keywords(...nWords(12)), keywords('あ'.repeat(30)), { ...keywords('a'), ja: ['a', 'b', 'c'] }]) {
+    assert.deepEqual(check({ ...shape(), keywords: k }), [], JSON.stringify(k.ja));
+  }
+});
+
 test('fixture と向きつきの背景が合格する', () => {
   for (const make of [shape, composite, sound, line]) assert.deepEqual(check(make()), [], make().id);
   assert.deepEqual(check(portrait(), 'backdrop'), []);
@@ -65,6 +83,18 @@ const MUTATIONS = [
   ['title が文字列', shape, (i) => { i.title = 'x'; }, 'title'],
   ['tags の型', shape, (i) => { i.tags = 'a'; }, 'tags'],
   ['tags の重複', shape, (i) => { i.tags = Object.fromEntries(LANGS.map((l) => [l, ['a', 'a']])); }, 'tags'],
+  ['keywords の型', shape, (i) => { i.keywords = 'a'; }, 'keywords'],
+  ['keywords が null', shape, (i) => { i.keywords = null; }, 'keywords'],
+  ['keywords の言語が欠ける', shape, (i) => { i.keywords = keywords('a'); delete i.keywords.ko; }, 'keywords'],
+  ['keywords に余分な言語', shape, (i) => { i.keywords = { ...keywords('a'), fr: ['a'] }; }, 'keywords'],
+  ['keywords が1言語で配列でない', shape, (i) => { i.keywords = { ...keywords('a'), de: 'a' }; }, 'keywords'],
+  ['keywords が0件', shape, (i) => { i.keywords = { ...keywords('a'), ar: [] }; }, 'keywords'],
+  ['keywords が13件', shape, (i) => { i.keywords = { ...keywords('a'), es: nWords(13) }; }, 'keywords'],
+  ['keywords が31字', shape, (i) => { i.keywords = keywords('あ'.repeat(31)); }, 'keywords'],
+  ['keywords が空文字', shape, (i) => { i.keywords = keywords(''); }, 'keywords'],
+  ['keywords が文字列でない', shape, (i) => { i.keywords = keywords(1); }, 'keywords'],
+  ['keywords の前後に空白', shape, (i) => { i.keywords = keywords('a '); }, 'keywords'],
+  ['keywords の重複', shape, (i) => { i.keywords = keywords('a', 'a'); }, 'keywords'],
   ['license なし', shape, (i) => { delete i.license; }, 'license'],
   ['created の書式', shape, (i) => { i.created = '2026/12/26'; }, 'created'],
   ['duration_ms が 0', shape, (i) => { i.duration_ms = 0; }, 'duration_ms'],
@@ -317,7 +347,15 @@ test('add-item: 動画用の ops（時刻つき・複数 op）から図形を正
   assert.equal(item.ops.ops[0].start_time_ms, 0);
   assert.equal(item.ops.ops[0].end_time_ms, 5000);
   assert.deepEqual(item.tags, META().tags);
-  assert.ok(!('orientation' in item) && !('fit' in item));
+  assert.ok(!('orientation' in item) && !('fit' in item) && !('keywords' in item));
+  assert.deepEqual(check(item), []);
+});
+
+test('add-item: meta の keywords を作品の tags の後ろに入れる', () => {
+  const words = keywords('もも');
+  const item = buildItem({ version: 1, ops: [clone(shape().ops.ops[0])] }, args(), { ...META(), keywords: words }, kit);
+  assert.deepEqual(item.keywords, words);
+  assert.equal(Object.keys(item).indexOf('keywords'), Object.keys(item).indexOf('tags') + 1);
   assert.deepEqual(check(item), []);
 });
 

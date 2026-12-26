@@ -96,6 +96,7 @@ node kneiro.mjs get objects my.kneiro                  # 2. 追加した図形�
 | `kind` | `shape` / `shape_composite` / `line` / `line_composite` / `sound` |
 | `title` | 8言語の辞書。各80字以内 |
 | `tags` | 8言語それぞれの配列。件数は言語間でそろえて1〜10件、各30字以内、言語内で重複なし。`en` は小文字英数字と `-`。**同じ順番で対応させる**（n 番目はどの言語でも同じ意味） |
+| `keywords` | 任意。検索だけに使う語（読み・別表記・言い換え）。書くなら8言語すべての配列で、各1〜12件・30字以内・言語内で重複なし。`tags` と違って順番の対応はなく、画面には出さない。収録作品にはすべて付ける |
 | `orientation` | `portrait` / `landscape` / `square`。`backdrop` は必須、他は任意 |
 | `fit` | 任意。`"cover"` だけ。図形で `orientation` が `portrait` の作品のみ |
 | `author` / `license` / `created` | 作者・作品ごとの利用条件・作成日（`YYYY-MM-DD`） |
@@ -113,7 +114,7 @@ node kneiro.mjs get objects my.kneiro                  # 2. 追加した図形�
 
 **言語**: `ja`・`en`・`ar`・`de`・`es`・`ko`・`pt-BR`・`zh-TW`。端末の言語は、(1) 完全一致 (2) 主言語が同じコード（`ja-JP`→`ja`、`es-419`→`es`、`zh-*`→`zh-TW`、`pt-*`→`pt-BR`） (3) どれでもなければ `en`、の順で寄せる（大文字・小文字は区別しない）。欠けた言語は `en` → `ja` で代える。
 
-`common/manifest.json` は生成物（`kit_sha256` と、各作品の id・`path`・kind・title・tags・orientation・author・created・license・duration_ms・fit。id 順。0件でも置く）。
+`common/manifest.json` は生成物（`kit_sha256` と、各作品の id・`path`・kind・title・tags・keywords・orientation・author・created・license・duration_ms・fit。id 順。0件でも置く）。
 
 プレビュー: `shape`・`shape_composite`・`sound` は描画・試聴できる。`line` 系は JSON の検査（構造のみ）とコピーだけ（プレビュー未対応）。
 
@@ -121,7 +122,7 @@ node kneiro.mjs get objects my.kneiro                  # 2. 追加した図形�
 
 作品の追加・検査・`index.html` の再生成は、ローカルで自分の確認のために行う用途です（`LICENSE-VIEWER.txt` 第1条）。再生成した `index.html` は他者へ配布しないでください。
 
-`apply` 用の ops（動画づくりで使ったもの・新しく作ったもの）から作る: `node scripts/add-item.mjs --from <ops.json> [--index N] --id <id> --genre <genre> --meta <meta.json> [--orientation portrait] [--fit cover]`（時刻を正規化して `common/<genre>/<id>.json` を作る。`license` は `CC0-1.0`）。`meta.json` は `{"title":{8言語},"tags":{8言語の配列}}`。作ったあとに下を実行する。
+`apply` 用の ops（動画づくりで使ったもの・新しく作ったもの）から作る: `node scripts/add-item.mjs --from <ops.json> [--index N] --id <id> --genre <genre> --meta <meta.json> [--orientation portrait] [--fit cover]`（時刻を正規化して `common/<genre>/<id>.json` を作る。`license` は `CC0-1.0`）。`meta.json` は `{"title":{8言語},"tags":{8言語の配列},"keywords":{8言語の配列}}`（`keywords` は欄としては任意だが、収録する作品には付ける。無いとテストが落ちる）。作ったあとに下を実行する。
 
 作品ファイルは 200KB まで、`common/manifest.json` は 1MB・1000件まで（アプリが読める上限。超えると検査が落ちる）。
 
@@ -152,7 +153,7 @@ node scripts/build-index.mjs
 
 `viewer/entry.ts` は chronovis 内の KiraNeiro のソースを相対 import するため、**このリポジトリ単体では `kit.js` を再生成できない**（生成済みの `viewer/kit.js` があれば、作品の追加・検査・`index.html` 生成は単体で動く）。バンドルに入る外部パッケージは `perfect-freehand` のみ（`kit.meta.json`）。`kit.js` は本体コードの派生物で、`LICENSE-VIEWER.txt` の許諾のもとにある。単体で実行すると、`build-kit.mjs` は理由を示して終了コード 2 で終わる。
 
-**キーを足すときは schema の版を上げる**（`kneiro-asset/2`）。現行の検査は未知の最上位キーを拒否するので、無断で足すと旧ツールが全作品を拒否する。`license` は SPDX 識別子で、現在受け付けるのは `CC0-1.0` だけ（`scripts/lib.mjs` の `ALLOWED_LICENSES`）。CC0 以外の作品を受けるときは検査と LICENSE を直す。`kneiro_cli_min` は任意（CLI が版を出すようになったら必須化を再検討する）。
+**利用側が無視できる任意のキー（`keywords` など）を足すときは、schema の版を上げない**。利用側の意味や読み方が変わるキーを足すときは版を上げる（`kneiro-asset/2`）。このリポジトリの検査は未知の最上位キーを拒否するので、キーは検査・生成の対応と一緒に足す（作品だけに足すと全作品が不合格になる）。`license` は SPDX 識別子で、現在受け付けるのは `CC0-1.0` だけ（`scripts/lib.mjs` の `ALLOWED_LICENSES`）。CC0 以外の作品を受けるときは検査と LICENSE を直す。`kneiro_cli_min` は任意（CLI が版を出すようになったら必須化を再検討する）。
 
 ## 本体との apply 互換の確認（メンテナ専用）
 
