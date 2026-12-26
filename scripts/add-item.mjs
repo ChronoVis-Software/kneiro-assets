@@ -9,7 +9,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { checkItem, listWorks, loadKit, GENRES, KIND_OP } from './lib.mjs';
+import { checkItem, listWorks, loadKit, GENRES, ITEM_MAX_BYTES, KIND_OP } from './lib.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const OP_KIND = Object.fromEntries(Object.entries(KIND_OP).map(([k, v]) => [v, k]));
@@ -72,9 +72,11 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     const item = buildItem(JSON.parse(readFileSync(resolve(a.from), 'utf8')), a, meta, kit);
     const errs = checkItem(item, a.id, kit, a.genre);
     if (errs.length) throw new Error('検査に通りません: ' + errs.join(', '));
+    const text = JSON.stringify(item, null, 1) + '\n';
+    if (Buffer.byteLength(text, 'utf8') > ITEM_MAX_BYTES) throw new Error(`作品ファイルが ${ITEM_MAX_BYTES} バイトを超えます（item_too_large）`);
     const dir = join(ROOT, 'common', a.genre);
     mkdirSync(dir, { recursive: true });
-    writeFileSync(join(dir, `${a.id}.json`), JSON.stringify(item, null, 1) + '\n', { flag: 'wx' });
+    writeFileSync(join(dir, `${a.id}.json`), text, { flag: 'wx' });
     console.log(`作成: common/${a.genre}/${a.id}.json（${item.kind}・${item.duration_ms}ms）。次に node scripts/build-index.mjs と node scripts/verify-apply.mjs`);
   } catch (e) {
     console.error('NG', e.message);

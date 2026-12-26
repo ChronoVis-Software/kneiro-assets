@@ -6,7 +6,7 @@ import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, 
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { checkItem, collect, listWorks, loadKit, makeHtml, makeManifest, verifyKit, GENRES, LANGS, ORIENTATION_WORDS } from '../lib.mjs';
+import { checkItem, checkManifestSize, collect, ITEM_MAX_BYTES, MANIFEST_MAX_BYTES, MANIFEST_MAX_ITEMS, listWorks, loadKit, makeHtml, makeManifest, verifyKit, GENRES, LANGS, ORIENTATION_WORDS } from '../lib.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const kit = loadKit(ROOT);
@@ -375,6 +375,70 @@ test('add-item: CLI 実行で作成され、重複 id と検査に通らない�
     const { files } = listWorks(dir);
     assert.ok(!files.some((f) => ['manifest', 'con', 'no-orientation', 'bad-genre'].includes(f.name)));
     assert.equal(files.filter((f) => ['peach', 'peach-two'].includes(f.name)).length, 2);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+/** 作品ファイルを空白で埋めてちょうど bytes バイトにする */
+const padded = (item, bytes) => {
+  const text = JSON.stringify(item);
+  return text + ' '.repeat(bytes - Buffer.byteLength(text, 'utf8'));
+};
+
+test('作品ファイルは 200KB ちょうどまで合格し、1バイト超えると build-index が何も書かず失敗する', () => {
+  const dir = sandbox();
+  try {
+    assert.equal(ITEM_MAX_BYTES, 204800);
+    put(dir, 'common/prop/peach.json', padded(peach(), ITEM_MAX_BYTES));
+    assert.equal(run(dir).status, 0);
+    const before = readFileSync(join(dir, 'common/manifest.json'), 'utf8');
+    put(dir, 'common/prop/peach.json', padded(peach(), ITEM_MAX_BYTES + 1));
+    const r = run(dir);
+    assert.equal(r.status, 1);
+    assert.match(r.stderr, /peach\.json: item_too_large/);
+    assert.equal(readFileSync(join(dir, 'common/manifest.json'), 'utf8'), before);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('目録の上限はバイト数 1MB・1000件ちょうどまで合格', () => {
+  assert.deepEqual([MANIFEST_MAX_BYTES, MANIFEST_MAX_ITEMS], [1048576, 1000]);
+  assert.deepEqual(checkManifestSize('a'.repeat(MANIFEST_MAX_BYTES), MANIFEST_MAX_ITEMS), []);
+  assert.deepEqual(checkManifestSize('a'.repeat(MANIFEST_MAX_BYTES + 1), MANIFEST_MAX_ITEMS), ['manifest_too_large']);
+  assert.deepEqual(checkManifestSize('a', MANIFEST_MAX_ITEMS + 1), ['manifest_too_many_items']);
+  // 文字数でなく UTF-8 のバイト数で数える
+  assert.deepEqual(checkManifestSize('あ'.repeat(Math.floor(MANIFEST_MAX_BYTES / 3) + 1), 1), ['manifest_too_large']);
+});
+
+test('目録が上限を超えると build-index は何も書かず失敗する（1001件）', () => {
+  const dir = sandbox();
+  try {
+    const before = readFileSync(join(dir, 'common/manifest.json'), 'utf8');
+    const have = listWorks(dir).files.length;
+    for (let n = have; n <= MANIFEST_MAX_ITEMS; n++) put(dir, `common/prop/zz-${n}.json`, { ...peach(), id: `zz-${n}` });
+    const r = run(dir);
+    assert.equal(r.status, 1);
+    assert.match(r.stderr, /manifest_too_many_items/);
+    assert.equal(readFileSync(join(dir, 'common/manifest.json'), 'utf8'), before);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('add-item は 200KB ちょうどまで書き、超える作品は書かない', () => {
+  const dir = sandbox();
+  try {
+    put(dir, 'meta.json', META());
+    // op 直下の余分な文字列は意味検査を通るので、作品ファイルの大きさだけを変えられる
+    const go = (id, pad) => {
+      put(dir, `${id}.ops.json`, { version: 1, ops: [{ ...clone(composite().ops.ops[0]), pad: 'a'.repeat(pad) }] });
+      return spawnSync(process.execPath, [join(dir, 'scripts/add-item.mjs'), '--from', join(dir, `${id}.ops.json`), '--id', id, '--genre', 'prop', '--meta', join(dir, 'meta.json')], { encoding: 'utf8' });
+    };
+    const size = (id) => readFileSync(join(dir, `common/prop/${id}.json`)).length;
+    assert.equal(go('pad-a', 0).status, 0);
+    const room = ITEM_MAX_BYTES - size('pad-a'); // id の長さは同じなので、増やせる量はそのまま pad の長さ
+    assert.equal(go('pad-b', room).status, 0);
+    assert.equal(size('pad-b'), ITEM_MAX_BYTES);
+    const over = go('pad-c', room + 1);
+    assert.equal(over.status, 1);
+    assert.match(over.stderr, /item_too_large/);
+    assert.ok(!existsSync(join(dir, 'common/prop/pad-c.json')));
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
 

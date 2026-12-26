@@ -108,7 +108,9 @@ node kneiro.mjs get objects my.kneiro                  # 2. 追加した図形�
 
 作品の追加・検査・`index.html` の再生成は、ローカルで自分の確認のために行う用途です（`LICENSE-VIEWER.txt` 第1条）。再生成した `index.html` は他者へ配布しないでください。
 
-動画づくりで使った ops から作る: `node scripts/add-item.mjs --from <ops.json> [--index N] --id <id> --genre <genre> --meta <meta.json> [--orientation portrait] [--fit cover]`（時刻を正規化して `common/<genre>/<id>.json` を作る。`license` は `CC0-1.0`）。`meta.json` は `{"title":{8言語},"tags":{8言語の配列}}`。作ったあとに下を実行する。
+`apply` 用の ops（動画づくりで使ったもの・新しく作ったもの）から作る: `node scripts/add-item.mjs --from <ops.json> [--index N] --id <id> --genre <genre> --meta <meta.json> [--orientation portrait] [--fit cover]`（時刻を正規化して `common/<genre>/<id>.json` を作る。`license` は `CC0-1.0`）。`meta.json` は `{"title":{8言語},"tags":{8言語の配列}}`。作ったあとに下を実行する。
+
+作品ファイルは 200KB まで、`common/manifest.json` は 1MB・1000件まで（アプリが読める上限。超えると検査が落ちる）。
 
 ```sh
 node scripts/build-index.mjs          # common/ を検査 → common/manifest.json と index.html を生成
@@ -119,6 +121,14 @@ node --test "scripts/test/*.test.mjs"
 検査は構造（id・kind と op の一致・封筒・時刻の正規化など）に加えて、KiraNeiro 本体の正規化・検証関数（`normalizeShapeSpec`・`normalizeCompositeSpec`・`validateSoundSpec`）を通す。本体の文法が変わって古い作品が受理されなくなったら、ここで検出される。
 
 `index.html` は作品を埋め込まず、`common/manifest.json` で一覧を作り、作品ファイルはカードが画面に近づいたときに取得する。作品由来の文字列は `textContent` だけで表示する。
+
+## 下見する（メンテナ専用）
+
+```sh
+node scripts/preview.mjs <ops.json|作品.json>... --out <git 管理外のフォルダ> --cli <kneiro.mjs のあるフォルダ> [--meta <題名のフォルダ>] [--cover <id,...>]
+```
+
+図形・線の作品や登録前の候補を、KiraNeiro の CLI で 1080×1920 のプロジェクト（中間色の背景）に取り込み、1枚12件以下の一覧画像 `sheet-NN.png` と対応表 `index.tsv` を出す。`fit: "cover"` の作品と `--cover` の候補は、背景の拡大までして描く。`--cli` のフォルダには `kneiro.mjs`・`kneiro-render.mjs` と `@napi-rs/canvas`（`npm install --prefix . @napi-rs/canvas@1.2.1`）が要る。効果音は対象外。
 
 ## ビューアの核を作り直す（メンテナ専用）
 
@@ -152,7 +162,7 @@ node scripts/verify-apply.mjs   # 全作品を kneiro apply --dry-run に通す
 1. 自作で、第三者の素材・個人情報・文字（台詞・字幕・宛先）を含まない。
 2. 既存のキャラや作品の模写、ロゴ・ブランドのマスコット（KiraNeiro 自身のものを含む）、特定の自作小説などのキャラは入れない。
 3. 特定の動画の外でも、単体で意味が通る。
-4. 組み込みの図形・線・効果音を1つ呼ぶだけではない（部品1個の組み合わせは入れない）。このため効果音（`add_sound`）は当面収録しない。
+4. 組み込みの図形・線・効果音を1つ呼ぶだけではない（部品1個の組み合わせは入れない。1部品を `repeat` で並べただけは部品1個）。このため効果音（`add_sound`）は当面収録しない。
 5. CC0 で手放してよい。
 6. 実際に取り込んだ結果を、人が見て（音は聴いて）確認した。
 

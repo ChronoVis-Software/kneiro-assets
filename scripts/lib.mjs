@@ -17,6 +17,10 @@ export const ORIENTATION_WORDS = {
   square: { ja: '正方形', en: 'square', ar: 'مربع', de: 'quadratisch', es: 'cuadrado', ko: '정사각형', 'pt-BR': 'quadrado', 'zh-TW': '正方形' },
 };
 export const KIND_OP = { shape: 'add_shape', shape_composite: 'add_shape_composite', line: 'add_line', line_composite: 'add_line_composite', sound: 'add_sound' };
+/** アプリのギャラリーが読める上限（app/src/lib/assetGallery/data.ts の GALLERY_*_MAX_* と同じ値） */
+export const ITEM_MAX_BYTES = 200 * 1024;
+export const MANIFEST_MAX_BYTES = 1024 * 1024;
+export const MANIFEST_MAX_ITEMS = 1000;
 const ID_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 const WIN_RESERVED = /^(con|prn|aux|nul|com[1-9]|lpt[1-9])$/;
@@ -137,7 +141,9 @@ export function collect(root, kit) {
   const seen = new Set();
   for (const f of files) {
     let item;
-    try { item = JSON.parse(readFileSync(f.abs, 'utf8')); } catch { problems.push(`common/${f.path}: json_parse`); continue; }
+    const bytes = readFileSync(f.abs);
+    if (bytes.length > ITEM_MAX_BYTES) { problems.push(`common/${f.path}: item_too_large`); continue; }
+    try { item = JSON.parse(bytes.toString('utf8')); } catch { problems.push(`common/${f.path}: json_parse`); continue; }
     const errs = checkItem(item, f.name, kit, f.genre);
     if (item && typeof item.id === 'string' && seen.has(item.id)) errs.push('id_duplicate');
     if (item && typeof item.id === 'string') seen.add(item.id);
@@ -153,6 +159,14 @@ export function makeManifest(items, paths, kitMeta) {
     kit_sha256: kitMeta.sha256,
     items: items.map((i) => ({ id: i.id, path: paths.get(i.id), kind: i.kind, title: i.title, tags: i.tags, orientation: i.orientation, author: i.author, created: i.created, license: i.license, duration_ms: i.duration_ms, fit: i.fit })),
   };
+}
+
+/** 目録がアプリの読める上限を超えていないか。超えた項目の配列を返す（空なら合格） */
+export function checkManifestSize(text, count) {
+  const errs = [];
+  if (Buffer.byteLength(text, 'utf8') > MANIFEST_MAX_BYTES) errs.push('manifest_too_large');
+  if (count > MANIFEST_MAX_ITEMS) errs.push('manifest_too_many_items');
+  return errs;
 }
 
 /** index.html を組み立てる。作品は埋め込まない（ビューアが common/ から取得する） */

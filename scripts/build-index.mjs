@@ -7,7 +7,7 @@
 import { mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { collect, loadKit, makeHtml, makeManifest, verifyKit } from './lib.mjs';
+import { checkManifestSize, collect, loadKit, makeHtml, makeManifest, verifyKit } from './lib.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const check = process.argv.includes('--check');
@@ -24,6 +24,11 @@ const outputs = {
   'common/manifest.json': JSON.stringify(makeManifest(items, paths, kitMeta), null, 1) + '\n',
   'index.html': makeHtml(ROOT, kitMeta),
 };
+const sizeProblems = checkManifestSize(outputs['common/manifest.json'], items.length);
+if (sizeProblems.length) {
+  for (const p of sizeProblems) console.error('NG common/manifest.json:', p);
+  process.exit(1);
+}
 let stale = false;
 if (!check) mkdirSync(join(ROOT, 'common'), { recursive: true });
 for (const [name, text] of Object.entries(outputs)) {
