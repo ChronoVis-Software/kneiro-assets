@@ -9,7 +9,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { checkItem, listWorks, loadKit, GENRES, ITEM_MAX_BYTES, KIND_OP } from './lib.mjs';
+import { checkItem, listWorks, loadKit, GENRES, ITEM_MAX_BYTES, KIND_OP, startedDirectly } from './lib.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const OP_KIND = Object.fromEntries(Object.entries(KIND_OP).map(([k, v]) => [v, k]));
@@ -61,7 +61,7 @@ export function buildItem(envelope, a, meta, kit, today = new Date().toISOString
   };
 }
 
-if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+if (startedDirectly(import.meta.url)) {
   try {
     const a = parseArgs(process.argv.slice(2));
     if (!GENRES.includes(a.genre)) throw new Error(`--genre は ${GENRES.join('・')} のどれかです`);

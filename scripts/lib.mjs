@@ -1,8 +1,14 @@
-// kneiro-assets の検査と生成の本体（Node 標準のみ。scripts/build-index.mjs と scripts/test から使う）。
-import { readFileSync, readdirSync, existsSync } from 'node:fs';
+// kneiro-assets の検査と生成の本体と、scripts の直接起動の判定（Node 標準のみ。scripts と scripts/test から使う）。
+import { readFileSync, readdirSync, existsSync, realpathSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
+
+/** 直接起動か。リンク（ジャンクション）越しに起動しても動くように、両方を実体の場所にして比べる */
+export function startedDirectly(moduleUrl) {
+  try { return realpathSync(process.argv[1]) === realpathSync(fileURLToPath(moduleUrl)); } catch { return false; }
+}
 
 export const SCHEMA = 'kneiro-asset/1';
 export const MANIFEST_SCHEMA = 'kneiro-asset-manifest/1';

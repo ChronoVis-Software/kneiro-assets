@@ -12,8 +12,7 @@ import { spawnSync } from 'node:child_process';
 import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { basename, dirname, join, resolve } from 'node:path';
-import { fileURLToPath } from 'node:url';
-import { KIND_OP, SCHEMA } from './lib.mjs';
+import { KIND_OP, SCHEMA, startedDirectly } from './lib.mjs';
 
 const PREVIEW_OPS = new Set(Object.entries(KIND_OP).filter(([k]) => k !== 'sound').map(([, v]) => v));
 export const CANVAS = { width: 1080, height: 1920 };
@@ -218,7 +217,7 @@ export function main(argv) {
   console.log(`OK ${sheets.length} シート → ${out}（左上から右へ、通し番号の順）`);
 }
 
-if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+if (startedDirectly(import.meta.url)) {
   try {
     main(process.argv.slice(2));
   } catch (e) {

@@ -3,7 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
-import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, symlinkSync, unlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -237,4 +237,17 @@ test('画像出力: 正方形でない枠に拡大を指定すると、id を示
   const r = spawnSync(process.execPath, [join(ROOT, 'scripts/preview.mjs'), wide, '--out', join(dir, 'out'), '--cli', CLI, '--cover', 'wide'], { encoding: 'utf8' });
   assert.equal(r.status, 1);
   assert.match(r.stderr, /正方形でない.*wide/);
+}));
+
+test('リンク越しに起動しても動く', () => withTmp((dir) => {
+  const copy = join(dir, 'scripts');
+  mkdirSync(copy);
+  for (const f of ['preview.mjs', 'lib.mjs']) cpSync(join(ROOT, 'scripts', f), join(copy, f));
+  const link = join(dir, 'link');
+  symlinkSync(copy, link, 'junction');
+  let r;
+  // 後始末の再帰削除の前に、ここでリンクだけを外す
+  try { r = spawnSync(process.execPath, [join(link, 'preview.mjs')], { encoding: 'utf8' }); } finally { unlinkSync(link); }
+  assert.equal(r.status, 1);
+  assert.match(r.stderr, /^NG --out /);
 }));

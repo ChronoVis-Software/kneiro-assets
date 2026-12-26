@@ -12,7 +12,7 @@ import { createHash } from 'node:crypto';
 import { readFileSync, realpathSync, statSync, writeFileSync } from 'node:fs';
 import { basename, dirname, isAbsolute, join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { GENRES, ITEM_MAX_BYTES, KIND_OP, LANGS, MANIFEST_MAX_BYTES, MANIFEST_MAX_ITEMS, MANIFEST_SCHEMA, SCHEMA } from './lib.mjs';
+import { GENRES, ITEM_MAX_BYTES, KIND_OP, LANGS, MANIFEST_MAX_BYTES, MANIFEST_MAX_ITEMS, MANIFEST_SCHEMA, SCHEMA, startedDirectly } from './lib.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const PATH_RE = /^[a-z]+\/[a-z0-9]+(-[a-z0-9]+)*\.json$/;
@@ -198,12 +198,7 @@ export function main(argv, root = ROOT) {
   console.log(`OK ${a.out}（${start}〜${end}ms${cover ? '・背景' : ''}。色: ${colors.join(' ') || 'なし'}）`);
 }
 
-// リンク（ジャンクション）越しに起動しても動くように、両方を実体の場所にして比べる
-const startedDirectly = () => {
-  try { return realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url)); } catch { return false; }
-};
-
-if (startedDirectly()) {
+if (startedDirectly(import.meta.url)) {
   try {
     main(process.argv.slice(2));
   } catch (e) {

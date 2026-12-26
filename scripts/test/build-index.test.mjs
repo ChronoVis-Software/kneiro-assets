@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync, spawnSync } from 'node:child_process';
-import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, symlinkSync, unlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -346,6 +346,20 @@ test('add-item: 引数の誤り（未知・廃止・重複・値なし・必須�
   assert.throws(() => parseArgs([...base, '--meta', 'm', '--id', 'b']), /不正/);
   assert.throws(() => parseArgs([...base, '--meta', 'm', '--title-ja', 't']), /不正/);
   assert.throws(() => parseArgs([...base, '--meta']), /不正/);
+});
+
+test('add-item: リンク越しに起動しても動く', () => {
+  const dir = sandbox();
+  const link = join(dir, 'link');
+  try {
+    symlinkSync(join(dir, 'scripts'), link, 'junction');
+    const r = spawnSync(process.execPath, [join(link, 'add-item.mjs')], { encoding: 'utf8' });
+    assert.equal(r.status, 1);
+    assert.match(r.stderr, /^NG --from /);
+  } finally {
+    if (existsSync(link)) unlinkSync(link); // 再帰削除の前にリンクだけを外す
+    rmSync(dir, { recursive: true, force: true });
+  }
 });
 
 test('add-item: CLI 実行で作成され、重複 id と検査に通らない指定は書かない', () => {
