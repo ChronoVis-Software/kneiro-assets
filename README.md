@@ -16,9 +16,9 @@ KiraNeiro の CLI（`kneiro apply` / `kneiro shape`）で作った図形を、**
 
 第三者部品は [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)。
 
-**外部からの Pull Request・作品の投稿は当面受け付けません**（検査が `viewer/kit.js` を実行するため。「既知の限界」参照）。
+**外部からの Pull Request・作品の投稿は当面受け付けません**（検査が `viewer/kit.js` を実行するため。「既知の限界」参照）。不具合の報告は [Issues](https://github.com/ChronoVis-Software/kneiro-assets/issues) へお願いします。
 
-**We are not accepting pull requests or work submissions from outside contributors for now.**
+**We are not accepting pull requests or work submissions from outside contributors for now.** Please report bugs in [Issues](https://github.com/ChronoVis-Software/kneiro-assets/issues).
 
 ## 見る・聴く
 
