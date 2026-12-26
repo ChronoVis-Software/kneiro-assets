@@ -46,6 +46,52 @@
    "閃亮"
   ]
  },
+ "keywords": {
+  "ja": [
+   "ピカピカ",
+   "輝き",
+   "かがやき",
+   "星",
+   "えんしゅつ",
+   "効果",
+   "こうか"
+  ],
+  "en": [
+   "glitter",
+   "twinkle",
+   "star",
+   "shine"
+  ],
+  "ar": [
+   "لمعان",
+   "نجوم",
+   "تألق"
+  ],
+  "de": [
+   "Glitzern",
+   "Sterne",
+   "Glanz"
+  ],
+  "es": [
+   "brillitos",
+   "estrellas",
+   "chispas"
+  ],
+  "ko": [
+   "별",
+   "빛남",
+   "블링블링"
+  ],
+  "pt-BR": [
+   "cintilação",
+   "estrelas"
+  ],
+  "zh-TW": [
+   "星星",
+   "閃光",
+   "亮晶晶"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

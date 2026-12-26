@@ -46,6 +46,46 @@
    "憤怒"
   ]
  },
+ "keywords": {
+  "ja": [
+   "いかり",
+   "おこる",
+   "怒る",
+   "イライラ",
+   "ムカッ",
+   "えんしゅつ",
+   "効果",
+   "こうか"
+  ],
+  "en": [
+   "angry",
+   "mad",
+   "annoyed"
+  ],
+  "ar": [
+   "زعل",
+   "انزعاج"
+  ],
+  "de": [
+   "wütend",
+   "Ärger"
+  ],
+  "es": [
+   "enojo",
+   "molesto"
+  ],
+  "ko": [
+   "짜증"
+  ],
+  "pt-BR": [
+   "bravo",
+   "irritado"
+  ],
+  "zh-TW": [
+   "惱怒",
+   "青筋"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

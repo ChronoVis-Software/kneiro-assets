@@ -62,6 +62,67 @@
    "餐桌"
   ]
  },
+ "keywords": {
+  "ja": [
+   "せき",
+   "机",
+   "昼ごはん",
+   "はいけい",
+   "たてなが",
+   "しょくどう",
+   "学食",
+   "社食"
+  ],
+  "en": [
+   "seat",
+   "background",
+   "scenery",
+   "vertical",
+   "canteen",
+   "lunchroom"
+  ],
+  "ar": [
+   "مقعد",
+   "غداء",
+   "مشهد",
+   "عمودي",
+   "كافتيريا"
+  ],
+  "de": [
+   "Sitzplatz",
+   "Mittagspause",
+   "Kulisse",
+   "senkrecht",
+   "Kantine"
+  ],
+  "es": [
+   "asiento",
+   "almuerzo",
+   "escenario",
+   "retrato"
+  ],
+  "ko": [
+   "자리",
+   "점심",
+   "백그라운드",
+   "세로형",
+   "카페테리아"
+  ],
+  "pt-BR": [
+   "assento",
+   "almoço",
+   "cenário",
+   "plano de fundo",
+   "retrato",
+   "cantina"
+  ],
+  "zh-TW": [
+   "午餐",
+   "佈景",
+   "縱向",
+   "食堂"
+  ]
+ },
  "orientation": "portrait",
  "fit": "cover",
  "author": "chronovis",

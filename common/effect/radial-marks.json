@@ -46,6 +46,53 @@
    "放射"
   ]
  },
+ "keywords": {
+  "ja": [
+   "ほうしゃ",
+   "驚き",
+   "おどろき",
+   "注目",
+   "ピカッ",
+   "集中線",
+   "えんしゅつ",
+   "効果",
+   "こうか"
+  ],
+  "en": [
+   "surprise",
+   "burst",
+   "attention"
+  ],
+  "ar": [
+   "مفاجأة",
+   "دهشة",
+   "انتباه"
+  ],
+  "de": [
+   "Überraschung",
+   "Achtung"
+  ],
+  "es": [
+   "sorpresa",
+   "atención",
+   "destello"
+  ],
+  "ko": [
+   "놀람",
+   "강조",
+   "깜짝"
+  ],
+  "pt-BR": [
+   "surpresa",
+   "susto",
+   "destaque"
+  ],
+  "zh-TW": [
+   "驚訝",
+   "驚嘆",
+   "強調"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

@@ -50,6 +50,46 @@
      "憤怒"
     ]
    },
+   "keywords": {
+    "ja": [
+     "いかり",
+     "おこる",
+     "怒る",
+     "イライラ",
+     "ムカッ",
+     "えんしゅつ",
+     "効果",
+     "こうか"
+    ],
+    "en": [
+     "angry",
+     "mad",
+     "annoyed"
+    ],
+    "ar": [
+     "زعل",
+     "انزعاج"
+    ],
+    "de": [
+     "wütend",
+     "Ärger"
+    ],
+    "es": [
+     "enojo",
+     "molesto"
+    ],
+    "ko": [
+     "짜증"
+    ],
+    "pt-BR": [
+     "bravo",
+     "irritado"
+    ],
+    "zh-TW": [
+     "惱怒",
+     "青筋"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -109,6 +149,61 @@
      "道具",
      "樹",
      "冬天"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "かれき",
+     "枯木",
+     "枝",
+     "こもの",
+     "じゅもく",
+     "樹",
+     "ふゆ",
+     "寒い",
+     "さむい"
+    ],
+    "en": [
+     "dead tree",
+     "branches",
+     "plant",
+     "cold season"
+    ],
+    "ar": [
+     "أغصان",
+     "شجرة ميتة",
+     "أشجار",
+     "برد"
+    ],
+    "de": [
+     "Äste",
+     "toter Baum",
+     "Bäume",
+     "kalt"
+    ],
+    "es": [
+     "árbol seco",
+     "ramas",
+     "planta",
+     "frío"
+    ],
+    "ko": [
+     "고목",
+     "나뭇가지",
+     "수목",
+     "추위"
+    ],
+    "pt-BR": [
+     "árvore seca",
+     "galhos",
+     "planta",
+     "frio"
+    ],
+    "zh-TW": [
+     "枯木",
+     "樹枝",
+     "樹木",
+     "寒冷"
     ]
    },
    "author": "chronovis",
@@ -172,6 +267,54 @@
      "藍色"
     ]
    },
+   "keywords": {
+    "ja": [
+     "あおいほん",
+     "青色",
+     "ノート",
+     "こもの",
+     "書籍",
+     "読書"
+    ],
+    "en": [
+     "notebook",
+     "novel",
+     "reading"
+    ],
+    "ar": [
+     "دفتر",
+     "رواية",
+     "قراءة"
+    ],
+    "de": [
+     "Heft",
+     "Roman",
+     "Lektüre",
+     "lesen"
+    ],
+    "es": [
+     "cuaderno",
+     "novela",
+     "lectura"
+    ],
+    "ko": [
+     "노트",
+     "파란색",
+     "도서",
+     "독서"
+    ],
+    "pt-BR": [
+     "caderno",
+     "romance",
+     "leitura"
+    ],
+    "zh-TW": [
+     "藍書",
+     "筆記本",
+     "圖書",
+     "閱讀"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -223,6 +366,50 @@
     "zh-TW": [
      "特效",
      "害羞"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "てれ",
+     "赤面",
+     "恥ずかしい",
+     "はずかしい",
+     "ほっぺ",
+     "えんしゅつ",
+     "効果",
+     "こうか"
+    ],
+    "en": [
+     "shy",
+     "embarrassed",
+     "cheeks"
+    ],
+    "ar": [
+     "احمرار",
+     "حياء"
+    ],
+    "de": [
+     "verlegen",
+     "schüchtern"
+    ],
+    "es": [
+     "sonrojo",
+     "vergüenza",
+     "timidez"
+    ],
+    "ko": [
+     "홍조",
+     "부끄러워",
+     "볼터치"
+    ],
+    "pt-BR": [
+     "corado",
+     "vergonha",
+     "timidez"
+    ],
+    "zh-TW": [
+     "臉紅",
+     "腮紅"
     ]
    },
    "author": "chronovis",
@@ -294,6 +481,67 @@
      "黃昏"
     ]
    },
+   "keywords": {
+    "ja": [
+     "ゆうぐれ",
+     "夕方",
+     "ゆうがた",
+     "夕焼け",
+     "はいけい",
+     "たてなが",
+     "ほんや",
+     "書店",
+     "しょてん"
+    ],
+    "en": [
+     "evening",
+     "sunset",
+     "twilight",
+     "background",
+     "scenery",
+     "vertical",
+     "bookstore"
+    ],
+    "ar": [
+     "مساء",
+     "غروب",
+     "مشهد",
+     "عمودي"
+    ],
+    "de": [
+     "Abendrot",
+     "Sonnenuntergang",
+     "Kulisse",
+     "senkrecht",
+     "Buchhandlung"
+    ],
+    "es": [
+     "ocaso",
+     "escenario",
+     "retrato"
+    ],
+    "ko": [
+     "노을",
+     "저녁",
+     "백그라운드",
+     "세로형",
+     "책방"
+    ],
+    "pt-BR": [
+     "pôr do sol",
+     "crepúsculo",
+     "cenário",
+     "plano de fundo",
+     "retrato"
+    ],
+    "zh-TW": [
+     "傍晚",
+     "夕陽",
+     "佈景",
+     "縱向",
+     "書局"
+    ]
+   },
    "orientation": "portrait",
    "author": "chronovis",
    "created": "2026-12-26",
@@ -363,6 +611,77 @@
      "直向",
      "書店",
      "室內"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "てんない",
+     "本棚",
+     "ほんだな",
+     "はいけい",
+     "たてなが",
+     "ほんや",
+     "書店",
+     "しょてん",
+     "しつない",
+     "部屋",
+     "へや"
+    ],
+    "en": [
+     "bookshelf",
+     "shelves",
+     "background",
+     "scenery",
+     "vertical",
+     "bookstore",
+     "room",
+     "inside"
+    ],
+    "ar": [
+     "رفوف",
+     "مشهد",
+     "عمودي",
+     "غرفة"
+    ],
+    "de": [
+     "Bücherregal",
+     "Kulisse",
+     "senkrecht",
+     "Buchhandlung",
+     "Zimmer",
+     "drinnen"
+    ],
+    "es": [
+     "estantería",
+     "escenario",
+     "retrato",
+     "habitación",
+     "cuarto"
+    ],
+    "ko": [
+     "책장",
+     "책꽂이",
+     "백그라운드",
+     "세로형",
+     "책방",
+     "방 안"
+    ],
+    "pt-BR": [
+     "estante",
+     "cenário",
+     "plano de fundo",
+     "retrato",
+     "sala",
+     "quarto"
+    ],
+    "zh-TW": [
+     "書架",
+     "書櫃",
+     "佈景",
+     "縱向",
+     "書局",
+     "房間",
+     "屋內"
     ]
    },
    "orientation": "portrait",
@@ -444,6 +763,82 @@
      "火焰"
     ]
    },
+   "keywords": {
+    "ja": [
+     "えんじょう",
+     "ほのお",
+     "火事",
+     "鬼ヶ島",
+     "ももたろう",
+     "昔話",
+     "むかしばなし",
+     "はいけい",
+     "たてなが",
+     "しろ",
+     "お城"
+    ],
+    "en": [
+     "flames",
+     "blaze",
+     "folktale",
+     "fairy tale",
+     "background",
+     "scenery",
+     "vertical",
+     "fortress"
+    ],
+    "ar": [
+     "حريق",
+     "لهب",
+     "حكاية",
+     "مشهد",
+     "عمودي",
+     "حصن"
+    ],
+    "de": [
+     "Brand",
+     "Flammen",
+     "Märchen",
+     "Kulisse",
+     "senkrecht",
+     "Schloss",
+     "Festung"
+    ],
+    "es": [
+     "incendio",
+     "cuento",
+     "escenario",
+     "retrato",
+     "fortaleza",
+     "alcázar"
+    ],
+    "ko": [
+     "화재",
+     "불길",
+     "화염",
+     "옛날이야기",
+     "백그라운드",
+     "세로형",
+     "성곽"
+    ],
+    "pt-BR": [
+     "incêndio",
+     "conto",
+     "cenário",
+     "plano de fundo",
+     "retrato",
+     "fortaleza"
+    ],
+    "zh-TW": [
+     "火災",
+     "大火",
+     "失火",
+     "童話",
+     "佈景",
+     "縱向",
+     "城池"
+    ]
+   },
    "orientation": "portrait",
    "author": "chronovis",
    "created": "2026-12-26",
@@ -513,6 +908,66 @@
      "直向",
      "餐廳",
      "櫃檯"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "はいぜん",
+     "受け渡し口",
+     "注文口",
+     "はいけい",
+     "たてなが",
+     "しょくどう",
+     "学食",
+     "社食"
+    ],
+    "en": [
+     "serving line",
+     "school lunch",
+     "background",
+     "scenery",
+     "vertical",
+     "canteen",
+     "lunchroom"
+    ],
+    "ar": [
+     "طابور الطعام",
+     "مشهد",
+     "عمودي",
+     "كافتيريا"
+    ],
+    "de": [
+     "Essensausgabe",
+     "Kulisse",
+     "senkrecht",
+     "Kantine"
+    ],
+    "es": [
+     "barra de autoservicio",
+     "escenario",
+     "retrato"
+    ],
+    "ko": [
+     "배식구",
+     "급식",
+     "백그라운드",
+     "세로형",
+     "카페테리아"
+    ],
+    "pt-BR": [
+     "bufê",
+     "bandejão",
+     "cenário",
+     "plano de fundo",
+     "retrato",
+     "cantina"
+    ],
+    "zh-TW": [
+     "取餐台",
+     "打菜",
+     "佈景",
+     "縱向",
+     "食堂"
     ]
    },
    "orientation": "portrait",
@@ -586,6 +1041,67 @@
      "餐桌"
     ]
    },
+   "keywords": {
+    "ja": [
+     "せき",
+     "机",
+     "昼ごはん",
+     "はいけい",
+     "たてなが",
+     "しょくどう",
+     "学食",
+     "社食"
+    ],
+    "en": [
+     "seat",
+     "background",
+     "scenery",
+     "vertical",
+     "canteen",
+     "lunchroom"
+    ],
+    "ar": [
+     "مقعد",
+     "غداء",
+     "مشهد",
+     "عمودي",
+     "كافتيريا"
+    ],
+    "de": [
+     "Sitzplatz",
+     "Mittagspause",
+     "Kulisse",
+     "senkrecht",
+     "Kantine"
+    ],
+    "es": [
+     "asiento",
+     "almuerzo",
+     "escenario",
+     "retrato"
+    ],
+    "ko": [
+     "자리",
+     "점심",
+     "백그라운드",
+     "세로형",
+     "카페테리아"
+    ],
+    "pt-BR": [
+     "assento",
+     "almoço",
+     "cenário",
+     "plano de fundo",
+     "retrato",
+     "cantina"
+    ],
+    "zh-TW": [
+     "午餐",
+     "佈景",
+     "縱向",
+     "食堂"
+    ]
+   },
    "orientation": "portrait",
    "author": "chronovis",
    "created": "2026-12-26",
@@ -647,6 +1163,40 @@
      "道具",
      "收銀機",
      "商店"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "かいけい",
+     "お会計",
+     "キャッシャー",
+     "こもの"
+    ],
+    "en": [
+     "checkout",
+     "till",
+     "cashier"
+    ],
+    "ar": [
+     "صندوق النقود"
+    ],
+    "de": [
+     "Ladenkasse",
+     "Kassierer"
+    ],
+    "es": [
+     "cajero"
+    ],
+    "ko": [
+     "캐셔",
+     "포스기"
+    ],
+    "pt-BR": [
+     "máquina registradora"
+    ],
+    "zh-TW": [
+     "收款機",
+     "結帳"
     ]
    },
    "author": "chronovis",
@@ -726,6 +1276,61 @@
      "春天"
     ]
    },
+   "keywords": {
+    "ja": [
+     "さくら",
+     "花見",
+     "はなみ",
+     "花びら",
+     "こもの",
+     "きせつ",
+     "お花",
+     "はる"
+    ],
+    "en": [
+     "petals",
+     "hanami",
+     "seasonal",
+     "floral",
+     "springtime"
+    ],
+    "ar": [
+     "بتلات",
+     "أزهار الكرز",
+     "فصول",
+     "الربيع"
+    ],
+    "de": [
+     "Blütenblatt",
+     "Kirsche",
+     "saisonal",
+     "Lenz"
+    ],
+    "es": [
+     "pétalos",
+     "temporada",
+     "primaveral"
+    ],
+    "ko": [
+     "꽃잎",
+     "벚나무",
+     "절기",
+     "꽃송이",
+     "봄날"
+    ],
+    "pt-BR": [
+     "pétalas",
+     "temporada",
+     "primaveril"
+    ],
+    "zh-TW": [
+     "花瓣",
+     "賞櫻",
+     "時節",
+     "花朵",
+     "春季"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -801,6 +1406,63 @@
      "樹",
      "櫻花",
      "春天"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "さくらのき",
+     "桜の樹",
+     "花見",
+     "はなみ",
+     "こもの",
+     "きせつ",
+     "じゅもく",
+     "はる"
+    ],
+    "en": [
+     "cherry blossoms",
+     "hanami",
+     "seasonal",
+     "plant",
+     "springtime"
+    ],
+    "ar": [
+     "أزهار الكرز",
+     "فصول",
+     "أشجار",
+     "الربيع"
+    ],
+    "de": [
+     "Kirschblütenbaum",
+     "saisonal",
+     "Bäume",
+     "Lenz"
+    ],
+    "es": [
+     "árbol de sakura",
+     "temporada",
+     "planta",
+     "primaveral"
+    ],
+    "ko": [
+     "벚꽃나무",
+     "꽃놀이",
+     "절기",
+     "수목",
+     "봄날"
+    ],
+    "pt-BR": [
+     "árvore de cerejeira",
+     "temporada",
+     "planta",
+     "primaveril"
+    ],
+    "zh-TW": [
+     "櫻樹",
+     "賞櫻",
+     "時節",
+     "樹木",
+     "春季"
     ]
    },
    "author": "chronovis",
@@ -880,6 +1542,73 @@
      "聖誕節"
     ]
    },
+   "keywords": {
+    "ja": [
+     "もみの木",
+     "Xマス",
+     "こもの",
+     "ぎょうじ",
+     "イベント",
+     "お祝い",
+     "じゅもく",
+     "樹",
+     "ふゆ",
+     "寒い",
+     "さむい"
+    ],
+    "en": [
+     "xmas",
+     "fir tree",
+     "holiday",
+     "celebration",
+     "plant",
+     "cold season"
+    ],
+    "ar": [
+     "كريسماس",
+     "احتفال",
+     "أشجار",
+     "برد"
+    ],
+    "de": [
+     "Christbaum",
+     "Advent",
+     "Fest",
+     "Feier",
+     "Bäume",
+     "kalt"
+    ],
+    "es": [
+     "arbolito",
+     "nochebuena",
+     "fiesta",
+     "celebración",
+     "planta",
+     "frío"
+    ],
+    "ko": [
+     "성탄절",
+     "축제",
+     "기념일",
+     "수목",
+     "추위"
+    ],
+    "pt-BR": [
+     "pinheirinho",
+     "festa",
+     "celebração",
+     "planta",
+     "frio"
+    ],
+    "zh-TW": [
+     "耶誕樹",
+     "耶誕節",
+     "節日",
+     "慶典",
+     "樹木",
+     "寒冷"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -939,6 +1668,56 @@
      "道具",
      "咖哩",
      "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "カレー皿",
+     "洋食",
+     "こもの",
+     "カレーライス",
+     "たべもの",
+     "料理",
+     "ごはん"
+    ],
+    "en": [
+     "curry and rice",
+     "meal",
+     "dish"
+    ],
+    "ar": [
+     "صحن",
+     "أرز بالكاري",
+     "أكل",
+     "وجبة"
+    ],
+    "de": [
+     "Reisgericht",
+     "Curryreis",
+     "Speise",
+     "Mahlzeit"
+    ],
+    "es": [
+     "arroz con curry",
+     "alimento"
+    ],
+    "ko": [
+     "밥",
+     "카레라이스",
+     "먹거리",
+     "요리"
+    ],
+    "pt-BR": [
+     "arroz",
+     "alimento",
+     "refeição"
+    ],
+    "zh-TW": [
+     "盤子",
+     "米飯",
+     "咖喱飯",
+     "餐點",
+     "料理"
     ]
    },
    "author": "chronovis",
@@ -1010,6 +1789,64 @@
      "食物"
     ]
    },
+   "keywords": {
+    "ja": [
+     "おぼん",
+     "お盆",
+     "給食",
+     "こもの",
+     "カレーライス",
+     "たべもの",
+     "料理",
+     "ごはん"
+    ],
+    "en": [
+     "school lunch",
+     "serving tray",
+     "curry rice",
+     "meal",
+     "dish"
+    ],
+    "ar": [
+     "طبق التقديم",
+     "أرز بالكاري",
+     "أكل",
+     "وجبة"
+    ],
+    "de": [
+     "Essenstablett",
+     "Curryreis",
+     "Speise",
+     "Mahlzeit"
+    ],
+    "es": [
+     "charola",
+     "comedor escolar",
+     "arroz con curry",
+     "alimento",
+     "plato"
+    ],
+    "ko": [
+     "급식",
+     "식판",
+     "카레라이스",
+     "먹거리",
+     "요리"
+    ],
+    "pt-BR": [
+     "merenda",
+     "arroz com curry",
+     "alimento",
+     "refeição"
+    ],
+    "zh-TW": [
+     "餐盤",
+     "營養午餐",
+     "咖喱飯",
+     "餐點",
+     "料理"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -1069,6 +1906,43 @@
      "道具",
      "檯燈",
      "書桌"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "照明",
+     "しょうめい",
+     "電気スタンド",
+     "でんきスタンド",
+     "こもの"
+    ],
+    "en": [
+     "light",
+     "study lamp"
+    ],
+    "ar": [
+     "إنارة",
+     "لمبة"
+    ],
+    "de": [
+     "Leuchte",
+     "Licht"
+    ],
+    "es": [
+     "luz",
+     "flexo"
+    ],
+    "ko": [
+     "램프",
+     "전등"
+    ],
+    "pt-BR": [
+     "abajur",
+     "lâmpada"
+    ],
+    "zh-TW": [
+     "照明",
+     "燈具"
     ]
    },
    "author": "chronovis",
@@ -1140,6 +2014,67 @@
      "櫃檯"
     ]
    },
+   "keywords": {
+    "ja": [
+     "食べ物屋",
+     "定食屋",
+     "カフェ",
+     "バー",
+     "はいけい",
+     "たてなが",
+     "いんしょくてん",
+     "お店",
+     "レストラン"
+    ],
+    "en": [
+     "cafe",
+     "bar",
+     "background",
+     "scenery",
+     "vertical"
+    ],
+    "ar": [
+     "مقهى",
+     "مشهد",
+     "عمودي",
+     "مطعم صغير"
+    ],
+    "de": [
+     "Kneipe",
+     "Kulisse",
+     "senkrecht",
+     "Gasthaus",
+     "Lokal"
+    ],
+    "es": [
+     "cafetería",
+     "cantina",
+     "escenario",
+     "retrato",
+     "local"
+    ],
+    "ko": [
+     "카페",
+     "분식집",
+     "백그라운드",
+     "세로형",
+     "레스토랑",
+     "가게"
+    ],
+    "pt-BR": [
+     "cenário",
+     "plano de fundo",
+     "retrato",
+     "lanchonete"
+    ],
+    "zh-TW": [
+     "小吃店",
+     "食堂",
+     "佈景",
+     "縱向",
+     "餐廳"
+    ]
+   },
    "orientation": "portrait",
    "author": "chronovis",
    "created": "2026-12-26",
@@ -1193,6 +2128,50 @@
     "zh-TW": [
      "特效",
      "暈眩"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "うずまき",
+     "渦",
+     "混乱",
+     "目が回る",
+     "えんしゅつ",
+     "効果",
+     "こうか"
+    ],
+    "en": [
+     "spiral",
+     "confused",
+     "vertigo"
+    ],
+    "ar": [
+     "دوخة",
+     "حيرة"
+    ],
+    "de": [
+     "Spirale",
+     "verwirrt",
+     "Taumel"
+    ],
+    "es": [
+     "mareado",
+     "confusión"
+    ],
+    "ko": [
+     "소용돌이",
+     "혼란",
+     "멘붕"
+    ],
+    "pt-BR": [
+     "tonto",
+     "confusão",
+     "redemoinho"
+    ],
+    "zh-TW": [
+     "螺旋",
+     "頭暈",
+     "混亂"
     ]
    },
    "author": "chronovis",
@@ -1264,6 +2243,68 @@
      "動物"
     ]
    },
+   "keywords": {
+    "ja": [
+     "ぽち",
+     "しば犬",
+     "柴犬",
+     "ももたろう",
+     "昔話",
+     "むかしばなし",
+     "いぬ",
+     "わんこ",
+     "どうぶつ",
+     "生き物",
+     "いきもの"
+    ],
+    "en": [
+     "shiba",
+     "folktale",
+     "fairy tale",
+     "puppy",
+     "doggy"
+    ],
+    "ar": [
+     "رفيق",
+     "حكاية",
+     "جرو",
+     "حيوانات"
+    ],
+    "de": [
+     "Gefährte",
+     "Märchen",
+     "Charakter",
+     "Hündchen",
+     "Welpe"
+    ],
+    "es": [
+     "compañero",
+     "cuento",
+     "cachorro",
+     "perrito"
+    ],
+    "ko": [
+     "바둑이",
+     "동료",
+     "옛날이야기",
+     "강아지",
+     "멍멍이"
+    ],
+    "pt-BR": [
+     "companheiro",
+     "conto",
+     "cão",
+     "filhote",
+     "bicho"
+    ],
+    "zh-TW": [
+     "柴犬",
+     "同伴",
+     "童話",
+     "小狗",
+     "狗狗"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -1323,6 +2364,50 @@
      "道具",
      "落葉",
      "秋天"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "おちば",
+     "葉っぱ",
+     "はっぱ",
+     "枯れ葉",
+     "かれは",
+     "こもの",
+     "あき"
+    ],
+    "en": [
+     "dead leaves",
+     "leaf"
+    ],
+    "ar": [
+     "ورق الشجر",
+     "ورقة",
+     "الخريف"
+    ],
+    "de": [
+     "Blätter",
+     "herbstlich"
+    ],
+    "es": [
+     "hojarasca",
+     "hojas secas",
+     "otoñal"
+    ],
+    "ko": [
+     "나뭇잎",
+     "마른 잎",
+     "단풍철"
+    ],
+    "pt-BR": [
+     "folhas secas",
+     "folhagem",
+     "outonal"
+    ],
+    "zh-TW": [
+     "樹葉",
+     "枯葉",
+     "秋季"
     ]
    },
    "author": "chronovis",
@@ -1394,6 +2479,49 @@
      "秋天"
     ]
    },
+   "keywords": {
+    "ja": [
+     "じめん",
+     "落ち葉の道",
+     "枯れ葉",
+     "こもの",
+     "あき"
+    ],
+    "en": [
+     "leaf litter",
+     "forest floor"
+    ],
+    "ar": [
+     "تربة",
+     "أرضية",
+     "الخريف"
+    ],
+    "de": [
+     "Laubboden",
+     "Erde",
+     "herbstlich"
+    ],
+    "es": [
+     "hojarasca",
+     "piso",
+     "otoñal"
+    ],
+    "ko": [
+     "바닥",
+     "낙엽길",
+     "단풍철"
+    ],
+    "pt-BR": [
+     "folhagem",
+     "solo",
+     "outonal"
+    ],
+    "zh-TW": [
+     "地上",
+     "枯葉堆",
+     "秋季"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -1453,6 +2581,57 @@
      "特效",
      "花",
      "邊框"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "はなわく",
+     "フレーム",
+     "かざり",
+     "えんしゅつ",
+     "効果",
+     "こうか",
+     "お花"
+    ],
+    "en": [
+     "border",
+     "decoration",
+     "wreath",
+     "blossom",
+     "floral"
+    ],
+    "ar": [
+     "برواز",
+     "زينة",
+     "حدود",
+     "أزهار"
+    ],
+    "de": [
+     "Zierrahmen",
+     "Deko",
+     "Bordüre",
+     "Blüte"
+    ],
+    "es": [
+     "decoración",
+     "orla"
+    ],
+    "ko": [
+     "프레임",
+     "액자",
+     "꾸미기",
+     "꽃송이"
+    ],
+    "pt-BR": [
+     "borda",
+     "enfeite",
+     "decoração"
+    ],
+    "zh-TW": [
+     "相框",
+     "裝飾",
+     "花框",
+     "花朵"
     ]
    },
    "author": "chronovis",
@@ -1516,6 +2695,65 @@
      "房屋"
     ]
    },
+   "keywords": {
+    "ja": [
+     "かやぶき",
+     "古民家",
+     "小屋",
+     "ももたろう",
+     "むかしばなし",
+     "こもの",
+     "いえ",
+     "建物",
+     "たてもの"
+    ],
+    "en": [
+     "cottage",
+     "hut",
+     "old house",
+     "fairy tale",
+     "home",
+     "building"
+    ],
+    "ar": [
+     "كوخ",
+     "حكاية",
+     "بيت",
+     "دار"
+    ],
+    "de": [
+     "Hütte",
+     "Bauernhaus",
+     "Gebäude",
+     "Heim"
+    ],
+    "es": [
+     "cabaña",
+     "choza",
+     "hogar",
+     "edificio"
+    ],
+    "ko": [
+     "초가집",
+     "오두막",
+     "옛날이야기",
+     "주택",
+     "건물"
+    ],
+    "pt-BR": [
+     "cabana",
+     "choupana",
+     "lar",
+     "prédio"
+    ],
+    "zh-TW": [
+     "茅屋",
+     "農舍",
+     "童話",
+     "房子",
+     "屋子"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -1577,6 +2815,45 @@
      "法庭"
     ]
    },
+   "keywords": {
+    "ja": [
+     "きづち",
+     "裁判官",
+     "判決",
+     "ハンマー",
+     "法廷",
+     "こもの"
+    ],
+    "en": [
+     "judge",
+     "hammer",
+     "verdict"
+    ],
+    "ar": [
+     "قضاء"
+    ],
+    "de": [
+     "Urteil"
+    ],
+    "es": [
+     "martillo",
+     "sentencia"
+    ],
+    "ko": [
+     "판사",
+     "망치",
+     "판결"
+    ],
+    "pt-BR": [
+     "sentença",
+     "julgamento"
+    ],
+    "zh-TW": [
+     "法官",
+     "判決",
+     "槌子"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -1636,6 +2913,64 @@
      "道具",
      "節慶",
      "禮物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "贈り物",
+     "おくりもの",
+     "ギフト",
+     "誕生日",
+     "こもの",
+     "ぎょうじ",
+     "イベント",
+     "お祝い"
+    ],
+    "en": [
+     "birthday",
+     "parcel",
+     "holiday",
+     "celebration"
+    ],
+    "ar": [
+     "هدايا",
+     "عيد ميلاد",
+     "احتفال"
+    ],
+    "de": [
+     "Präsent",
+     "Geburtstag",
+     "Paket",
+     "Fest",
+     "Feier"
+    ],
+    "es": [
+     "obsequio",
+     "cumpleaños",
+     "paquete",
+     "fiesta",
+     "celebración"
+    ],
+    "ko": [
+     "생일",
+     "기프트",
+     "포장",
+     "축제",
+     "기념일"
+    ],
+    "pt-BR": [
+     "aniversário",
+     "mimo",
+     "embrulho",
+     "festa",
+     "celebração"
+    ],
+    "zh-TW": [
+     "生日",
+     "禮品",
+     "包裹",
+     "節日",
+     "慶典"
     ]
    },
    "author": "chronovis",
@@ -1707,6 +3042,54 @@
      "秋天"
     ]
    },
+   "keywords": {
+    "ja": [
+     "銀杏",
+     "葉っぱ",
+     "黄色",
+     "こもの",
+     "きせつ",
+     "あき"
+    ],
+    "en": [
+     "yellow leaf",
+     "maidenhair",
+     "seasonal",
+     "fall"
+    ],
+    "ar": [
+     "ورقة صفراء",
+     "فصول",
+     "الخريف"
+    ],
+    "de": [
+     "gelbes Blatt",
+     "saisonal",
+     "herbstlich"
+    ],
+    "es": [
+     "hoja amarilla",
+     "temporada",
+     "otoñal"
+    ],
+    "ko": [
+     "노란 잎",
+     "은행나무",
+     "절기",
+     "단풍철"
+    ],
+    "pt-BR": [
+     "folha amarela",
+     "temporada",
+     "outonal"
+    ],
+    "zh-TW": [
+     "黃葉",
+     "公孫樹",
+     "時節",
+     "秋季"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -1758,6 +3141,52 @@
     "zh-TW": [
      "特效",
      "沮喪"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "ずーん",
+     "がっかり",
+     "憂鬱",
+     "ゆううつ",
+     "暗い",
+     "えんしゅつ",
+     "効果",
+     "こうか"
+    ],
+    "en": [
+     "depressed",
+     "sad",
+     "disappointed"
+    ],
+    "ar": [
+     "حزن",
+     "إحباط",
+     "اكتئاب"
+    ],
+    "de": [
+     "traurig",
+     "deprimiert",
+     "enttäuscht"
+    ],
+    "es": [
+     "tristeza",
+     "depresión",
+     "bajón"
+    ],
+    "ko": [
+     "절망",
+     "좌절",
+     "침울"
+    ],
+    "pt-BR": [
+     "triste",
+     "depressão",
+     "decepção"
+    ],
+    "zh-TW": [
+     "失落",
+     "黑線"
     ]
    },
    "author": "chronovis",
@@ -1829,6 +3258,62 @@
      "人物"
     ]
    },
+   "keywords": {
+    "ja": [
+     "おばあちゃん",
+     "祖母",
+     "そぼ",
+     "ももたろう",
+     "昔話",
+     "むかしばなし",
+     "じんぶつ",
+     "人間"
+    ],
+    "en": [
+     "granny",
+     "grandmother",
+     "old woman",
+     "folktale",
+     "fairy tale",
+     "human",
+     "people"
+    ],
+    "ar": [
+     "عجوز",
+     "تيتة",
+     "حكاية"
+    ],
+    "de": [
+     "Großmutter",
+     "alte Frau",
+     "Märchen",
+     "Charakter"
+    ],
+    "es": [
+     "anciana",
+     "abuelita",
+     "cuento",
+     "gente"
+    ],
+    "ko": [
+     "할매",
+     "조모",
+     "옛날이야기",
+     "인물"
+    ],
+    "pt-BR": [
+     "avó",
+     "vovozinha",
+     "idosa",
+     "conto",
+     "gente"
+    ],
+    "zh-TW": [
+     "阿嬤",
+     "婆婆",
+     "童話"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -1896,6 +3381,63 @@
      "角色",
      "老爺爺",
      "人物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "おじいちゃん",
+     "祖父",
+     "そふ",
+     "老人",
+     "ももたろう",
+     "昔話",
+     "むかしばなし",
+     "じんぶつ",
+     "人間"
+    ],
+    "en": [
+     "grandfather",
+     "old man",
+     "folktale",
+     "fairy tale",
+     "human",
+     "people"
+    ],
+    "ar": [
+     "عجوز",
+     "جدو",
+     "حكاية"
+    ],
+    "de": [
+     "Großvater",
+     "alter Mann",
+     "Märchen",
+     "Charakter"
+    ],
+    "es": [
+     "anciano",
+     "abuelito",
+     "cuento",
+     "gente"
+    ],
+    "ko": [
+     "할배",
+     "노인",
+     "조부",
+     "옛날이야기",
+     "인물"
+    ],
+    "pt-BR": [
+     "avô",
+     "vovozinho",
+     "idoso",
+     "conto",
+     "gente"
+    ],
+    "zh-TW": [
+     "阿公",
+     "老翁",
+     "童話"
     ]
    },
    "author": "chronovis",
@@ -1975,6 +3517,66 @@
      "南瓜"
     ]
    },
+   "keywords": {
+    "ja": [
+     "南瓜",
+     "パンプキン",
+     "ジャックオランタン",
+     "お化け",
+     "こもの",
+     "ぎょうじ",
+     "イベント",
+     "お祝い",
+     "あき"
+    ],
+    "en": [
+     "spooky",
+     "holiday",
+     "celebration",
+     "fall"
+    ],
+    "ar": [
+     "قرع",
+     "رعب",
+     "احتفال",
+     "عيد",
+     "الخريف"
+    ],
+    "de": [
+     "gruselig",
+     "Fest",
+     "Feier",
+     "herbstlich"
+    ],
+    "es": [
+     "linterna",
+     "tenebroso",
+     "fiesta",
+     "celebración",
+     "otoñal"
+    ],
+    "ko": [
+     "잭오랜턴",
+     "유령",
+     "축제",
+     "기념일",
+     "단풍철"
+    ],
+    "pt-BR": [
+     "lanterna",
+     "jerimum",
+     "assustador",
+     "festa",
+     "celebração",
+     "outonal"
+    ],
+    "zh-TW": [
+     "南瓜頭",
+     "節日",
+     "慶典",
+     "秋季"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -2028,6 +3630,59 @@
      "光"
     ]
    },
+   "keywords": {
+    "ja": [
+     "ごこう",
+     "輝き",
+     "かがやき",
+     "神々しい",
+     "オーラ",
+     "えんしゅつ",
+     "効果",
+     "こうか",
+     "ひかり"
+    ],
+    "en": [
+     "aura",
+     "radiance",
+     "holy",
+     "glow",
+     "shine"
+    ],
+    "ar": [
+     "نور",
+     "مقدس",
+     "ضياء",
+     "لمعان"
+    ],
+    "de": [
+     "Heiligenschein",
+     "Leuchten",
+     "Glanz"
+    ],
+    "es": [
+     "sagrado",
+     "resplandor",
+     "brillo"
+    ],
+    "ko": [
+     "오라",
+     "광배",
+     "신성",
+     "광채"
+    ],
+    "pt-BR": [
+     "sagrado",
+     "brilho",
+     "clarão"
+    ],
+    "zh-TW": [
+     "光環",
+     "聖光",
+     "佛光",
+     "光線"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -2079,6 +3734,57 @@
     "zh-TW": [
      "道具",
      "房屋"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "おうち",
+     "一軒家",
+     "住宅",
+     "こもの",
+     "いえ",
+     "建物",
+     "たてもの"
+    ],
+    "en": [
+     "cottage",
+     "residence",
+     "home",
+     "building"
+    ],
+    "ar": [
+     "مسكن",
+     "بيت",
+     "دار"
+    ],
+    "de": [
+     "Wohnhaus",
+     "Häuschen",
+     "Gebäude",
+     "Heim"
+    ],
+    "es": [
+     "vivienda",
+     "hogar",
+     "edificio"
+    ],
+    "ko": [
+     "하우스",
+     "가옥",
+     "주택",
+     "건물"
+    ],
+    "pt-BR": [
+     "residência",
+     "moradia",
+     "lar",
+     "prédio"
+    ],
+    "zh-TW": [
+     "住宅",
+     "家屋",
+     "房子",
+     "屋子"
     ]
    },
    "author": "chronovis",
@@ -2140,6 +3846,48 @@
      "特效",
      "燈泡",
      "靈感"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "でんきゅう",
+     "アイデア",
+     "思いつき",
+     "発見",
+     "えんしゅつ",
+     "効果",
+     "こうか"
+    ],
+    "en": [
+     "lamp",
+     "eureka",
+     "inspiration"
+    ],
+    "ar": [
+     "لمبة",
+     "إلهام"
+    ],
+    "de": [
+     "Einfall"
+    ],
+    "es": [
+     "foco",
+     "ocurrencia",
+     "inspiración"
+    ],
+    "ko": [
+     "영감",
+     "번뜩",
+     "발견"
+    ],
+    "pt-BR": [
+     "sacada",
+     "inspiração"
+    ],
+    "zh-TW": [
+     "點子",
+     "想法",
+     "創意"
     ]
    },
    "author": "chronovis",
@@ -2209,6 +3957,68 @@
      "直向",
      "偵訊室",
      "室內"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "じんもんしつ",
+     "取調室",
+     "とりしらべしつ",
+     "取り調べ",
+     "はいけい",
+     "たてなが",
+     "しつない",
+     "部屋",
+     "へや"
+    ],
+    "en": [
+     "police room",
+     "questioning",
+     "background",
+     "scenery",
+     "vertical",
+     "inside"
+    ],
+    "ar": [
+     "استجواب",
+     "مشهد",
+     "عمودي"
+    ],
+    "de": [
+     "Vernehmung",
+     "Verhörzimmer",
+     "Kulisse",
+     "senkrecht",
+     "drinnen"
+    ],
+    "es": [
+     "comisaría",
+     "escenario",
+     "retrato",
+     "habitación",
+     "cuarto"
+    ],
+    "ko": [
+     "심문실",
+     "경찰서",
+     "백그라운드",
+     "세로형",
+     "방 안"
+    ],
+    "pt-BR": [
+     "delegacia",
+     "cenário",
+     "plano de fundo",
+     "retrato",
+     "quarto"
+    ],
+    "zh-TW": [
+     "審訊室",
+     "審問",
+     "佈景",
+     "縱向",
+     "房間",
+     "屋內"
     ]
    },
    "orientation": "portrait",
@@ -2282,6 +4092,62 @@
      "竹"
     ]
    },
+   "keywords": {
+    "ja": [
+     "かどまつ",
+     "松飾り",
+     "門飾り",
+     "こもの",
+     "ぎょうじ",
+     "イベント",
+     "お祝い",
+     "しょうがつ",
+     "お正月",
+     "元旦"
+    ],
+    "en": [
+     "pine decoration",
+     "holiday",
+     "celebration",
+     "oshogatsu"
+    ],
+    "ar": [
+     "زينة الصنوبر",
+     "احتفال",
+     "عيد",
+     "العام الجديد"
+    ],
+    "de": [
+     "Kiefernschmuck",
+     "Feier",
+     "Neujahrsfest"
+    ],
+    "es": [
+     "adorno de pino",
+     "fiesta",
+     "celebración"
+    ],
+    "ko": [
+     "소나무 장식",
+     "축제",
+     "기념일",
+     "설날",
+     "신년"
+    ],
+    "pt-BR": [
+     "enfeite de pinheiro",
+     "festa",
+     "celebração"
+    ],
+    "zh-TW": [
+     "松飾",
+     "年節裝飾",
+     "節日",
+     "慶典",
+     "元旦",
+     "過年"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -2351,6 +4217,62 @@
      "鏡餅"
     ]
    },
+   "keywords": {
+    "ja": [
+     "かがみもち",
+     "お餅",
+     "おもち",
+     "こもの",
+     "ぎょうじ",
+     "イベント",
+     "お祝い",
+     "しょうがつ",
+     "お正月",
+     "元旦"
+    ],
+    "en": [
+     "rice cake",
+     "holiday",
+     "celebration",
+     "oshogatsu"
+    ],
+    "ar": [
+     "كعك الأرز",
+     "احتفال",
+     "عيد",
+     "العام الجديد"
+    ],
+    "de": [
+     "Reiskuchen",
+     "Feier",
+     "Neujahrsfest"
+    ],
+    "es": [
+     "pastel de arroz",
+     "fiesta",
+     "celebración"
+    ],
+    "ko": [
+     "찰떡",
+     "축제",
+     "기념일",
+     "설날",
+     "신년"
+    ],
+    "pt-BR": [
+     "bolinho de arroz",
+     "festa",
+     "celebração"
+    ],
+    "zh-TW": [
+     "麻糬",
+     "年糕",
+     "節日",
+     "慶典",
+     "元旦",
+     "過年"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -2412,6 +4334,55 @@
      "食物"
     ]
    },
+   "keywords": {
+    "ja": [
+     "かつどん",
+     "どんぶり",
+     "とんかつ",
+     "こもの",
+     "たべもの",
+     "料理",
+     "ごはん"
+    ],
+    "en": [
+     "pork cutlet bowl",
+     "donburi",
+     "meal",
+     "dish"
+    ],
+    "ar": [
+     "أرز باللحم",
+     "أكل",
+     "وجبة"
+    ],
+    "de": [
+     "Schnitzelschale",
+     "Reisschüssel",
+     "Speise",
+     "Mahlzeit"
+    ],
+    "es": [
+     "bol de arroz con cerdo",
+     "alimento",
+     "plato"
+    ],
+    "ko": [
+     "가츠동",
+     "먹거리",
+     "요리"
+    ],
+    "pt-BR": [
+     "tigela de porco empanado",
+     "alimento",
+     "refeição"
+    ],
+    "zh-TW": [
+     "豬排飯",
+     "蓋飯",
+     "餐點",
+     "料理"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -2471,6 +4442,62 @@
      "道具",
      "節慶",
      "鯉魚旗"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "鯉のぼり",
+     "こどもの日",
+     "端午の節句",
+     "魚",
+     "こもの",
+     "ぎょうじ",
+     "イベント",
+     "お祝い"
+    ],
+    "en": [
+     "fish flags",
+     "childrens day",
+     "holiday",
+     "celebration"
+    ],
+    "ar": [
+     "يوم الأطفال",
+     "احتفال",
+     "عيد"
+    ],
+    "de": [
+     "Windsack",
+     "Kindertag",
+     "Fisch",
+     "Fest",
+     "Feier"
+    ],
+    "es": [
+     "carpas",
+     "día del niño",
+     "pez",
+     "fiesta",
+     "celebración"
+    ],
+    "ko": [
+     "어린이날",
+     "물고기",
+     "축제",
+     "기념일"
+    ],
+    "pt-BR": [
+     "carpas",
+     "dia das crianças",
+     "peixe",
+     "festa",
+     "celebração"
+    ],
+    "zh-TW": [
+     "兒童節",
+     "端午",
+     "節日",
+     "慶典"
     ]
    },
    "author": "chronovis",
@@ -2542,6 +4569,55 @@
      "食物"
     ]
    },
+   "keywords": {
+    "ja": [
+     "ていしょく",
+     "ランチ",
+     "昼食",
+     "おぼん",
+     "こもの",
+     "たべもの",
+     "料理",
+     "ごはん"
+    ],
+    "en": [
+     "set menu",
+     "dish"
+    ],
+    "ar": [
+     "أكل"
+    ],
+    "de": [
+     "Mittagessen",
+     "Tagesmenü",
+     "Speise",
+     "Mahlzeit"
+    ],
+    "es": [
+     "comida corrida",
+     "alimento",
+     "plato"
+    ],
+    "ko": [
+     "점심",
+     "백반",
+     "식판",
+     "먹거리",
+     "요리"
+    ],
+    "pt-BR": [
+     "marmita",
+     "alimento",
+     "refeição"
+    ],
+    "zh-TW": [
+     "午餐",
+     "套餐",
+     "餐盤",
+     "餐點",
+     "料理"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -2609,6 +4685,56 @@
      "季節",
      "楓葉",
      "秋天"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "紅葉",
+     "こうよう",
+     "かえで",
+     "楓",
+     "こもの",
+     "きせつ",
+     "あき"
+    ],
+    "en": [
+     "red leaf",
+     "seasonal",
+     "fall"
+    ],
+    "ar": [
+     "ورقة حمراء",
+     "أوراق الخريف",
+     "فصول"
+    ],
+    "de": [
+     "rotes Blatt",
+     "Ahornlaub",
+     "saisonal",
+     "herbstlich"
+    ],
+    "es": [
+     "hoja roja",
+     "temporada",
+     "otoñal"
+    ],
+    "ko": [
+     "단풍나무",
+     "붉은 잎",
+     "절기",
+     "단풍철"
+    ],
+    "pt-BR": [
+     "folha vermelha",
+     "ácer",
+     "temporada",
+     "outonal"
+    ],
+    "zh-TW": [
+     "紅葉",
+     "槭葉",
+     "時節",
+     "秋季"
     ]
    },
    "author": "chronovis",
@@ -2680,6 +4806,74 @@
      "人物"
     ]
    },
+   "keywords": {
+    "ja": [
+     "ももたろう",
+     "主人公",
+     "しゅじんこう",
+     "勇者",
+     "昔話",
+     "むかしばなし",
+     "おとこのこ",
+     "少年",
+     "しょうねん",
+     "じんぶつ",
+     "人間"
+    ],
+    "en": [
+     "hero",
+     "folktale",
+     "fairy tale",
+     "lad",
+     "kid",
+     "human",
+     "people"
+    ],
+    "ar": [
+     "بطل",
+     "حكاية",
+     "ولد"
+    ],
+    "de": [
+     "Held",
+     "Pfirsichjunge",
+     "Märchen",
+     "Charakter",
+     "Bub",
+     "Kind"
+    ],
+    "es": [
+     "héroe",
+     "protagonista",
+     "cuento",
+     "chico",
+     "muchacho",
+     "gente"
+    ],
+    "ko": [
+     "주인공",
+     "영웅",
+     "복숭아 소년",
+     "옛날이야기",
+     "인물"
+    ],
+    "pt-BR": [
+     "herói",
+     "protagonista",
+     "conto",
+     "garoto",
+     "moleque",
+     "gente"
+    ],
+    "zh-TW": [
+     "主角",
+     "英雄",
+     "勇者",
+     "童話",
+     "少年",
+     "男童"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -2747,6 +4941,58 @@
      "角色",
      "猴子",
      "動物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "おさる",
+     "猿ちゃん",
+     "お供",
+     "ももたろう",
+     "昔話",
+     "むかしばなし",
+     "どうぶつ",
+     "生き物",
+     "いきもの"
+    ],
+    "en": [
+     "ape",
+     "chimp",
+     "folktale",
+     "fairy tale"
+    ],
+    "ar": [
+     "سعدان",
+     "نسناس",
+     "حكاية",
+     "حيوانات"
+    ],
+    "de": [
+     "Äffchen",
+     "Primat",
+     "Märchen",
+     "Charakter"
+    ],
+    "es": [
+     "simio",
+     "chango",
+     "monito",
+     "cuento"
+    ],
+    "ko": [
+     "잔나비",
+     "옛날이야기"
+    ],
+    "pt-BR": [
+     "mico",
+     "símio",
+     "conto",
+     "bicho"
+    ],
+    "zh-TW": [
+     "小猴子",
+     "猿猴",
+     "童話"
     ]
    },
    "author": "chronovis",
@@ -2818,6 +5064,68 @@
      "學校"
     ]
    },
+   "keywords": {
+    "ja": [
+     "がっこう",
+     "つき",
+     "校舎",
+     "はいけい",
+     "たてなが",
+     "よる",
+     "夜中",
+     "深夜"
+    ],
+    "en": [
+     "schoolhouse",
+     "moonlight",
+     "background",
+     "scenery",
+     "vertical",
+     "nighttime",
+     "midnight"
+    ],
+    "ar": [
+     "مشهد",
+     "عمودي",
+     "ليلاً"
+    ],
+    "de": [
+     "Schulgebäude",
+     "Kulisse",
+     "senkrecht",
+     "nächtlich"
+    ],
+    "es": [
+     "colegio",
+     "escenario",
+     "retrato",
+     "nocturno"
+    ],
+    "ko": [
+     "달빛",
+     "교정",
+     "백그라운드",
+     "세로형",
+     "야간",
+     "한밤"
+    ],
+    "pt-BR": [
+     "colégio",
+     "cenário",
+     "plano de fundo",
+     "retrato",
+     "noturno"
+    ],
+    "zh-TW": [
+     "月亮",
+     "月光",
+     "校舍",
+     "佈景",
+     "縱向",
+     "晚上",
+     "夜裡"
+    ]
+   },
    "orientation": "portrait",
    "author": "chronovis",
    "created": "2026-12-26",
@@ -2871,6 +5179,50 @@
     "zh-TW": [
      "特效",
      "衝刺"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "走る",
+     "はしる",
+     "急ぐ",
+     "スピード線",
+     "えんしゅつ",
+     "効果",
+     "こうか"
+    ],
+    "en": [
+     "run",
+     "rush",
+     "speed lines"
+    ],
+    "ar": [
+     "سرعة",
+     "جري"
+    ],
+    "de": [
+     "Tempo",
+     "rennen",
+     "Geschwindigkeit"
+    ],
+    "es": [
+     "velocidad",
+     "correr",
+     "prisa"
+    ],
+    "ko": [
+     "속도",
+     "달리기",
+     "질주"
+    ],
+    "pt-BR": [
+     "velocidade",
+     "correr",
+     "pressa"
+    ],
+    "zh-TW": [
+     "奔跑",
+     "速度線"
     ]
    },
    "author": "chronovis",
@@ -2950,6 +5302,90 @@
      "道路"
     ]
    },
+   "keywords": {
+    "ja": [
+     "やまみち",
+     "峠",
+     "旅",
+     "ももたろう",
+     "昔話",
+     "むかしばなし",
+     "はいけい",
+     "たてなが",
+     "道路",
+     "どうろ"
+    ],
+    "en": [
+     "journey",
+     "mountain path",
+     "folktale",
+     "fairy tale",
+     "background",
+     "scenery",
+     "vertical",
+     "hills",
+     "trail"
+    ],
+    "ar": [
+     "رحلة",
+     "ممر جبلي",
+     "حكاية",
+     "مشهد",
+     "عمودي",
+     "تل",
+     "درب"
+    ],
+    "de": [
+     "Reise",
+     "Bergpfad",
+     "Märchen",
+     "Kulisse",
+     "senkrecht",
+     "Gebirge",
+     "Hügel",
+     "Straße"
+    ],
+    "es": [
+     "viaje",
+     "sendero de montaña",
+     "cuento",
+     "escenario",
+     "retrato",
+     "monte",
+     "colina",
+     "carretera"
+    ],
+    "ko": [
+     "여행",
+     "고갯길",
+     "옛날이야기",
+     "백그라운드",
+     "세로형",
+     "산맥",
+     "도로",
+     "오솔길"
+    ],
+    "pt-BR": [
+     "viagem",
+     "trilha na serra",
+     "conto",
+     "cenário",
+     "plano de fundo",
+     "retrato",
+     "monte",
+     "morro",
+     "caminho"
+    ],
+    "zh-TW": [
+     "山道",
+     "旅途",
+     "童話",
+     "佈景",
+     "縱向",
+     "山丘",
+     "小路"
+    ]
+   },
    "orientation": "portrait",
    "author": "chronovis",
    "created": "2026-12-26",
@@ -3019,6 +5455,76 @@
      "直向",
      "夜晚",
      "街道"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "よみち",
+     "夜道",
+     "まち",
+     "通り",
+     "はいけい",
+     "たてなが",
+     "よる",
+     "夜中",
+     "深夜"
+    ],
+    "en": [
+     "city",
+     "road",
+     "town",
+     "background",
+     "scenery",
+     "vertical",
+     "nighttime",
+     "midnight"
+    ],
+    "ar": [
+     "مدينة",
+     "طريق",
+     "مشهد",
+     "عمودي",
+     "ليلاً"
+    ],
+    "de": [
+     "Stadt",
+     "Gasse",
+     "Kulisse",
+     "senkrecht",
+     "nächtlich"
+    ],
+    "es": [
+     "ciudad",
+     "avenida",
+     "escenario",
+     "retrato",
+     "nocturno"
+    ],
+    "ko": [
+     "도시",
+     "길거리",
+     "골목",
+     "백그라운드",
+     "세로형",
+     "야간",
+     "한밤"
+    ],
+    "pt-BR": [
+     "cidade",
+     "avenida",
+     "cenário",
+     "plano de fundo",
+     "retrato",
+     "noturno"
+    ],
+    "zh-TW": [
+     "城市",
+     "街頭",
+     "巷子",
+     "佈景",
+     "縱向",
+     "晚上",
+     "夜裡"
     ]
    },
    "orientation": "portrait",
@@ -3100,6 +5606,87 @@
      "村莊"
     ]
    },
+   "keywords": {
+    "ja": [
+     "むら",
+     "集落",
+     "田舎",
+     "いなか",
+     "ももたろう",
+     "昔話",
+     "むかしばなし",
+     "はいけい",
+     "たてなが",
+     "よる",
+     "夜中",
+     "深夜"
+    ],
+    "en": [
+     "countryside",
+     "hamlet",
+     "folktale",
+     "fairy tale",
+     "background",
+     "scenery",
+     "vertical",
+     "nighttime",
+     "midnight"
+    ],
+    "ar": [
+     "ريف",
+     "بلدة",
+     "حكاية",
+     "مشهد",
+     "عمودي",
+     "ليلاً"
+    ],
+    "de": [
+     "Land",
+     "Weiler",
+     "Märchen",
+     "Kulisse",
+     "senkrecht",
+     "nächtlich"
+    ],
+    "es": [
+     "pueblo",
+     "campo",
+     "cuento",
+     "escenario",
+     "retrato",
+     "nocturno"
+    ],
+    "ko": [
+     "시골",
+     "농촌",
+     "동네",
+     "옛날이야기",
+     "백그라운드",
+     "세로형",
+     "야간",
+     "한밤"
+    ],
+    "pt-BR": [
+     "aldeia",
+     "interior",
+     "campo",
+     "conto",
+     "cenário",
+     "plano de fundo",
+     "retrato",
+     "noturno"
+    ],
+    "zh-TW": [
+     "鄉村",
+     "村落",
+     "鄉下",
+     "童話",
+     "佈景",
+     "縱向",
+     "晚上",
+     "夜裡"
+    ]
+   },
    "orientation": "portrait",
    "author": "chronovis",
    "created": "2026-12-26",
@@ -3171,6 +5758,61 @@
      "怪物"
     ]
    },
+   "keywords": {
+    "ja": [
+     "おに",
+     "角",
+     "悪役",
+     "ももたろう",
+     "昔話",
+     "むかしばなし"
+    ],
+    "en": [
+     "demon",
+     "oni",
+     "troll",
+     "devil",
+     "folktale",
+     "fairy tale"
+    ],
+    "ar": [
+     "عفريت",
+     "شيطان",
+     "شرير",
+     "حكاية"
+    ],
+    "de": [
+     "Dämon",
+     "Teufel",
+     "Bösewicht",
+     "Märchen",
+     "Charakter"
+    ],
+    "es": [
+     "demonio",
+     "diablo",
+     "villano",
+     "cuento"
+    ],
+    "ko": [
+     "악마",
+     "귀신",
+     "악당",
+     "옛날이야기"
+    ],
+    "pt-BR": [
+     "demônio",
+     "diabo",
+     "vilão",
+     "conto"
+    ],
+    "zh-TW": [
+     "惡鬼",
+     "惡魔",
+     "反派",
+     "童話"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -3238,6 +5880,51 @@
      "警車",
      "警察",
      "交通工具"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "けいさつ車",
+     "警察車両",
+     "パトロール",
+     "サイレン",
+     "こもの",
+     "おまわりさん"
+    ],
+    "en": [
+     "cruiser",
+     "siren",
+     "cop",
+     "officer"
+    ],
+    "ar": [
+     "دورية",
+     "صفارة",
+     "ضابط"
+    ],
+    "de": [
+     "Polizeiauto",
+     "Sirene",
+     "Polizist"
+    ],
+    "es": [
+     "sirena",
+     "agente"
+    ],
+    "ko": [
+     "순찰차",
+     "사이렌",
+     "순경"
+    ],
+    "pt-BR": [
+     "carro de polícia",
+     "sirene",
+     "guarda"
+    ],
+    "zh-TW": [
+     "巡邏車",
+     "警笛",
+     "員警"
     ]
    },
    "author": "chronovis",
@@ -3309,6 +5996,48 @@
      "水果"
     ]
    },
+   "keywords": {
+    "ja": [
+     "白桃",
+     "フルーツ",
+     "ももたろう",
+     "昔話",
+     "むかしばなし",
+     "こもの"
+    ],
+    "en": [
+     "fruits",
+     "folktale",
+     "fairy tale"
+    ],
+    "ar": [
+     "دراق",
+     "فواكه",
+     "حكاية"
+    ],
+    "de": [
+     "Früchte",
+     "Märchen"
+    ],
+    "es": [
+     "durazno",
+     "frutas",
+     "cuento"
+    ],
+    "ko": [
+     "피치",
+     "과실",
+     "옛날이야기"
+    ],
+    "pt-BR": [
+     "frutas",
+     "conto"
+    ],
+    "zh-TW": [
+     "水蜜桃",
+     "童話"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -3378,6 +6107,56 @@
      "動物"
     ]
    },
+   "keywords": {
+    "ja": [
+     "雉",
+     "鳥",
+     "とり",
+     "お供",
+     "ももたろう",
+     "昔話",
+     "むかしばなし",
+     "どうぶつ",
+     "生き物",
+     "いきもの"
+    ],
+    "en": [
+     "bird",
+     "folktale",
+     "fairy tale"
+    ],
+    "ar": [
+     "طيور",
+     "حكاية",
+     "حيوانات"
+    ],
+    "de": [
+     "Vogel",
+     "Märchen",
+     "Charakter"
+    ],
+    "es": [
+     "ave",
+     "pájaro",
+     "cuento"
+    ],
+    "ko": [
+     "새",
+     "장끼",
+     "옛날이야기"
+    ],
+    "pt-BR": [
+     "ave",
+     "pássaro",
+     "conto",
+     "bicho"
+    ],
+    "zh-TW": [
+     "鳥",
+     "野雞",
+     "童話"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -3437,6 +6216,64 @@
      "道具",
      "樹",
      "針葉樹"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "まつ",
+     "森",
+     "もり",
+     "常緑樹",
+     "こもの",
+     "じゅもく",
+     "しんようじゅ",
+     "もみの木",
+     "松"
+    ],
+    "en": [
+     "evergreen",
+     "forest",
+     "plant",
+     "pine",
+     "fir"
+    ],
+    "ar": [
+     "غابة",
+     "دائمة الخضرة",
+     "أشجار"
+    ],
+    "de": [
+     "Wald",
+     "immergrün",
+     "Bäume",
+     "Fichte",
+     "Kiefer"
+    ],
+    "es": [
+     "bosque",
+     "perenne",
+     "planta",
+     "abeto"
+    ],
+    "ko": [
+     "상록수",
+     "숲",
+     "수목",
+     "소나무",
+     "전나무"
+    ],
+    "pt-BR": [
+     "floresta",
+     "sempre-verde",
+     "planta",
+     "abeto"
+    ],
+    "zh-TW": [
+     "森林",
+     "常綠樹",
+     "樹木",
+     "松樹",
+     "杉樹"
     ]
    },
    "author": "chronovis",
@@ -3500,6 +6337,49 @@
      "警察"
     ]
    },
+   "keywords": {
+    "ja": [
+     "けいかんの帽子",
+     "制帽",
+     "ぼうし",
+     "こもの",
+     "けいさつ",
+     "おまわりさん"
+    ],
+    "en": [
+     "officer hat",
+     "uniform",
+     "cop"
+    ],
+    "ar": [
+     "طاقية",
+     "زي رسمي",
+     "ضابط"
+    ],
+    "de": [
+     "Kappe",
+     "Polizist"
+    ],
+    "es": [
+     "quepis",
+     "uniforme",
+     "agente"
+    ],
+    "ko": [
+     "제모",
+     "제복",
+     "순경"
+    ],
+    "pt-BR": [
+     "boné",
+     "uniforme",
+     "guarda"
+    ],
+    "zh-TW": [
+     "制服",
+     "員警"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -3551,6 +6431,53 @@
     "zh-TW": [
      "特效",
      "放射"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "ほうしゃ",
+     "驚き",
+     "おどろき",
+     "注目",
+     "ピカッ",
+     "集中線",
+     "えんしゅつ",
+     "効果",
+     "こうか"
+    ],
+    "en": [
+     "surprise",
+     "burst",
+     "attention"
+    ],
+    "ar": [
+     "مفاجأة",
+     "دهشة",
+     "انتباه"
+    ],
+    "de": [
+     "Überraschung",
+     "Achtung"
+    ],
+    "es": [
+     "sorpresa",
+     "atención",
+     "destello"
+    ],
+    "ko": [
+     "놀람",
+     "강조",
+     "깜짝"
+    ],
+    "pt-BR": [
+     "surpresa",
+     "susto",
+     "destaque"
+    ],
+    "zh-TW": [
+     "驚訝",
+     "驚嘆",
+     "強調"
     ]
    },
    "author": "chronovis",
@@ -3614,6 +6541,46 @@
      "雲"
     ]
    },
+   "keywords": {
+    "ja": [
+     "にじ",
+     "雨上がり",
+     "空",
+     "そら",
+     "えんしゅつ",
+     "効果",
+     "こうか"
+    ],
+    "en": [
+     "sky",
+     "after rain",
+     "colorful"
+    ],
+    "ar": [
+     "سماء",
+     "ألوان"
+    ],
+    "de": [
+     "Himmel",
+     "bunt"
+    ],
+    "es": [
+     "cielo",
+     "colores"
+    ],
+    "ko": [
+     "하늘",
+     "색동"
+    ],
+    "pt-BR": [
+     "céu",
+     "colorido"
+    ],
+    "zh-TW": [
+     "天空",
+     "七彩"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -3673,6 +6640,39 @@
      "道具",
      "旗子",
      "紅色"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "あかいはた",
+     "フラッグ",
+     "こもの"
+    ],
+    "en": [
+     "banner",
+     "pennant"
+    ],
+    "ar": [
+     "راية",
+     "بيرق"
+    ],
+    "de": [
+     "Fahne"
+    ],
+    "es": [
+     "banderín",
+     "estandarte"
+    ],
+    "ko": [
+     "붉은 깃발"
+    ],
+    "pt-BR": [
+     "estandarte",
+     "flâmula"
+    ],
+    "zh-TW": [
+     "紅旗",
+     "旗幟"
     ]
    },
    "author": "chronovis",
@@ -3752,6 +6752,94 @@
      "山"
     ]
    },
+   "keywords": {
+    "ja": [
+     "かわべ",
+     "河原",
+     "かわら",
+     "せんたく",
+     "洗濯",
+     "ももたろう",
+     "昔話",
+     "むかしばなし",
+     "はいけい",
+     "たてなが",
+     "やま"
+    ],
+    "en": [
+     "riverbank",
+     "water",
+     "laundry",
+     "folktale",
+     "fairy tale",
+     "background",
+     "scenery",
+     "vertical",
+     "stream",
+     "hills"
+    ],
+    "ar": [
+     "ماء",
+     "شاطئ النهر",
+     "حكاية",
+     "مشهد",
+     "عمودي",
+     "جدول",
+     "تل"
+    ],
+    "de": [
+     "Wasser",
+     "Märchen",
+     "Kulisse",
+     "senkrecht",
+     "Bach",
+     "Gebirge",
+     "Hügel"
+    ],
+    "es": [
+     "ribera",
+     "agua",
+     "cuento",
+     "escenario",
+     "retrato",
+     "arroyo",
+     "monte",
+     "colina"
+    ],
+    "ko": [
+     "냇가",
+     "강변",
+     "빨래터",
+     "옛날이야기",
+     "백그라운드",
+     "세로형",
+     "하천",
+     "시내",
+     "산맥"
+    ],
+    "pt-BR": [
+     "margem",
+     "água",
+     "ribeirinha",
+     "conto",
+     "cenário",
+     "plano de fundo",
+     "retrato",
+     "riacho",
+     "monte",
+     "morro"
+    ],
+    "zh-TW": [
+     "河岸",
+     "溪邊",
+     "洗衣",
+     "童話",
+     "佈景",
+     "縱向",
+     "溪流",
+     "山丘"
+    ]
+   },
    "orientation": "portrait",
    "author": "chronovis",
    "created": "2026-12-26",
@@ -3815,6 +6903,63 @@
      "樹"
     ]
    },
+   "keywords": {
+    "ja": [
+     "まるいき",
+     "緑",
+     "みどり",
+     "広葉樹",
+     "ももたろう",
+     "昔話",
+     "むかしばなし",
+     "こもの",
+     "じゅもく"
+    ],
+    "en": [
+     "leafy tree",
+     "green",
+     "bush",
+     "folktale",
+     "fairy tale",
+     "plant"
+    ],
+    "ar": [
+     "أخضر",
+     "خضرة",
+     "حكاية",
+     "أشجار"
+    ],
+    "de": [
+     "Laubbaum",
+     "grün",
+     "Märchen",
+     "Bäume"
+    ],
+    "es": [
+     "árbol frondoso",
+     "verde",
+     "cuento",
+     "planta"
+    ],
+    "ko": [
+     "녹음",
+     "활엽수",
+     "옛날이야기",
+     "수목"
+    ],
+    "pt-BR": [
+     "árvore frondosa",
+     "verde",
+     "conto",
+     "planta"
+    ],
+    "zh-TW": [
+     "綠樹",
+     "闊葉樹",
+     "童話",
+     "樹木"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -3876,6 +7021,38 @@
      "監控"
     ]
    },
+   "keywords": {
+    "ja": [
+     "監視カメラ",
+     "かんしカメラ",
+     "ぼうはん",
+     "こもの"
+    ],
+    "en": [
+     "cctv",
+     "surveillance"
+    ],
+    "ar": [
+     "أمان"
+    ],
+    "de": [
+     "Videoüberwachung"
+    ],
+    "es": [
+     "videovigilancia"
+    ],
+    "ko": [
+     "감시 카메라"
+    ],
+    "pt-BR": [
+     "cftv",
+     "vigilância"
+    ],
+    "zh-TW": [
+     "攝影鏡頭",
+     "監視器"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -3927,6 +7104,50 @@
     "zh-TW": [
      "特效",
      "煙霧"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "けむり",
+     "もくもく",
+     "湯気",
+     "爆発",
+     "ポン",
+     "えんしゅつ",
+     "効果",
+     "こうか"
+    ],
+    "en": [
+     "steam",
+     "poof",
+     "explosion"
+    ],
+    "ar": [
+     "بخار",
+     "انفجار",
+     "غيمة"
+    ],
+    "de": [
+     "Dampf",
+     "Qualm"
+    ],
+    "es": [
+     "vapor",
+     "nube"
+    ],
+    "ko": [
+     "수증기",
+     "폭발",
+     "펑"
+    ],
+    "pt-BR": [
+     "vapor",
+     "explosão",
+     "nuvem"
+    ],
+    "zh-TW": [
+     "蒸氣",
+     "爆炸"
     ]
    },
    "author": "chronovis",
@@ -4006,6 +7227,59 @@
      "雪人"
     ]
    },
+   "keywords": {
+    "ja": [
+     "ゆきだるま",
+     "ゆきあそび",
+     "こもの",
+     "きせつ",
+     "ふゆ",
+     "寒い",
+     "さむい",
+     "積雪"
+    ],
+    "en": [
+     "snow man",
+     "seasonal",
+     "cold",
+     "snowy"
+    ],
+    "ar": [
+     "فصول",
+     "برد",
+     "ثلوج"
+    ],
+    "de": [
+     "Schneefigur",
+     "saisonal",
+     "kalt",
+     "verschneit"
+    ],
+    "es": [
+     "mono de nieve",
+     "temporada",
+     "frío",
+     "nevado"
+    ],
+    "ko": [
+     "스노우맨",
+     "절기",
+     "추위",
+     "눈밭"
+    ],
+    "pt-BR": [
+     "homem de neve",
+     "temporada",
+     "frio",
+     "nevado"
+    ],
+    "zh-TW": [
+     "堆雪人",
+     "時節",
+     "寒冷",
+     "下雪"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -4073,6 +7347,70 @@
      "房屋",
      "雪",
      "冬天"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "ゆきのいえ",
+     "雪国",
+     "冬景色",
+     "こもの",
+     "建物",
+     "たてもの",
+     "積雪",
+     "ふゆ",
+     "寒い",
+     "さむい"
+    ],
+    "en": [
+     "snow cabin",
+     "home",
+     "building",
+     "cold season"
+    ],
+    "ar": [
+     "كوخ ثلجي",
+     "بيت",
+     "دار",
+     "ثلوج",
+     "برد"
+    ],
+    "de": [
+     "Winterhaus",
+     "Schneehütte",
+     "Gebäude",
+     "Heim",
+     "kalt"
+    ],
+    "es": [
+     "cabaña nevada",
+     "hogar",
+     "edificio",
+     "nevado",
+     "frío"
+    ],
+    "ko": [
+     "설경",
+     "겨울집",
+     "주택",
+     "건물",
+     "눈밭",
+     "추위"
+    ],
+    "pt-BR": [
+     "cabana na neve",
+     "lar",
+     "prédio",
+     "nevado",
+     "frio"
+    ],
+    "zh-TW": [
+     "雪屋",
+     "雪景",
+     "房子",
+     "屋子",
+     "下雪",
+     "寒冷"
     ]
    },
    "author": "chronovis",
@@ -4152,6 +7490,74 @@
      "冬天"
     ]
    },
+   "keywords": {
+    "ja": [
+     "ゆきのき",
+     "樹氷",
+     "冬の森",
+     "こもの",
+     "じゅもく",
+     "しんようじゅ",
+     "もみの木",
+     "松",
+     "積雪",
+     "ふゆ",
+     "寒い",
+     "さむい"
+    ],
+    "en": [
+     "snowy fir",
+     "frost",
+     "plant",
+     "pine",
+     "cold season"
+    ],
+    "ar": [
+     "صقيع",
+     "أشجار",
+     "دائمة الخضرة",
+     "ثلوج",
+     "برد"
+    ],
+    "de": [
+     "Raureif",
+     "Winterwald",
+     "Bäume",
+     "Fichte",
+     "Kiefer",
+     "kalt"
+    ],
+    "es": [
+     "abeto nevado",
+     "escarcha",
+     "planta",
+     "frío"
+    ],
+    "ko": [
+     "설송",
+     "눈꽃",
+     "수목",
+     "소나무",
+     "전나무",
+     "눈밭",
+     "추위"
+    ],
+    "pt-BR": [
+     "geada",
+     "abeto nevado",
+     "planta",
+     "frio"
+    ],
+    "zh-TW": [
+     "雪松",
+     "樹冰",
+     "樹木",
+     "松樹",
+     "杉樹",
+     "下雪",
+     "寒冷"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -4203,6 +7609,52 @@
     "zh-TW": [
      "特效",
      "閃亮"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "ピカピカ",
+     "輝き",
+     "かがやき",
+     "星",
+     "えんしゅつ",
+     "効果",
+     "こうか"
+    ],
+    "en": [
+     "glitter",
+     "twinkle",
+     "star",
+     "shine"
+    ],
+    "ar": [
+     "لمعان",
+     "نجوم",
+     "تألق"
+    ],
+    "de": [
+     "Glitzern",
+     "Sterne",
+     "Glanz"
+    ],
+    "es": [
+     "brillitos",
+     "estrellas",
+     "chispas"
+    ],
+    "ko": [
+     "별",
+     "빛남",
+     "블링블링"
+    ],
+    "pt-BR": [
+     "cintilação",
+     "estrelas"
+    ],
+    "zh-TW": [
+     "星星",
+     "閃光",
+     "亮晶晶"
     ]
    },
    "author": "chronovis",
@@ -4266,6 +7718,57 @@
      "舞台"
     ]
    },
+   "keywords": {
+    "ja": [
+     "舞台照明",
+     "ステージ",
+     "注目",
+     "えんしゅつ",
+     "効果",
+     "こうか",
+     "ひかり"
+    ],
+    "en": [
+     "limelight",
+     "theater",
+     "glow",
+     "shine"
+    ],
+    "ar": [
+     "إضاءة",
+     "أضواء المسرح",
+     "ضياء",
+     "لمعان"
+    ],
+    "de": [
+     "Rampenlicht",
+     "Leuchten",
+     "Glanz"
+    ],
+    "es": [
+     "reflector",
+     "teatro",
+     "resplandor",
+     "brillo"
+    ],
+    "ko": [
+     "조명",
+     "극장",
+     "광채"
+    ],
+    "pt-BR": [
+     "refletor",
+     "teatro",
+     "brilho",
+     "clarão"
+    ],
+    "zh-TW": [
+     "舞台燈",
+     "燈光",
+     "劇場",
+     "光線"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -4325,6 +7828,52 @@
      "道具",
      "路燈",
      "夜晚"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "がいとう",
+     "外灯",
+     "街路灯",
+     "がいろとう",
+     "こもの",
+     "よる",
+     "夜中",
+     "深夜"
+    ],
+    "en": [
+     "lamp post",
+     "streetlight",
+     "nighttime",
+     "midnight"
+    ],
+    "ar": [
+     "عمود إنارة",
+     "ليلاً"
+    ],
+    "de": [
+     "Straßenlicht",
+     "nächtlich"
+    ],
+    "es": [
+     "alumbrado",
+     "nocturno"
+    ],
+    "ko": [
+     "보안등",
+     "길거리 조명",
+     "야간",
+     "한밤"
+    ],
+    "pt-BR": [
+     "lampião",
+     "noturno"
+    ],
+    "zh-TW": [
+     "街燈",
+     "電燈桿",
+     "晚上",
+     "夜裡"
     ]
    },
    "author": "chronovis",
@@ -4404,6 +7953,61 @@
      "夏天"
     ]
    },
+   "keywords": {
+    "ja": [
+     "向日葵",
+     "黄色",
+     "こもの",
+     "きせつ",
+     "はな",
+     "お花",
+     "なつ"
+    ],
+    "en": [
+     "yellow flower",
+     "seasonal",
+     "blossom",
+     "floral",
+     "summertime"
+    ],
+    "ar": [
+     "زهرة صفراء",
+     "عباد الشمس",
+     "فصول",
+     "أزهار",
+     "الصيف"
+    ],
+    "de": [
+     "gelbe Blume",
+     "saisonal",
+     "Blüte",
+     "sommerlich"
+    ],
+    "es": [
+     "flor amarilla",
+     "mirasol",
+     "temporada",
+     "veraniego"
+    ],
+    "ko": [
+     "노란 꽃",
+     "절기",
+     "꽃송이",
+     "여름철"
+    ],
+    "pt-BR": [
+     "flor amarela",
+     "temporada",
+     "veranil"
+    ],
+    "zh-TW": [
+     "太陽花",
+     "葵花",
+     "時節",
+     "花朵",
+     "夏季"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -4481,6 +8085,86 @@
      "山"
     ]
    },
+   "keywords": {
+    "ja": [
+     "あさやけ",
+     "日の出",
+     "ひので",
+     "ももたろう",
+     "昔話",
+     "むかしばなし",
+     "はいけい",
+     "たてなが",
+     "やま"
+    ],
+    "en": [
+     "dawn",
+     "morning",
+     "daybreak",
+     "folktale",
+     "fairy tale",
+     "background",
+     "scenery",
+     "vertical",
+     "hills"
+    ],
+    "ar": [
+     "فجر",
+     "صباح",
+     "حكاية",
+     "مشهد",
+     "عمودي",
+     "تل"
+    ],
+    "de": [
+     "Morgenrot",
+     "Dämmerung",
+     "Märchen",
+     "Kulisse",
+     "senkrecht",
+     "Gebirge",
+     "Hügel"
+    ],
+    "es": [
+     "alba",
+     "mañana",
+     "aurora",
+     "cuento",
+     "escenario",
+     "retrato",
+     "monte",
+     "colina"
+    ],
+    "ko": [
+     "새벽",
+     "아침",
+     "해돋이",
+     "옛날이야기",
+     "백그라운드",
+     "세로형",
+     "산맥"
+    ],
+    "pt-BR": [
+     "aurora",
+     "alvorada",
+     "manhã",
+     "conto",
+     "cenário",
+     "plano de fundo",
+     "retrato",
+     "monte",
+     "morro"
+    ],
+    "zh-TW": [
+     "黎明",
+     "早晨",
+     "朝霞",
+     "童話",
+     "佈景",
+     "縱向",
+     "山丘"
+    ]
+   },
    "orientation": "portrait",
    "author": "chronovis",
    "created": "2026-12-26",
@@ -4534,6 +8218,49 @@
     "zh-TW": [
      "特效",
      "汗水"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "焦り",
+     "あせる",
+     "冷や汗",
+     "しずく",
+     "えんしゅつ",
+     "効果",
+     "こうか"
+    ],
+    "en": [
+     "nervous",
+     "anxious",
+     "water drop"
+    ],
+    "ar": [
+     "توتر",
+     "قلق",
+     "قطرة"
+    ],
+    "de": [
+     "nervös",
+     "Stress"
+    ],
+    "es": [
+     "nervios",
+     "apuro"
+    ],
+    "ko": [
+     "식은땀",
+     "당황",
+     "물방울"
+    ],
+    "pt-BR": [
+     "nervoso",
+     "aflição"
+    ],
+    "zh-TW": [
+     "冷汗",
+     "緊張",
+     "水滴"
     ]
    },
    "author": "chronovis",
@@ -4605,6 +8332,73 @@
      "夏天"
     ]
    },
+   "keywords": {
+    "ja": [
+     "たなばた",
+     "ささ",
+     "短冊",
+     "たんざく",
+     "星祭り",
+     "こもの",
+     "ぎょうじ",
+     "イベント",
+     "お祝い",
+     "なつ"
+    ],
+    "en": [
+     "wishes",
+     "star festival",
+     "bamboo",
+     "holiday",
+     "celebration",
+     "summertime"
+    ],
+    "ar": [
+     "أمنيات",
+     "خيزران",
+     "احتفال",
+     "عيد",
+     "الصيف"
+    ],
+    "de": [
+     "Sternenfest",
+     "Wunschzettel",
+     "Bambus",
+     "Feier",
+     "sommerlich"
+    ],
+    "es": [
+     "deseos",
+     "festival de las estrellas",
+     "bambú",
+     "fiesta",
+     "celebración",
+     "veraniego"
+    ],
+    "ko": [
+     "소원",
+     "별 축제",
+     "조릿대",
+     "기념일",
+     "여름철"
+    ],
+    "pt-BR": [
+     "desejos",
+     "festival das estrelas",
+     "bambu",
+     "festa",
+     "celebração",
+     "veranil"
+    ],
+    "zh-TW": [
+     "許願",
+     "星祭",
+     "笹竹",
+     "節日",
+     "慶典",
+     "夏季"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -4672,6 +8466,60 @@
      "玩具貴賓",
      "狗",
      "動物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "小型犬",
+     "こがたけん",
+     "ペット",
+     "いぬ",
+     "わんこ",
+     "どうぶつ",
+     "生き物",
+     "いきもの"
+    ],
+    "en": [
+     "small dog",
+     "pet",
+     "puppy",
+     "doggy"
+    ],
+    "ar": [
+     "كلب صغير",
+     "جرو",
+     "حيوانات"
+    ],
+    "de": [
+     "kleiner Hund",
+     "Haustier",
+     "Charakter",
+     "Hündchen",
+     "Welpe"
+    ],
+    "es": [
+     "perro pequeño",
+     "mascota",
+     "cachorro",
+     "perrito"
+    ],
+    "ko": [
+     "애완견",
+     "강아지",
+     "멍멍이"
+    ],
+    "pt-BR": [
+     "cachorrinho",
+     "cão pequeno",
+     "filhote",
+     "bicho"
+    ],
+    "zh-TW": [
+     "貴賓狗",
+     "泰迪",
+     "寵物",
+     "小狗",
+     "狗狗"
     ]
    },
    "author": "chronovis",
@@ -4751,6 +8599,84 @@
      "賞月"
     ]
    },
+   "keywords": {
+    "ja": [
+     "つきみ",
+     "だんご",
+     "お月見",
+     "十五夜",
+     "こもの",
+     "ぎょうじ",
+     "イベント",
+     "お祝い",
+     "あき",
+     "たべもの",
+     "料理",
+     "ごはん"
+    ],
+    "en": [
+     "dumplings",
+     "mid-autumn",
+     "moon festival",
+     "holiday",
+     "celebration",
+     "fall",
+     "meal",
+     "dish"
+    ],
+    "ar": [
+     "حلوى",
+     "احتفال",
+     "عيد",
+     "الخريف",
+     "أكل",
+     "وجبة"
+    ],
+    "de": [
+     "Reisbällchen",
+     "Mondfest",
+     "Klöße",
+     "Feier",
+     "herbstlich",
+     "Speise",
+     "Mahlzeit"
+    ],
+    "es": [
+     "bolitas de arroz",
+     "luna llena",
+     "fiesta",
+     "celebración",
+     "otoñal",
+     "alimento",
+     "plato"
+    ],
+    "ko": [
+     "추석",
+     "꼬치",
+     "축제",
+     "기념일",
+     "단풍철",
+     "먹거리",
+     "요리"
+    ],
+    "pt-BR": [
+     "bolinhos",
+     "festa da lua",
+     "celebração",
+     "outonal",
+     "alimento",
+     "refeição"
+    ],
+    "zh-TW": [
+     "中秋",
+     "丸子",
+     "節日",
+     "慶典",
+     "秋季",
+     "餐點",
+     "料理"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -4820,6 +8746,72 @@
      "冬天"
     ]
    },
+   "keywords": {
+    "ja": [
+     "マフラー",
+     "子供",
+     "こども",
+     "おとこのこ",
+     "少年",
+     "しょうねん",
+     "じんぶつ",
+     "人間",
+     "ふゆ",
+     "寒い",
+     "さむい"
+    ],
+    "en": [
+     "child",
+     "scarf",
+     "lad",
+     "kid",
+     "human",
+     "people",
+     "cold season"
+    ],
+    "ar": [
+     "طفل",
+     "وشاح",
+     "ولد",
+     "برد"
+    ],
+    "de": [
+     "Schal",
+     "Charakter",
+     "Bub",
+     "Kind",
+     "kalt"
+    ],
+    "es": [
+     "bufanda",
+     "chico",
+     "muchacho",
+     "gente",
+     "frío"
+    ],
+    "ko": [
+     "어린이",
+     "목도리",
+     "소년",
+     "인물",
+     "추위"
+    ],
+    "pt-BR": [
+     "criança",
+     "cachecol",
+     "garoto",
+     "moleque",
+     "gente",
+     "frio"
+    ],
+    "zh-TW": [
+     "小孩",
+     "圍巾",
+     "少年",
+     "男童",
+     "寒冷"
+    ]
+   },
    "author": "chronovis",
    "created": "2026-12-26",
    "license": "CC0-1.0",
@@ -4887,6 +8879,72 @@
      "女孩",
      "人物",
      "冬天"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "マフラー",
+     "子供",
+     "こども",
+     "おんなのこ",
+     "少女",
+     "しょうじょ",
+     "じんぶつ",
+     "人間",
+     "ふゆ",
+     "寒い",
+     "さむい"
+    ],
+    "en": [
+     "child",
+     "scarf",
+     "lass",
+     "kid",
+     "human",
+     "people",
+     "cold season"
+    ],
+    "ar": [
+     "طفلة",
+     "وشاح",
+     "بنت",
+     "برد"
+    ],
+    "de": [
+     "Schal",
+     "Charakter",
+     "Kind",
+     "Mädel",
+     "kalt"
+    ],
+    "es": [
+     "bufanda",
+     "chica",
+     "muchacha",
+     "gente",
+     "frío"
+    ],
+    "ko": [
+     "어린이",
+     "목도리",
+     "소녀",
+     "인물",
+     "추위"
+    ],
+    "pt-BR": [
+     "criança",
+     "cachecol",
+     "garota",
+     "moça",
+     "gente",
+     "frio"
+    ],
+    "zh-TW": [
+     "小孩",
+     "圍巾",
+     "少女",
+     "女童",
+     "寒冷"
     ]
    },
    "author": "chronovis",

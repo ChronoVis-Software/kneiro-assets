@@ -46,6 +46,59 @@
    "光"
   ]
  },
+ "keywords": {
+  "ja": [
+   "ごこう",
+   "輝き",
+   "かがやき",
+   "神々しい",
+   "オーラ",
+   "えんしゅつ",
+   "効果",
+   "こうか",
+   "ひかり"
+  ],
+  "en": [
+   "aura",
+   "radiance",
+   "holy",
+   "glow",
+   "shine"
+  ],
+  "ar": [
+   "نور",
+   "مقدس",
+   "ضياء",
+   "لمعان"
+  ],
+  "de": [
+   "Heiligenschein",
+   "Leuchten",
+   "Glanz"
+  ],
+  "es": [
+   "sagrado",
+   "resplandor",
+   "brillo"
+  ],
+  "ko": [
+   "오라",
+   "광배",
+   "신성",
+   "광채"
+  ],
+  "pt-BR": [
+   "sagrado",
+   "brilho",
+   "clarão"
+  ],
+  "zh-TW": [
+   "光環",
+   "聖光",
+   "佛光",
+   "光線"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

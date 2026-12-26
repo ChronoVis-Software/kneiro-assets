@@ -54,6 +54,40 @@
    "商店"
   ]
  },
+ "keywords": {
+  "ja": [
+   "かいけい",
+   "お会計",
+   "キャッシャー",
+   "こもの"
+  ],
+  "en": [
+   "checkout",
+   "till",
+   "cashier"
+  ],
+  "ar": [
+   "صندوق النقود"
+  ],
+  "de": [
+   "Ladenkasse",
+   "Kassierer"
+  ],
+  "es": [
+   "cajero"
+  ],
+  "ko": [
+   "캐셔",
+   "포스기"
+  ],
+  "pt-BR": [
+   "máquina registradora"
+  ],
+  "zh-TW": [
+   "收款機",
+   "結帳"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

@@ -54,6 +54,39 @@
    "紅色"
   ]
  },
+ "keywords": {
+  "ja": [
+   "あかいはた",
+   "フラッグ",
+   "こもの"
+  ],
+  "en": [
+   "banner",
+   "pennant"
+  ],
+  "ar": [
+   "راية",
+   "بيرق"
+  ],
+  "de": [
+   "Fahne"
+  ],
+  "es": [
+   "banderín",
+   "estandarte"
+  ],
+  "ko": [
+   "붉은 깃발"
+  ],
+  "pt-BR": [
+   "estandarte",
+   "flâmula"
+  ],
+  "zh-TW": [
+   "紅旗",
+   "旗幟"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

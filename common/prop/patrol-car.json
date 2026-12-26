@@ -62,6 +62,51 @@
    "交通工具"
   ]
  },
+ "keywords": {
+  "ja": [
+   "けいさつ車",
+   "警察車両",
+   "パトロール",
+   "サイレン",
+   "こもの",
+   "おまわりさん"
+  ],
+  "en": [
+   "cruiser",
+   "siren",
+   "cop",
+   "officer"
+  ],
+  "ar": [
+   "دورية",
+   "صفارة",
+   "ضابط"
+  ],
+  "de": [
+   "Polizeiauto",
+   "Sirene",
+   "Polizist"
+  ],
+  "es": [
+   "sirena",
+   "agente"
+  ],
+  "ko": [
+   "순찰차",
+   "사이렌",
+   "순경"
+  ],
+  "pt-BR": [
+   "carro de polícia",
+   "sirene",
+   "guarda"
+  ],
+  "zh-TW": [
+   "巡邏車",
+   "警笛",
+   "員警"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

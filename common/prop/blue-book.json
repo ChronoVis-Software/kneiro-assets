@@ -54,6 +54,54 @@
    "藍色"
   ]
  },
+ "keywords": {
+  "ja": [
+   "あおいほん",
+   "青色",
+   "ノート",
+   "こもの",
+   "書籍",
+   "読書"
+  ],
+  "en": [
+   "notebook",
+   "novel",
+   "reading"
+  ],
+  "ar": [
+   "دفتر",
+   "رواية",
+   "قراءة"
+  ],
+  "de": [
+   "Heft",
+   "Roman",
+   "Lektüre",
+   "lesen"
+  ],
+  "es": [
+   "cuaderno",
+   "novela",
+   "lectura"
+  ],
+  "ko": [
+   "노트",
+   "파란색",
+   "도서",
+   "독서"
+  ],
+  "pt-BR": [
+   "caderno",
+   "romance",
+   "leitura"
+  ],
+  "zh-TW": [
+   "藍書",
+   "筆記本",
+   "圖書",
+   "閱讀"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

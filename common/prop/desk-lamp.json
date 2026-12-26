@@ -54,6 +54,43 @@
    "書桌"
   ]
  },
+ "keywords": {
+  "ja": [
+   "照明",
+   "しょうめい",
+   "電気スタンド",
+   "でんきスタンド",
+   "こもの"
+  ],
+  "en": [
+   "light",
+   "study lamp"
+  ],
+  "ar": [
+   "إنارة",
+   "لمبة"
+  ],
+  "de": [
+   "Leuchte",
+   "Licht"
+  ],
+  "es": [
+   "luz",
+   "flexo"
+  ],
+  "ko": [
+   "램프",
+   "전등"
+  ],
+  "pt-BR": [
+   "abajur",
+   "lâmpada"
+  ],
+  "zh-TW": [
+   "照明",
+   "燈具"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

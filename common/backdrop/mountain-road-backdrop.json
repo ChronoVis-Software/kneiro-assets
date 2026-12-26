@@ -70,6 +70,90 @@
    "道路"
   ]
  },
+ "keywords": {
+  "ja": [
+   "やまみち",
+   "峠",
+   "旅",
+   "ももたろう",
+   "昔話",
+   "むかしばなし",
+   "はいけい",
+   "たてなが",
+   "道路",
+   "どうろ"
+  ],
+  "en": [
+   "journey",
+   "mountain path",
+   "folktale",
+   "fairy tale",
+   "background",
+   "scenery",
+   "vertical",
+   "hills",
+   "trail"
+  ],
+  "ar": [
+   "رحلة",
+   "ممر جبلي",
+   "حكاية",
+   "مشهد",
+   "عمودي",
+   "تل",
+   "درب"
+  ],
+  "de": [
+   "Reise",
+   "Bergpfad",
+   "Märchen",
+   "Kulisse",
+   "senkrecht",
+   "Gebirge",
+   "Hügel",
+   "Straße"
+  ],
+  "es": [
+   "viaje",
+   "sendero de montaña",
+   "cuento",
+   "escenario",
+   "retrato",
+   "monte",
+   "colina",
+   "carretera"
+  ],
+  "ko": [
+   "여행",
+   "고갯길",
+   "옛날이야기",
+   "백그라운드",
+   "세로형",
+   "산맥",
+   "도로",
+   "오솔길"
+  ],
+  "pt-BR": [
+   "viagem",
+   "trilha na serra",
+   "conto",
+   "cenário",
+   "plano de fundo",
+   "retrato",
+   "monte",
+   "morro",
+   "caminho"
+  ],
+  "zh-TW": [
+   "山道",
+   "旅途",
+   "童話",
+   "佈景",
+   "縱向",
+   "山丘",
+   "小路"
+  ]
+ },
  "orientation": "portrait",
  "fit": "cover",
  "author": "chronovis",

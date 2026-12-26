@@ -54,6 +54,65 @@
    "房屋"
   ]
  },
+ "keywords": {
+  "ja": [
+   "かやぶき",
+   "古民家",
+   "小屋",
+   "ももたろう",
+   "むかしばなし",
+   "こもの",
+   "いえ",
+   "建物",
+   "たてもの"
+  ],
+  "en": [
+   "cottage",
+   "hut",
+   "old house",
+   "fairy tale",
+   "home",
+   "building"
+  ],
+  "ar": [
+   "كوخ",
+   "حكاية",
+   "بيت",
+   "دار"
+  ],
+  "de": [
+   "Hütte",
+   "Bauernhaus",
+   "Gebäude",
+   "Heim"
+  ],
+  "es": [
+   "cabaña",
+   "choza",
+   "hogar",
+   "edificio"
+  ],
+  "ko": [
+   "초가집",
+   "오두막",
+   "옛날이야기",
+   "주택",
+   "건물"
+  ],
+  "pt-BR": [
+   "cabana",
+   "choupana",
+   "lar",
+   "prédio"
+  ],
+  "zh-TW": [
+   "茅屋",
+   "農舍",
+   "童話",
+   "房子",
+   "屋子"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

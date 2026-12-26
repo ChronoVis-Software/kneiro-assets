@@ -70,6 +70,61 @@
    "夏天"
   ]
  },
+ "keywords": {
+  "ja": [
+   "向日葵",
+   "黄色",
+   "こもの",
+   "きせつ",
+   "はな",
+   "お花",
+   "なつ"
+  ],
+  "en": [
+   "yellow flower",
+   "seasonal",
+   "blossom",
+   "floral",
+   "summertime"
+  ],
+  "ar": [
+   "زهرة صفراء",
+   "عباد الشمس",
+   "فصول",
+   "أزهار",
+   "الصيف"
+  ],
+  "de": [
+   "gelbe Blume",
+   "saisonal",
+   "Blüte",
+   "sommerlich"
+  ],
+  "es": [
+   "flor amarilla",
+   "mirasol",
+   "temporada",
+   "veraniego"
+  ],
+  "ko": [
+   "노란 꽃",
+   "절기",
+   "꽃송이",
+   "여름철"
+  ],
+  "pt-BR": [
+   "flor amarela",
+   "temporada",
+   "veranil"
+  ],
+  "zh-TW": [
+   "太陽花",
+   "葵花",
+   "時節",
+   "花朵",
+   "夏季"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

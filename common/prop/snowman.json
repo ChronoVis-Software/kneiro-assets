@@ -70,6 +70,59 @@
    "雪人"
   ]
  },
+ "keywords": {
+  "ja": [
+   "ゆきだるま",
+   "ゆきあそび",
+   "こもの",
+   "きせつ",
+   "ふゆ",
+   "寒い",
+   "さむい",
+   "積雪"
+  ],
+  "en": [
+   "snow man",
+   "seasonal",
+   "cold",
+   "snowy"
+  ],
+  "ar": [
+   "فصول",
+   "برد",
+   "ثلوج"
+  ],
+  "de": [
+   "Schneefigur",
+   "saisonal",
+   "kalt",
+   "verschneit"
+  ],
+  "es": [
+   "mono de nieve",
+   "temporada",
+   "frío",
+   "nevado"
+  ],
+  "ko": [
+   "스노우맨",
+   "절기",
+   "추위",
+   "눈밭"
+  ],
+  "pt-BR": [
+   "homem de neve",
+   "temporada",
+   "frio",
+   "nevado"
+  ],
+  "zh-TW": [
+   "堆雪人",
+   "時節",
+   "寒冷",
+   "下雪"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

@@ -70,6 +70,86 @@
    "山"
   ]
  },
+ "keywords": {
+  "ja": [
+   "あさやけ",
+   "日の出",
+   "ひので",
+   "ももたろう",
+   "昔話",
+   "むかしばなし",
+   "はいけい",
+   "たてなが",
+   "やま"
+  ],
+  "en": [
+   "dawn",
+   "morning",
+   "daybreak",
+   "folktale",
+   "fairy tale",
+   "background",
+   "scenery",
+   "vertical",
+   "hills"
+  ],
+  "ar": [
+   "فجر",
+   "صباح",
+   "حكاية",
+   "مشهد",
+   "عمودي",
+   "تل"
+  ],
+  "de": [
+   "Morgenrot",
+   "Dämmerung",
+   "Märchen",
+   "Kulisse",
+   "senkrecht",
+   "Gebirge",
+   "Hügel"
+  ],
+  "es": [
+   "alba",
+   "mañana",
+   "aurora",
+   "cuento",
+   "escenario",
+   "retrato",
+   "monte",
+   "colina"
+  ],
+  "ko": [
+   "새벽",
+   "아침",
+   "해돋이",
+   "옛날이야기",
+   "백그라운드",
+   "세로형",
+   "산맥"
+  ],
+  "pt-BR": [
+   "aurora",
+   "alvorada",
+   "manhã",
+   "conto",
+   "cenário",
+   "plano de fundo",
+   "retrato",
+   "monte",
+   "morro"
+  ],
+  "zh-TW": [
+   "黎明",
+   "早晨",
+   "朝霞",
+   "童話",
+   "佈景",
+   "縱向",
+   "山丘"
+  ]
+ },
  "orientation": "portrait",
  "fit": "cover",
  "author": "chronovis",

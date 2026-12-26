@@ -54,6 +54,64 @@
    "針葉樹"
   ]
  },
+ "keywords": {
+  "ja": [
+   "まつ",
+   "森",
+   "もり",
+   "常緑樹",
+   "こもの",
+   "じゅもく",
+   "しんようじゅ",
+   "もみの木",
+   "松"
+  ],
+  "en": [
+   "evergreen",
+   "forest",
+   "plant",
+   "pine",
+   "fir"
+  ],
+  "ar": [
+   "غابة",
+   "دائمة الخضرة",
+   "أشجار"
+  ],
+  "de": [
+   "Wald",
+   "immergrün",
+   "Bäume",
+   "Fichte",
+   "Kiefer"
+  ],
+  "es": [
+   "bosque",
+   "perenne",
+   "planta",
+   "abeto"
+  ],
+  "ko": [
+   "상록수",
+   "숲",
+   "수목",
+   "소나무",
+   "전나무"
+  ],
+  "pt-BR": [
+   "floresta",
+   "sempre-verde",
+   "planta",
+   "abeto"
+  ],
+  "zh-TW": [
+   "森林",
+   "常綠樹",
+   "樹木",
+   "松樹",
+   "杉樹"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

@@ -62,6 +62,64 @@
    "食物"
   ]
  },
+ "keywords": {
+  "ja": [
+   "おぼん",
+   "お盆",
+   "給食",
+   "こもの",
+   "カレーライス",
+   "たべもの",
+   "料理",
+   "ごはん"
+  ],
+  "en": [
+   "school lunch",
+   "serving tray",
+   "curry rice",
+   "meal",
+   "dish"
+  ],
+  "ar": [
+   "طبق التقديم",
+   "أرز بالكاري",
+   "أكل",
+   "وجبة"
+  ],
+  "de": [
+   "Essenstablett",
+   "Curryreis",
+   "Speise",
+   "Mahlzeit"
+  ],
+  "es": [
+   "charola",
+   "comedor escolar",
+   "arroz con curry",
+   "alimento",
+   "plato"
+  ],
+  "ko": [
+   "급식",
+   "식판",
+   "카레라이스",
+   "먹거리",
+   "요리"
+  ],
+  "pt-BR": [
+   "merenda",
+   "arroz com curry",
+   "alimento",
+   "refeição"
+  ],
+  "zh-TW": [
+   "餐盤",
+   "營養午餐",
+   "咖喱飯",
+   "餐點",
+   "料理"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

@@ -46,6 +46,50 @@
    "害羞"
   ]
  },
+ "keywords": {
+  "ja": [
+   "てれ",
+   "赤面",
+   "恥ずかしい",
+   "はずかしい",
+   "ほっぺ",
+   "えんしゅつ",
+   "効果",
+   "こうか"
+  ],
+  "en": [
+   "shy",
+   "embarrassed",
+   "cheeks"
+  ],
+  "ar": [
+   "احمرار",
+   "حياء"
+  ],
+  "de": [
+   "verlegen",
+   "schüchtern"
+  ],
+  "es": [
+   "sonrojo",
+   "vergüenza",
+   "timidez"
+  ],
+  "ko": [
+   "홍조",
+   "부끄러워",
+   "볼터치"
+  ],
+  "pt-BR": [
+   "corado",
+   "vergonha",
+   "timidez"
+  ],
+  "zh-TW": [
+   "臉紅",
+   "腮紅"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

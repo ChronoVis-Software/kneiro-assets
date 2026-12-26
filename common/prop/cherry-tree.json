@@ -70,6 +70,63 @@
    "春天"
   ]
  },
+ "keywords": {
+  "ja": [
+   "さくらのき",
+   "桜の樹",
+   "花見",
+   "はなみ",
+   "こもの",
+   "きせつ",
+   "じゅもく",
+   "はる"
+  ],
+  "en": [
+   "cherry blossoms",
+   "hanami",
+   "seasonal",
+   "plant",
+   "springtime"
+  ],
+  "ar": [
+   "أزهار الكرز",
+   "فصول",
+   "أشجار",
+   "الربيع"
+  ],
+  "de": [
+   "Kirschblütenbaum",
+   "saisonal",
+   "Bäume",
+   "Lenz"
+  ],
+  "es": [
+   "árbol de sakura",
+   "temporada",
+   "planta",
+   "primaveral"
+  ],
+  "ko": [
+   "벚꽃나무",
+   "꽃놀이",
+   "절기",
+   "수목",
+   "봄날"
+  ],
+  "pt-BR": [
+   "árvore de cerejeira",
+   "temporada",
+   "planta",
+   "primaveril"
+  ],
+  "zh-TW": [
+   "櫻樹",
+   "賞櫻",
+   "時節",
+   "樹木",
+   "春季"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

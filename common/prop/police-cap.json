@@ -54,6 +54,49 @@
    "警察"
   ]
  },
+ "keywords": {
+  "ja": [
+   "けいかんの帽子",
+   "制帽",
+   "ぼうし",
+   "こもの",
+   "けいさつ",
+   "おまわりさん"
+  ],
+  "en": [
+   "officer hat",
+   "uniform",
+   "cop"
+  ],
+  "ar": [
+   "طاقية",
+   "زي رسمي",
+   "ضابط"
+  ],
+  "de": [
+   "Kappe",
+   "Polizist"
+  ],
+  "es": [
+   "quepis",
+   "uniforme",
+   "agente"
+  ],
+  "ko": [
+   "제모",
+   "제복",
+   "순경"
+  ],
+  "pt-BR": [
+   "boné",
+   "uniforme",
+   "guarda"
+  ],
+  "zh-TW": [
+   "制服",
+   "員警"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

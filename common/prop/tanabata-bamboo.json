@@ -62,6 +62,73 @@
    "夏天"
   ]
  },
+ "keywords": {
+  "ja": [
+   "たなばた",
+   "ささ",
+   "短冊",
+   "たんざく",
+   "星祭り",
+   "こもの",
+   "ぎょうじ",
+   "イベント",
+   "お祝い",
+   "なつ"
+  ],
+  "en": [
+   "wishes",
+   "star festival",
+   "bamboo",
+   "holiday",
+   "celebration",
+   "summertime"
+  ],
+  "ar": [
+   "أمنيات",
+   "خيزران",
+   "احتفال",
+   "عيد",
+   "الصيف"
+  ],
+  "de": [
+   "Sternenfest",
+   "Wunschzettel",
+   "Bambus",
+   "Feier",
+   "sommerlich"
+  ],
+  "es": [
+   "deseos",
+   "festival de las estrellas",
+   "bambú",
+   "fiesta",
+   "celebración",
+   "veraniego"
+  ],
+  "ko": [
+   "소원",
+   "별 축제",
+   "조릿대",
+   "기념일",
+   "여름철"
+  ],
+  "pt-BR": [
+   "desejos",
+   "festival das estrelas",
+   "bambu",
+   "festa",
+   "celebração",
+   "veranil"
+  ],
+  "zh-TW": [
+   "許願",
+   "星祭",
+   "笹竹",
+   "節日",
+   "慶典",
+   "夏季"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

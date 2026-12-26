@@ -54,6 +54,46 @@
    "雲"
   ]
  },
+ "keywords": {
+  "ja": [
+   "にじ",
+   "雨上がり",
+   "空",
+   "そら",
+   "えんしゅつ",
+   "効果",
+   "こうか"
+  ],
+  "en": [
+   "sky",
+   "after rain",
+   "colorful"
+  ],
+  "ar": [
+   "سماء",
+   "ألوان"
+  ],
+  "de": [
+   "Himmel",
+   "bunt"
+  ],
+  "es": [
+   "cielo",
+   "colores"
+  ],
+  "ko": [
+   "하늘",
+   "색동"
+  ],
+  "pt-BR": [
+   "céu",
+   "colorido"
+  ],
+  "zh-TW": [
+   "天空",
+   "七彩"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

@@ -62,6 +62,67 @@
    "黃昏"
   ]
  },
+ "keywords": {
+  "ja": [
+   "ゆうぐれ",
+   "夕方",
+   "ゆうがた",
+   "夕焼け",
+   "はいけい",
+   "たてなが",
+   "ほんや",
+   "書店",
+   "しょてん"
+  ],
+  "en": [
+   "evening",
+   "sunset",
+   "twilight",
+   "background",
+   "scenery",
+   "vertical",
+   "bookstore"
+  ],
+  "ar": [
+   "مساء",
+   "غروب",
+   "مشهد",
+   "عمودي"
+  ],
+  "de": [
+   "Abendrot",
+   "Sonnenuntergang",
+   "Kulisse",
+   "senkrecht",
+   "Buchhandlung"
+  ],
+  "es": [
+   "ocaso",
+   "escenario",
+   "retrato"
+  ],
+  "ko": [
+   "노을",
+   "저녁",
+   "백그라운드",
+   "세로형",
+   "책방"
+  ],
+  "pt-BR": [
+   "pôr do sol",
+   "crepúsculo",
+   "cenário",
+   "plano de fundo",
+   "retrato"
+  ],
+  "zh-TW": [
+   "傍晚",
+   "夕陽",
+   "佈景",
+   "縱向",
+   "書局"
+  ]
+ },
  "orientation": "portrait",
  "fit": "cover",
  "author": "chronovis",

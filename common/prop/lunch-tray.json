@@ -62,6 +62,55 @@
    "食物"
   ]
  },
+ "keywords": {
+  "ja": [
+   "ていしょく",
+   "ランチ",
+   "昼食",
+   "おぼん",
+   "こもの",
+   "たべもの",
+   "料理",
+   "ごはん"
+  ],
+  "en": [
+   "set menu",
+   "dish"
+  ],
+  "ar": [
+   "أكل"
+  ],
+  "de": [
+   "Mittagessen",
+   "Tagesmenü",
+   "Speise",
+   "Mahlzeit"
+  ],
+  "es": [
+   "comida corrida",
+   "alimento",
+   "plato"
+  ],
+  "ko": [
+   "점심",
+   "백반",
+   "식판",
+   "먹거리",
+   "요리"
+  ],
+  "pt-BR": [
+   "marmita",
+   "alimento",
+   "refeição"
+  ],
+  "zh-TW": [
+   "午餐",
+   "套餐",
+   "餐盤",
+   "餐點",
+   "料理"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

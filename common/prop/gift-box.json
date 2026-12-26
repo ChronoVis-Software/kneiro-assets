@@ -54,6 +54,64 @@
    "禮物"
   ]
  },
+ "keywords": {
+  "ja": [
+   "贈り物",
+   "おくりもの",
+   "ギフト",
+   "誕生日",
+   "こもの",
+   "ぎょうじ",
+   "イベント",
+   "お祝い"
+  ],
+  "en": [
+   "birthday",
+   "parcel",
+   "holiday",
+   "celebration"
+  ],
+  "ar": [
+   "هدايا",
+   "عيد ميلاد",
+   "احتفال"
+  ],
+  "de": [
+   "Präsent",
+   "Geburtstag",
+   "Paket",
+   "Fest",
+   "Feier"
+  ],
+  "es": [
+   "obsequio",
+   "cumpleaños",
+   "paquete",
+   "fiesta",
+   "celebración"
+  ],
+  "ko": [
+   "생일",
+   "기프트",
+   "포장",
+   "축제",
+   "기념일"
+  ],
+  "pt-BR": [
+   "aniversário",
+   "mimo",
+   "embrulho",
+   "festa",
+   "celebração"
+  ],
+  "zh-TW": [
+   "生日",
+   "禮品",
+   "包裹",
+   "節日",
+   "慶典"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

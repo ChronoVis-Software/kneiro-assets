@@ -54,6 +54,38 @@
    "監控"
   ]
  },
+ "keywords": {
+  "ja": [
+   "監視カメラ",
+   "かんしカメラ",
+   "ぼうはん",
+   "こもの"
+  ],
+  "en": [
+   "cctv",
+   "surveillance"
+  ],
+  "ar": [
+   "أمان"
+  ],
+  "de": [
+   "Videoüberwachung"
+  ],
+  "es": [
+   "videovigilancia"
+  ],
+  "ko": [
+   "감시 카메라"
+  ],
+  "pt-BR": [
+   "cftv",
+   "vigilância"
+  ],
+  "zh-TW": [
+   "攝影鏡頭",
+   "監視器"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

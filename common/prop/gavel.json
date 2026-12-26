@@ -54,6 +54,45 @@
    "法庭"
   ]
  },
+ "keywords": {
+  "ja": [
+   "きづち",
+   "裁判官",
+   "判決",
+   "ハンマー",
+   "法廷",
+   "こもの"
+  ],
+  "en": [
+   "judge",
+   "hammer",
+   "verdict"
+  ],
+  "ar": [
+   "قضاء"
+  ],
+  "de": [
+   "Urteil"
+  ],
+  "es": [
+   "martillo",
+   "sentencia"
+  ],
+  "ko": [
+   "판사",
+   "망치",
+   "판결"
+  ],
+  "pt-BR": [
+   "sentença",
+   "julgamento"
+  ],
+  "zh-TW": [
+   "法官",
+   "判決",
+   "槌子"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

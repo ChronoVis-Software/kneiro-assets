@@ -70,6 +70,94 @@
    "山"
   ]
  },
+ "keywords": {
+  "ja": [
+   "かわべ",
+   "河原",
+   "かわら",
+   "せんたく",
+   "洗濯",
+   "ももたろう",
+   "昔話",
+   "むかしばなし",
+   "はいけい",
+   "たてなが",
+   "やま"
+  ],
+  "en": [
+   "riverbank",
+   "water",
+   "laundry",
+   "folktale",
+   "fairy tale",
+   "background",
+   "scenery",
+   "vertical",
+   "stream",
+   "hills"
+  ],
+  "ar": [
+   "ماء",
+   "شاطئ النهر",
+   "حكاية",
+   "مشهد",
+   "عمودي",
+   "جدول",
+   "تل"
+  ],
+  "de": [
+   "Wasser",
+   "Märchen",
+   "Kulisse",
+   "senkrecht",
+   "Bach",
+   "Gebirge",
+   "Hügel"
+  ],
+  "es": [
+   "ribera",
+   "agua",
+   "cuento",
+   "escenario",
+   "retrato",
+   "arroyo",
+   "monte",
+   "colina"
+  ],
+  "ko": [
+   "냇가",
+   "강변",
+   "빨래터",
+   "옛날이야기",
+   "백그라운드",
+   "세로형",
+   "하천",
+   "시내",
+   "산맥"
+  ],
+  "pt-BR": [
+   "margem",
+   "água",
+   "ribeirinha",
+   "conto",
+   "cenário",
+   "plano de fundo",
+   "retrato",
+   "riacho",
+   "monte",
+   "morro"
+  ],
+  "zh-TW": [
+   "河岸",
+   "溪邊",
+   "洗衣",
+   "童話",
+   "佈景",
+   "縱向",
+   "溪流",
+   "山丘"
+  ]
+ },
  "orientation": "portrait",
  "fit": "cover",
  "author": "chronovis",

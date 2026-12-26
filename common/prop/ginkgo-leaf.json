@@ -62,6 +62,54 @@
    "秋天"
   ]
  },
+ "keywords": {
+  "ja": [
+   "銀杏",
+   "葉っぱ",
+   "黄色",
+   "こもの",
+   "きせつ",
+   "あき"
+  ],
+  "en": [
+   "yellow leaf",
+   "maidenhair",
+   "seasonal",
+   "fall"
+  ],
+  "ar": [
+   "ورقة صفراء",
+   "فصول",
+   "الخريف"
+  ],
+  "de": [
+   "gelbes Blatt",
+   "saisonal",
+   "herbstlich"
+  ],
+  "es": [
+   "hoja amarilla",
+   "temporada",
+   "otoñal"
+  ],
+  "ko": [
+   "노란 잎",
+   "은행나무",
+   "절기",
+   "단풍철"
+  ],
+  "pt-BR": [
+   "folha amarela",
+   "temporada",
+   "outonal"
+  ],
+  "zh-TW": [
+   "黃葉",
+   "公孫樹",
+   "時節",
+   "秋季"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

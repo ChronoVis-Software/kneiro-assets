@@ -70,6 +70,73 @@
    "聖誕節"
   ]
  },
+ "keywords": {
+  "ja": [
+   "もみの木",
+   "Xマス",
+   "こもの",
+   "ぎょうじ",
+   "イベント",
+   "お祝い",
+   "じゅもく",
+   "樹",
+   "ふゆ",
+   "寒い",
+   "さむい"
+  ],
+  "en": [
+   "xmas",
+   "fir tree",
+   "holiday",
+   "celebration",
+   "plant",
+   "cold season"
+  ],
+  "ar": [
+   "كريسماس",
+   "احتفال",
+   "أشجار",
+   "برد"
+  ],
+  "de": [
+   "Christbaum",
+   "Advent",
+   "Fest",
+   "Feier",
+   "Bäume",
+   "kalt"
+  ],
+  "es": [
+   "arbolito",
+   "nochebuena",
+   "fiesta",
+   "celebración",
+   "planta",
+   "frío"
+  ],
+  "ko": [
+   "성탄절",
+   "축제",
+   "기념일",
+   "수목",
+   "추위"
+  ],
+  "pt-BR": [
+   "pinheirinho",
+   "festa",
+   "celebração",
+   "planta",
+   "frio"
+  ],
+  "zh-TW": [
+   "耶誕樹",
+   "耶誕節",
+   "節日",
+   "慶典",
+   "樹木",
+   "寒冷"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

@@ -54,6 +54,48 @@
    "靈感"
   ]
  },
+ "keywords": {
+  "ja": [
+   "でんきゅう",
+   "アイデア",
+   "思いつき",
+   "発見",
+   "えんしゅつ",
+   "効果",
+   "こうか"
+  ],
+  "en": [
+   "lamp",
+   "eureka",
+   "inspiration"
+  ],
+  "ar": [
+   "لمبة",
+   "إلهام"
+  ],
+  "de": [
+   "Einfall"
+  ],
+  "es": [
+   "foco",
+   "ocurrencia",
+   "inspiración"
+  ],
+  "ko": [
+   "영감",
+   "번뜩",
+   "발견"
+  ],
+  "pt-BR": [
+   "sacada",
+   "inspiração"
+  ],
+  "zh-TW": [
+   "點子",
+   "想法",
+   "創意"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

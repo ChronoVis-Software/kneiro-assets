@@ -54,6 +54,63 @@
    "樹"
   ]
  },
+ "keywords": {
+  "ja": [
+   "まるいき",
+   "緑",
+   "みどり",
+   "広葉樹",
+   "ももたろう",
+   "昔話",
+   "むかしばなし",
+   "こもの",
+   "じゅもく"
+  ],
+  "en": [
+   "leafy tree",
+   "green",
+   "bush",
+   "folktale",
+   "fairy tale",
+   "plant"
+  ],
+  "ar": [
+   "أخضر",
+   "خضرة",
+   "حكاية",
+   "أشجار"
+  ],
+  "de": [
+   "Laubbaum",
+   "grün",
+   "Märchen",
+   "Bäume"
+  ],
+  "es": [
+   "árbol frondoso",
+   "verde",
+   "cuento",
+   "planta"
+  ],
+  "ko": [
+   "녹음",
+   "활엽수",
+   "옛날이야기",
+   "수목"
+  ],
+  "pt-BR": [
+   "árvore frondosa",
+   "verde",
+   "conto",
+   "planta"
+  ],
+  "zh-TW": [
+   "綠樹",
+   "闊葉樹",
+   "童話",
+   "樹木"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

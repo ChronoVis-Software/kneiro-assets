@@ -70,6 +70,66 @@
    "南瓜"
   ]
  },
+ "keywords": {
+  "ja": [
+   "南瓜",
+   "パンプキン",
+   "ジャックオランタン",
+   "お化け",
+   "こもの",
+   "ぎょうじ",
+   "イベント",
+   "お祝い",
+   "あき"
+  ],
+  "en": [
+   "spooky",
+   "holiday",
+   "celebration",
+   "fall"
+  ],
+  "ar": [
+   "قرع",
+   "رعب",
+   "احتفال",
+   "عيد",
+   "الخريف"
+  ],
+  "de": [
+   "gruselig",
+   "Fest",
+   "Feier",
+   "herbstlich"
+  ],
+  "es": [
+   "linterna",
+   "tenebroso",
+   "fiesta",
+   "celebración",
+   "otoñal"
+  ],
+  "ko": [
+   "잭오랜턴",
+   "유령",
+   "축제",
+   "기념일",
+   "단풍철"
+  ],
+  "pt-BR": [
+   "lanterna",
+   "jerimum",
+   "assustador",
+   "festa",
+   "celebração",
+   "outonal"
+  ],
+  "zh-TW": [
+   "南瓜頭",
+   "節日",
+   "慶典",
+   "秋季"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

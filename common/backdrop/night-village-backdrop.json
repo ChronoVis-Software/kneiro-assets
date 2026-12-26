@@ -70,6 +70,87 @@
    "村莊"
   ]
  },
+ "keywords": {
+  "ja": [
+   "むら",
+   "集落",
+   "田舎",
+   "いなか",
+   "ももたろう",
+   "昔話",
+   "むかしばなし",
+   "はいけい",
+   "たてなが",
+   "よる",
+   "夜中",
+   "深夜"
+  ],
+  "en": [
+   "countryside",
+   "hamlet",
+   "folktale",
+   "fairy tale",
+   "background",
+   "scenery",
+   "vertical",
+   "nighttime",
+   "midnight"
+  ],
+  "ar": [
+   "ريف",
+   "بلدة",
+   "حكاية",
+   "مشهد",
+   "عمودي",
+   "ليلاً"
+  ],
+  "de": [
+   "Land",
+   "Weiler",
+   "Märchen",
+   "Kulisse",
+   "senkrecht",
+   "nächtlich"
+  ],
+  "es": [
+   "pueblo",
+   "campo",
+   "cuento",
+   "escenario",
+   "retrato",
+   "nocturno"
+  ],
+  "ko": [
+   "시골",
+   "농촌",
+   "동네",
+   "옛날이야기",
+   "백그라운드",
+   "세로형",
+   "야간",
+   "한밤"
+  ],
+  "pt-BR": [
+   "aldeia",
+   "interior",
+   "campo",
+   "conto",
+   "cenário",
+   "plano de fundo",
+   "retrato",
+   "noturno"
+  ],
+  "zh-TW": [
+   "鄉村",
+   "村落",
+   "鄉下",
+   "童話",
+   "佈景",
+   "縱向",
+   "晚上",
+   "夜裡"
+  ]
+ },
  "orientation": "portrait",
  "fit": "cover",
  "author": "chronovis",

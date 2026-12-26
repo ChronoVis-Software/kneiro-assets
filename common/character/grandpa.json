@@ -62,6 +62,63 @@
    "人物"
   ]
  },
+ "keywords": {
+  "ja": [
+   "おじいちゃん",
+   "祖父",
+   "そふ",
+   "老人",
+   "ももたろう",
+   "昔話",
+   "むかしばなし",
+   "じんぶつ",
+   "人間"
+  ],
+  "en": [
+   "grandfather",
+   "old man",
+   "folktale",
+   "fairy tale",
+   "human",
+   "people"
+  ],
+  "ar": [
+   "عجوز",
+   "جدو",
+   "حكاية"
+  ],
+  "de": [
+   "Großvater",
+   "alter Mann",
+   "Märchen",
+   "Charakter"
+  ],
+  "es": [
+   "anciano",
+   "abuelito",
+   "cuento",
+   "gente"
+  ],
+  "ko": [
+   "할배",
+   "노인",
+   "조부",
+   "옛날이야기",
+   "인물"
+  ],
+  "pt-BR": [
+   "avô",
+   "vovozinho",
+   "idoso",
+   "conto",
+   "gente"
+  ],
+  "zh-TW": [
+   "阿公",
+   "老翁",
+   "童話"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

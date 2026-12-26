@@ -62,6 +62,77 @@
    "室內"
   ]
  },
+ "keywords": {
+  "ja": [
+   "てんない",
+   "本棚",
+   "ほんだな",
+   "はいけい",
+   "たてなが",
+   "ほんや",
+   "書店",
+   "しょてん",
+   "しつない",
+   "部屋",
+   "へや"
+  ],
+  "en": [
+   "bookshelf",
+   "shelves",
+   "background",
+   "scenery",
+   "vertical",
+   "bookstore",
+   "room",
+   "inside"
+  ],
+  "ar": [
+   "رفوف",
+   "مشهد",
+   "عمودي",
+   "غرفة"
+  ],
+  "de": [
+   "Bücherregal",
+   "Kulisse",
+   "senkrecht",
+   "Buchhandlung",
+   "Zimmer",
+   "drinnen"
+  ],
+  "es": [
+   "estantería",
+   "escenario",
+   "retrato",
+   "habitación",
+   "cuarto"
+  ],
+  "ko": [
+   "책장",
+   "책꽂이",
+   "백그라운드",
+   "세로형",
+   "책방",
+   "방 안"
+  ],
+  "pt-BR": [
+   "estante",
+   "cenário",
+   "plano de fundo",
+   "retrato",
+   "sala",
+   "quarto"
+  ],
+  "zh-TW": [
+   "書架",
+   "書櫃",
+   "佈景",
+   "縱向",
+   "書局",
+   "房間",
+   "屋內"
+  ]
+ },
  "orientation": "portrait",
  "fit": "cover",
  "author": "chronovis",

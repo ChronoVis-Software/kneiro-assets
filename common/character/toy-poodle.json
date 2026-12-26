@@ -62,6 +62,60 @@
    "動物"
   ]
  },
+ "keywords": {
+  "ja": [
+   "小型犬",
+   "こがたけん",
+   "ペット",
+   "いぬ",
+   "わんこ",
+   "どうぶつ",
+   "生き物",
+   "いきもの"
+  ],
+  "en": [
+   "small dog",
+   "pet",
+   "puppy",
+   "doggy"
+  ],
+  "ar": [
+   "كلب صغير",
+   "جرو",
+   "حيوانات"
+  ],
+  "de": [
+   "kleiner Hund",
+   "Haustier",
+   "Charakter",
+   "Hündchen",
+   "Welpe"
+  ],
+  "es": [
+   "perro pequeño",
+   "mascota",
+   "cachorro",
+   "perrito"
+  ],
+  "ko": [
+   "애완견",
+   "강아지",
+   "멍멍이"
+  ],
+  "pt-BR": [
+   "cachorrinho",
+   "cão pequeno",
+   "filhote",
+   "bicho"
+  ],
+  "zh-TW": [
+   "貴賓狗",
+   "泰迪",
+   "寵物",
+   "小狗",
+   "狗狗"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

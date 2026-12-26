@@ -70,6 +70,82 @@
    "火焰"
   ]
  },
+ "keywords": {
+  "ja": [
+   "えんじょう",
+   "ほのお",
+   "火事",
+   "鬼ヶ島",
+   "ももたろう",
+   "昔話",
+   "むかしばなし",
+   "はいけい",
+   "たてなが",
+   "しろ",
+   "お城"
+  ],
+  "en": [
+   "flames",
+   "blaze",
+   "folktale",
+   "fairy tale",
+   "background",
+   "scenery",
+   "vertical",
+   "fortress"
+  ],
+  "ar": [
+   "حريق",
+   "لهب",
+   "حكاية",
+   "مشهد",
+   "عمودي",
+   "حصن"
+  ],
+  "de": [
+   "Brand",
+   "Flammen",
+   "Märchen",
+   "Kulisse",
+   "senkrecht",
+   "Schloss",
+   "Festung"
+  ],
+  "es": [
+   "incendio",
+   "cuento",
+   "escenario",
+   "retrato",
+   "fortaleza",
+   "alcázar"
+  ],
+  "ko": [
+   "화재",
+   "불길",
+   "화염",
+   "옛날이야기",
+   "백그라운드",
+   "세로형",
+   "성곽"
+  ],
+  "pt-BR": [
+   "incêndio",
+   "conto",
+   "cenário",
+   "plano de fundo",
+   "retrato",
+   "fortaleza"
+  ],
+  "zh-TW": [
+   "火災",
+   "大火",
+   "失火",
+   "童話",
+   "佈景",
+   "縱向",
+   "城池"
+  ]
+ },
  "orientation": "portrait",
  "fit": "cover",
  "author": "chronovis",

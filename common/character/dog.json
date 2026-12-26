@@ -62,6 +62,68 @@
    "動物"
   ]
  },
+ "keywords": {
+  "ja": [
+   "ぽち",
+   "しば犬",
+   "柴犬",
+   "ももたろう",
+   "昔話",
+   "むかしばなし",
+   "いぬ",
+   "わんこ",
+   "どうぶつ",
+   "生き物",
+   "いきもの"
+  ],
+  "en": [
+   "shiba",
+   "folktale",
+   "fairy tale",
+   "puppy",
+   "doggy"
+  ],
+  "ar": [
+   "رفيق",
+   "حكاية",
+   "جرو",
+   "حيوانات"
+  ],
+  "de": [
+   "Gefährte",
+   "Märchen",
+   "Charakter",
+   "Hündchen",
+   "Welpe"
+  ],
+  "es": [
+   "compañero",
+   "cuento",
+   "cachorro",
+   "perrito"
+  ],
+  "ko": [
+   "바둑이",
+   "동료",
+   "옛날이야기",
+   "강아지",
+   "멍멍이"
+  ],
+  "pt-BR": [
+   "companheiro",
+   "conto",
+   "cão",
+   "filhote",
+   "bicho"
+  ],
+  "zh-TW": [
+   "柴犬",
+   "同伴",
+   "童話",
+   "小狗",
+   "狗狗"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

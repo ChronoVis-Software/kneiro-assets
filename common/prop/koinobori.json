@@ -54,6 +54,62 @@
    "鯉魚旗"
   ]
  },
+ "keywords": {
+  "ja": [
+   "鯉のぼり",
+   "こどもの日",
+   "端午の節句",
+   "魚",
+   "こもの",
+   "ぎょうじ",
+   "イベント",
+   "お祝い"
+  ],
+  "en": [
+   "fish flags",
+   "childrens day",
+   "holiday",
+   "celebration"
+  ],
+  "ar": [
+   "يوم الأطفال",
+   "احتفال",
+   "عيد"
+  ],
+  "de": [
+   "Windsack",
+   "Kindertag",
+   "Fisch",
+   "Fest",
+   "Feier"
+  ],
+  "es": [
+   "carpas",
+   "día del niño",
+   "pez",
+   "fiesta",
+   "celebración"
+  ],
+  "ko": [
+   "어린이날",
+   "물고기",
+   "축제",
+   "기념일"
+  ],
+  "pt-BR": [
+   "carpas",
+   "dia das crianças",
+   "peixe",
+   "festa",
+   "celebração"
+  ],
+  "zh-TW": [
+   "兒童節",
+   "端午",
+   "節日",
+   "慶典"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

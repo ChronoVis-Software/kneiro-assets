@@ -46,6 +46,57 @@
    "房屋"
   ]
  },
+ "keywords": {
+  "ja": [
+   "おうち",
+   "一軒家",
+   "住宅",
+   "こもの",
+   "いえ",
+   "建物",
+   "たてもの"
+  ],
+  "en": [
+   "cottage",
+   "residence",
+   "home",
+   "building"
+  ],
+  "ar": [
+   "مسكن",
+   "بيت",
+   "دار"
+  ],
+  "de": [
+   "Wohnhaus",
+   "Häuschen",
+   "Gebäude",
+   "Heim"
+  ],
+  "es": [
+   "vivienda",
+   "hogar",
+   "edificio"
+  ],
+  "ko": [
+   "하우스",
+   "가옥",
+   "주택",
+   "건물"
+  ],
+  "pt-BR": [
+   "residência",
+   "moradia",
+   "lar",
+   "prédio"
+  ],
+  "zh-TW": [
+   "住宅",
+   "家屋",
+   "房子",
+   "屋子"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

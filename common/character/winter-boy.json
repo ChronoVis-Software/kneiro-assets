@@ -62,6 +62,72 @@
    "冬天"
   ]
  },
+ "keywords": {
+  "ja": [
+   "マフラー",
+   "子供",
+   "こども",
+   "おとこのこ",
+   "少年",
+   "しょうねん",
+   "じんぶつ",
+   "人間",
+   "ふゆ",
+   "寒い",
+   "さむい"
+  ],
+  "en": [
+   "child",
+   "scarf",
+   "lad",
+   "kid",
+   "human",
+   "people",
+   "cold season"
+  ],
+  "ar": [
+   "طفل",
+   "وشاح",
+   "ولد",
+   "برد"
+  ],
+  "de": [
+   "Schal",
+   "Charakter",
+   "Bub",
+   "Kind",
+   "kalt"
+  ],
+  "es": [
+   "bufanda",
+   "chico",
+   "muchacho",
+   "gente",
+   "frío"
+  ],
+  "ko": [
+   "어린이",
+   "목도리",
+   "소년",
+   "인물",
+   "추위"
+  ],
+  "pt-BR": [
+   "criança",
+   "cachecol",
+   "garoto",
+   "moleque",
+   "gente",
+   "frio"
+  ],
+  "zh-TW": [
+   "小孩",
+   "圍巾",
+   "少年",
+   "男童",
+   "寒冷"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

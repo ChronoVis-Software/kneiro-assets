@@ -62,6 +62,67 @@
    "櫃檯"
   ]
  },
+ "keywords": {
+  "ja": [
+   "食べ物屋",
+   "定食屋",
+   "カフェ",
+   "バー",
+   "はいけい",
+   "たてなが",
+   "いんしょくてん",
+   "お店",
+   "レストラン"
+  ],
+  "en": [
+   "cafe",
+   "bar",
+   "background",
+   "scenery",
+   "vertical"
+  ],
+  "ar": [
+   "مقهى",
+   "مشهد",
+   "عمودي",
+   "مطعم صغير"
+  ],
+  "de": [
+   "Kneipe",
+   "Kulisse",
+   "senkrecht",
+   "Gasthaus",
+   "Lokal"
+  ],
+  "es": [
+   "cafetería",
+   "cantina",
+   "escenario",
+   "retrato",
+   "local"
+  ],
+  "ko": [
+   "카페",
+   "분식집",
+   "백그라운드",
+   "세로형",
+   "레스토랑",
+   "가게"
+  ],
+  "pt-BR": [
+   "cenário",
+   "plano de fundo",
+   "retrato",
+   "lanchonete"
+  ],
+  "zh-TW": [
+   "小吃店",
+   "食堂",
+   "佈景",
+   "縱向",
+   "餐廳"
+  ]
+ },
  "orientation": "portrait",
  "fit": "cover",
  "author": "chronovis",

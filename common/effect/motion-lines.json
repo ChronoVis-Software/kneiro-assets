@@ -46,6 +46,50 @@
    "衝刺"
   ]
  },
+ "keywords": {
+  "ja": [
+   "走る",
+   "はしる",
+   "急ぐ",
+   "スピード線",
+   "えんしゅつ",
+   "効果",
+   "こうか"
+  ],
+  "en": [
+   "run",
+   "rush",
+   "speed lines"
+  ],
+  "ar": [
+   "سرعة",
+   "جري"
+  ],
+  "de": [
+   "Tempo",
+   "rennen",
+   "Geschwindigkeit"
+  ],
+  "es": [
+   "velocidad",
+   "correr",
+   "prisa"
+  ],
+  "ko": [
+   "속도",
+   "달리기",
+   "질주"
+  ],
+  "pt-BR": [
+   "velocidade",
+   "correr",
+   "pressa"
+  ],
+  "zh-TW": [
+   "奔跑",
+   "速度線"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

@@ -54,6 +54,57 @@
    "舞台"
   ]
  },
+ "keywords": {
+  "ja": [
+   "舞台照明",
+   "ステージ",
+   "注目",
+   "えんしゅつ",
+   "効果",
+   "こうか",
+   "ひかり"
+  ],
+  "en": [
+   "limelight",
+   "theater",
+   "glow",
+   "shine"
+  ],
+  "ar": [
+   "إضاءة",
+   "أضواء المسرح",
+   "ضياء",
+   "لمعان"
+  ],
+  "de": [
+   "Rampenlicht",
+   "Leuchten",
+   "Glanz"
+  ],
+  "es": [
+   "reflector",
+   "teatro",
+   "resplandor",
+   "brillo"
+  ],
+  "ko": [
+   "조명",
+   "극장",
+   "광채"
+  ],
+  "pt-BR": [
+   "refletor",
+   "teatro",
+   "brilho",
+   "clarão"
+  ],
+  "zh-TW": [
+   "舞台燈",
+   "燈光",
+   "劇場",
+   "光線"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

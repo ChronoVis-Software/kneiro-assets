@@ -46,6 +46,52 @@
    "沮喪"
   ]
  },
+ "keywords": {
+  "ja": [
+   "ずーん",
+   "がっかり",
+   "憂鬱",
+   "ゆううつ",
+   "暗い",
+   "えんしゅつ",
+   "効果",
+   "こうか"
+  ],
+  "en": [
+   "depressed",
+   "sad",
+   "disappointed"
+  ],
+  "ar": [
+   "حزن",
+   "إحباط",
+   "اكتئاب"
+  ],
+  "de": [
+   "traurig",
+   "deprimiert",
+   "enttäuscht"
+  ],
+  "es": [
+   "tristeza",
+   "depresión",
+   "bajón"
+  ],
+  "ko": [
+   "절망",
+   "좌절",
+   "침울"
+  ],
+  "pt-BR": [
+   "triste",
+   "depressão",
+   "decepção"
+  ],
+  "zh-TW": [
+   "失落",
+   "黑線"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

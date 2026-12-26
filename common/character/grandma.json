@@ -62,6 +62,62 @@
    "人物"
   ]
  },
+ "keywords": {
+  "ja": [
+   "おばあちゃん",
+   "祖母",
+   "そぼ",
+   "ももたろう",
+   "昔話",
+   "むかしばなし",
+   "じんぶつ",
+   "人間"
+  ],
+  "en": [
+   "granny",
+   "grandmother",
+   "old woman",
+   "folktale",
+   "fairy tale",
+   "human",
+   "people"
+  ],
+  "ar": [
+   "عجوز",
+   "تيتة",
+   "حكاية"
+  ],
+  "de": [
+   "Großmutter",
+   "alte Frau",
+   "Märchen",
+   "Charakter"
+  ],
+  "es": [
+   "anciana",
+   "abuelita",
+   "cuento",
+   "gente"
+  ],
+  "ko": [
+   "할매",
+   "조모",
+   "옛날이야기",
+   "인물"
+  ],
+  "pt-BR": [
+   "avó",
+   "vovozinha",
+   "idosa",
+   "conto",
+   "gente"
+  ],
+  "zh-TW": [
+   "阿嬤",
+   "婆婆",
+   "童話"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

@@ -62,6 +62,66 @@
    "櫃檯"
   ]
  },
+ "keywords": {
+  "ja": [
+   "はいぜん",
+   "受け渡し口",
+   "注文口",
+   "はいけい",
+   "たてなが",
+   "しょくどう",
+   "学食",
+   "社食"
+  ],
+  "en": [
+   "serving line",
+   "school lunch",
+   "background",
+   "scenery",
+   "vertical",
+   "canteen",
+   "lunchroom"
+  ],
+  "ar": [
+   "طابور الطعام",
+   "مشهد",
+   "عمودي",
+   "كافتيريا"
+  ],
+  "de": [
+   "Essensausgabe",
+   "Kulisse",
+   "senkrecht",
+   "Kantine"
+  ],
+  "es": [
+   "barra de autoservicio",
+   "escenario",
+   "retrato"
+  ],
+  "ko": [
+   "배식구",
+   "급식",
+   "백그라운드",
+   "세로형",
+   "카페테리아"
+  ],
+  "pt-BR": [
+   "bufê",
+   "bandejão",
+   "cenário",
+   "plano de fundo",
+   "retrato",
+   "cantina"
+  ],
+  "zh-TW": [
+   "取餐台",
+   "打菜",
+   "佈景",
+   "縱向",
+   "食堂"
+  ]
+ },
  "orientation": "portrait",
  "fit": "cover",
  "author": "chronovis",

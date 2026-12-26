@@ -54,6 +54,50 @@
    "秋天"
   ]
  },
+ "keywords": {
+  "ja": [
+   "おちば",
+   "葉っぱ",
+   "はっぱ",
+   "枯れ葉",
+   "かれは",
+   "こもの",
+   "あき"
+  ],
+  "en": [
+   "dead leaves",
+   "leaf"
+  ],
+  "ar": [
+   "ورق الشجر",
+   "ورقة",
+   "الخريف"
+  ],
+  "de": [
+   "Blätter",
+   "herbstlich"
+  ],
+  "es": [
+   "hojarasca",
+   "hojas secas",
+   "otoñal"
+  ],
+  "ko": [
+   "나뭇잎",
+   "마른 잎",
+   "단풍철"
+  ],
+  "pt-BR": [
+   "folhas secas",
+   "folhagem",
+   "outonal"
+  ],
+  "zh-TW": [
+   "樹葉",
+   "枯葉",
+   "秋季"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

@@ -62,6 +62,61 @@
    "怪物"
   ]
  },
+ "keywords": {
+  "ja": [
+   "おに",
+   "角",
+   "悪役",
+   "ももたろう",
+   "昔話",
+   "むかしばなし"
+  ],
+  "en": [
+   "demon",
+   "oni",
+   "troll",
+   "devil",
+   "folktale",
+   "fairy tale"
+  ],
+  "ar": [
+   "عفريت",
+   "شيطان",
+   "شرير",
+   "حكاية"
+  ],
+  "de": [
+   "Dämon",
+   "Teufel",
+   "Bösewicht",
+   "Märchen",
+   "Charakter"
+  ],
+  "es": [
+   "demonio",
+   "diablo",
+   "villano",
+   "cuento"
+  ],
+  "ko": [
+   "악마",
+   "귀신",
+   "악당",
+   "옛날이야기"
+  ],
+  "pt-BR": [
+   "demônio",
+   "diabo",
+   "vilão",
+   "conto"
+  ],
+  "zh-TW": [
+   "惡鬼",
+   "惡魔",
+   "反派",
+   "童話"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

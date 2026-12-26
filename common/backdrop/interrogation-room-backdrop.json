@@ -62,6 +62,68 @@
    "室內"
   ]
  },
+ "keywords": {
+  "ja": [
+   "じんもんしつ",
+   "取調室",
+   "とりしらべしつ",
+   "取り調べ",
+   "はいけい",
+   "たてなが",
+   "しつない",
+   "部屋",
+   "へや"
+  ],
+  "en": [
+   "police room",
+   "questioning",
+   "background",
+   "scenery",
+   "vertical",
+   "inside"
+  ],
+  "ar": [
+   "استجواب",
+   "مشهد",
+   "عمودي"
+  ],
+  "de": [
+   "Vernehmung",
+   "Verhörzimmer",
+   "Kulisse",
+   "senkrecht",
+   "drinnen"
+  ],
+  "es": [
+   "comisaría",
+   "escenario",
+   "retrato",
+   "habitación",
+   "cuarto"
+  ],
+  "ko": [
+   "심문실",
+   "경찰서",
+   "백그라운드",
+   "세로형",
+   "방 안"
+  ],
+  "pt-BR": [
+   "delegacia",
+   "cenário",
+   "plano de fundo",
+   "retrato",
+   "quarto"
+  ],
+  "zh-TW": [
+   "審訊室",
+   "審問",
+   "佈景",
+   "縱向",
+   "房間",
+   "屋內"
+  ]
+ },
  "orientation": "portrait",
  "fit": "cover",
  "author": "chronovis",

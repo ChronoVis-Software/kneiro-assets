@@ -70,6 +70,84 @@
    "賞月"
   ]
  },
+ "keywords": {
+  "ja": [
+   "つきみ",
+   "だんご",
+   "お月見",
+   "十五夜",
+   "こもの",
+   "ぎょうじ",
+   "イベント",
+   "お祝い",
+   "あき",
+   "たべもの",
+   "料理",
+   "ごはん"
+  ],
+  "en": [
+   "dumplings",
+   "mid-autumn",
+   "moon festival",
+   "holiday",
+   "celebration",
+   "fall",
+   "meal",
+   "dish"
+  ],
+  "ar": [
+   "حلوى",
+   "احتفال",
+   "عيد",
+   "الخريف",
+   "أكل",
+   "وجبة"
+  ],
+  "de": [
+   "Reisbällchen",
+   "Mondfest",
+   "Klöße",
+   "Feier",
+   "herbstlich",
+   "Speise",
+   "Mahlzeit"
+  ],
+  "es": [
+   "bolitas de arroz",
+   "luna llena",
+   "fiesta",
+   "celebración",
+   "otoñal",
+   "alimento",
+   "plato"
+  ],
+  "ko": [
+   "추석",
+   "꼬치",
+   "축제",
+   "기념일",
+   "단풍철",
+   "먹거리",
+   "요리"
+  ],
+  "pt-BR": [
+   "bolinhos",
+   "festa da lua",
+   "celebração",
+   "outonal",
+   "alimento",
+   "refeição"
+  ],
+  "zh-TW": [
+   "中秋",
+   "丸子",
+   "節日",
+   "慶典",
+   "秋季",
+   "餐點",
+   "料理"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

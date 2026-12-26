@@ -70,6 +70,74 @@
    "冬天"
   ]
  },
+ "keywords": {
+  "ja": [
+   "ゆきのき",
+   "樹氷",
+   "冬の森",
+   "こもの",
+   "じゅもく",
+   "しんようじゅ",
+   "もみの木",
+   "松",
+   "積雪",
+   "ふゆ",
+   "寒い",
+   "さむい"
+  ],
+  "en": [
+   "snowy fir",
+   "frost",
+   "plant",
+   "pine",
+   "cold season"
+  ],
+  "ar": [
+   "صقيع",
+   "أشجار",
+   "دائمة الخضرة",
+   "ثلوج",
+   "برد"
+  ],
+  "de": [
+   "Raureif",
+   "Winterwald",
+   "Bäume",
+   "Fichte",
+   "Kiefer",
+   "kalt"
+  ],
+  "es": [
+   "abeto nevado",
+   "escarcha",
+   "planta",
+   "frío"
+  ],
+  "ko": [
+   "설송",
+   "눈꽃",
+   "수목",
+   "소나무",
+   "전나무",
+   "눈밭",
+   "추위"
+  ],
+  "pt-BR": [
+   "geada",
+   "abeto nevado",
+   "planta",
+   "frio"
+  ],
+  "zh-TW": [
+   "雪松",
+   "樹冰",
+   "樹木",
+   "松樹",
+   "杉樹",
+   "下雪",
+   "寒冷"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

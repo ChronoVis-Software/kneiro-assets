@@ -54,6 +54,52 @@
    "夜晚"
   ]
  },
+ "keywords": {
+  "ja": [
+   "がいとう",
+   "外灯",
+   "街路灯",
+   "がいろとう",
+   "こもの",
+   "よる",
+   "夜中",
+   "深夜"
+  ],
+  "en": [
+   "lamp post",
+   "streetlight",
+   "nighttime",
+   "midnight"
+  ],
+  "ar": [
+   "عمود إنارة",
+   "ليلاً"
+  ],
+  "de": [
+   "Straßenlicht",
+   "nächtlich"
+  ],
+  "es": [
+   "alumbrado",
+   "nocturno"
+  ],
+  "ko": [
+   "보안등",
+   "길거리 조명",
+   "야간",
+   "한밤"
+  ],
+  "pt-BR": [
+   "lampião",
+   "noturno"
+  ],
+  "zh-TW": [
+   "街燈",
+   "電燈桿",
+   "晚上",
+   "夜裡"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

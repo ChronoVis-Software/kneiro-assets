@@ -70,6 +70,61 @@
    "春天"
   ]
  },
+ "keywords": {
+  "ja": [
+   "さくら",
+   "花見",
+   "はなみ",
+   "花びら",
+   "こもの",
+   "きせつ",
+   "お花",
+   "はる"
+  ],
+  "en": [
+   "petals",
+   "hanami",
+   "seasonal",
+   "floral",
+   "springtime"
+  ],
+  "ar": [
+   "بتلات",
+   "أزهار الكرز",
+   "فصول",
+   "الربيع"
+  ],
+  "de": [
+   "Blütenblatt",
+   "Kirsche",
+   "saisonal",
+   "Lenz"
+  ],
+  "es": [
+   "pétalos",
+   "temporada",
+   "primaveral"
+  ],
+  "ko": [
+   "꽃잎",
+   "벚나무",
+   "절기",
+   "꽃송이",
+   "봄날"
+  ],
+  "pt-BR": [
+   "pétalas",
+   "temporada",
+   "primaveril"
+  ],
+  "zh-TW": [
+   "花瓣",
+   "賞櫻",
+   "時節",
+   "花朵",
+   "春季"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

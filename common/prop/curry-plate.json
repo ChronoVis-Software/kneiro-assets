@@ -54,6 +54,56 @@
    "食物"
   ]
  },
+ "keywords": {
+  "ja": [
+   "カレー皿",
+   "洋食",
+   "こもの",
+   "カレーライス",
+   "たべもの",
+   "料理",
+   "ごはん"
+  ],
+  "en": [
+   "curry and rice",
+   "meal",
+   "dish"
+  ],
+  "ar": [
+   "صحن",
+   "أرز بالكاري",
+   "أكل",
+   "وجبة"
+  ],
+  "de": [
+   "Reisgericht",
+   "Curryreis",
+   "Speise",
+   "Mahlzeit"
+  ],
+  "es": [
+   "arroz con curry",
+   "alimento"
+  ],
+  "ko": [
+   "밥",
+   "카레라이스",
+   "먹거리",
+   "요리"
+  ],
+  "pt-BR": [
+   "arroz",
+   "alimento",
+   "refeição"
+  ],
+  "zh-TW": [
+   "盤子",
+   "米飯",
+   "咖喱飯",
+   "餐點",
+   "料理"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

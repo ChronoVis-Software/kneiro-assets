@@ -62,6 +62,76 @@
    "街道"
   ]
  },
+ "keywords": {
+  "ja": [
+   "よみち",
+   "夜道",
+   "まち",
+   "通り",
+   "はいけい",
+   "たてなが",
+   "よる",
+   "夜中",
+   "深夜"
+  ],
+  "en": [
+   "city",
+   "road",
+   "town",
+   "background",
+   "scenery",
+   "vertical",
+   "nighttime",
+   "midnight"
+  ],
+  "ar": [
+   "مدينة",
+   "طريق",
+   "مشهد",
+   "عمودي",
+   "ليلاً"
+  ],
+  "de": [
+   "Stadt",
+   "Gasse",
+   "Kulisse",
+   "senkrecht",
+   "nächtlich"
+  ],
+  "es": [
+   "ciudad",
+   "avenida",
+   "escenario",
+   "retrato",
+   "nocturno"
+  ],
+  "ko": [
+   "도시",
+   "길거리",
+   "골목",
+   "백그라운드",
+   "세로형",
+   "야간",
+   "한밤"
+  ],
+  "pt-BR": [
+   "cidade",
+   "avenida",
+   "cenário",
+   "plano de fundo",
+   "retrato",
+   "noturno"
+  ],
+  "zh-TW": [
+   "城市",
+   "街頭",
+   "巷子",
+   "佈景",
+   "縱向",
+   "晚上",
+   "夜裡"
+  ]
+ },
  "orientation": "portrait",
  "fit": "cover",
  "author": "chronovis",

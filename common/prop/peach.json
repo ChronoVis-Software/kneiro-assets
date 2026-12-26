@@ -62,6 +62,48 @@
    "水果"
   ]
  },
+ "keywords": {
+  "ja": [
+   "白桃",
+   "フルーツ",
+   "ももたろう",
+   "昔話",
+   "むかしばなし",
+   "こもの"
+  ],
+  "en": [
+   "fruits",
+   "folktale",
+   "fairy tale"
+  ],
+  "ar": [
+   "دراق",
+   "فواكه",
+   "حكاية"
+  ],
+  "de": [
+   "Früchte",
+   "Märchen"
+  ],
+  "es": [
+   "durazno",
+   "frutas",
+   "cuento"
+  ],
+  "ko": [
+   "피치",
+   "과실",
+   "옛날이야기"
+  ],
+  "pt-BR": [
+   "frutas",
+   "conto"
+  ],
+  "zh-TW": [
+   "水蜜桃",
+   "童話"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

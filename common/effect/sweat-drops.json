@@ -46,6 +46,49 @@
    "汗水"
   ]
  },
+ "keywords": {
+  "ja": [
+   "焦り",
+   "あせる",
+   "冷や汗",
+   "しずく",
+   "えんしゅつ",
+   "効果",
+   "こうか"
+  ],
+  "en": [
+   "nervous",
+   "anxious",
+   "water drop"
+  ],
+  "ar": [
+   "توتر",
+   "قلق",
+   "قطرة"
+  ],
+  "de": [
+   "nervös",
+   "Stress"
+  ],
+  "es": [
+   "nervios",
+   "apuro"
+  ],
+  "ko": [
+   "식은땀",
+   "당황",
+   "물방울"
+  ],
+  "pt-BR": [
+   "nervoso",
+   "aflição"
+  ],
+  "zh-TW": [
+   "冷汗",
+   "緊張",
+   "水滴"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

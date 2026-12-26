@@ -62,6 +62,68 @@
    "學校"
   ]
  },
+ "keywords": {
+  "ja": [
+   "がっこう",
+   "つき",
+   "校舎",
+   "はいけい",
+   "たてなが",
+   "よる",
+   "夜中",
+   "深夜"
+  ],
+  "en": [
+   "schoolhouse",
+   "moonlight",
+   "background",
+   "scenery",
+   "vertical",
+   "nighttime",
+   "midnight"
+  ],
+  "ar": [
+   "مشهد",
+   "عمودي",
+   "ليلاً"
+  ],
+  "de": [
+   "Schulgebäude",
+   "Kulisse",
+   "senkrecht",
+   "nächtlich"
+  ],
+  "es": [
+   "colegio",
+   "escenario",
+   "retrato",
+   "nocturno"
+  ],
+  "ko": [
+   "달빛",
+   "교정",
+   "백그라운드",
+   "세로형",
+   "야간",
+   "한밤"
+  ],
+  "pt-BR": [
+   "colégio",
+   "cenário",
+   "plano de fundo",
+   "retrato",
+   "noturno"
+  ],
+  "zh-TW": [
+   "月亮",
+   "月光",
+   "校舍",
+   "佈景",
+   "縱向",
+   "晚上",
+   "夜裡"
+  ]
+ },
  "orientation": "portrait",
  "fit": "cover",
  "author": "chronovis",

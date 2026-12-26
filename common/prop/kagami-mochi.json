@@ -62,6 +62,62 @@
    "鏡餅"
   ]
  },
+ "keywords": {
+  "ja": [
+   "かがみもち",
+   "お餅",
+   "おもち",
+   "こもの",
+   "ぎょうじ",
+   "イベント",
+   "お祝い",
+   "しょうがつ",
+   "お正月",
+   "元旦"
+  ],
+  "en": [
+   "rice cake",
+   "holiday",
+   "celebration",
+   "oshogatsu"
+  ],
+  "ar": [
+   "كعك الأرز",
+   "احتفال",
+   "عيد",
+   "العام الجديد"
+  ],
+  "de": [
+   "Reiskuchen",
+   "Feier",
+   "Neujahrsfest"
+  ],
+  "es": [
+   "pastel de arroz",
+   "fiesta",
+   "celebración"
+  ],
+  "ko": [
+   "찰떡",
+   "축제",
+   "기념일",
+   "설날",
+   "신년"
+  ],
+  "pt-BR": [
+   "bolinho de arroz",
+   "festa",
+   "celebração"
+  ],
+  "zh-TW": [
+   "麻糬",
+   "年糕",
+   "節日",
+   "慶典",
+   "元旦",
+   "過年"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

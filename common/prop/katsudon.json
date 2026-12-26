@@ -54,6 +54,55 @@
    "食物"
   ]
  },
+ "keywords": {
+  "ja": [
+   "かつどん",
+   "どんぶり",
+   "とんかつ",
+   "こもの",
+   "たべもの",
+   "料理",
+   "ごはん"
+  ],
+  "en": [
+   "pork cutlet bowl",
+   "donburi",
+   "meal",
+   "dish"
+  ],
+  "ar": [
+   "أرز باللحم",
+   "أكل",
+   "وجبة"
+  ],
+  "de": [
+   "Schnitzelschale",
+   "Reisschüssel",
+   "Speise",
+   "Mahlzeit"
+  ],
+  "es": [
+   "bol de arroz con cerdo",
+   "alimento",
+   "plato"
+  ],
+  "ko": [
+   "가츠동",
+   "먹거리",
+   "요리"
+  ],
+  "pt-BR": [
+   "tigela de porco empanado",
+   "alimento",
+   "refeição"
+  ],
+  "zh-TW": [
+   "豬排飯",
+   "蓋飯",
+   "餐點",
+   "料理"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",

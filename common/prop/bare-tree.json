@@ -54,6 +54,61 @@
    "冬天"
   ]
  },
+ "keywords": {
+  "ja": [
+   "かれき",
+   "枯木",
+   "枝",
+   "こもの",
+   "じゅもく",
+   "樹",
+   "ふゆ",
+   "寒い",
+   "さむい"
+  ],
+  "en": [
+   "dead tree",
+   "branches",
+   "plant",
+   "cold season"
+  ],
+  "ar": [
+   "أغصان",
+   "شجرة ميتة",
+   "أشجار",
+   "برد"
+  ],
+  "de": [
+   "Äste",
+   "toter Baum",
+   "Bäume",
+   "kalt"
+  ],
+  "es": [
+   "árbol seco",
+   "ramas",
+   "planta",
+   "frío"
+  ],
+  "ko": [
+   "고목",
+   "나뭇가지",
+   "수목",
+   "추위"
+  ],
+  "pt-BR": [
+   "árvore seca",
+   "galhos",
+   "planta",
+   "frio"
+  ],
+  "zh-TW": [
+   "枯木",
+   "樹枝",
+   "樹木",
+   "寒冷"
+  ]
+ },
  "author": "chronovis",
  "license": "CC0-1.0",
  "created": "2026-12-26",
