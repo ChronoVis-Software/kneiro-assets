@@ -7,7 +7,7 @@
   "en": "Carp streamers",
   "ar": "أعلام سمك الشبوط",
   "de": "Karpfenfahnen",
-  "es": "Banderines de carpa",
+  "es": "Banderines de carpas koi",
   "ko": "잉어 깃발",
   "pt-BR": "Bandeiras de carpa",
   "zh-TW": "鯉魚旗"
@@ -82,18 +82,15 @@
   ],
   "ar": [
    "يوم الأطفال",
-   "احتفال",
-   "عيد"
+   "احتفال"
   ],
   "de": [
-   "Windsack",
    "Kindertag",
    "Fisch",
    "Fest",
    "Feier"
   ],
   "es": [
-   "carpas",
    "día del niño",
    "pez",
    "fiesta",

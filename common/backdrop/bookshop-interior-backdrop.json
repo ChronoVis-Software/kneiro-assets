@@ -5,7 +5,7 @@
  "title": {
   "ja": "本屋の店内の背景",
   "en": "Bookshop interior backdrop",
-  "ar": "خلفية داخل مكتبة",
+  "ar": "خلفية داخل متجر كتب",
   "de": "Hintergrund: Im Buchladen",
   "es": "Fondo del interior de una librería",
   "ko": "서점 내부 배경",
@@ -28,7 +28,7 @@
   "ar": [
    "خلفية",
    "طولي",
-   "مكتبة",
+   "متجر كتب",
    "داخلي"
   ],
   "de": [
@@ -103,7 +103,6 @@
   "es": [
    "estantería",
    "escenario",
-   "retrato",
    "habitación",
    "cuarto"
   ],
@@ -119,7 +118,6 @@
    "estante",
    "cenário",
    "plano de fundo",
-   "retrato",
    "sala",
    "quarto"
   ],

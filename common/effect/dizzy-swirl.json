@@ -6,7 +6,7 @@
   "ja": "ぐるぐる（めまい）",
   "en": "Dizzy swirl",
   "ar": "دوامة الدوار",
-  "de": "Schwindelwirbel",
+  "de": "Drehschwindel-Spirale",
   "es": "Espiral de mareo",
   "ko": "빙글빙글 어지러움",
   "pt-BR": "Espiral de tontura",
@@ -22,12 +22,12 @@
    "dizzy"
   ],
   "ar": [
-   "مؤثر",
+   "مؤثرات",
    "دوار"
   ],
   "de": [
    "Effekt",
-   "Schwindel"
+   "Schwindelgefühl"
   ],
   "es": [
    "efecto",
@@ -80,7 +80,6 @@
    "멘붕"
   ],
   "pt-BR": [
-   "tonto",
    "confusão",
    "redemoinho"
   ],

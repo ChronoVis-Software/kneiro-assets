@@ -97,12 +97,11 @@
   "de": [
    "Kulisse",
    "senkrecht",
-   "Tafel",
+   "Schultafel",
    "Unterricht"
   ],
   "es": [
    "escenario",
-   "retrato",
    "pizarra",
    "clase"
   ],
@@ -114,7 +113,6 @@
   ],
   "pt-BR": [
    "cenário",
-   "retrato",
    "lousa",
    "carteiras escolares"
   ],

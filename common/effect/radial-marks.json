@@ -5,7 +5,7 @@
  "title": {
   "ja": "放射マーク",
   "en": "Radiating marks",
-  "ar": "علامات إشعاعية",
+  "ar": "خطوط شعاعية",
   "de": "Strahlende Linien",
   "es": "Marcas radiales",
   "ko": "방사형 표시",
@@ -22,7 +22,7 @@
    "radial"
   ],
   "ar": [
-   "مؤثر",
+   "مؤثرات",
    "شعاعي"
   ],
   "de": [
@@ -35,7 +35,7 @@
   ],
   "ko": [
    "효과",
-   "방사"
+   "방사형"
   ],
   "pt-BR": [
    "efeito",

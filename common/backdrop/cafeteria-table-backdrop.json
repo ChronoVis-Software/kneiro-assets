@@ -98,8 +98,7 @@
   "es": [
    "asiento",
    "almuerzo",
-   "escenario",
-   "retrato"
+   "escenario"
   ],
   "ko": [
    "자리",
@@ -113,7 +112,6 @@
    "almoço",
    "cenário",
    "plano de fundo",
-   "retrato",
    "cantina"
   ],
   "zh-TW": [

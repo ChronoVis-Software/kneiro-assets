@@ -102,7 +102,6 @@
    "حكاية",
    "مشهد",
    "عمودي",
-   "جدول",
    "تل"
   ],
   "de": [
@@ -119,7 +118,6 @@
    "agua",
    "cuento",
    "escenario",
-   "retrato",
    "arroyo",
    "monte",
    "colina"
@@ -137,11 +135,9 @@
   "pt-BR": [
    "margem",
    "água",
-   "ribeirinha",
    "conto",
    "cenário",
    "plano de fundo",
-   "retrato",
    "riacho",
    "monte",
    "morro"

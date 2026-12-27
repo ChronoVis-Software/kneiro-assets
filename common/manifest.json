@@ -122,7 +122,7 @@
      "anger"
     ],
     "ar": [
-     "مؤثر",
+     "مؤثرات",
      "غضب"
     ],
     "de": [
@@ -715,7 +715,6 @@
      "leitura"
     ],
     "zh-TW": [
-     "藍書",
      "筆記本",
      "圖書",
      "閱讀"
@@ -812,7 +811,6 @@
     ],
     "es": [
      "escenario",
-     "retrato",
      "nubes",
      "despejado"
     ],
@@ -825,7 +823,6 @@
     ],
     "pt-BR": [
      "cenário",
-     "retrato",
      "nuvens",
      "ensolarado"
     ],
@@ -855,7 +852,7 @@
     "de": "Errötungsstriche",
     "es": "Líneas de rubor",
     "ko": "부끄러움 빗금",
-    "pt-BR": "Riscos de rubor",
+    "pt-BR": "Linhas de rubor",
     "zh-TW": "害羞斜線"
    },
    "tags": {
@@ -868,7 +865,7 @@
      "blush"
     ],
     "ar": [
-     "مؤثر",
+     "مؤثرات",
      "خجل"
     ],
     "de": [
@@ -948,7 +945,7 @@
    "title": {
     "ja": "夕暮れの本屋の背景",
     "en": "Bookshop at dusk backdrop",
-    "ar": "خلفية مكتبة عند الغسق",
+    "ar": "خلفية متجر كتب عند الغسق",
     "de": "Hintergrund: Buchladen in der Abenddämmerung",
     "es": "Fondo de librería al atardecer",
     "ko": "해 질 녘 서점 배경",
@@ -971,7 +968,7 @@
     "ar": [
      "خلفية",
      "طولي",
-     "مكتبة",
+     "متجر كتب",
      "غسق"
     ],
     "de": [
@@ -1041,8 +1038,7 @@
     ],
     "es": [
      "ocaso",
-     "escenario",
-     "retrato"
+     "escenario"
     ],
     "ko": [
      "노을",
@@ -1055,8 +1051,7 @@
      "pôr do sol",
      "crepúsculo",
      "cenário",
-     "plano de fundo",
-     "retrato"
+     "plano de fundo"
     ],
     "zh-TW": [
      "傍晚",
@@ -1080,7 +1075,7 @@
    "title": {
     "ja": "本屋の店内の背景",
     "en": "Bookshop interior backdrop",
-    "ar": "خلفية داخل مكتبة",
+    "ar": "خلفية داخل متجر كتب",
     "de": "Hintergrund: Im Buchladen",
     "es": "Fondo del interior de una librería",
     "ko": "서점 내부 배경",
@@ -1103,7 +1098,7 @@
     "ar": [
      "خلفية",
      "طولي",
-     "مكتبة",
+     "متجر كتب",
      "داخلي"
     ],
     "de": [
@@ -1178,7 +1173,6 @@
     "es": [
      "estantería",
      "escenario",
-     "retrato",
      "habitación",
      "cuarto"
     ],
@@ -1194,7 +1188,6 @@
      "estante",
      "cenário",
      "plano de fundo",
-     "retrato",
      "sala",
      "quarto"
     ],
@@ -1436,7 +1429,6 @@
      "incendio",
      "cuento",
      "escenario",
-     "retrato",
      "fortaleza",
      "alcázar"
     ],
@@ -1454,7 +1446,6 @@
      "conto",
      "cenário",
      "plano de fundo",
-     "retrato",
      "fortaleza"
     ],
     "zh-TW": [
@@ -1664,8 +1655,7 @@
     ],
     "es": [
      "barra de autoservicio",
-     "escenario",
-     "retrato"
+     "escenario"
     ],
     "ko": [
      "배식구",
@@ -1679,7 +1669,6 @@
      "bandejão",
      "cenário",
      "plano de fundo",
-     "retrato",
      "cantina"
     ],
     "zh-TW": [
@@ -1797,8 +1786,7 @@
     "es": [
      "asiento",
      "almuerzo",
-     "escenario",
-     "retrato"
+     "escenario"
     ],
     "ko": [
      "자리",
@@ -1812,7 +1800,6 @@
      "almoço",
      "cenário",
      "plano de fundo",
-     "retrato",
      "cantina"
     ],
     "zh-TW": [
@@ -2317,14 +2304,12 @@
     "ar": [
      "بتلات",
      "أزهار الكرز",
-     "فصول",
      "الربيع"
     ],
     "de": [
      "Blütenblatt",
      "Kirsche",
-     "saisonal",
-     "Lenz"
+     "saisonal"
     ],
     "es": [
      "pétalos",
@@ -2448,15 +2433,13 @@
     ],
     "ar": [
      "أزهار الكرز",
-     "فصول",
      "أشجار",
      "الربيع"
     ],
     "de": [
      "Kirschblütenbaum",
      "saisonal",
-     "Bäume",
-     "Lenz"
+     "Bäume"
     ],
     "es": [
      "árbol de sakura",
@@ -2560,7 +2543,6 @@
      ":baby_chick:"
     ],
     "ar": [
-     "صوص",
      "طائر",
      "حيوانات"
     ],
@@ -2660,7 +2642,6 @@
      ":hatched_chick:"
     ],
     "ar": [
-     "صوص",
      "طائر",
      "حيوانات",
      "رأس"
@@ -2946,12 +2927,11 @@
     "de": [
      "Kulisse",
      "senkrecht",
-     "Tafel",
+     "Schultafel",
      "Unterricht"
     ],
     "es": [
      "escenario",
-     "retrato",
      "pizarra",
      "clase"
     ],
@@ -2963,7 +2943,6 @@
     ],
     "pt-BR": [
      "cenário",
-     "retrato",
      "lousa",
      "carteiras escolares"
     ],
@@ -3098,7 +3077,7 @@
     "ja": "カレー",
     "en": "Curry plate",
     "ar": "طبق كاري",
-    "de": "Curryteller",
+    "de": "Curry mit Reis",
     "es": "Plato de curry",
     "ko": "카레 접시",
     "pt-BR": "Prato de curry",
@@ -3526,7 +3505,6 @@
      "cafetería",
      "cantina",
      "escenario",
-     "retrato",
      "local"
     ],
     "ko": [
@@ -3540,7 +3518,6 @@
     "pt-BR": [
      "cenário",
      "plano de fundo",
-     "retrato",
      "lanchonete"
     ],
     "zh-TW": [
@@ -3566,7 +3543,7 @@
     "ja": "ぐるぐる（めまい）",
     "en": "Dizzy swirl",
     "ar": "دوامة الدوار",
-    "de": "Schwindelwirbel",
+    "de": "Drehschwindel-Spirale",
     "es": "Espiral de mareo",
     "ko": "빙글빙글 어지러움",
     "pt-BR": "Espiral de tontura",
@@ -3582,12 +3559,12 @@
      "dizzy"
     ],
     "ar": [
-     "مؤثر",
+     "مؤثرات",
      "دوار"
     ],
     "de": [
      "Effekt",
-     "Schwindel"
+     "Schwindelgefühl"
     ],
     "es": [
      "efecto",
@@ -3640,7 +3617,6 @@
      "멘붕"
     ],
     "pt-BR": [
-     "tonto",
      "confusão",
      "redemoinho"
     ],
@@ -3749,7 +3725,6 @@
     "de": [
      "Gefährte",
      "Märchen",
-     "Charakter",
      "Hündchen",
      "Welpe"
     ],
@@ -3761,7 +3736,6 @@
     ],
     "ko": [
      "바둑이",
-     "동료",
      "옛날이야기",
      "강아지",
      "멍멍이"
@@ -4058,7 +4032,6 @@
     ],
     "ar": [
      "ورق الشجر",
-     "ورقة",
      "الخريف"
     ],
     "de": [
@@ -4331,7 +4304,7 @@
      "frame"
     ],
     "ar": [
-     "مؤثر",
+     "مؤثرات",
      "زهرة",
      "إطار"
     ],
@@ -5223,7 +5196,6 @@
     ],
     "ar": [
      "ورقة صفراء",
-     "فصول",
      "الخريف"
     ],
     "de": [
@@ -5283,7 +5255,7 @@
      "gloom"
     ],
     "ar": [
-     "مؤثر",
+     "مؤثرات",
      "كآبة"
     ],
     "de": [
@@ -5469,8 +5441,7 @@
     "de": [
      "Großmutter",
      "alte Frau",
-     "Märchen",
-     "Charakter"
+     "Märchen"
     ],
     "es": [
      "anciana",
@@ -5593,8 +5564,7 @@
     "de": [
      "Großvater",
      "alter Mann",
-     "Märchen",
-     "Charakter"
+     "Märchen"
     ],
     "es": [
      "anciano",
@@ -5730,7 +5700,6 @@
      "قرع",
      "رعب",
      "احتفال",
-     "عيد",
      "الخريف"
     ],
     "de": [
@@ -5795,7 +5764,7 @@
      "light"
     ],
     "ar": [
-     "مؤثر",
+     "مؤثرات",
      "ضوء"
     ],
     "de": [
@@ -5948,7 +5917,6 @@
      "building"
     ],
     "ar": [
-     "مسكن",
      "بيت",
      "دار"
     ],
@@ -5964,7 +5932,6 @@
      "edificio"
     ],
     "ko": [
-     "하우스",
      "가옥",
      "주택",
      "건물"
@@ -6120,7 +6087,7 @@
      "idea"
     ],
     "ar": [
-     "مؤثر",
+     "مؤثرات",
      "مصباح كهربائي",
      "فكرة"
     ],
@@ -6173,17 +6140,14 @@
      "Einfall"
     ],
     "es": [
-     "foco",
      "ocurrencia",
      "inspiración"
     ],
     "ko": [
-     "영감",
      "번뜩",
      "발견"
     ],
     "pt-BR": [
-     "sacada",
      "inspiração"
     ],
     "zh-TW": [
@@ -6296,7 +6260,6 @@
     "es": [
      "comisaría",
      "escenario",
-     "retrato",
      "habitación",
      "cuarto"
     ],
@@ -6311,7 +6274,6 @@
      "delegacia",
      "cenário",
      "plano de fundo",
-     "retrato",
      "quarto"
     ],
     "zh-TW": [
@@ -6425,7 +6387,6 @@
     "ar": [
      "زينة الصنوبر",
      "احتفال",
-     "عيد",
      "العام الجديد"
     ],
     "de": [
@@ -6556,7 +6517,6 @@
     "ar": [
      "كعك الأرز",
      "احتفال",
-     "عيد",
      "العام الجديد"
     ],
     "de": [
@@ -6669,7 +6629,6 @@
      "وجبة"
     ],
     "de": [
-     "Schnitzelschale",
      "Reisschüssel",
      "Speise",
      "Mahlzeit"
@@ -6710,7 +6669,7 @@
     "en": "Carp streamers",
     "ar": "أعلام سمك الشبوط",
     "de": "Karpfenfahnen",
-    "es": "Banderines de carpa",
+    "es": "Banderines de carpas koi",
     "ko": "잉어 깃발",
     "pt-BR": "Bandeiras de carpa",
     "zh-TW": "鯉魚旗"
@@ -6785,18 +6744,15 @@
     ],
     "ar": [
      "يوم الأطفال",
-     "احتفال",
-     "عيد"
+     "احتفال"
     ],
     "de": [
-     "Windsack",
      "Kindertag",
      "Fisch",
      "Fest",
      "Feier"
     ],
     "es": [
-     "carpas",
      "día del niño",
      "pez",
      "fiesta",
@@ -6922,7 +6878,6 @@
     ],
     "es": [
      "escenario",
-     "retrato",
      "sofá",
      "salón"
     ],
@@ -6934,7 +6889,6 @@
     ],
     "pt-BR": [
      "cenário",
-     "retrato",
      "sofá",
      "casa"
     ],
@@ -8042,8 +7996,7 @@
     ],
     "ar": [
      "ورقة حمراء",
-     "أوراق الخريف",
-     "فصول"
+     "أوراق الخريف"
     ],
     "de": [
      "rotes Blatt",
@@ -8176,7 +8129,6 @@
      "Held",
      "Pfirsichjunge",
      "Märchen",
-     "Charakter",
      "Bub",
      "Kind"
     ],
@@ -8305,8 +8257,7 @@
     "de": [
      "Äffchen",
      "Primat",
-     "Märchen",
-     "Charakter"
+     "Märchen"
     ],
     "es": [
      "simio",
@@ -8315,7 +8266,6 @@
      "cuento"
     ],
     "ko": [
-     "잔나비",
      "옛날이야기"
     ],
     "pt-BR": [
@@ -8433,12 +8383,10 @@
     "es": [
      "colegio",
      "escenario",
-     "retrato",
      "nocturno"
     ],
     "ko": [
      "달빛",
-     "교정",
      "백그라운드",
      "세로형",
      "야간",
@@ -8448,7 +8396,6 @@
      "colégio",
      "cenário",
      "plano de fundo",
-     "retrato",
      "noturno"
     ],
     "zh-TW": [
@@ -8492,7 +8439,7 @@
      "dash"
     ],
     "ar": [
-     "مؤثر",
+     "مؤثرات",
      "اندفاع"
     ],
     "de": [
@@ -8685,7 +8632,6 @@
      "sendero de montaña",
      "cuento",
      "escenario",
-     "retrato",
      "monte",
      "colina",
      "carretera"
@@ -8706,7 +8652,6 @@
      "conto",
      "cenário",
      "plano de fundo",
-     "retrato",
      "monte",
      "morro",
      "caminho"
@@ -8832,7 +8777,6 @@
      "ciudad",
      "avenida",
      "escenario",
-     "retrato",
      "nocturno"
     ],
     "ko": [
@@ -8849,7 +8793,6 @@
      "avenida",
      "cenário",
      "plano de fundo",
-     "retrato",
      "noturno"
     ],
     "zh-TW": [
@@ -8976,7 +8919,6 @@
      "ليلاً"
     ],
     "de": [
-     "Land",
      "Weiler",
      "Märchen",
      "Kulisse",
@@ -8988,7 +8930,6 @@
      "campo",
      "cuento",
      "escenario",
-     "retrato",
      "nocturno"
     ],
     "ko": [
@@ -9008,7 +8949,6 @@
      "conto",
      "cenário",
      "plano de fundo",
-     "retrato",
      "noturno"
     ],
     "zh-TW": [
@@ -9120,8 +9060,7 @@
      "Dämon",
      "Teufel",
      "Bösewicht",
-     "Märchen",
-     "Charakter"
+     "Märchen"
     ],
     "es": [
      "demonio",
@@ -9734,8 +9673,6 @@
     ],
     "es": [
      "escenario",
-     "retrato",
-     "banco",
      "árboles"
     ],
     "ko": [
@@ -9746,8 +9683,6 @@
     ],
     "pt-BR": [
      "cenário",
-     "retrato",
-     "banco",
      "árvores"
     ],
     "zh-TW": [
@@ -9846,7 +9781,7 @@
     ],
     "ar": [
      "دورية",
-     "صفارة",
+     "صفارة إنذار",
      "ضابط"
     ],
     "de": [
@@ -9981,8 +9916,6 @@
      "cuento"
     ],
     "ko": [
-     "피치",
-     "과실",
      "옛날이야기"
     ],
     "pt-BR": [
@@ -10228,7 +10161,7 @@
     "ar": [
      "موموتارو",
      "شخصية",
-     "تدرج",
+     "طائر التدرج",
      "حيوان"
     ],
     "de": [
@@ -10287,8 +10220,7 @@
     ],
     "de": [
      "Vogel",
-     "Märchen",
-     "Charakter"
+     "Märchen"
     ],
     "es": [
      "ave",
@@ -10714,7 +10646,6 @@
      "agente"
     ],
     "ko": [
-     "제모",
      "제복",
      "순경"
     ],
@@ -10938,7 +10869,7 @@
    "title": {
     "ja": "放射マーク",
     "en": "Radiating marks",
-    "ar": "علامات إشعاعية",
+    "ar": "خطوط شعاعية",
     "de": "Strahlende Linien",
     "es": "Marcas radiales",
     "ko": "방사형 표시",
@@ -10955,7 +10886,7 @@
      "radial"
     ],
     "ar": [
-     "مؤثر",
+     "مؤثرات",
      "شعاعي"
     ],
     "de": [
@@ -10968,7 +10899,7 @@
     ],
     "ko": [
      "효과",
-     "방사"
+     "방사형"
     ],
     "pt-BR": [
      "efeito",
@@ -11057,7 +10988,7 @@
      "cloud"
     ],
     "ar": [
-     "مؤثر",
+     "مؤثرات",
      "قوس قزح",
      "سحابة"
     ],
@@ -11330,7 +11261,6 @@
      "حكاية",
      "مشهد",
      "عمودي",
-     "جدول",
      "تل"
     ],
     "de": [
@@ -11347,7 +11277,6 @@
      "agua",
      "cuento",
      "escenario",
-     "retrato",
      "arroyo",
      "monte",
      "colina"
@@ -11365,11 +11294,9 @@
     "pt-BR": [
      "margem",
      "água",
-     "ribeirinha",
      "conto",
      "cenário",
      "plano de fundo",
-     "retrato",
      "riacho",
      "monte",
      "morro"
@@ -11792,7 +11719,6 @@
     ],
     "es": [
      "escenario",
-     "retrato",
      "playa",
      "océano"
     ],
@@ -11804,7 +11730,6 @@
     ],
     "pt-BR": [
      "cenário",
-     "retrato",
      "praia",
      "oceano"
     ],
@@ -12046,7 +11971,7 @@
      "smoke"
     ],
     "ar": [
-     "مؤثر",
+     "مؤثرات",
      "دخان"
     ],
     "de": [
@@ -12208,7 +12133,6 @@
      "snowy"
     ],
     "ar": [
-     "فصول",
      "برد",
      "ثلوج"
     ],
@@ -12219,7 +12143,6 @@
      "verschneit"
     ],
     "es": [
-     "mono de nieve",
      "temporada",
      "frío",
      "nevado"
@@ -12231,7 +12154,6 @@
      "눈밭"
     ],
     "pt-BR": [
-     "homem de neve",
      "temporada",
      "frio",
      "nevado"
@@ -12377,7 +12299,6 @@
      "frio"
     ],
     "zh-TW": [
-     "雪屋",
      "雪景",
      "房子",
      "屋子",
@@ -12566,7 +12487,7 @@
      "sparkle"
     ],
     "ar": [
-     "مؤثر",
+     "مؤثرات",
      "بريق"
     ],
     "de": [
@@ -12632,7 +12553,6 @@
     ],
     "zh-TW": [
      "星星",
-     "閃光",
      "亮晶晶"
     ]
    },
@@ -12667,7 +12587,7 @@
      "stage"
     ],
     "ar": [
-     "مؤثر",
+     "مؤثرات",
      "ضوء",
      "مسرح"
     ],
@@ -12851,7 +12771,6 @@
     ],
     "es": [
      "escenario",
-     "retrato",
      "estrellas",
      "vía láctea"
     ],
@@ -12864,7 +12783,6 @@
     ],
     "pt-BR": [
      "cenário",
-     "retrato",
      "estrelas",
      "via láctea"
     ],
@@ -13082,7 +13000,6 @@
     "ar": [
      "زهرة صفراء",
      "عباد الشمس",
-     "فصول",
      "أزهار",
      "الصيف"
     ],
@@ -13239,7 +13156,6 @@
      "aurora",
      "cuento",
      "escenario",
-     "retrato",
      "monte",
      "colina"
     ],
@@ -13259,7 +13175,6 @@
      "conto",
      "cenário",
      "plano de fundo",
-     "retrato",
      "monte",
      "morro"
     ],
@@ -13304,7 +13219,7 @@
      "sweat"
     ],
     "ar": [
-     "مؤثر",
+     "مؤثرات",
      "عرق"
     ],
     "de": [
@@ -13474,12 +13389,11 @@
      "أمنيات",
      "خيزران",
      "احتفال",
-     "عيد",
      "الصيف"
     ],
     "de": [
      "Sternenfest",
-     "Wunschzettel",
+     "Wünsche",
      "Bambus",
      "Feier",
      "sommerlich"
@@ -13610,7 +13524,6 @@
     "de": [
      "kleiner Hund",
      "Haustier",
-     "Charakter",
      "Hündchen",
      "Welpe"
     ],
@@ -13848,7 +13761,6 @@
     "ar": [
      "حلوى",
      "احتفال",
-     "عيد",
      "الخريف",
      "أكل",
      "وجبة"
@@ -13878,7 +13790,6 @@
      "요리"
     ],
     "pt-BR": [
-     "bolinhos",
      "festa da lua",
      "celebração",
      "outonal",
@@ -14003,7 +13914,6 @@
     ],
     "de": [
      "Schal",
-     "Charakter",
      "Bub",
      "Kind",
      "kalt"
@@ -14146,7 +14056,6 @@
     ],
     "de": [
      "Schal",
-     "Charakter",
      "Kind",
      "Mädel",
      "kalt"

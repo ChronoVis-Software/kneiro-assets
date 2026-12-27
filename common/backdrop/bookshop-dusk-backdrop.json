@@ -5,7 +5,7 @@
  "title": {
   "ja": "夕暮れの本屋の背景",
   "en": "Bookshop at dusk backdrop",
-  "ar": "خلفية مكتبة عند الغسق",
+  "ar": "خلفية متجر كتب عند الغسق",
   "de": "Hintergrund: Buchladen in der Abenddämmerung",
   "es": "Fondo de librería al atardecer",
   "ko": "해 질 녘 서점 배경",
@@ -28,7 +28,7 @@
   "ar": [
    "خلفية",
    "طولي",
-   "مكتبة",
+   "متجر كتب",
    "غسق"
   ],
   "de": [
@@ -98,8 +98,7 @@
   ],
   "es": [
    "ocaso",
-   "escenario",
-   "retrato"
+   "escenario"
   ],
   "ko": [
    "노을",
@@ -112,8 +111,7 @@
    "pôr do sol",
    "crepúsculo",
    "cenário",
-   "plano de fundo",
-   "retrato"
+   "plano de fundo"
   ],
   "zh-TW": [
    "傍晚",
