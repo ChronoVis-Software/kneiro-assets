@@ -136,6 +136,8 @@ node --test "scripts/test/*.test.mjs"
 
 検査は構造（id・kind と op の一致・封筒・時刻の正規化など）に加えて、KiraNeiro 本体の正規化・検証関数（`normalizeShapeSpec`・`normalizeCompositeSpec`・`validateSoundSpec`）を通す。本体の文法が変わって古い作品が受理されなくなったら、ここで検出される。
 
+語の意味の確認の対象は `node scripts/list-words-to-check.mjs [--known <表.tsv>]... [--by-work] [--lang <言語,...>]` で書き出す（読み取りのみ）。`origin/main` と比べて変えた作品（未コミットと `main` だけの commit を含む）の題名・タグ・`keywords` を、既定では `言語<TAB>語`（ja・en 以外、`--known` の表にある組を除く）で出し、`--by-work` は作品ごとの全8言語を `id・言語・語・判定・由来` で出す。表は1列目が言語・2列目が語・3列目が指すもの・5列目が判定の TSV（3列目も判定も空の行は確認済みにしない）。件数・作品 id・直す判定の語が残る警告は標準エラーに出る。
+
 `index.html` は作品を埋め込まず、`common/manifest.json` で一覧を作り、作品ファイルはカードが画面に近づいたときに取得する。作品由来の文字列は `textContent` だけで表示する。
 
 ## 下見する（メンテナ専用）
