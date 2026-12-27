@@ -4375,14 +4375,14 @@
    "path": "effect/gloom-lines.json",
    "kind": "shape_composite",
    "title": {
-    "ja": "どんより縦線",
-    "en": "Gloomy lines",
-    "ar": "خطوط الكآبة",
-    "de": "Trübsinn-Linien",
-    "es": "Líneas de abatimiento",
-    "ko": "우울한 세로선",
-    "pt-BR": "Linhas de desânimo",
-    "zh-TW": "陰鬱豎線"
+    "ja": "曇り",
+    "en": "Cloudy",
+    "ar": "غائم",
+    "de": "Bewölkt",
+    "es": "Nublado",
+    "ko": "흐림",
+    "pt-BR": "Nublado",
+    "zh-TW": "陰天"
    },
    "tags": {
     "ja": [
@@ -4420,6 +4420,10 @@
    },
    "keywords": {
     "ja": [
+     "くもりぞら",
+     "縦線",
+     "曇天",
+     "どんより",
      "ずーん",
      "がっかり",
      "憂鬱",
@@ -4430,36 +4434,51 @@
      "こうか"
     ],
     "en": [
+     "gloomy",
+     "overcast",
+     "clouds",
      "depressed",
      "sad",
      "disappointed"
     ],
     "ar": [
+     "غيوم",
+     "ملبد",
      "حزن",
      "إحباط",
      "اكتئاب"
     ],
     "de": [
+     "Wolken",
      "traurig",
      "deprimiert",
      "enttäuscht"
     ],
     "es": [
+     "nubes",
+     "encapotado",
      "tristeza",
      "depresión",
      "bajón"
     ],
     "ko": [
+     "구름",
+     "흐린 날",
      "절망",
      "좌절",
      "침울"
     ],
     "pt-BR": [
+     "nuvens",
+     "encoberto",
      "triste",
      "depressão",
      "decepção"
     ],
     "zh-TW": [
+     "多雲",
+     "烏雲",
+     "陰鬱",
      "失落",
      "黑線"
     ]
@@ -4859,14 +4878,14 @@
    "path": "effect/halo-rays.json",
    "kind": "shape_composite",
    "title": {
-    "ja": "後光",
-    "en": "Halo rays",
-    "ar": "هالة من الأشعة",
-    "de": "Strahlenkranz",
-    "es": "Aureola de rayos",
-    "ko": "후광",
-    "pt-BR": "Auréola de raios",
-    "zh-TW": "背後光芒"
+    "ja": "太陽",
+    "en": "Sun",
+    "ar": "الشمس",
+    "de": "Sonne",
+    "es": "Sol",
+    "ko": "태양",
+    "pt-BR": "Sol",
+    "zh-TW": "太陽"
    },
    "tags": {
     "ja": [
@@ -4904,54 +4923,60 @@
    },
    "keywords": {
     "ja": [
-     "ごこう",
+     "たいよう",
+     "おひさま",
+     "日差し",
+     "ひざし",
+     "陽光",
      "輝き",
      "かがやき",
-     "神々しい",
-     "オーラ",
      "えんしゅつ",
      "効果",
      "こうか",
      "ひかり"
     ],
     "en": [
-     "aura",
-     "radiance",
-     "holy",
-     "glow",
-     "shine"
+     "sunshine",
+     "sunlight",
+     "sunny",
+     "shine",
+     "glow"
     ],
     "ar": [
      "نور",
-     "مقدس",
      "ضياء",
-     "لمعان"
+     "لمعان",
+     "أشعة",
+     "مشمس"
     ],
     "de": [
-     "Heiligenschein",
+     "Sonnenschein",
+     "Sonnenstrahlen",
      "Leuchten",
      "Glanz"
     ],
     "es": [
-     "sagrado",
+     "soleado",
      "resplandor",
-     "brillo"
+     "brillo",
+     "rayos de sol"
     ],
     "ko": [
-     "오라",
-     "광배",
-     "신성",
+     "햇살",
+     "햇빛",
+     "해님",
      "광채"
     ],
     "pt-BR": [
-     "sagrado",
+     "ensolarado",
+     "luz solar",
      "brilho",
-     "clarão"
+     "clarão",
+     "raios de sol"
     ],
     "zh-TW": [
-     "光環",
-     "聖光",
-     "佛光",
+     "陽光",
+     "日光",
      "光線"
     ]
    },

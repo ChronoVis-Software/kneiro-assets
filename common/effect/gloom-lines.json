@@ -3,14 +3,14 @@
  "id": "gloom-lines",
  "kind": "shape_composite",
  "title": {
-  "ja": "どんより縦線",
-  "en": "Gloomy lines",
-  "ar": "خطوط الكآبة",
-  "de": "Trübsinn-Linien",
-  "es": "Líneas de abatimiento",
-  "ko": "우울한 세로선",
-  "pt-BR": "Linhas de desânimo",
-  "zh-TW": "陰鬱豎線"
+  "ja": "曇り",
+  "en": "Cloudy",
+  "ar": "غائم",
+  "de": "Bewölkt",
+  "es": "Nublado",
+  "ko": "흐림",
+  "pt-BR": "Nublado",
+  "zh-TW": "陰天"
  },
  "tags": {
   "ja": [
@@ -48,6 +48,10 @@
  },
  "keywords": {
   "ja": [
+   "くもりぞら",
+   "縦線",
+   "曇天",
+   "どんより",
    "ずーん",
    "がっかり",
    "憂鬱",
@@ -58,36 +62,51 @@
    "こうか"
   ],
   "en": [
+   "gloomy",
+   "overcast",
+   "clouds",
    "depressed",
    "sad",
    "disappointed"
   ],
   "ar": [
+   "غيوم",
+   "ملبد",
    "حزن",
    "إحباط",
    "اكتئاب"
   ],
   "de": [
+   "Wolken",
    "traurig",
    "deprimiert",
    "enttäuscht"
   ],
   "es": [
+   "nubes",
+   "encapotado",
    "tristeza",
    "depresión",
    "bajón"
   ],
   "ko": [
+   "구름",
+   "흐린 날",
    "절망",
    "좌절",
    "침울"
   ],
   "pt-BR": [
+   "nuvens",
+   "encoberto",
    "triste",
    "depressão",
    "decepção"
   ],
   "zh-TW": [
+   "多雲",
+   "烏雲",
+   "陰鬱",
    "失落",
    "黑線"
   ]

@@ -3,14 +3,14 @@
  "id": "halo-rays",
  "kind": "shape_composite",
  "title": {
-  "ja": "後光",
-  "en": "Halo rays",
-  "ar": "هالة من الأشعة",
-  "de": "Strahlenkranz",
-  "es": "Aureola de rayos",
-  "ko": "후광",
-  "pt-BR": "Auréola de raios",
-  "zh-TW": "背後光芒"
+  "ja": "太陽",
+  "en": "Sun",
+  "ar": "الشمس",
+  "de": "Sonne",
+  "es": "Sol",
+  "ko": "태양",
+  "pt-BR": "Sol",
+  "zh-TW": "太陽"
  },
  "tags": {
   "ja": [
@@ -48,54 +48,60 @@
  },
  "keywords": {
   "ja": [
-   "ごこう",
+   "たいよう",
+   "おひさま",
+   "日差し",
+   "ひざし",
+   "陽光",
    "輝き",
    "かがやき",
-   "神々しい",
-   "オーラ",
    "えんしゅつ",
    "効果",
    "こうか",
    "ひかり"
   ],
   "en": [
-   "aura",
-   "radiance",
-   "holy",
-   "glow",
-   "shine"
+   "sunshine",
+   "sunlight",
+   "sunny",
+   "shine",
+   "glow"
   ],
   "ar": [
    "نور",
-   "مقدس",
    "ضياء",
-   "لمعان"
+   "لمعان",
+   "أشعة",
+   "مشمس"
   ],
   "de": [
-   "Heiligenschein",
+   "Sonnenschein",
+   "Sonnenstrahlen",
    "Leuchten",
    "Glanz"
   ],
   "es": [
-   "sagrado",
+   "soleado",
    "resplandor",
-   "brillo"
+   "brillo",
+   "rayos de sol"
   ],
   "ko": [
-   "오라",
-   "광배",
-   "신성",
+   "햇살",
+   "햇빛",
+   "해님",
    "광채"
   ],
   "pt-BR": [
-   "sagrado",
+   "ensolarado",
+   "luz solar",
    "brilho",
-   "clarão"
+   "clarão",
+   "raios de sol"
   ],
   "zh-TW": [
-   "光環",
-   "聖光",
-   "佛光",
+   "陽光",
+   "日光",
    "光線"
   ]
  },
