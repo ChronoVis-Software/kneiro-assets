@@ -17,49 +17,57 @@
    "キャラ",
    "男の子",
    "人物",
-   "冬"
+   "冬",
+   "季節"
   ],
   "en": [
    "character",
    "boy",
    "person",
-   "winter"
+   "winter",
+   "season"
   ],
   "ar": [
    "شخصية",
    "صبي",
    "إنسان",
-   "شتاء"
+   "شتاء",
+   "موسم"
   ],
   "de": [
    "Figur",
    "Junge",
    "Person",
-   "Winter"
+   "Winter",
+   "Jahreszeit"
   ],
   "es": [
    "personaje",
    "niño",
    "persona",
-   "invierno"
+   "invierno",
+   "estación"
   ],
   "ko": [
    "캐릭터",
    "남자아이",
    "사람",
-   "겨울"
+   "겨울",
+   "계절"
   ],
   "pt-BR": [
    "personagem",
    "menino",
    "pessoa",
-   "inverno"
+   "inverno",
+   "estação"
   ],
   "zh-TW": [
    "角色",
    "男孩",
    "人物",
-   "冬天"
+   "冬天",
+   "季節"
   ]
  },
  "keywords": {
@@ -74,7 +82,8 @@
    "人間",
    "ふゆ",
    "寒い",
-   "さむい"
+   "さむい",
+   "きせつ"
   ],
   "en": [
    "child",

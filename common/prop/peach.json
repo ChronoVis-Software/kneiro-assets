@@ -17,49 +17,57 @@
    "桃太郎",
    "小物",
    "桃",
-   "果物"
+   "果物",
+   "食べ物"
   ],
   "en": [
    "momotaro",
    "prop",
    "peach",
-   "fruit"
+   "fruit",
+   "food"
   ],
   "ar": [
    "موموتارو",
    "غرض",
    "خوخ",
-   "فاكهة"
+   "فاكهة",
+   "طعام"
   ],
   "de": [
    "Momotaro",
    "Requisite",
    "Pfirsich",
-   "Obst"
+   "Obst",
+   "Essen"
   ],
   "es": [
    "momotaro",
    "accesorio",
    "melocotón",
-   "fruta"
+   "fruta",
+   "comida"
   ],
   "ko": [
    "모모타로",
    "소품",
    "복숭아",
-   "과일"
+   "과일",
+   "음식"
   ],
   "pt-BR": [
    "momotaro",
    "objeto",
    "pêssego",
-   "fruta"
+   "fruta",
+   "comida"
   ],
   "zh-TW": [
    "桃太郎",
    "道具",
    "桃子",
-   "水果"
+   "水果",
+   "食物"
   ]
  },
  "keywords": {
@@ -69,7 +77,8 @@
    "ももたろう",
    "昔話",
    "むかしばなし",
-   "こもの"
+   "こもの",
+   "たべもの"
   ],
   "en": [
    "fruits",

@@ -16,42 +16,50 @@
   "ja": [
    "小物",
    "木",
-   "冬"
+   "冬",
+   "季節"
   ],
   "en": [
    "prop",
    "tree",
-   "winter"
+   "winter",
+   "season"
   ],
   "ar": [
    "غرض",
    "شجرة",
-   "شتاء"
+   "شتاء",
+   "موسم"
   ],
   "de": [
    "Requisite",
    "Baum",
-   "Winter"
+   "Winter",
+   "Jahreszeit"
   ],
   "es": [
    "accesorio",
    "árbol",
-   "invierno"
+   "invierno",
+   "estación"
   ],
   "ko": [
    "소품",
    "나무",
-   "겨울"
+   "겨울",
+   "계절"
   ],
   "pt-BR": [
    "objeto",
    "árvore",
-   "inverno"
+   "inverno",
+   "estação"
   ],
   "zh-TW": [
    "道具",
    "樹",
-   "冬天"
+   "冬天",
+   "季節"
   ]
  },
  "keywords": {
@@ -64,7 +72,8 @@
    "樹",
    "ふゆ",
    "寒い",
-   "さむい"
+   "さむい",
+   "きせつ"
   ],
   "en": [
    "dead tree",

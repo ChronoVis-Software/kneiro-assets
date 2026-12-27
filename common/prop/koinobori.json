@@ -16,42 +16,50 @@
   "ja": [
    "小物",
    "行事",
-   "こいのぼり"
+   "こいのぼり",
+   "季節"
   ],
   "en": [
    "prop",
    "event",
-   "koinobori"
+   "koinobori",
+   "season"
   ],
   "ar": [
    "غرض",
    "مناسبة",
-   "كوينوبوري"
+   "كوينوبوري",
+   "موسم"
   ],
   "de": [
    "Requisite",
    "Anlass",
-   "Koinobori"
+   "Koinobori",
+   "Jahreszeit"
   ],
   "es": [
    "accesorio",
    "evento",
-   "koinobori"
+   "koinobori",
+   "estación"
   ],
   "ko": [
    "소품",
    "행사",
-   "고이노보리"
+   "고이노보리",
+   "계절"
   ],
   "pt-BR": [
    "objeto",
    "evento",
-   "koinobori"
+   "koinobori",
+   "estação"
   ],
   "zh-TW": [
    "道具",
    "節慶",
-   "鯉魚旗"
+   "鯉魚旗",
+   "季節"
   ]
  },
  "keywords": {
@@ -63,7 +71,8 @@
    "こもの",
    "ぎょうじ",
    "イベント",
-   "お祝い"
+   "お祝い",
+   "きせつ"
   ],
   "en": [
    "fish flags",

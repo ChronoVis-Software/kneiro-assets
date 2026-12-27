@@ -18,56 +18,64 @@
    "行事",
    "木",
    "冬",
-   "クリスマス"
+   "クリスマス",
+   "季節"
   ],
   "en": [
    "prop",
    "event",
    "tree",
    "winter",
-   "christmas"
+   "christmas",
+   "season"
   ],
   "ar": [
    "غرض",
    "مناسبة",
    "شجرة",
    "شتاء",
-   "عيد الميلاد"
+   "عيد الميلاد",
+   "موسم"
   ],
   "de": [
    "Requisite",
    "Anlass",
    "Baum",
    "Winter",
-   "Weihnachten"
+   "Weihnachten",
+   "Jahreszeit"
   ],
   "es": [
    "accesorio",
    "evento",
    "árbol",
    "invierno",
-   "navidad"
+   "navidad",
+   "estación"
   ],
   "ko": [
    "소품",
    "행사",
    "나무",
    "겨울",
-   "크리스마스"
+   "크리스마스",
+   "계절"
   ],
   "pt-BR": [
    "objeto",
    "evento",
    "árvore",
    "inverno",
-   "natal"
+   "natal",
+   "estação"
   ],
   "zh-TW": [
    "道具",
    "節慶",
    "樹",
    "冬天",
-   "聖誕節"
+   "聖誕節",
+   "季節"
   ]
  },
  "keywords": {
@@ -82,7 +90,8 @@
    "樹",
    "ふゆ",
    "寒い",
-   "さむい"
+   "さむい",
+   "きせつ"
   ],
   "en": [
    "xmas",

@@ -1,0 +1,337 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "sailboat",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "ヨット",
+  "en": "Sailboat",
+  "ar": "قارب شراعي",
+  "de": "Segelboot",
+  "es": "Velero",
+  "ko": "요트",
+  "pt-BR": "Veleiro",
+  "zh-TW": "帆船"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "ヨット",
+   "乗り物"
+  ],
+  "en": [
+   "prop",
+   "sailboat",
+   "vehicle"
+  ],
+  "ar": [
+   "غرض",
+   "قارب شراعي",
+   "مركبة"
+  ],
+  "de": [
+   "Requisite",
+   "Segelboot",
+   "Fahrzeug"
+  ],
+  "es": [
+   "accesorio",
+   "velero",
+   "vehículo"
+  ],
+  "ko": [
+   "소품",
+   "요트",
+   "탈것"
+  ],
+  "pt-BR": [
+   "objeto",
+   "veleiro",
+   "veículo"
+  ],
+  "zh-TW": [
+   "道具",
+   "帆船",
+   "交通工具"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "のりもの",
+   "帆船",
+   "はんせん",
+   "船",
+   "ふね"
+  ],
+  "en": [
+   "yacht",
+   "boat",
+   "ship"
+  ],
+  "ar": [
+   "مركب",
+   "يخت"
+  ],
+  "de": [
+   "Jacht",
+   "Boot",
+   "Schiff"
+  ],
+  "es": [
+   "barco",
+   "yate"
+  ],
+  "ko": [
+   "돛단배"
+  ],
+  "pt-BR": [
+   "barco",
+   "iate"
+  ],
+  "zh-TW": [
+   "遊艇",
+   "船"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-27",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 55,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        490,
+        90
+       ],
+       [
+        490,
+        700
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#4a3424",
+       "width": 6
+      },
+      "smooth": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        515,
+        130
+       ],
+       [
+        610,
+        270
+       ],
+       [
+        700,
+        450
+       ],
+       [
+        790,
+        640
+       ],
+       [
+        515,
+        640
+       ]
+      ],
+      "stroke": {
+       "color": "#6b7a90",
+       "width": 2
+      },
+      "fill": {
+       "from": "#ffffff",
+       "to": "#dbe4f0",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        465,
+        210
+       ],
+       [
+        350,
+        420
+       ],
+       [
+        230,
+        640
+       ],
+       [
+        465,
+        640
+       ]
+      ],
+      "color": "#ff7a59",
+      "stroke": {
+       "color": "#b4452c",
+       "width": 2
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        492,
+        90
+       ],
+       [
+        590,
+        112
+       ],
+       [
+        492,
+        142
+       ]
+      ],
+      "color": "#ffd23c",
+      "stroke": {
+       "color": "#b98a12",
+       "width": 1
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        110,
+        690
+       ],
+       [
+        930,
+        690
+       ],
+       [
+        820,
+        830
+       ],
+       [
+        760,
+        850
+       ],
+       [
+        270,
+        850
+       ],
+       [
+        200,
+        820
+       ]
+      ],
+      "stroke": {
+       "color": "#4a3424",
+       "width": 3
+      },
+      "fill": {
+       "from": "#b97844",
+       "to": "#8a5230",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        160,
+        740
+       ],
+       [
+        890,
+        740
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#f4e3c8",
+       "width": 5
+      },
+      "smooth": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        60,
+        880
+       ],
+       [
+        170,
+        845
+       ],
+       [
+        280,
+        880
+       ],
+       [
+        390,
+        845
+       ],
+       [
+        500,
+        880
+       ],
+       [
+        610,
+        845
+       ],
+       [
+        720,
+        880
+       ],
+       [
+        830,
+        845
+       ],
+       [
+        940,
+        880
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#3aa7e8",
+       "width": 7
+      },
+      "smooth": true
+     }
+    ]
+   }
+  ]
+ }
+}

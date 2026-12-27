@@ -17,49 +17,57 @@
    "小物",
    "行事",
    "正月",
-   "竹"
+   "竹",
+   "季節"
   ],
   "en": [
    "prop",
    "event",
    "new-year",
-   "bamboo"
+   "bamboo",
+   "season"
   ],
   "ar": [
    "غرض",
    "مناسبة",
    "رأس السنة",
-   "خيزران"
+   "خيزران",
+   "موسم"
   ],
   "de": [
    "Requisite",
    "Anlass",
    "Neujahr",
-   "Bambus"
+   "Bambus",
+   "Jahreszeit"
   ],
   "es": [
    "accesorio",
    "evento",
    "año nuevo",
-   "bambú"
+   "bambú",
+   "estación"
   ],
   "ko": [
    "소품",
    "행사",
    "새해",
-   "대나무"
+   "대나무",
+   "계절"
   ],
   "pt-BR": [
    "objeto",
    "evento",
    "ano novo",
-   "bambu"
+   "bambu",
+   "estação"
   ],
   "zh-TW": [
    "道具",
    "節慶",
    "新年",
-   "竹"
+   "竹",
+   "季節"
   ]
  },
  "keywords": {
@@ -73,7 +81,8 @@
    "お祝い",
    "しょうがつ",
    "お正月",
-   "元旦"
+   "元旦",
+   "きせつ"
   ],
   "en": [
    "pine decoration",

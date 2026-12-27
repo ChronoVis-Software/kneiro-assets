@@ -17,49 +17,57 @@
    "小物",
    "行事",
    "正月",
-   "鏡餅"
+   "鏡餅",
+   "季節"
   ],
   "en": [
    "prop",
    "event",
    "new-year",
-   "kagami-mochi"
+   "kagami-mochi",
+   "season"
   ],
   "ar": [
    "غرض",
    "مناسبة",
    "رأس السنة",
-   "كاغامي موتشي"
+   "كاغامي موتشي",
+   "موسم"
   ],
   "de": [
    "Requisite",
    "Anlass",
    "Neujahr",
-   "Kagami-Mochi"
+   "Kagami-Mochi",
+   "Jahreszeit"
   ],
   "es": [
    "accesorio",
    "evento",
    "año nuevo",
-   "kagami-mochi"
+   "kagami-mochi",
+   "estación"
   ],
   "ko": [
    "소품",
    "행사",
    "새해",
-   "가가미모치"
+   "가가미모치",
+   "계절"
   ],
   "pt-BR": [
    "objeto",
    "evento",
    "ano novo",
-   "kagami-mochi"
+   "kagami-mochi",
+   "estação"
   ],
   "zh-TW": [
    "道具",
    "節慶",
    "新年",
-   "鏡餅"
+   "鏡餅",
+   "季節"
   ]
  },
  "keywords": {
@@ -73,7 +81,8 @@
    "お祝い",
    "しょうがつ",
    "お正月",
-   "元旦"
+   "元旦",
+   "きせつ"
   ],
   "en": [
    "rice cake",

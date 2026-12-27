@@ -1,0 +1,433 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "onigiri",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "おにぎり",
+  "en": "Rice ball",
+  "ar": "كرة أرز",
+  "de": "Reisbällchen",
+  "es": "Bola de arroz",
+  "ko": "주먹밥",
+  "pt-BR": "Onigiri",
+  "zh-TW": "飯糰"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "おにぎり",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "onigiri",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "أونيغيري",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Onigiri",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "onigiri",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "주먹밥",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "onigiri",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "飯糰",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "おむすび",
+   "ごはん",
+   "海苔",
+   "のり"
+  ],
+  "en": [
+   "meal",
+   "rice",
+   "nori"
+  ],
+  "ar": [
+   "أكل",
+   "أرز"
+  ],
+  "de": [
+   "Speise",
+   "Reis"
+  ],
+  "es": [
+   "alimento",
+   "arroz"
+  ],
+  "ko": [
+   "먹거리",
+   "삼각김밥",
+   "밥"
+  ],
+  "pt-BR": [
+   "alimento",
+   "arroz"
+  ],
+  "zh-TW": [
+   "餐點",
+   "御飯糰",
+   "海苔"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-27",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 45,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        75
+       ],
+       [
+        585,
+        100
+       ],
+       [
+        670,
+        210
+       ],
+       [
+        790,
+        420
+       ],
+       [
+        900,
+        630
+       ],
+       [
+        940,
+        760
+       ],
+       [
+        900,
+        870
+       ],
+       [
+        800,
+        915
+       ],
+       [
+        500,
+        930
+       ],
+       [
+        200,
+        915
+       ],
+       [
+        100,
+        870
+       ],
+       [
+        60,
+        760
+       ],
+       [
+        100,
+        630
+       ],
+       [
+        210,
+        420
+       ],
+       [
+        330,
+        210
+       ],
+       [
+        415,
+        100
+       ]
+      ],
+      "stroke": {
+       "color": "#8f8a7a",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#ffffff",
+       "to": "#efebe0",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        416,
+        228
+       ],
+       [
+        444,
+        212
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#d9d4c4",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        574,
+        308
+       ],
+       [
+        546,
+        292
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#d9d4c4",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        344,
+        428
+       ],
+       [
+        316,
+        412
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#d9d4c4",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        486,
+        458
+       ],
+       [
+        514,
+        442
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#d9d4c4",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        656,
+        458
+       ],
+       [
+        684,
+        442
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#d9d4c4",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        226,
+        648
+       ],
+       [
+        254,
+        632
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#d9d4c4",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        784,
+        668
+       ],
+       [
+        756,
+        652
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#d9d4c4",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        194,
+        808
+       ],
+       [
+        166,
+        792
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#d9d4c4",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        816,
+        818
+       ],
+       [
+        844,
+        802
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#d9d4c4",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        325,
+        560
+       ],
+       [
+        675,
+        560
+       ],
+       [
+        690,
+        932
+       ],
+       [
+        500,
+        938
+       ],
+       [
+        310,
+        932
+       ]
+      ],
+      "stroke": {
+       "color": "#0e1f16",
+       "width": 2
+      },
+      "fill": {
+       "from": "#2c5240",
+       "to": "#162c20",
+       "angle": 90
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

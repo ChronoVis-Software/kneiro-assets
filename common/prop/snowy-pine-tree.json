@@ -18,56 +18,64 @@
    "木",
    "針葉樹",
    "雪",
-   "冬"
+   "冬",
+   "季節"
   ],
   "en": [
    "prop",
    "tree",
    "conifer",
    "snow",
-   "winter"
+   "winter",
+   "season"
   ],
   "ar": [
    "غرض",
    "شجرة",
    "صنوبريات",
    "ثلج",
-   "شتاء"
+   "شتاء",
+   "موسم"
   ],
   "de": [
    "Requisite",
    "Baum",
    "Nadelbaum",
    "Schnee",
-   "Winter"
+   "Winter",
+   "Jahreszeit"
   ],
   "es": [
    "accesorio",
    "árbol",
    "conífera",
    "nieve",
-   "invierno"
+   "invierno",
+   "estación"
   ],
   "ko": [
    "소품",
    "나무",
    "침엽수",
    "눈",
-   "겨울"
+   "겨울",
+   "계절"
   ],
   "pt-BR": [
    "objeto",
    "árvore",
    "conífera",
    "neve",
-   "inverno"
+   "inverno",
+   "estação"
   ],
   "zh-TW": [
    "道具",
    "樹",
    "針葉樹",
    "雪",
-   "冬天"
+   "冬天",
+   "季節"
   ]
  },
  "keywords": {
@@ -83,7 +91,7 @@
    "積雪",
    "ふゆ",
    "寒い",
-   "さむい"
+   "きせつ"
   ],
   "en": [
    "snowy fir",

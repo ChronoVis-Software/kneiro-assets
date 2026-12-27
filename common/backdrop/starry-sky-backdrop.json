@@ -1,0 +1,522 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "starry-sky-backdrop",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "星空の背景",
+  "en": "Starry sky backdrop",
+  "ar": "خلفية سماء مرصعة بالنجوم",
+  "de": "Hintergrund: Sternenhimmel",
+  "es": "Fondo de cielo estrellado",
+  "ko": "별이 빛나는 밤하늘 배경",
+  "pt-BR": "Fundo de céu estrelado",
+  "zh-TW": "星空背景"
+ },
+ "tags": {
+  "ja": [
+   "背景",
+   "縦長",
+   "夜",
+   "星空"
+  ],
+  "en": [
+   "backdrop",
+   "portrait",
+   "night",
+   "starry-sky"
+  ],
+  "ar": [
+   "خلفية",
+   "طولي",
+   "ليل",
+   "سماء مرصعة بالنجوم"
+  ],
+  "de": [
+   "Hintergrund",
+   "Hochformat",
+   "Nacht",
+   "Sternenhimmel"
+  ],
+  "es": [
+   "fondo",
+   "vertical",
+   "noche",
+   "cielo estrellado"
+  ],
+  "ko": [
+   "배경",
+   "세로",
+   "밤",
+   "별하늘"
+  ],
+  "pt-BR": [
+   "fundo",
+   "vertical",
+   "noite",
+   "céu estrelado"
+  ],
+  "zh-TW": [
+   "背景",
+   "直向",
+   "夜晚",
+   "星空"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "はいけい",
+   "たてなが",
+   "ほしぞら",
+   "星",
+   "ほし",
+   "天の川",
+   "流れ星",
+   "よる",
+   "宇宙"
+  ],
+  "en": [
+   "background",
+   "scenery",
+   "stars",
+   "milky way",
+   "galaxy"
+  ],
+  "ar": [
+   "مشهد",
+   "عمودي",
+   "نجوم",
+   "مجرة",
+   "ليلاً"
+  ],
+  "de": [
+   "Kulisse",
+   "senkrecht",
+   "Sterne",
+   "Milchstraße"
+  ],
+  "es": [
+   "escenario",
+   "retrato",
+   "estrellas",
+   "vía láctea"
+  ],
+  "ko": [
+   "백그라운드",
+   "세로형",
+   "별",
+   "은하수",
+   "밤하늘"
+  ],
+  "pt-BR": [
+   "cenário",
+   "retrato",
+   "estrelas",
+   "via láctea"
+  ],
+  "zh-TW": [
+   "佈景",
+   "縱向",
+   "星星",
+   "銀河",
+   "流星"
+  ]
+ },
+ "orientation": "portrait",
+ "fit": "cover",
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-27",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 100,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "frame": "square",
+    "parts": [
+     {
+      "shape_id": "rect",
+      "aspect": 1,
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "stroke": false,
+      "fill": {
+       "from": "#12103a",
+       "to": "#4b2f6e",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        0,
+        700
+       ],
+       [
+        150,
+        560
+       ],
+       [
+        330,
+        470
+       ],
+       [
+        520,
+        350
+       ],
+       [
+        700,
+        210
+       ],
+       [
+        860,
+        80
+       ],
+       [
+        1000,
+        0
+       ],
+       [
+        1000,
+        180
+       ],
+       [
+        860,
+        290
+       ],
+       [
+        700,
+        410
+       ],
+       [
+        540,
+        520
+       ],
+       [
+        360,
+        640
+       ],
+       [
+        180,
+        750
+       ],
+       [
+        0,
+        880
+       ]
+      ],
+      "color": "#8fa4ff",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.18
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        60,
+        720
+       ],
+       [
+        300,
+        540
+       ],
+       [
+        500,
+        410
+       ],
+       [
+        700,
+        270
+       ],
+       [
+        950,
+        70
+       ],
+       [
+        760,
+        290
+       ],
+       [
+        560,
+        440
+       ],
+       [
+        340,
+        590
+       ]
+      ],
+      "color": "#e6dcff",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.2
+     },
+     {
+      "shape_id": "circle",
+      "cx": 24,
+      "cy": 8,
+      "size_percent": 2,
+      "color": "#ffffff",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 31,
+      "cy": 17,
+      "size_percent": 1,
+      "color": "#ffffff",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 27,
+      "cy": 33,
+      "size_percent": 1,
+      "color": "#ffffff",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 36,
+      "cy": 45,
+      "size_percent": 2,
+      "color": "#ffffff",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 23,
+      "cy": 57,
+      "size_percent": 1,
+      "color": "#ffffff",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 33,
+      "cy": 66,
+      "size_percent": 1,
+      "color": "#ffffff",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 44,
+      "cy": 6,
+      "size_percent": 2,
+      "color": "#ffffff",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 52,
+      "cy": 14,
+      "size_percent": 1,
+      "color": "#ffffff",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 47,
+      "cy": 29,
+      "size_percent": 1,
+      "color": "#ffffff",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 66,
+      "cy": 7,
+      "size_percent": 2,
+      "color": "#ffffff",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 74,
+      "cy": 18,
+      "size_percent": 1,
+      "color": "#ffffff",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 70,
+      "cy": 31,
+      "size_percent": 1,
+      "color": "#ffffff",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 76,
+      "cy": 46,
+      "size_percent": 2,
+      "color": "#ffffff",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 63,
+      "cy": 55,
+      "size_percent": 1,
+      "color": "#ffffff",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 72,
+      "cy": 63,
+      "size_percent": 1,
+      "color": "#ffffff",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 55,
+      "cy": 71,
+      "size_percent": 2,
+      "color": "#ffffff",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 40,
+      "cy": 74,
+      "size_percent": 1,
+      "color": "#ffffff",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 28,
+      "cy": 76,
+      "size_percent": 1,
+      "color": "#ffffff",
+      "stroke": false
+     },
+     {
+      "shape_id": "sparkle",
+      "cx": 30,
+      "cy": 25,
+      "size_percent": 6,
+      "color": "#fff3b0",
+      "stroke": false
+     },
+     {
+      "shape_id": "sparkle",
+      "cx": 68,
+      "cy": 40,
+      "size_percent": 4,
+      "color": "#fff3b0",
+      "stroke": false
+     },
+     {
+      "shape_id": "sparkle",
+      "cx": 58,
+      "cy": 22,
+      "size_percent": 6,
+      "color": "#fff3b0",
+      "stroke": false
+     },
+     {
+      "shape_id": "sparkle",
+      "cx": 42,
+      "cy": 58,
+      "size_percent": 4,
+      "color": "#fff3b0",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        740,
+        90
+       ],
+       [
+        640,
+        135
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#fff3b0",
+       "width": 1
+      },
+      "smooth": false,
+      "opacity": 0.8
+     },
+     {
+      "shape_id": "circle",
+      "cx": 60,
+      "cy": 15,
+      "size_percent": 2,
+      "color": "#fffbe0",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        0,
+        880
+       ],
+       [
+        200,
+        820
+       ],
+       [
+        420,
+        870
+       ],
+       [
+        600,
+        810
+       ],
+       [
+        800,
+        860
+       ],
+       [
+        1000,
+        820
+       ],
+       [
+        1000,
+        1000
+       ],
+       [
+        500,
+        1000
+       ],
+       [
+        0,
+        1000
+       ]
+      ],
+      "color": "#0d0b24",
+      "stroke": false,
+      "smooth": true
+     }
+    ]
+   }
+  ]
+ }
+}

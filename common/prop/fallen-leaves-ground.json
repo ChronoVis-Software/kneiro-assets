@@ -17,49 +17,57 @@
    "小物",
    "落ち葉",
    "地面",
-   "秋"
+   "秋",
+   "季節"
   ],
   "en": [
    "prop",
    "fallen-leaves",
    "ground",
-   "autumn"
+   "autumn",
+   "season"
   ],
   "ar": [
    "غرض",
    "أوراق متساقطة",
    "أرض",
-   "خريف"
+   "خريف",
+   "موسم"
   ],
   "de": [
    "Requisite",
    "Laub",
    "Boden",
-   "Herbst"
+   "Herbst",
+   "Jahreszeit"
   ],
   "es": [
    "accesorio",
    "hojas caídas",
    "suelo",
-   "otoño"
+   "otoño",
+   "estación"
   ],
   "ko": [
    "소품",
    "낙엽",
    "땅",
-   "가을"
+   "가을",
+   "계절"
   ],
   "pt-BR": [
    "objeto",
    "folhas caídas",
    "chão",
-   "outono"
+   "outono",
+   "estação"
   ],
   "zh-TW": [
    "道具",
    "落葉",
    "地面",
-   "秋天"
+   "秋天",
+   "季節"
   ]
  },
  "keywords": {
@@ -68,7 +76,8 @@
    "落ち葉の道",
    "枯れ葉",
    "こもの",
-   "あき"
+   "あき",
+   "きせつ"
   ],
   "en": [
    "leaf litter",

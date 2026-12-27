@@ -3,6 +3,102 @@
  "kit_sha256": "3147b6eae9a70cd360c6b5672999290354a7caf82d11f19aca7da7083bff977f",
  "items": [
   {
+   "id": "airplane",
+   "path": "prop/airplane.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "飛行機",
+    "en": "Airplane",
+    "ar": "طائرة",
+    "de": "Flugzeug",
+    "es": "Avión",
+    "ko": "비행기",
+    "pt-BR": "Avião",
+    "zh-TW": "飛機"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "飛行機",
+     "乗り物"
+    ],
+    "en": [
+     "prop",
+     "airplane",
+     "vehicle"
+    ],
+    "ar": [
+     "غرض",
+     "طائرة",
+     "مركبة"
+    ],
+    "de": [
+     "Requisite",
+     "Flugzeug",
+     "Fahrzeug"
+    ],
+    "es": [
+     "accesorio",
+     "avión",
+     "vehículo"
+    ],
+    "ko": [
+     "소품",
+     "비행기",
+     "탈것"
+    ],
+    "pt-BR": [
+     "objeto",
+     "avião",
+     "veículo"
+    ],
+    "zh-TW": [
+     "道具",
+     "飛機",
+     "交通工具"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "のりもの",
+     "ひこうき",
+     "旅客機",
+     "りょかっき"
+    ],
+    "en": [
+     "plane",
+     "aircraft",
+     "jet"
+    ],
+    "ar": [
+     "طيارة"
+    ],
+    "de": [
+     "Flieger",
+     "Jet"
+    ],
+    "es": [
+     "aeroplano"
+    ],
+    "ko": [
+     "여객기"
+    ],
+    "pt-BR": [
+     "aeronave",
+     "jato"
+    ],
+    "zh-TW": [
+     "客機",
+     "班機"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-27",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "anger-mark",
    "path": "effect/anger-mark.json",
    "kind": "shape_composite",
@@ -96,6 +192,112 @@
    "duration_ms": 5000
   },
   {
+   "id": "apple",
+   "path": "prop/apple.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "りんご",
+    "en": "Apple",
+    "ar": "تفاحة",
+    "de": "Apfel",
+    "es": "Manzana",
+    "ko": "사과",
+    "pt-BR": "Maçã",
+    "zh-TW": "蘋果"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "りんご",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "apple",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "تفاح",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Apfel",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "manzana",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "사과",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "maçã",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "蘋果",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "リンゴ",
+     "林檎",
+     "フルーツ"
+    ],
+    "en": [
+     "meal",
+     "fruits"
+    ],
+    "ar": [
+     "أكل",
+     "فواكه"
+    ],
+    "de": [
+     "Speise",
+     "Früchte"
+    ],
+    "es": [
+     "alimento",
+     "frutas"
+    ],
+    "ko": [
+     "먹거리",
+     "능금"
+    ],
+    "pt-BR": [
+     "alimento",
+     "frutas"
+    ],
+    "zh-TW": [
+     "餐點"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-27",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "bare-tree",
    "path": "prop/bare-tree.json",
    "kind": "shape_composite",
@@ -113,42 +315,50 @@
     "ja": [
      "小物",
      "木",
-     "冬"
+     "冬",
+     "季節"
     ],
     "en": [
      "prop",
      "tree",
-     "winter"
+     "winter",
+     "season"
     ],
     "ar": [
      "غرض",
      "شجرة",
-     "شتاء"
+     "شتاء",
+     "موسم"
     ],
     "de": [
      "Requisite",
      "Baum",
-     "Winter"
+     "Winter",
+     "Jahreszeit"
     ],
     "es": [
      "accesorio",
      "árbol",
-     "invierno"
+     "invierno",
+     "estación"
     ],
     "ko": [
      "소품",
      "나무",
-     "겨울"
+     "겨울",
+     "계절"
     ],
     "pt-BR": [
      "objeto",
      "árvore",
-     "inverno"
+     "inverno",
+     "estação"
     ],
     "zh-TW": [
      "道具",
      "樹",
-     "冬天"
+     "冬天",
+     "季節"
     ]
    },
    "keywords": {
@@ -161,7 +371,8 @@
      "樹",
      "ふゆ",
      "寒い",
-     "さむい"
+     "さむい",
+     "きせつ"
     ],
     "en": [
      "dead tree",
@@ -514,6 +725,124 @@
    "created": "2026-12-26",
    "license": "CC0-1.0",
    "duration_ms": 5000
+  },
+  {
+   "id": "blue-sky-backdrop",
+   "path": "backdrop/blue-sky-backdrop.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "青空の背景",
+    "en": "Blue sky backdrop",
+    "ar": "خلفية سماء زرقاء",
+    "de": "Hintergrund: Blauer Himmel",
+    "es": "Fondo de cielo azul",
+    "ko": "푸른 하늘 배경",
+    "pt-BR": "Fundo de céu azul",
+    "zh-TW": "藍天背景"
+   },
+   "tags": {
+    "ja": [
+     "背景",
+     "縦長",
+     "青空"
+    ],
+    "en": [
+     "backdrop",
+     "portrait",
+     "blue-sky"
+    ],
+    "ar": [
+     "خلفية",
+     "طولي",
+     "سماء زرقاء"
+    ],
+    "de": [
+     "Hintergrund",
+     "Hochformat",
+     "blauer Himmel"
+    ],
+    "es": [
+     "fondo",
+     "vertical",
+     "cielo azul"
+    ],
+    "ko": [
+     "배경",
+     "세로",
+     "푸른 하늘"
+    ],
+    "pt-BR": [
+     "fundo",
+     "vertical",
+     "céu azul"
+    ],
+    "zh-TW": [
+     "背景",
+     "直向",
+     "藍天"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "はいけい",
+     "たてなが",
+     "あおぞら",
+     "空",
+     "そら",
+     "雲",
+     "晴れ"
+    ],
+    "en": [
+     "background",
+     "scenery",
+     "clouds",
+     "sunny"
+    ],
+    "ar": [
+     "مشهد",
+     "عمودي",
+     "غيوم",
+     "صحو"
+    ],
+    "de": [
+     "Kulisse",
+     "senkrecht",
+     "Wolken",
+     "sonnig"
+    ],
+    "es": [
+     "escenario",
+     "retrato",
+     "nubes",
+     "despejado"
+    ],
+    "ko": [
+     "백그라운드",
+     "세로형",
+     "하늘",
+     "구름",
+     "맑음"
+    ],
+    "pt-BR": [
+     "cenário",
+     "retrato",
+     "nuvens",
+     "ensolarado"
+    ],
+    "zh-TW": [
+     "佈景",
+     "縱向",
+     "天空",
+     "白雲",
+     "晴天"
+    ]
+   },
+   "orientation": "portrait",
+   "author": "chronovis",
+   "created": "2026-12-27",
+   "license": "CC0-1.0",
+   "duration_ms": 5000,
+   "fit": "cover"
   },
   {
    "id": "blush-lines",
@@ -887,6 +1216,110 @@
    "fit": "cover"
   },
   {
+   "id": "burger",
+   "path": "prop/burger.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ハンバーガー",
+    "en": "Burger",
+    "ar": "برغر",
+    "de": "Burger",
+    "es": "Hamburguesa",
+    "ko": "햄버거",
+    "pt-BR": "Hambúrguer",
+    "zh-TW": "漢堡"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "ハンバーガー",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "hamburger",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "برغر",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Hamburger",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "hamburguesa",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "햄버거",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "hambúrguer",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "漢堡",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "バーガー",
+     "ファストフード"
+    ],
+    "en": [
+     "meal",
+     "fast food",
+     "bun"
+    ],
+    "ar": [
+     "أكل",
+     "همبرغر",
+     "وجبة سريعة"
+    ],
+    "de": [
+     "Speise",
+     "Fastfood",
+     "Brötchen"
+    ],
+    "es": [
+     "alimento",
+     "comida rápida"
+    ],
+    "ko": [
+     "먹거리",
+     "버거",
+     "패스트푸드"
+    ],
+    "pt-BR": [
+     "alimento",
+     "lanche",
+     "fast food"
+    ],
+    "zh-TW": [
+     "餐點",
+     "漢堡包",
+     "速食"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-27",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "burning-castle-backdrop",
    "path": "backdrop/burning-castle-backdrop.json",
    "kind": "shape_composite",
@@ -1040,6 +1473,98 @@
    "license": "CC0-1.0",
    "duration_ms": 5000,
    "fit": "cover"
+  },
+  {
+   "id": "bus",
+   "path": "prop/bus.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "バス",
+    "en": "Bus",
+    "ar": "حافلة",
+    "de": "Bus",
+    "es": "Autobús",
+    "ko": "버스",
+    "pt-BR": "Ônibus",
+    "zh-TW": "公車"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "バス",
+     "乗り物"
+    ],
+    "en": [
+     "prop",
+     "bus",
+     "vehicle"
+    ],
+    "ar": [
+     "غرض",
+     "حافلة",
+     "مركبة"
+    ],
+    "de": [
+     "Requisite",
+     "Bus",
+     "Fahrzeug"
+    ],
+    "es": [
+     "accesorio",
+     "autobús",
+     "vehículo"
+    ],
+    "ko": [
+     "소품",
+     "버스",
+     "탈것"
+    ],
+    "pt-BR": [
+     "objeto",
+     "ônibus",
+     "veículo"
+    ],
+    "zh-TW": [
+     "道具",
+     "公車",
+     "交通工具"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "のりもの",
+     "乗合バス"
+    ],
+    "en": [
+     "coach"
+    ],
+    "ar": [
+     "باص",
+     "أتوبيس"
+    ],
+    "de": [
+     "Omnibus",
+     "Linienbus"
+    ],
+    "es": [
+     "autocar"
+    ],
+    "ko": [
+     "시내버스"
+    ],
+    "pt-BR": [
+     "autocarro"
+    ],
+    "zh-TW": [
+     "巴士",
+     "公共汽車"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-27",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
   },
   {
    "id": "cafeteria-counter-backdrop",
@@ -1303,6 +1828,100 @@
    "license": "CC0-1.0",
    "duration_ms": 5000,
    "fit": "cover"
+  },
+  {
+   "id": "car",
+   "path": "prop/car.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "車",
+    "en": "Car",
+    "ar": "سيارة",
+    "de": "Auto",
+    "es": "Coche",
+    "ko": "자동차",
+    "pt-BR": "Carro",
+    "zh-TW": "汽車"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "車",
+     "乗り物"
+    ],
+    "en": [
+     "prop",
+     "car",
+     "vehicle"
+    ],
+    "ar": [
+     "غرض",
+     "سيارة",
+     "مركبة"
+    ],
+    "de": [
+     "Requisite",
+     "Auto",
+     "Fahrzeug"
+    ],
+    "es": [
+     "accesorio",
+     "coche",
+     "vehículo"
+    ],
+    "ko": [
+     "소품",
+     "자동차",
+     "탈것"
+    ],
+    "pt-BR": [
+     "objeto",
+     "carro",
+     "veículo"
+    ],
+    "zh-TW": [
+     "道具",
+     "汽車",
+     "交通工具"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "のりもの",
+     "くるま",
+     "自動車",
+     "じどうしゃ"
+    ],
+    "en": [
+     "automobile"
+    ],
+    "ar": [
+     "سيارة خاصة"
+    ],
+    "de": [
+     "Wagen",
+     "PKW"
+    ],
+    "es": [
+     "auto",
+     "automóvil"
+    ],
+    "ko": [
+     "승용차"
+    ],
+    "pt-BR": [
+     "automóvel"
+    ],
+    "zh-TW": [
+     "車子",
+     "轎車"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-27",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
   },
   {
    "id": "cash-register",
@@ -2095,56 +2714,64 @@
      "行事",
      "木",
      "冬",
-     "クリスマス"
+     "クリスマス",
+     "季節"
     ],
     "en": [
      "prop",
      "event",
      "tree",
      "winter",
-     "christmas"
+     "christmas",
+     "season"
     ],
     "ar": [
      "غرض",
      "مناسبة",
      "شجرة",
      "شتاء",
-     "عيد الميلاد"
+     "عيد الميلاد",
+     "موسم"
     ],
     "de": [
      "Requisite",
      "Anlass",
      "Baum",
      "Winter",
-     "Weihnachten"
+     "Weihnachten",
+     "Jahreszeit"
     ],
     "es": [
      "accesorio",
      "evento",
      "árbol",
      "invierno",
-     "navidad"
+     "navidad",
+     "estación"
     ],
     "ko": [
      "소품",
      "행사",
      "나무",
      "겨울",
-     "크리스마스"
+     "크리스마스",
+     "계절"
     ],
     "pt-BR": [
      "objeto",
      "evento",
      "árvore",
      "inverno",
-     "natal"
+     "natal",
+     "estação"
     ],
     "zh-TW": [
      "道具",
      "節慶",
      "樹",
      "冬天",
-     "聖誕節"
+     "聖誕節",
+     "季節"
     ]
    },
    "keywords": {
@@ -2159,7 +2786,8 @@
      "樹",
      "ふゆ",
      "寒い",
-     "さむい"
+     "さむい",
+     "きせつ"
     ],
     "en": [
      "xmas",
@@ -2216,6 +2844,249 @@
    },
    "author": "chronovis",
    "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "classroom-backdrop",
+   "path": "backdrop/classroom-backdrop.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "教室の背景",
+    "en": "Classroom backdrop",
+    "ar": "خلفية قاعة دراسية",
+    "de": "Hintergrund: Klassenzimmer",
+    "es": "Fondo de aula",
+    "ko": "교실 배경",
+    "pt-BR": "Fundo de sala de aula",
+    "zh-TW": "教室背景"
+   },
+   "tags": {
+    "ja": [
+     "背景",
+     "縦長",
+     "室内",
+     "学校",
+     "教室"
+    ],
+    "en": [
+     "backdrop",
+     "portrait",
+     "indoor",
+     "school",
+     "classroom"
+    ],
+    "ar": [
+     "خلفية",
+     "طولي",
+     "داخلي",
+     "مدرسة",
+     "قاعة دراسية"
+    ],
+    "de": [
+     "Hintergrund",
+     "Hochformat",
+     "Innenraum",
+     "Schule",
+     "Klassenzimmer"
+    ],
+    "es": [
+     "fondo",
+     "vertical",
+     "interior",
+     "escuela",
+     "aula"
+    ],
+    "ko": [
+     "배경",
+     "세로",
+     "실내",
+     "학교",
+     "교실"
+    ],
+    "pt-BR": [
+     "fundo",
+     "vertical",
+     "interior",
+     "escola",
+     "sala de aula"
+    ],
+    "zh-TW": [
+     "背景",
+     "直向",
+     "室內",
+     "學校",
+     "教室"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "はいけい",
+     "たてなが",
+     "きょうしつ",
+     "黒板",
+     "こくばん",
+     "机",
+     "授業",
+     "しつない"
+    ],
+    "en": [
+     "background",
+     "scenery",
+     "blackboard",
+     "desks",
+     "lesson"
+    ],
+    "ar": [
+     "مشهد",
+     "عمودي",
+     "سبورة",
+     "صف"
+    ],
+    "de": [
+     "Kulisse",
+     "senkrecht",
+     "Tafel",
+     "Unterricht"
+    ],
+    "es": [
+     "escenario",
+     "retrato",
+     "pizarra",
+     "clase"
+    ],
+    "ko": [
+     "백그라운드",
+     "세로형",
+     "칠판",
+     "수업"
+    ],
+    "pt-BR": [
+     "cenário",
+     "retrato",
+     "lousa",
+     "carteiras escolares"
+    ],
+    "zh-TW": [
+     "佈景",
+     "縱向",
+     "黑板",
+     "課桌"
+    ]
+   },
+   "orientation": "portrait",
+   "author": "chronovis",
+   "created": "2026-12-27",
+   "license": "CC0-1.0",
+   "duration_ms": 5000,
+   "fit": "cover"
+  },
+  {
+   "id": "coffee",
+   "path": "prop/coffee.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "コーヒー",
+    "en": "Coffee",
+    "ar": "قهوة",
+    "de": "Kaffee",
+    "es": "Café",
+    "ko": "커피",
+    "pt-BR": "Café",
+    "zh-TW": "咖啡"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "コーヒー",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "coffee",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "قهوة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Kaffee",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "café",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "커피",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "café",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "咖啡",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "珈琲",
+     "カップ",
+     "飲み物",
+     "のみもの",
+     "カフェ"
+    ],
+    "en": [
+     "meal",
+     "cup",
+     "drink",
+     "café"
+    ],
+    "ar": [
+     "أكل",
+     "فنجان",
+     "مشروب"
+    ],
+    "de": [
+     "Speise",
+     "Tasse",
+     "Getränk"
+    ],
+    "es": [
+     "alimento",
+     "taza",
+     "bebida"
+    ],
+    "ko": [
+     "먹거리",
+     "커피잔",
+     "음료"
+    ],
+    "pt-BR": [
+     "alimento",
+     "xícara",
+     "bebida"
+    ],
+    "zh-TW": [
+     "餐點",
+     "咖啡杯",
+     "飲料"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-27",
    "license": "CC0-1.0",
    "duration_ms": 5000
   },
@@ -3124,42 +3995,50 @@
     "ja": [
      "小物",
      "落ち葉",
-     "秋"
+     "秋",
+     "季節"
     ],
     "en": [
      "prop",
      "fallen-leaves",
-     "autumn"
+     "autumn",
+     "season"
     ],
     "ar": [
      "غرض",
      "أوراق متساقطة",
-     "خريف"
+     "خريف",
+     "موسم"
     ],
     "de": [
      "Requisite",
      "Laub",
-     "Herbst"
+     "Herbst",
+     "Jahreszeit"
     ],
     "es": [
      "accesorio",
      "hojas caídas",
-     "otoño"
+     "otoño",
+     "estación"
     ],
     "ko": [
      "소품",
      "낙엽",
-     "가을"
+     "가을",
+     "계절"
     ],
     "pt-BR": [
      "objeto",
      "folhas caídas",
-     "outono"
+     "outono",
+     "estação"
     ],
     "zh-TW": [
      "道具",
      "落葉",
-     "秋天"
+     "秋天",
+     "季節"
     ]
    },
    "keywords": {
@@ -3170,7 +4049,8 @@
      "枯れ葉",
      "かれは",
      "こもの",
-     "あき"
+     "あき",
+     "きせつ"
     ],
     "en": [
      "dead leaves",
@@ -3230,49 +4110,57 @@
      "小物",
      "落ち葉",
      "地面",
-     "秋"
+     "秋",
+     "季節"
     ],
     "en": [
      "prop",
      "fallen-leaves",
      "ground",
-     "autumn"
+     "autumn",
+     "season"
     ],
     "ar": [
      "غرض",
      "أوراق متساقطة",
      "أرض",
-     "خريف"
+     "خريف",
+     "موسم"
     ],
     "de": [
      "Requisite",
      "Laub",
      "Boden",
-     "Herbst"
+     "Herbst",
+     "Jahreszeit"
     ],
     "es": [
      "accesorio",
      "hojas caídas",
      "suelo",
-     "otoño"
+     "otoño",
+     "estación"
     ],
     "ko": [
      "소품",
      "낙엽",
      "땅",
-     "가을"
+     "가을",
+     "계절"
     ],
     "pt-BR": [
      "objeto",
      "folhas caídas",
      "chão",
-     "outono"
+     "outono",
+     "estação"
     ],
     "zh-TW": [
      "道具",
      "落葉",
      "地面",
-     "秋天"
+     "秋天",
+     "季節"
     ]
    },
    "keywords": {
@@ -3281,7 +4169,8 @@
      "落ち葉の道",
      "枯れ葉",
      "こもの",
-     "あき"
+     "あき",
+     "きせつ"
     ],
     "en": [
      "leaf litter",
@@ -4758,56 +5647,64 @@
      "行事",
      "秋",
      "ハロウィン",
-     "かぼちゃ"
+     "かぼちゃ",
+     "季節"
     ],
     "en": [
      "prop",
      "event",
      "autumn",
      "halloween",
-     "pumpkin"
+     "pumpkin",
+     "season"
     ],
     "ar": [
      "غرض",
      "مناسبة",
      "خريف",
      "هالوين",
-     "يقطين"
+     "يقطين",
+     "موسم"
     ],
     "de": [
      "Requisite",
      "Anlass",
      "Herbst",
      "Halloween",
-     "Kürbis"
+     "Kürbis",
+     "Jahreszeit"
     ],
     "es": [
      "accesorio",
      "evento",
      "otoño",
      "halloween",
-     "calabaza"
+     "calabaza",
+     "estación"
     ],
     "ko": [
      "소품",
      "행사",
      "가을",
      "핼러윈",
-     "호박"
+     "호박",
+     "계절"
     ],
     "pt-BR": [
      "objeto",
      "evento",
      "outono",
      "halloween",
-     "abóbora"
+     "abóbora",
+     "estação"
     ],
     "zh-TW": [
      "道具",
      "節慶",
      "秋天",
      "萬聖節",
-     "南瓜"
+     "南瓜",
+     "季節"
     ]
    },
    "keywords": {
@@ -4820,7 +5717,8 @@
      "ぎょうじ",
      "イベント",
      "お祝い",
-     "あき"
+     "あき",
+     "きせつ"
     ],
     "en": [
      "spooky",
@@ -5090,6 +5988,113 @@
    "duration_ms": 5000
   },
   {
+   "id": "ice-cream",
+   "path": "prop/ice-cream.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "アイスクリーム",
+    "en": "Ice cream",
+    "ar": "آيس كريم",
+    "de": "Eiscreme",
+    "es": "Helado",
+    "ko": "아이스크림",
+    "pt-BR": "Sorvete",
+    "zh-TW": "冰淇淋"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "アイス",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "ice-cream",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "آيس كريم",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Eis",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "helado",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "아이스크림",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "sorvete",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "冰淇淋",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ソフトクリーム",
+     "コーン",
+     "スイーツ",
+     "デザート"
+    ],
+    "en": [
+     "meal",
+     "cone",
+     "dessert"
+    ],
+    "ar": [
+     "أكل",
+     "مثلجات",
+     "بوظة"
+    ],
+    "de": [
+     "Speise",
+     "Eiswaffel",
+     "Nachtisch"
+    ],
+    "es": [
+     "alimento",
+     "cucurucho",
+     "postre"
+    ],
+    "ko": [
+     "먹거리",
+     "콘",
+     "디저트"
+    ],
+    "pt-BR": [
+     "alimento",
+     "casquinha",
+     "sobremesa"
+    ],
+    "zh-TW": [
+     "餐點",
+     "雪糕",
+     "甜筒"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-27",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "idea-light-bulb",
    "path": "effect/idea-light-bulb.json",
    "kind": "shape_composite",
@@ -5344,49 +6349,57 @@
      "小物",
      "行事",
      "正月",
-     "竹"
+     "竹",
+     "季節"
     ],
     "en": [
      "prop",
      "event",
      "new-year",
-     "bamboo"
+     "bamboo",
+     "season"
     ],
     "ar": [
      "غرض",
      "مناسبة",
      "رأس السنة",
-     "خيزران"
+     "خيزران",
+     "موسم"
     ],
     "de": [
      "Requisite",
      "Anlass",
      "Neujahr",
-     "Bambus"
+     "Bambus",
+     "Jahreszeit"
     ],
     "es": [
      "accesorio",
      "evento",
      "año nuevo",
-     "bambú"
+     "bambú",
+     "estación"
     ],
     "ko": [
      "소품",
      "행사",
      "새해",
-     "대나무"
+     "대나무",
+     "계절"
     ],
     "pt-BR": [
      "objeto",
      "evento",
      "ano novo",
-     "bambu"
+     "bambu",
+     "estação"
     ],
     "zh-TW": [
      "道具",
      "節慶",
      "新年",
-     "竹"
+     "竹",
+     "季節"
     ]
    },
    "keywords": {
@@ -5400,7 +6413,8 @@
      "お祝い",
      "しょうがつ",
      "お正月",
-     "元旦"
+     "元旦",
+     "きせつ"
     ],
     "en": [
      "pine decoration",
@@ -5466,49 +6480,57 @@
      "小物",
      "行事",
      "正月",
-     "鏡餅"
+     "鏡餅",
+     "季節"
     ],
     "en": [
      "prop",
      "event",
      "new-year",
-     "kagami-mochi"
+     "kagami-mochi",
+     "season"
     ],
     "ar": [
      "غرض",
      "مناسبة",
      "رأس السنة",
-     "كاغامي موتشي"
+     "كاغامي موتشي",
+     "موسم"
     ],
     "de": [
      "Requisite",
      "Anlass",
      "Neujahr",
-     "Kagami-Mochi"
+     "Kagami-Mochi",
+     "Jahreszeit"
     ],
     "es": [
      "accesorio",
      "evento",
      "año nuevo",
-     "kagami-mochi"
+     "kagami-mochi",
+     "estación"
     ],
     "ko": [
      "소품",
      "행사",
      "새해",
-     "가가미모치"
+     "가가미모치",
+     "계절"
     ],
     "pt-BR": [
      "objeto",
      "evento",
      "ano novo",
-     "kagami-mochi"
+     "kagami-mochi",
+     "estação"
     ],
     "zh-TW": [
      "道具",
      "節慶",
      "新年",
-     "鏡餅"
+     "鏡餅",
+     "季節"
     ]
    },
    "keywords": {
@@ -5522,7 +6544,8 @@
      "お祝い",
      "しょうがつ",
      "お正月",
-     "元旦"
+     "元旦",
+     "きせつ"
     ],
     "en": [
      "rice cake",
@@ -5696,42 +6719,50 @@
     "ja": [
      "小物",
      "行事",
-     "こいのぼり"
+     "こいのぼり",
+     "季節"
     ],
     "en": [
      "prop",
      "event",
-     "koinobori"
+     "koinobori",
+     "season"
     ],
     "ar": [
      "غرض",
      "مناسبة",
-     "كوينوبوري"
+     "كوينوبوري",
+     "موسم"
     ],
     "de": [
      "Requisite",
      "Anlass",
-     "Koinobori"
+     "Koinobori",
+     "Jahreszeit"
     ],
     "es": [
      "accesorio",
      "evento",
-     "koinobori"
+     "koinobori",
+     "estación"
     ],
     "ko": [
      "소품",
      "행사",
-     "고이노보리"
+     "고이노보리",
+     "계절"
     ],
     "pt-BR": [
      "objeto",
      "evento",
-     "koinobori"
+     "koinobori",
+     "estação"
     ],
     "zh-TW": [
      "道具",
      "節慶",
-     "鯉魚旗"
+     "鯉魚旗",
+     "季節"
     ]
    },
    "keywords": {
@@ -5743,7 +6774,8 @@
      "こもの",
      "ぎょうじ",
      "イベント",
-     "お祝い"
+     "お祝い",
+     "きせつ"
     ],
     "en": [
      "fish flags",
@@ -5793,6 +6825,132 @@
    "created": "2026-12-26",
    "license": "CC0-1.0",
    "duration_ms": 5000
+  },
+  {
+   "id": "living-room-backdrop",
+   "path": "backdrop/living-room-backdrop.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "リビングの背景",
+    "en": "Living room backdrop",
+    "ar": "خلفية غرفة المعيشة",
+    "de": "Hintergrund: Wohnzimmer",
+    "es": "Fondo de sala de estar",
+    "ko": "거실 배경",
+    "pt-BR": "Fundo de sala de estar",
+    "zh-TW": "客廳背景"
+   },
+   "tags": {
+    "ja": [
+     "背景",
+     "縦長",
+     "室内",
+     "リビング"
+    ],
+    "en": [
+     "backdrop",
+     "portrait",
+     "indoor",
+     "living-room"
+    ],
+    "ar": [
+     "خلفية",
+     "طولي",
+     "داخلي",
+     "غرفة المعيشة"
+    ],
+    "de": [
+     "Hintergrund",
+     "Hochformat",
+     "Innenraum",
+     "Wohnzimmer"
+    ],
+    "es": [
+     "fondo",
+     "vertical",
+     "interior",
+     "sala de estar"
+    ],
+    "ko": [
+     "배경",
+     "세로",
+     "실내",
+     "거실"
+    ],
+    "pt-BR": [
+     "fundo",
+     "vertical",
+     "interior",
+     "sala de estar"
+    ],
+    "zh-TW": [
+     "背景",
+     "直向",
+     "室內",
+     "客廳"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "はいけい",
+     "たてなが",
+     "居間",
+     "いま",
+     "部屋",
+     "へや",
+     "ソファ",
+     "しつない"
+    ],
+    "en": [
+     "background",
+     "scenery",
+     "sofa",
+     "home",
+     "room"
+    ],
+    "ar": [
+     "مشهد",
+     "عمودي",
+     "أريكة",
+     "بيت"
+    ],
+    "de": [
+     "Kulisse",
+     "senkrecht",
+     "Sofa",
+     "Zuhause"
+    ],
+    "es": [
+     "escenario",
+     "retrato",
+     "sofá",
+     "salón"
+    ],
+    "ko": [
+     "백그라운드",
+     "세로형",
+     "소파",
+     "방"
+    ],
+    "pt-BR": [
+     "cenário",
+     "retrato",
+     "sofá",
+     "casa"
+    ],
+    "zh-TW": [
+     "佈景",
+     "縱向",
+     "沙發",
+     "起居室"
+    ]
+   },
+   "orientation": "portrait",
+   "author": "chronovis",
+   "created": "2026-12-27",
+   "license": "CC0-1.0",
+   "duration_ms": 5000,
+   "fit": "cover"
   },
   {
    "id": "lunch-tray",
@@ -7995,6 +9153,109 @@
    "duration_ms": 5000
   },
   {
+   "id": "onigiri",
+   "path": "prop/onigiri.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "おにぎり",
+    "en": "Rice ball",
+    "ar": "كرة أرز",
+    "de": "Reisbällchen",
+    "es": "Bola de arroz",
+    "ko": "주먹밥",
+    "pt-BR": "Onigiri",
+    "zh-TW": "飯糰"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "おにぎり",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "onigiri",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "أونيغيري",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Onigiri",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "onigiri",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "주먹밥",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "onigiri",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "飯糰",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "おむすび",
+     "ごはん",
+     "海苔",
+     "のり"
+    ],
+    "en": [
+     "meal",
+     "rice",
+     "nori"
+    ],
+    "ar": [
+     "أكل",
+     "أرز"
+    ],
+    "de": [
+     "Speise",
+     "Reis"
+    ],
+    "es": [
+     "alimento",
+     "arroz"
+    ],
+    "ko": [
+     "먹거리",
+     "삼각김밥",
+     "밥"
+    ],
+    "pt-BR": [
+     "alimento",
+     "arroz"
+    ],
+    "zh-TW": [
+     "餐點",
+     "御飯糰",
+     "海苔"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-27",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "owl",
    "path": "character/owl.json",
    "kind": "shape_composite",
@@ -8390,6 +9651,120 @@
    "duration_ms": 5000
   },
   {
+   "id": "park-backdrop",
+   "path": "backdrop/park-backdrop.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "公園の背景",
+    "en": "Park backdrop",
+    "ar": "خلفية حديقة",
+    "de": "Hintergrund: Park",
+    "es": "Fondo de parque",
+    "ko": "공원 배경",
+    "pt-BR": "Fundo de parque",
+    "zh-TW": "公園背景"
+   },
+   "tags": {
+    "ja": [
+     "背景",
+     "縦長",
+     "公園"
+    ],
+    "en": [
+     "backdrop",
+     "portrait",
+     "park"
+    ],
+    "ar": [
+     "خلفية",
+     "طولي",
+     "حديقة"
+    ],
+    "de": [
+     "Hintergrund",
+     "Hochformat",
+     "Park"
+    ],
+    "es": [
+     "fondo",
+     "vertical",
+     "parque"
+    ],
+    "ko": [
+     "배경",
+     "세로",
+     "공원"
+    ],
+    "pt-BR": [
+     "fundo",
+     "vertical",
+     "parque"
+    ],
+    "zh-TW": [
+     "背景",
+     "直向",
+     "公園"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "はいけい",
+     "たてなが",
+     "こうえん",
+     "ベンチ",
+     "木"
+    ],
+    "en": [
+     "background",
+     "scenery",
+     "bench",
+     "trees"
+    ],
+    "ar": [
+     "مشهد",
+     "عمودي",
+     "منتزه",
+     "مقعد"
+    ],
+    "de": [
+     "Kulisse",
+     "senkrecht",
+     "Parkbank",
+     "Bäume"
+    ],
+    "es": [
+     "escenario",
+     "retrato",
+     "banco",
+     "árboles"
+    ],
+    "ko": [
+     "백그라운드",
+     "세로형",
+     "벤치",
+     "나무"
+    ],
+    "pt-BR": [
+     "cenário",
+     "retrato",
+     "banco",
+     "árvores"
+    ],
+    "zh-TW": [
+     "佈景",
+     "縱向",
+     "長椅",
+     "樹木"
+    ]
+   },
+   "orientation": "portrait",
+   "author": "chronovis",
+   "created": "2026-12-27",
+   "license": "CC0-1.0",
+   "duration_ms": 5000,
+   "fit": "cover"
+  },
+  {
    "id": "patrol-car",
    "path": "prop/patrol-car.json",
    "kind": "shape_composite",
@@ -8460,7 +9835,8 @@
      "パトロール",
      "サイレン",
      "こもの",
-     "おまわりさん"
+     "おまわりさん",
+     "のりもの"
     ],
     "en": [
      "cruiser",
@@ -8522,49 +9898,57 @@
      "桃太郎",
      "小物",
      "桃",
-     "果物"
+     "果物",
+     "食べ物"
     ],
     "en": [
      "momotaro",
      "prop",
      "peach",
-     "fruit"
+     "fruit",
+     "food"
     ],
     "ar": [
      "موموتارو",
      "غرض",
      "خوخ",
-     "فاكهة"
+     "فاكهة",
+     "طعام"
     ],
     "de": [
      "Momotaro",
      "Requisite",
      "Pfirsich",
-     "Obst"
+     "Obst",
+     "Essen"
     ],
     "es": [
      "momotaro",
      "accesorio",
      "melocotón",
-     "fruta"
+     "fruta",
+     "comida"
     ],
     "ko": [
      "모모타로",
      "소품",
      "복숭아",
-     "과일"
+     "과일",
+     "음식"
     ],
     "pt-BR": [
      "momotaro",
      "objeto",
      "pêssego",
-     "fruta"
+     "fruta",
+     "comida"
     ],
     "zh-TW": [
      "桃太郎",
      "道具",
      "桃子",
-     "水果"
+     "水果",
+     "食物"
     ]
    },
    "keywords": {
@@ -8574,7 +9958,8 @@
      "ももたろう",
      "昔話",
      "むかしばなし",
-     "こもの"
+     "こもの",
+     "たべもの"
     ],
     "en": [
      "fruits",
@@ -10008,6 +11393,104 @@
    "fit": "cover"
   },
   {
+   "id": "rocket",
+   "path": "prop/rocket.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ロケット",
+    "en": "Rocket",
+    "ar": "صاروخ",
+    "de": "Rakete",
+    "es": "Cohete",
+    "ko": "로켓",
+    "pt-BR": "Foguete",
+    "zh-TW": "火箭"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "ロケット",
+     "乗り物"
+    ],
+    "en": [
+     "prop",
+     "rocket",
+     "vehicle"
+    ],
+    "ar": [
+     "غرض",
+     "صاروخ",
+     "مركبة"
+    ],
+    "de": [
+     "Requisite",
+     "Rakete",
+     "Fahrzeug"
+    ],
+    "es": [
+     "accesorio",
+     "cohete",
+     "vehículo"
+    ],
+    "ko": [
+     "소품",
+     "로켓",
+     "탈것"
+    ],
+    "pt-BR": [
+     "objeto",
+     "foguete",
+     "veículo"
+    ],
+    "zh-TW": [
+     "道具",
+     "火箭",
+     "交通工具"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "のりもの",
+     "宇宙船",
+     "うちゅうせん",
+     "打ち上げ"
+    ],
+    "en": [
+     "spaceship",
+     "launch"
+    ],
+    "ar": [
+     "مركبة فضاء",
+     "فضاء"
+    ],
+    "de": [
+     "Raumschiff",
+     "Weltraum"
+    ],
+    "es": [
+     "nave espacial",
+     "espacio"
+    ],
+    "ko": [
+     "우주선",
+     "발사"
+    ],
+    "pt-BR": [
+     "nave espacial",
+     "espaço"
+    ],
+    "zh-TW": [
+     "太空船",
+     "太空"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-27",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "round-tree",
    "path": "prop/round-tree.json",
    "kind": "shape_composite",
@@ -10125,6 +11608,221 @@
    "duration_ms": 5000
   },
   {
+   "id": "sailboat",
+   "path": "prop/sailboat.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ヨット",
+    "en": "Sailboat",
+    "ar": "قارب شراعي",
+    "de": "Segelboot",
+    "es": "Velero",
+    "ko": "요트",
+    "pt-BR": "Veleiro",
+    "zh-TW": "帆船"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "ヨット",
+     "乗り物"
+    ],
+    "en": [
+     "prop",
+     "sailboat",
+     "vehicle"
+    ],
+    "ar": [
+     "غرض",
+     "قارب شراعي",
+     "مركبة"
+    ],
+    "de": [
+     "Requisite",
+     "Segelboot",
+     "Fahrzeug"
+    ],
+    "es": [
+     "accesorio",
+     "velero",
+     "vehículo"
+    ],
+    "ko": [
+     "소품",
+     "요트",
+     "탈것"
+    ],
+    "pt-BR": [
+     "objeto",
+     "veleiro",
+     "veículo"
+    ],
+    "zh-TW": [
+     "道具",
+     "帆船",
+     "交通工具"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "のりもの",
+     "帆船",
+     "はんせん",
+     "船",
+     "ふね"
+    ],
+    "en": [
+     "yacht",
+     "boat",
+     "ship"
+    ],
+    "ar": [
+     "مركب",
+     "يخت"
+    ],
+    "de": [
+     "Jacht",
+     "Boot",
+     "Schiff"
+    ],
+    "es": [
+     "barco",
+     "yate"
+    ],
+    "ko": [
+     "돛단배"
+    ],
+    "pt-BR": [
+     "barco",
+     "iate"
+    ],
+    "zh-TW": [
+     "遊艇",
+     "船"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-27",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "sea-backdrop",
+   "path": "backdrop/sea-backdrop.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "海の背景",
+    "en": "Sea backdrop",
+    "ar": "خلفية البحر",
+    "de": "Hintergrund: Meer",
+    "es": "Fondo de playa",
+    "ko": "바다 배경",
+    "pt-BR": "Fundo de praia",
+    "zh-TW": "海邊背景"
+   },
+   "tags": {
+    "ja": [
+     "背景",
+     "縦長",
+     "海"
+    ],
+    "en": [
+     "backdrop",
+     "portrait",
+     "sea"
+    ],
+    "ar": [
+     "خلفية",
+     "طولي",
+     "بحر"
+    ],
+    "de": [
+     "Hintergrund",
+     "Hochformat",
+     "Meer"
+    ],
+    "es": [
+     "fondo",
+     "vertical",
+     "mar"
+    ],
+    "ko": [
+     "배경",
+     "세로",
+     "바다"
+    ],
+    "pt-BR": [
+     "fundo",
+     "vertical",
+     "mar"
+    ],
+    "zh-TW": [
+     "背景",
+     "直向",
+     "海"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "はいけい",
+     "たてなが",
+     "うみ",
+     "海辺",
+     "うみべ",
+     "砂浜"
+    ],
+    "en": [
+     "background",
+     "scenery",
+     "ocean",
+     "beach"
+    ],
+    "ar": [
+     "مشهد",
+     "عمودي",
+     "محيط",
+     "شاطئ"
+    ],
+    "de": [
+     "Kulisse",
+     "senkrecht",
+     "Strand",
+     "Ozean"
+    ],
+    "es": [
+     "escenario",
+     "retrato",
+     "playa",
+     "océano"
+    ],
+    "ko": [
+     "백그라운드",
+     "세로형",
+     "해변",
+     "바닷가"
+    ],
+    "pt-BR": [
+     "cenário",
+     "retrato",
+     "praia",
+     "oceano"
+    ],
+    "zh-TW": [
+     "佈景",
+     "縱向",
+     "海灘",
+     "沙灘"
+    ]
+   },
+   "orientation": "portrait",
+   "author": "chronovis",
+   "created": "2026-12-27",
+   "license": "CC0-1.0",
+   "duration_ms": 5000,
+   "fit": "cover"
+  },
+  {
    "id": "security-camera",
    "path": "prop/security-camera.json",
    "kind": "shape_composite",
@@ -10214,6 +11912,113 @@
    },
    "author": "chronovis",
    "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "shortcake",
+   "path": "prop/shortcake.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ショートケーキ",
+    "en": "Strawberry cake",
+    "ar": "كعكة الفراولة",
+    "de": "Erdbeertorte",
+    "es": "Pastel de fresas",
+    "ko": "딸기 케이크",
+    "pt-BR": "Bolo de morango",
+    "zh-TW": "草莓蛋糕"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "ケーキ",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "cake",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "كعكة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Kuchen",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "pastel",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "케이크",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "bolo",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "蛋糕",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "いちご",
+     "苺",
+     "スイーツ",
+     "デザート"
+    ],
+    "en": [
+     "meal",
+     "dessert",
+     "sweets"
+    ],
+    "ar": [
+     "أكل",
+     "حلوى",
+     "تورتة"
+    ],
+    "de": [
+     "Speise",
+     "Torte",
+     "Nachtisch"
+    ],
+    "es": [
+     "alimento",
+     "tarta",
+     "postre"
+    ],
+    "ko": [
+     "먹거리",
+     "쇼트케이크",
+     "디저트"
+    ],
+    "pt-BR": [
+     "alimento",
+     "doce",
+     "sobremesa"
+    ],
+    "zh-TW": [
+     "餐點",
+     "甜點",
+     "鮮奶油蛋糕"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-27",
    "license": "CC0-1.0",
    "duration_ms": 5000
   },
@@ -10462,49 +12267,57 @@
      "小物",
      "家",
      "雪",
-     "冬"
+     "冬",
+     "季節"
     ],
     "en": [
      "prop",
      "house",
      "snow",
-     "winter"
+     "winter",
+     "season"
     ],
     "ar": [
      "غرض",
      "منزل",
      "ثلج",
-     "شتاء"
+     "شتاء",
+     "موسم"
     ],
     "de": [
      "Requisite",
      "Haus",
      "Schnee",
-     "Winter"
+     "Winter",
+     "Jahreszeit"
     ],
     "es": [
      "accesorio",
      "casa",
      "nieve",
-     "invierno"
+     "invierno",
+     "estación"
     ],
     "ko": [
      "소품",
      "집",
      "눈",
-     "겨울"
+     "겨울",
+     "계절"
     ],
     "pt-BR": [
      "objeto",
      "casa",
      "neve",
-     "inverno"
+     "inverno",
+     "estação"
     ],
     "zh-TW": [
      "道具",
      "房屋",
      "雪",
-     "冬天"
+     "冬天",
+     "季節"
     ]
    },
    "keywords": {
@@ -10518,7 +12331,8 @@
      "積雪",
      "ふゆ",
      "寒い",
-     "さむい"
+     "さむい",
+     "きせつ"
     ],
     "en": [
      "snow cabin",
@@ -10596,56 +12410,64 @@
      "木",
      "針葉樹",
      "雪",
-     "冬"
+     "冬",
+     "季節"
     ],
     "en": [
      "prop",
      "tree",
      "conifer",
      "snow",
-     "winter"
+     "winter",
+     "season"
     ],
     "ar": [
      "غرض",
      "شجرة",
      "صنوبريات",
      "ثلج",
-     "شتاء"
+     "شتاء",
+     "موسم"
     ],
     "de": [
      "Requisite",
      "Baum",
      "Nadelbaum",
      "Schnee",
-     "Winter"
+     "Winter",
+     "Jahreszeit"
     ],
     "es": [
      "accesorio",
      "árbol",
      "conífera",
      "nieve",
-     "invierno"
+     "invierno",
+     "estación"
     ],
     "ko": [
      "소품",
      "나무",
      "침엽수",
      "눈",
-     "겨울"
+     "겨울",
+     "계절"
     ],
     "pt-BR": [
      "objeto",
      "árvore",
      "conífera",
      "neve",
-     "inverno"
+     "inverno",
+     "estação"
     ],
     "zh-TW": [
      "道具",
      "樹",
      "針葉樹",
      "雪",
-     "冬天"
+     "冬天",
+     "季節"
     ]
    },
    "keywords": {
@@ -10661,7 +12483,7 @@
      "積雪",
      "ふゆ",
      "寒い",
-     "さむい"
+     "きせつ"
     ],
     "en": [
      "snowy fir",
@@ -10930,6 +12752,136 @@
    "created": "2026-12-26",
    "license": "CC0-1.0",
    "duration_ms": 5000
+  },
+  {
+   "id": "starry-sky-backdrop",
+   "path": "backdrop/starry-sky-backdrop.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "星空の背景",
+    "en": "Starry sky backdrop",
+    "ar": "خلفية سماء مرصعة بالنجوم",
+    "de": "Hintergrund: Sternenhimmel",
+    "es": "Fondo de cielo estrellado",
+    "ko": "별이 빛나는 밤하늘 배경",
+    "pt-BR": "Fundo de céu estrelado",
+    "zh-TW": "星空背景"
+   },
+   "tags": {
+    "ja": [
+     "背景",
+     "縦長",
+     "夜",
+     "星空"
+    ],
+    "en": [
+     "backdrop",
+     "portrait",
+     "night",
+     "starry-sky"
+    ],
+    "ar": [
+     "خلفية",
+     "طولي",
+     "ليل",
+     "سماء مرصعة بالنجوم"
+    ],
+    "de": [
+     "Hintergrund",
+     "Hochformat",
+     "Nacht",
+     "Sternenhimmel"
+    ],
+    "es": [
+     "fondo",
+     "vertical",
+     "noche",
+     "cielo estrellado"
+    ],
+    "ko": [
+     "배경",
+     "세로",
+     "밤",
+     "별하늘"
+    ],
+    "pt-BR": [
+     "fundo",
+     "vertical",
+     "noite",
+     "céu estrelado"
+    ],
+    "zh-TW": [
+     "背景",
+     "直向",
+     "夜晚",
+     "星空"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "はいけい",
+     "たてなが",
+     "ほしぞら",
+     "星",
+     "ほし",
+     "天の川",
+     "流れ星",
+     "よる",
+     "宇宙"
+    ],
+    "en": [
+     "background",
+     "scenery",
+     "stars",
+     "milky way",
+     "galaxy"
+    ],
+    "ar": [
+     "مشهد",
+     "عمودي",
+     "نجوم",
+     "مجرة",
+     "ليلاً"
+    ],
+    "de": [
+     "Kulisse",
+     "senkrecht",
+     "Sterne",
+     "Milchstraße"
+    ],
+    "es": [
+     "escenario",
+     "retrato",
+     "estrellas",
+     "vía láctea"
+    ],
+    "ko": [
+     "백그라운드",
+     "세로형",
+     "별",
+     "은하수",
+     "밤하늘"
+    ],
+    "pt-BR": [
+     "cenário",
+     "retrato",
+     "estrelas",
+     "via láctea"
+    ],
+    "zh-TW": [
+     "佈景",
+     "縱向",
+     "星星",
+     "銀河",
+     "流星"
+    ]
+   },
+   "orientation": "portrait",
+   "author": "chronovis",
+   "created": "2026-12-27",
+   "license": "CC0-1.0",
+   "duration_ms": 5000,
+   "fit": "cover"
   },
   {
    "id": "street-lamp",
@@ -11443,49 +13395,57 @@
      "小物",
      "行事",
      "七夕",
-     "夏"
+     "夏",
+     "季節"
     ],
     "en": [
      "prop",
      "event",
      "tanabata",
-     "summer"
+     "summer",
+     "season"
     ],
     "ar": [
      "غرض",
      "مناسبة",
      "تاناباتا",
-     "صيف"
+     "صيف",
+     "موسم"
     ],
     "de": [
      "Requisite",
      "Anlass",
      "Tanabata",
-     "Sommer"
+     "Sommer",
+     "Jahreszeit"
     ],
     "es": [
      "accesorio",
      "evento",
      "tanabata",
-     "verano"
+     "verano",
+     "estación"
     ],
     "ko": [
      "소품",
      "행사",
      "칠석",
-     "여름"
+     "여름",
+     "계절"
     ],
     "pt-BR": [
      "objeto",
      "evento",
      "tanabata",
-     "verão"
+     "verão",
+     "estação"
     ],
     "zh-TW": [
      "道具",
      "節慶",
      "七夕",
-     "夏天"
+     "夏天",
+     "季節"
     ]
    },
    "keywords": {
@@ -11499,7 +13459,8 @@
      "ぎょうじ",
      "イベント",
      "お祝い",
-     "なつ"
+     "なつ",
+     "きせつ"
     ],
     "en": [
      "wishes",
@@ -11684,6 +13645,102 @@
    "duration_ms": 5000
   },
   {
+   "id": "train",
+   "path": "prop/train.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "電車",
+    "en": "Train",
+    "ar": "قطار",
+    "de": "Zug",
+    "es": "Tren",
+    "ko": "전철",
+    "pt-BR": "Trem",
+    "zh-TW": "火車"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "電車",
+     "乗り物"
+    ],
+    "en": [
+     "prop",
+     "train",
+     "vehicle"
+    ],
+    "ar": [
+     "غرض",
+     "قطار",
+     "مركبة"
+    ],
+    "de": [
+     "Requisite",
+     "Zug",
+     "Fahrzeug"
+    ],
+    "es": [
+     "accesorio",
+     "tren",
+     "vehículo"
+    ],
+    "ko": [
+     "소품",
+     "전철",
+     "탈것"
+    ],
+    "pt-BR": [
+     "objeto",
+     "trem",
+     "veículo"
+    ],
+    "zh-TW": [
+     "道具",
+     "火車",
+     "交通工具"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "のりもの",
+     "でんしゃ",
+     "列車",
+     "れっしゃ"
+    ],
+    "en": [
+     "railway",
+     "tram"
+    ],
+    "ar": [
+     "ترام",
+     "سكة حديد"
+    ],
+    "de": [
+     "Bahn",
+     "Straßenbahn"
+    ],
+    "es": [
+     "ferrocarril",
+     "tranvía"
+    ],
+    "ko": [
+     "기차"
+    ],
+    "pt-BR": [
+     "ferrovia"
+    ],
+    "zh-TW": [
+     "電車",
+     "列車"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-27",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "tsukimi-dango",
    "path": "prop/tsukimi-dango.json",
    "kind": "shape_composite",
@@ -11703,56 +13760,64 @@
      "行事",
      "秋",
      "食べ物",
-     "月見"
+     "月見",
+     "季節"
     ],
     "en": [
      "prop",
      "event",
      "autumn",
      "food",
-     "moon-viewing"
+     "moon-viewing",
+     "season"
     ],
     "ar": [
      "غرض",
      "مناسبة",
      "خريف",
      "طعام",
-     "مشاهدة القمر"
+     "مشاهدة القمر",
+     "موسم"
     ],
     "de": [
      "Requisite",
      "Anlass",
      "Herbst",
      "Essen",
-     "Mondbetrachtung"
+     "Mondbetrachtung",
+     "Jahreszeit"
     ],
     "es": [
      "accesorio",
      "evento",
      "otoño",
      "comida",
-     "contemplación de la luna"
+     "contemplación de la luna",
+     "estación"
     ],
     "ko": [
      "소품",
      "행사",
      "가을",
      "음식",
-     "달맞이"
+     "달맞이",
+     "계절"
     ],
     "pt-BR": [
      "objeto",
      "evento",
      "outono",
      "comida",
-     "contemplação da lua"
+     "contemplação da lua",
+     "estação"
     ],
     "zh-TW": [
      "道具",
      "節慶",
      "秋天",
      "食物",
-     "賞月"
+     "賞月",
+     "季節"
     ]
    },
    "keywords": {
@@ -11768,7 +13833,7 @@
      "あき",
      "たべもの",
      "料理",
-     "ごはん"
+     "きせつ"
     ],
     "en": [
      "dumplings",
@@ -11853,49 +13918,57 @@
      "キャラ",
      "男の子",
      "人物",
-     "冬"
+     "冬",
+     "季節"
     ],
     "en": [
      "character",
      "boy",
      "person",
-     "winter"
+     "winter",
+     "season"
     ],
     "ar": [
      "شخصية",
      "صبي",
      "إنسان",
-     "شتاء"
+     "شتاء",
+     "موسم"
     ],
     "de": [
      "Figur",
      "Junge",
      "Person",
-     "Winter"
+     "Winter",
+     "Jahreszeit"
     ],
     "es": [
      "personaje",
      "niño",
      "persona",
-     "invierno"
+     "invierno",
+     "estación"
     ],
     "ko": [
      "캐릭터",
      "남자아이",
      "사람",
-     "겨울"
+     "겨울",
+     "계절"
     ],
     "pt-BR": [
      "personagem",
      "menino",
      "pessoa",
-     "inverno"
+     "inverno",
+     "estação"
     ],
     "zh-TW": [
      "角色",
      "男孩",
      "人物",
-     "冬天"
+     "冬天",
+     "季節"
     ]
    },
    "keywords": {
@@ -11910,7 +13983,8 @@
      "人間",
      "ふゆ",
      "寒い",
-     "さむい"
+     "さむい",
+     "きせつ"
     ],
     "en": [
      "child",
@@ -11987,49 +14061,57 @@
      "キャラ",
      "女の子",
      "人物",
-     "冬"
+     "冬",
+     "季節"
     ],
     "en": [
      "character",
      "girl",
      "person",
-     "winter"
+     "winter",
+     "season"
     ],
     "ar": [
      "شخصية",
      "فتاة",
      "إنسان",
-     "شتاء"
+     "شتاء",
+     "موسم"
     ],
     "de": [
      "Figur",
      "Mädchen",
      "Person",
-     "Winter"
+     "Winter",
+     "Jahreszeit"
     ],
     "es": [
      "personaje",
      "niña",
      "persona",
-     "invierno"
+     "invierno",
+     "estación"
     ],
     "ko": [
      "캐릭터",
      "여자아이",
      "사람",
-     "겨울"
+     "겨울",
+     "계절"
     ],
     "pt-BR": [
      "personagem",
      "menina",
      "pessoa",
-     "inverno"
+     "inverno",
+     "estação"
     ],
     "zh-TW": [
      "角色",
      "女孩",
      "人物",
-     "冬天"
+     "冬天",
+     "季節"
     ]
    },
    "keywords": {
@@ -12044,7 +14126,8 @@
      "人間",
      "ふゆ",
      "寒い",
-     "さむい"
+     "さむい",
+     "きせつ"
     ],
     "en": [
      "child",

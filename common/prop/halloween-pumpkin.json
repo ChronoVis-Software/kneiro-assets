@@ -18,56 +18,64 @@
    "行事",
    "秋",
    "ハロウィン",
-   "かぼちゃ"
+   "かぼちゃ",
+   "季節"
   ],
   "en": [
    "prop",
    "event",
    "autumn",
    "halloween",
-   "pumpkin"
+   "pumpkin",
+   "season"
   ],
   "ar": [
    "غرض",
    "مناسبة",
    "خريف",
    "هالوين",
-   "يقطين"
+   "يقطين",
+   "موسم"
   ],
   "de": [
    "Requisite",
    "Anlass",
    "Herbst",
    "Halloween",
-   "Kürbis"
+   "Kürbis",
+   "Jahreszeit"
   ],
   "es": [
    "accesorio",
    "evento",
    "otoño",
    "halloween",
-   "calabaza"
+   "calabaza",
+   "estación"
   ],
   "ko": [
    "소품",
    "행사",
    "가을",
    "핼러윈",
-   "호박"
+   "호박",
+   "계절"
   ],
   "pt-BR": [
    "objeto",
    "evento",
    "outono",
    "halloween",
-   "abóbora"
+   "abóbora",
+   "estação"
   ],
   "zh-TW": [
    "道具",
    "節慶",
    "秋天",
    "萬聖節",
-   "南瓜"
+   "南瓜",
+   "季節"
   ]
  },
  "keywords": {
@@ -80,7 +88,8 @@
    "ぎょうじ",
    "イベント",
    "お祝い",
-   "あき"
+   "あき",
+   "きせつ"
   ],
   "en": [
    "spooky",

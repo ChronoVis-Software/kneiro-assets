@@ -18,56 +18,64 @@
    "行事",
    "秋",
    "食べ物",
-   "月見"
+   "月見",
+   "季節"
   ],
   "en": [
    "prop",
    "event",
    "autumn",
    "food",
-   "moon-viewing"
+   "moon-viewing",
+   "season"
   ],
   "ar": [
    "غرض",
    "مناسبة",
    "خريف",
    "طعام",
-   "مشاهدة القمر"
+   "مشاهدة القمر",
+   "موسم"
   ],
   "de": [
    "Requisite",
    "Anlass",
    "Herbst",
    "Essen",
-   "Mondbetrachtung"
+   "Mondbetrachtung",
+   "Jahreszeit"
   ],
   "es": [
    "accesorio",
    "evento",
    "otoño",
    "comida",
-   "contemplación de la luna"
+   "contemplación de la luna",
+   "estación"
   ],
   "ko": [
    "소품",
    "행사",
    "가을",
    "음식",
-   "달맞이"
+   "달맞이",
+   "계절"
   ],
   "pt-BR": [
    "objeto",
    "evento",
    "outono",
    "comida",
-   "contemplação da lua"
+   "contemplação da lua",
+   "estação"
   ],
   "zh-TW": [
    "道具",
    "節慶",
    "秋天",
    "食物",
-   "賞月"
+   "賞月",
+   "季節"
   ]
  },
  "keywords": {
@@ -83,7 +91,7 @@
    "あき",
    "たべもの",
    "料理",
-   "ごはん"
+   "きせつ"
   ],
   "en": [
    "dumplings",

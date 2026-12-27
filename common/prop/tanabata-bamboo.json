@@ -17,49 +17,57 @@
    "小物",
    "行事",
    "七夕",
-   "夏"
+   "夏",
+   "季節"
   ],
   "en": [
    "prop",
    "event",
    "tanabata",
-   "summer"
+   "summer",
+   "season"
   ],
   "ar": [
    "غرض",
    "مناسبة",
    "تاناباتا",
-   "صيف"
+   "صيف",
+   "موسم"
   ],
   "de": [
    "Requisite",
    "Anlass",
    "Tanabata",
-   "Sommer"
+   "Sommer",
+   "Jahreszeit"
   ],
   "es": [
    "accesorio",
    "evento",
    "tanabata",
-   "verano"
+   "verano",
+   "estación"
   ],
   "ko": [
    "소품",
    "행사",
    "칠석",
-   "여름"
+   "여름",
+   "계절"
   ],
   "pt-BR": [
    "objeto",
    "evento",
    "tanabata",
-   "verão"
+   "verão",
+   "estação"
   ],
   "zh-TW": [
    "道具",
    "節慶",
    "七夕",
-   "夏天"
+   "夏天",
+   "季節"
   ]
  },
  "keywords": {
@@ -73,7 +81,8 @@
    "ぎょうじ",
    "イベント",
    "お祝い",
-   "なつ"
+   "なつ",
+   "きせつ"
   ],
   "en": [
    "wishes",

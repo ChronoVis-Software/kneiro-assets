@@ -17,49 +17,57 @@
    "キャラ",
    "女の子",
    "人物",
-   "冬"
+   "冬",
+   "季節"
   ],
   "en": [
    "character",
    "girl",
    "person",
-   "winter"
+   "winter",
+   "season"
   ],
   "ar": [
    "شخصية",
    "فتاة",
    "إنسان",
-   "شتاء"
+   "شتاء",
+   "موسم"
   ],
   "de": [
    "Figur",
    "Mädchen",
    "Person",
-   "Winter"
+   "Winter",
+   "Jahreszeit"
   ],
   "es": [
    "personaje",
    "niña",
    "persona",
-   "invierno"
+   "invierno",
+   "estación"
   ],
   "ko": [
    "캐릭터",
    "여자아이",
    "사람",
-   "겨울"
+   "겨울",
+   "계절"
   ],
   "pt-BR": [
    "personagem",
    "menina",
    "pessoa",
-   "inverno"
+   "inverno",
+   "estação"
   ],
   "zh-TW": [
    "角色",
    "女孩",
    "人物",
-   "冬天"
+   "冬天",
+   "季節"
   ]
  },
  "keywords": {
@@ -74,7 +82,8 @@
    "人間",
    "ふゆ",
    "寒い",
-   "さむい"
+   "さむい",
+   "きせつ"
   ],
   "en": [
    "child",

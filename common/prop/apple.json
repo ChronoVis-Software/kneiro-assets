@@ -1,0 +1,338 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "apple",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "りんご",
+  "en": "Apple",
+  "ar": "تفاحة",
+  "de": "Apfel",
+  "es": "Manzana",
+  "ko": "사과",
+  "pt-BR": "Maçã",
+  "zh-TW": "蘋果"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "りんご",
+   "果物",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "apple",
+   "fruit",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "تفاح",
+   "فاكهة",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Apfel",
+   "Obst",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "manzana",
+   "fruta",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "사과",
+   "과일",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "maçã",
+   "fruta",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "蘋果",
+   "水果",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "リンゴ",
+   "林檎",
+   "フルーツ"
+  ],
+  "en": [
+   "meal",
+   "fruits"
+  ],
+  "ar": [
+   "أكل",
+   "فواكه"
+  ],
+  "de": [
+   "Speise",
+   "Früchte"
+  ],
+  "es": [
+   "alimento",
+   "frutas"
+  ],
+  "ko": [
+   "먹거리",
+   "능금"
+  ],
+  "pt-BR": [
+   "alimento",
+   "frutas"
+  ],
+  "zh-TW": [
+   "餐點"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-27",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 45,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        290
+       ],
+       [
+        610,
+        235
+       ],
+       [
+        750,
+        245
+       ],
+       [
+        860,
+        340
+       ],
+       [
+        895,
+        490
+       ],
+       [
+        860,
+        670
+       ],
+       [
+        760,
+        840
+       ],
+       [
+        640,
+        915
+       ],
+       [
+        560,
+        900
+       ],
+       [
+        500,
+        880
+       ],
+       [
+        440,
+        900
+       ],
+       [
+        360,
+        915
+       ],
+       [
+        240,
+        840
+       ],
+       [
+        140,
+        670
+       ],
+       [
+        105,
+        490
+       ],
+       [
+        140,
+        340
+       ],
+       [
+        250,
+        245
+       ],
+       [
+        390,
+        235
+       ]
+      ],
+      "stroke": {
+       "color": "#8f141f",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#ff5560",
+       "to": "#c4202d",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        305
+       ],
+       [
+        505,
+        200
+       ],
+       [
+        545,
+        100
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#6b4226",
+       "width": 9
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        525,
+        195
+       ],
+       [
+        600,
+        100
+       ],
+       [
+        720,
+        80
+       ],
+       [
+        800,
+        110
+       ],
+       [
+        730,
+        200
+       ],
+       [
+        620,
+        230
+       ]
+      ],
+      "color": "#5cb84a",
+      "stroke": {
+       "color": "#2f7a22",
+       "width": 2
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        545,
+        195
+       ],
+       [
+        650,
+        160
+       ],
+       [
+        760,
+        120
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#2f7a22",
+       "width": 2
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        220,
+        450
+       ],
+       [
+        250,
+        355
+       ],
+       [
+        330,
+        310
+       ],
+       [
+        350,
+        345
+       ],
+       [
+        295,
+        395
+       ],
+       [
+        270,
+        480
+       ],
+       [
+        235,
+        510
+       ]
+      ],
+      "color": "#ffffff",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.55
+     }
+    ]
+   }
+  ]
+ }
+}
