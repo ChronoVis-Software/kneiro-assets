@@ -416,7 +416,7 @@ test('add-item: CLI 実行で作成され、重複 id と検査に通らない�
     assert.deepEqual([made.orientation, made.fit], ['portrait', 'cover']);
     assert.equal(run(dir).status, 0);
     const rejected = [
-      [go('peach-two'), /既にあります/],
+      [go('peach-two'), /既にあります.*--replace/],
       [go('peach', 'effect'), /既にあります/],
       [go('manifest'), /id_reserved_name/],
       [go('con'), /id_reserved_name/],
@@ -427,6 +427,126 @@ test('add-item: CLI 実行で作成され、重複 id と検査に通らない�
     const { files } = listWorks(dir);
     assert.ok(!files.some((f) => ['manifest', 'con', 'no-orientation', 'bad-genre'].includes(f.name)));
     assert.equal(files.filter((f) => ['peach', 'peach-two'].includes(f.name)).length, 2);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('add-item: --replace の引数（値なし・--meta 不要・併用不可・重複は拒否）', () => {
+  const base = ['--replace', '--from', 'x', '--id', 'a', '--genre', 'prop'];
+  assert.deepEqual(parseArgs(base), { replace: true, from: 'x', id: 'a', genre: 'prop' });
+  for (const f of ['meta', 'orientation', 'fit', 'author']) assert.throws(() => parseArgs([...base, `--${f}`, 'v']), new RegExp(`--${f} は併用できません`));
+  assert.throws(() => parseArgs([...base, '--replace']), /不正/);
+  assert.throws(() => parseArgs([...base, 'true']), /不正/);
+  assert.throws(() => parseArgs(['--replace', '--from', 'x', '--id', 'a']), /--genre が必要/);
+});
+
+/** --replace の CLI を動かす作業用コピー。prop/work に、任意の欄を持つ図形の作品を置く */
+function replaceSandbox() {
+  const dir = sandbox();
+  const old = {
+    schema: 'kneiro-asset/1', id: 'work', kind: 'shape_composite', title: same('桃'), tags: tagDict(same('x'), ORIENTATION_WORDS.portrait),
+    keywords: keywords('もも'), orientation: 'portrait', fit: 'cover', author: 'someone', license: 'CC0-1.0', created: '2026-01-02',
+    kneiro_cli_min: '1.0.0', duration_ms: 7000, ops: composite().ops,
+  };
+  old.ops.ops[0].start_time_ms = 0;
+  old.ops.ops[0].end_time_ms = 7000;
+  put(dir, 'common/prop/work.json', old);
+  const art = { ...clone(composite().ops.ops[0]), start_time_ms: 9000, end_time_ms: 12000 };
+  art.parts = art.parts.slice(0, 1);
+  const go = (op, { id = 'work', genre = 'prop', extra = [] } = {}) => {
+    put(dir, 'in.json', { version: 1, ops: [op] });
+    return spawnSync(process.execPath, [join(dir, 'scripts/add-item.mjs'), '--replace', '--from', join(dir, 'in.json'), '--id', id, '--genre', genre, ...extra], { encoding: 'utf8' });
+  };
+  const text = () => readFileSync(join(dir, 'common/prop/work.json'), 'utf8');
+  return { dir, old, art, go, text };
+}
+
+test('add-item --replace: 絵・尺・kind だけを差し替え、他の欄と欄の順は残す', () => {
+  const { dir, old, art, go, text } = replaceSandbox();
+  try {
+    assert.deepEqual(check(old), []);
+    const r = go(art);
+    assert.equal(r.status, 0, r.stderr);
+    const made = JSON.parse(text());
+    assert.deepEqual(Object.keys(made), Object.keys(old));
+    assert.deepEqual(made, { ...old, ops: { version: 1, ops: [{ ...art, start_time_ms: 0, end_time_ms: 7000 }] } });
+    assert.match(r.stdout, /差し替え: common\/prop\/work\.json（shape_composite・7000ms → shape_composite・7000ms）/);
+
+    const longer = go(art, { extra: ['--duration-ms', '3000'] });
+    assert.equal(longer.status, 0, longer.stderr);
+    assert.equal(JSON.parse(text()).duration_ms, 3000);
+    assert.equal(JSON.parse(text()).ops.ops[0].end_time_ms, 3000);
+
+    const single = go(clone(shape().ops.ops[0]));
+    assert.equal(single.status, 0, single.stderr);
+    assert.equal(JSON.parse(text()).kind, 'shape');
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('add-item --replace: --index で選ぶ・線は line_composite にできる・効果音の尺は実測', () => {
+  const { dir, old, art, go, text } = replaceSandbox();
+  try {
+    put(dir, 'two.json', { version: 1, ops: [clone(shape().ops.ops[0]), art] });
+    const picked = spawnSync(process.execPath, [join(dir, 'scripts/add-item.mjs'), '--replace', '--from', join(dir, 'two.json'), '--id', 'work', '--genre', 'prop', '--index', '1'], { encoding: 'utf8' });
+    assert.equal(picked.status, 0, picked.stderr);
+    assert.equal(JSON.parse(text()).kind, 'shape_composite');
+
+    put(dir, 'common/prop/work.json', { ...line(), id: 'work' });
+    const { op, start_time_ms, end_time_ms, line_id, output, ...part } = line().ops.ops[0];
+    const lines = go({ op: 'add_line_composite', start_time_ms: 0, parts: [part] });
+    assert.equal(lines.status, 0, lines.stderr);
+    assert.equal(JSON.parse(text()).kind, 'line_composite');
+
+    put(dir, 'common/prop/work.json', { ...sound(), id: 'work', duration_ms: 9999 });
+    const heard = go(clone(sound().ops.ops[0]), { extra: ['--duration-ms', '3000'] });
+    assert.equal(heard.status, 0, heard.stderr);
+    assert.equal(JSON.parse(text()).duration_ms, sound().duration_ms);
+
+    put(dir, 'common/prop/work.json', { ...old, created: null });
+    assert.match(go(art).stderr, /引き継ぐ欄がありません: created/);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('add-item --replace: 対象なし・genre 違い・系統違い・検査に落ちる内容・大きすぎる内容は、何も変えない', () => {
+  const { dir, art, go, text } = replaceSandbox();
+  try {
+    const before = text();
+    const rejected = [
+      [go(art, { id: 'no-such' }), /の作品はありません/],
+      [go(art, { genre: 'effect' }), /--genre effect と違います/],
+      [go(clone(line().ops.ops[0])), /系統が違います/],
+      [go(clone(sound().ops.ops[0])), /系統が違います/],
+      [go({ ...art, parts: [] }), /検査に通りません/],
+      [go({ ...art, pad: 'a'.repeat(ITEM_MAX_BYTES) }), /item_too_large/],
+    ];
+    for (const [r, pattern] of rejected) { assert.equal(r.status, 1); assert.match(r.stderr, pattern); }
+    assert.equal(text(), before);
+    assert.ok(!existsSync(join(dir, 'common/prop/no-such.json')) && !existsSync(join(dir, 'common/effect/work.json')));
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('add-item --replace: 既存が壊れていても直せる。読めない・必須の欄が無いときは拒否', () => {
+  const { dir, old, art, go, text } = replaceSandbox();
+  try {
+    put(dir, 'common/prop/work.json', { ...old, ops: { version: 1, ops: [] } });
+    const fixed = go(art);
+    assert.equal(fixed.status, 0, fixed.stderr);
+    assert.equal(JSON.parse(text()).ops.ops.length, 1);
+
+    for (const field of ['kind', 'title', 'tags', 'author', 'created', 'duration_ms']) {
+      const broken = { ...old };
+      delete broken[field];
+      put(dir, 'common/prop/work.json', broken);
+      const before = text();
+      const r = go(art);
+      assert.equal(r.status, 1, field);
+      assert.match(r.stderr, new RegExp(`引き継ぐ欄がありません: ${field}`));
+      assert.equal(text(), before);
+    }
+    put(dir, 'common/prop/work.json', '{not json');
+    const r = go(art);
+    assert.equal(r.status, 1);
+    assert.match(r.stderr, /work\.json を読めません/);
+    assert.equal(text(), '{not json');
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
 

@@ -124,7 +124,7 @@ node kneiro.mjs get objects my.kneiro                  # 2. 追加した図形�
 
 作品の追加・検査・`index.html` の再生成は、ローカルで自分の確認のために行う用途です（`LICENSE-VIEWER.txt` 第1条）。再生成した `index.html` は他者へ配布しないでください。
 
-`apply` 用の ops（動画づくりで使ったもの・新しく作ったもの）から作る: `node scripts/add-item.mjs --from <ops.json> [--index N] --id <id> --genre <genre> --meta <meta.json> [--orientation portrait] [--fit cover]`（時刻を正規化して `common/<genre>/<id>.json` を作る。`license` は `CC0-1.0`）。`meta.json` は `{"title":{8言語},"tags":{8言語の配列},"keywords":{8言語の配列}}`（`keywords` は欄としては任意だが、収録する作品には付ける。無いとテストが落ちる）。作ったあとに下を実行する。
+`apply` 用の ops（動画づくりで使ったもの・新しく作ったもの）から作る: `node scripts/add-item.mjs --from <ops.json> [--index N] --id <id> --genre <genre> --meta <meta.json> [--orientation portrait] [--fit cover]`（時刻を正規化して `common/<genre>/<id>.json` を作る。`license` は `CC0-1.0`）。`meta.json` は `{"title":{8言語},"tags":{8言語の配列},"keywords":{8言語の配列}}`（`keywords` は欄としては任意だが、収録する作品には付ける。無いとテストが落ちる）。同じ作品の絵を描き直すときは `node scripts/add-item.mjs --replace --from <ops.json> --id <id> --genre <genre> [--index N] [--duration-ms N]` で絵と尺だけを差し替える（題名・タグなど他の欄は既存のまま）。作ったあと・差し替えたあとに下を実行する。
 
 作品ファイルは 200KB まで、`common/manifest.json` は 1MB・1000件まで（アプリが読める上限。超えると検査が落ちる）。
 

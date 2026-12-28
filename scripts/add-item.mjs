@@ -4,7 +4,10 @@
  * --meta は題名とタグ（と任意の検索用の語 keywords）の8言語の辞書 {"title":{"ja":…},"tags":{"ja":[…]},"keywords":{"ja":[…]}}。genre は backdrop・prop・character・effect（backdrop は --orientation が必須）。
  * --from は apply 用の ops 封筒 {"version":1,"ops":[...]}。add_shape / add_shape_composite / add_line / add_line_composite / add_sound のうち
  * 対象が 1 個だけならそのまま、複数あるときは --index（ops 配列の 0 起点の位置）で選ぶ。--duration-ms は図形・線の長さ（既定 5000。効果音は実際の尺から自動）。
- * 既存の id は上書きしない。作ったあと node scripts/build-index.mjs と node scripts/verify-apply.mjs を実行する。
+ * 既存の id は上書きしない。同じ作品の絵を描き直すときだけ
+ *   node scripts/add-item.mjs --replace --from <ops.json> --id <id> --genre <genre> [--index N] [--duration-ms N]
+ * で、絵（ops）と尺（と同じ系統の中の kind）だけを差し替える。他の欄は既存のまま。尺の既定は既存の値。
+ * 作ったあと・差し替えたあとは node scripts/build-index.mjs と node scripts/verify-apply.mjs を実行する。
  */
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
@@ -18,11 +21,15 @@ const FLAGS = new Set(['from', 'index', 'id', 'genre', 'meta', 'orientation', 'f
 export function parseArgs(argv) {
   const a = {};
   for (let i = 0; i < argv.length; i++) {
+    if (argv[i] === '--replace' && !a.replace) { a.replace = true; continue; }
     const m = /^--([a-z-]+)$/.exec(argv[i]);
     if (!m || !FLAGS.has(m[1]) || i + 1 >= argv.length || argv[i + 1].startsWith('--') || m[1] in a) throw new Error(`引数が不正です: ${argv[i]}`);
     a[m[1]] = argv[++i];
   }
-  for (const k of ['from', 'id', 'genre', 'meta']) if (!a[k]) throw new Error(`--${k} が必要です`);
+  if (a.replace) {
+    for (const k of ['meta', 'orientation', 'fit', 'author']) if (k in a) throw new Error(`--replace は絵と尺だけを差し替えます。--${k} は併用できません`);
+  }
+  for (const k of a.replace ? ['from', 'id', 'genre'] : ['from', 'id', 'genre', 'meta']) if (!a[k]) throw new Error(`--${k} が必要です`);
   return a;
 }
 
@@ -62,23 +69,58 @@ export function buildItem(envelope, a, meta, kit, today = new Date().toISOString
   };
 }
 
+/** 検査して、書き込むファイルの中身にする。通らなければ投げる（何も書かない） */
+function toText(item, a, kit) {
+  const errs = checkItem(item, a.id, kit, a.genre);
+  if (errs.length) throw new Error('検査に通りません: ' + errs.join(', '));
+  const text = JSON.stringify(item, null, 1) + '\n';
+  if (Buffer.byteLength(text, 'utf8') > ITEM_MAX_BYTES) throw new Error(`作品ファイルが ${ITEM_MAX_BYTES} バイトを超えます（item_too_large）`);
+  return text;
+}
+
+const readJson = (path) => JSON.parse(readFileSync(path, 'utf8'));
+const family = (kind) => String(kind).replace(/_composite$/, '');
+
+/** 既存の作品の絵（kind・duration_ms・ops）だけを差し替える */
+function replaceItem(a) {
+  const works = listWorks(ROOT).files.filter((f) => f.name === a.id);
+  if (!works.length) throw new Error(`id ${a.id} の作品はありません（--replace は既存の作品の差し替えだけ）`);
+  const work = works.find((f) => f.genre === a.genre);
+  if (!work) throw new Error(`id ${a.id} は common/${works[0].path} にあります。--genre ${a.genre} と違います（ジャンルは移動しません）`);
+  let old;
+  try {
+    old = readJson(work.abs);
+  } catch (e) {
+    throw new Error(`common/${work.path} を読めません: ${e.message}`);
+  }
+  const lack = ['kind', 'title', 'tags', 'author', 'created', 'duration_ms'].filter((k) => old?.[k] === undefined || old[k] === null);
+  if (lack.length) throw new Error(`common/${work.path} に引き継ぐ欄がありません: ${lack.join(', ')}`);
+  const kit = loadKit(ROOT);
+  const made = buildItem(readJson(resolve(a.from)), { ...a, 'duration-ms': a['duration-ms'] ?? old.duration_ms }, { title: old.title, tags: old.tags }, kit);
+  if (family(made.kind) !== family(old.kind)) throw new Error(`kind の系統が違います（${old.kind} → ${made.kind}）。--index と --from を確かめてください`);
+  const item = { ...old, kind: made.kind, duration_ms: made.duration_ms, ops: made.ops };
+  writeFileSync(work.abs, toText(item, a, kit));
+  console.log(`差し替え: common/${work.path}（${old.kind}・${old.duration_ms}ms → ${item.kind}・${item.duration_ms}ms）。次に node scripts/build-index.mjs と node scripts/verify-apply.mjs`);
+}
+
+function createItem(a) {
+  const same = listWorks(ROOT).files.find((f) => f.name === a.id);
+  if (same) throw new Error(`common/${same.path} は既にあります（id は全体で一意。上書きしません。同じ作品の絵を差し替えるときだけ --replace。別の作品なら別の id）`);
+  const kit = loadKit(ROOT);
+  const meta = readJson(resolve(a.meta));
+  const item = buildItem(readJson(resolve(a.from)), a, meta, kit);
+  const text = toText(item, a, kit);
+  const dir = join(ROOT, 'common', a.genre);
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(join(dir, `${a.id}.json`), text, { flag: 'wx' });
+  console.log(`作成: common/${a.genre}/${a.id}.json（${item.kind}・${item.duration_ms}ms）。次に node scripts/build-index.mjs と node scripts/verify-apply.mjs`);
+}
+
 if (startedDirectly(import.meta.url)) {
   try {
     const a = parseArgs(process.argv.slice(2));
     if (!GENRES.includes(a.genre)) throw new Error(`--genre は ${GENRES.join('・')} のどれかです`);
-    const same = listWorks(ROOT).files.find((f) => f.name === a.id);
-    if (same) throw new Error(`common/${same.path} は既にあります（id は全体で一意。上書きしません）`);
-    const kit = loadKit(ROOT);
-    const meta = JSON.parse(readFileSync(resolve(a.meta), 'utf8'));
-    const item = buildItem(JSON.parse(readFileSync(resolve(a.from), 'utf8')), a, meta, kit);
-    const errs = checkItem(item, a.id, kit, a.genre);
-    if (errs.length) throw new Error('検査に通りません: ' + errs.join(', '));
-    const text = JSON.stringify(item, null, 1) + '\n';
-    if (Buffer.byteLength(text, 'utf8') > ITEM_MAX_BYTES) throw new Error(`作品ファイルが ${ITEM_MAX_BYTES} バイトを超えます（item_too_large）`);
-    const dir = join(ROOT, 'common', a.genre);
-    mkdirSync(dir, { recursive: true });
-    writeFileSync(join(dir, `${a.id}.json`), text, { flag: 'wx' });
-    console.log(`作成: common/${a.genre}/${a.id}.json（${item.kind}・${item.duration_ms}ms）。次に node scripts/build-index.mjs と node scripts/verify-apply.mjs`);
+    (a.replace ? replaceItem : createItem)(a);
   } catch (e) {
     console.error('NG', e.message);
     process.exit(1);
