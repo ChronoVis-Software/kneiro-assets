@@ -10562,6 +10562,134 @@
    "duration_ms": 5000
   },
   {
+   "id": "plum-blossom",
+   "path": "prop/plum-blossom.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "梅の花",
+    "en": "Plum blossom",
+    "ar": "زهرة البرقوق",
+    "de": "Pflaumenblüte",
+    "es": "Flor de ciruelo",
+    "ko": "매화",
+    "pt-BR": "Flor de ameixeira",
+    "zh-TW": "梅花"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "季節",
+     "花",
+     "梅",
+     "春"
+    ],
+    "en": [
+     "prop",
+     "season",
+     "flower",
+     "ume",
+     "spring"
+    ],
+    "ar": [
+     "غرض",
+     "موسم",
+     "زهرة",
+     "برقوق",
+     "ربيع"
+    ],
+    "de": [
+     "Requisite",
+     "Jahreszeit",
+     "Blume",
+     "Ume",
+     "Frühling"
+    ],
+    "es": [
+     "accesorio",
+     "estación",
+     "flor",
+     "ume",
+     "primavera"
+    ],
+    "ko": [
+     "소품",
+     "계절",
+     "꽃",
+     "매화",
+     "봄"
+    ],
+    "pt-BR": [
+     "objeto",
+     "estação",
+     "flor",
+     "ume",
+     "primavera"
+    ],
+    "zh-TW": [
+     "道具",
+     "季節",
+     "花",
+     "梅",
+     "春天"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "うめ",
+     "ウメ",
+     "観梅",
+     "こもの",
+     "きせつ",
+     "お花",
+     "はる",
+     "花びら"
+    ],
+    "en": [
+     "petals",
+     "japanese apricot",
+     "seasonal",
+     "floral",
+     "springtime"
+    ],
+    "ar": [
+     "بتلات",
+     "أزهار",
+     "الربيع"
+    ],
+    "de": [
+     "Blütenblatt",
+     "Japanische Aprikose",
+     "saisonal"
+    ],
+    "es": [
+     "pétalos",
+     "temporada",
+     "primaveral"
+    ],
+    "ko": [
+     "꽃잎",
+     "매실나무",
+     "꽃송이",
+     "봄날"
+    ],
+    "pt-BR": [
+     "pétalas",
+     "temporada",
+     "primaveril"
+    ],
+    "zh-TW": [
+     "花瓣",
+     "賞梅",
+     "花朵",
+     "春季"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-28",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "police-cap",
    "path": "prop/police-cap.json",
    "kind": "shape_composite",
@@ -11837,6 +11965,109 @@
    },
    "author": "chronovis",
    "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "sheep",
+   "path": "character/sheep.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "羊",
+    "en": "Sheep",
+    "ar": "خروف",
+    "de": "Schaf",
+    "es": "Oveja",
+    "ko": "양",
+    "pt-BR": "Ovelha",
+    "zh-TW": "綿羊"
+   },
+   "tags": {
+    "ja": [
+     "キャラ",
+     "羊",
+     "動物"
+    ],
+    "en": [
+     "character",
+     "sheep",
+     "animal"
+    ],
+    "ar": [
+     "شخصية",
+     "خروف",
+     "حيوان"
+    ],
+    "de": [
+     "Figur",
+     "Schaf",
+     "Tier"
+    ],
+    "es": [
+     "personaje",
+     "oveja",
+     "animal"
+    ],
+    "ko": [
+     "캐릭터",
+     "양",
+     "동물"
+    ],
+    "pt-BR": [
+     "personagem",
+     "ovelha",
+     "animal"
+    ],
+    "zh-TW": [
+     "角色",
+     "綿羊",
+     "動物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "ひつじ",
+     "ヒツジ",
+     "どうぶつ",
+     "生き物",
+     "いきもの"
+    ],
+    "en": [
+     "lamb",
+     "ewe",
+     "woolly",
+     ":sheep:"
+    ],
+    "ar": [
+     "غنم",
+     "خراف",
+     "حيوانات"
+    ],
+    "de": [
+     "Lamm",
+     "Schäfchen",
+     "wollig"
+    ],
+    "es": [
+     "ovejita",
+     "cordero"
+    ],
+    "ko": [
+     "면양",
+     "아기양"
+    ],
+    "pt-BR": [
+     "ovelhinha",
+     "carneirinho",
+     "bicho"
+    ],
+    "zh-TW": [
+     "小羊",
+     "羊咩咩"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-28",
    "license": "CC0-1.0",
    "duration_ms": 5000
   },

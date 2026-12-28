@@ -1,0 +1,252 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "plum-blossom",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "梅の花",
+  "en": "Plum blossom",
+  "ar": "زهرة البرقوق",
+  "de": "Pflaumenblüte",
+  "es": "Flor de ciruelo",
+  "ko": "매화",
+  "pt-BR": "Flor de ameixeira",
+  "zh-TW": "梅花"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "季節",
+   "花",
+   "梅",
+   "春"
+  ],
+  "en": [
+   "prop",
+   "season",
+   "flower",
+   "ume",
+   "spring"
+  ],
+  "ar": [
+   "غرض",
+   "موسم",
+   "زهرة",
+   "برقوق",
+   "ربيع"
+  ],
+  "de": [
+   "Requisite",
+   "Jahreszeit",
+   "Blume",
+   "Ume",
+   "Frühling"
+  ],
+  "es": [
+   "accesorio",
+   "estación",
+   "flor",
+   "ume",
+   "primavera"
+  ],
+  "ko": [
+   "소품",
+   "계절",
+   "꽃",
+   "매화",
+   "봄"
+  ],
+  "pt-BR": [
+   "objeto",
+   "estação",
+   "flor",
+   "ume",
+   "primavera"
+  ],
+  "zh-TW": [
+   "道具",
+   "季節",
+   "花",
+   "梅",
+   "春天"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "うめ",
+   "ウメ",
+   "観梅",
+   "こもの",
+   "きせつ",
+   "お花",
+   "はる",
+   "花びら"
+  ],
+  "en": [
+   "petals",
+   "japanese apricot",
+   "seasonal",
+   "floral",
+   "springtime"
+  ],
+  "ar": [
+   "بتلات",
+   "أزهار",
+   "الربيع"
+  ],
+  "de": [
+   "Blütenblatt",
+   "Japanische Aprikose",
+   "saisonal"
+  ],
+  "es": [
+   "pétalos",
+   "temporada",
+   "primaveral"
+  ],
+  "ko": [
+   "꽃잎",
+   "매실나무",
+   "꽃송이",
+   "봄날"
+  ],
+  "pt-BR": [
+   "pétalas",
+   "temporada",
+   "primaveril"
+  ],
+  "zh-TW": [
+   "花瓣",
+   "賞梅",
+   "花朵",
+   "春季"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-28",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 40,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "frame": "square",
+    "parts": [
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 24,
+      "size_percent": 40,
+      "color": "#c2255c",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 75,
+      "cy": 42,
+      "size_percent": 40,
+      "color": "#c2255c",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 65,
+      "cy": 71,
+      "size_percent": 40,
+      "color": "#c2255c",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 35,
+      "cy": 71,
+      "size_percent": 40,
+      "color": "#c2255c",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 25,
+      "cy": 42,
+      "size_percent": 40,
+      "color": "#c2255c",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 24,
+      "size_percent": 35,
+      "color": "#ff5d7e",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 75,
+      "cy": 42,
+      "size_percent": 35,
+      "color": "#ff5d7e",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 65,
+      "cy": 71,
+      "size_percent": 35,
+      "color": "#ff5d7e",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 35,
+      "cy": 71,
+      "size_percent": 35,
+      "color": "#ff5d7e",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 25,
+      "cy": 42,
+      "size_percent": 35,
+      "color": "#ff5d7e",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 34,
+      "color": "#ff5d7e",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 24,
+      "color": "#ffe066",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 6,
+      "color": "#e8890c",
+      "stroke": false,
+      "repeat": {
+       "count": 6,
+       "radius": 15
+      }
+     }
+    ]
+   }
+  ]
+ }
+}
