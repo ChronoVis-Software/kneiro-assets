@@ -1911,6 +1911,129 @@
    "duration_ms": 5000
   },
   {
+   "id": "carnival-mask",
+   "path": "prop/carnival-mask.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "カーニバルの仮面",
+    "en": "Carnival mask",
+    "ar": "قناع الكرنفال",
+    "de": "Karnevalsmaske",
+    "es": "Máscara de carnaval",
+    "ko": "카니발 가면",
+    "pt-BR": "Máscara de carnaval",
+    "zh-TW": "嘉年華面具"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "行事",
+     "仮面",
+     "カーニバル"
+    ],
+    "en": [
+     "prop",
+     "event",
+     "mask",
+     "carnival"
+    ],
+    "ar": [
+     "غرض",
+     "مناسبة",
+     "قناع",
+     "كرنفال"
+    ],
+    "de": [
+     "Requisite",
+     "Anlass",
+     "Maske",
+     "Karneval"
+    ],
+    "es": [
+     "accesorio",
+     "evento",
+     "máscara",
+     "carnaval"
+    ],
+    "ko": [
+     "소품",
+     "행사",
+     "가면",
+     "카니발"
+    ],
+    "pt-BR": [
+     "objeto",
+     "evento",
+     "máscara",
+     "carnaval"
+    ],
+    "zh-TW": [
+     "道具",
+     "節慶",
+     "面具",
+     "嘉年華"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "ぎょうじ",
+     "イベント",
+     "かめん",
+     "マスク",
+     "仮面舞踏会",
+     "羽根飾り"
+    ],
+    "en": [
+     "holiday",
+     "celebration",
+     "masquerade",
+     "feathers",
+     "party"
+    ],
+    "ar": [
+     "احتفال",
+     "حفلة تنكرية",
+     "ريش"
+    ],
+    "de": [
+     "Feier",
+     "Maskenball",
+     "Federn",
+     "Fasching"
+    ],
+    "es": [
+     "fiesta",
+     "celebración",
+     "antifaz",
+     "plumas",
+     "baile de máscaras"
+    ],
+    "ko": [
+     "축제",
+     "기념일",
+     "가면무도회",
+     "깃털"
+    ],
+    "pt-BR": [
+     "celebração",
+     "baile de máscaras",
+     "penas",
+     "fantasia"
+    ],
+    "zh-TW": [
+     "節日",
+     "慶典",
+     "化裝舞會",
+     "羽毛"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-28",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "cash-register",
    "path": "prop/cash-register.json",
    "kind": "shape_composite",
@@ -3070,6 +3193,130 @@
    "duration_ms": 5000
   },
   {
+   "id": "coffee-farm-backdrop",
+   "path": "backdrop/coffee-farm-backdrop.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "コーヒー農園の背景",
+    "en": "Coffee plantation backdrop",
+    "ar": "خلفية مزرعة البن",
+    "de": "Hintergrund: Kaffeeplantage",
+    "es": "Fondo de cafetal",
+    "ko": "커피 농원 배경",
+    "pt-BR": "Fundo de cafezal",
+    "zh-TW": "咖啡園背景"
+   },
+   "tags": {
+    "ja": [
+     "背景",
+     "縦長",
+     "農園"
+    ],
+    "en": [
+     "backdrop",
+     "portrait",
+     "plantation"
+    ],
+    "ar": [
+     "خلفية",
+     "طولي",
+     "مزرعة"
+    ],
+    "de": [
+     "Hintergrund",
+     "Hochformat",
+     "Plantage"
+    ],
+    "es": [
+     "fondo",
+     "vertical",
+     "plantación"
+    ],
+    "ko": [
+     "배경",
+     "세로",
+     "농원"
+    ],
+    "pt-BR": [
+     "fundo",
+     "vertical",
+     "plantação"
+    ],
+    "zh-TW": [
+     "背景",
+     "直向",
+     "農園"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "はいけい",
+     "たてなが",
+     "コーヒー",
+     "珈琲",
+     "畑",
+     "のうえん",
+     "丘"
+    ],
+    "en": [
+     "background",
+     "scenery",
+     "coffee",
+     "farm",
+     "field",
+     "hills"
+    ],
+    "ar": [
+     "مشهد",
+     "عمودي",
+     "قهوة",
+     "حقل",
+     "تلال"
+    ],
+    "de": [
+     "Kulisse",
+     "senkrecht",
+     "Kaffee",
+     "Feld",
+     "Hügel"
+    ],
+    "es": [
+     "escenario",
+     "retrato",
+     "café",
+     "campo",
+     "colinas"
+    ],
+    "ko": [
+     "백그라운드",
+     "세로형",
+     "커피",
+     "밭",
+     "언덕"
+    ],
+    "pt-BR": [
+     "cenário",
+     "retrato",
+     "café",
+     "fazenda",
+     "colinas"
+    ],
+    "zh-TW": [
+     "佈景",
+     "縱向",
+     "咖啡",
+     "田園",
+     "山丘"
+    ]
+   },
+   "orientation": "portrait",
+   "author": "chronovis",
+   "created": "2026-12-28",
+   "license": "CC0-1.0",
+   "duration_ms": 5000,
+   "fit": "cover"
+  },
+  {
    "id": "curry-plate",
    "path": "prop/curry-plate.json",
    "kind": "shape_composite",
@@ -3306,6 +3553,226 @@
    "created": "2026-12-26",
    "license": "CC0-1.0",
    "duration_ms": 5000
+  },
+  {
+   "id": "date-palm",
+   "path": "prop/date-palm.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ナツメヤシの木",
+    "en": "Date palm",
+    "ar": "نخلة",
+    "de": "Dattelpalme",
+    "es": "Palmera datilera",
+    "ko": "대추야자나무",
+    "pt-BR": "Tamareira",
+    "zh-TW": "椰棗樹"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "木"
+    ],
+    "en": [
+     "prop",
+     "tree"
+    ],
+    "ar": [
+     "غرض",
+     "شجرة"
+    ],
+    "de": [
+     "Requisite",
+     "Baum"
+    ],
+    "es": [
+     "accesorio",
+     "árbol"
+    ],
+    "ko": [
+     "소품",
+     "나무"
+    ],
+    "pt-BR": [
+     "objeto",
+     "árvore"
+    ],
+    "zh-TW": [
+     "道具",
+     "樹"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "なつめやし",
+     "ヤシの木",
+     "やし",
+     "デーツ",
+     "南国"
+    ],
+    "en": [
+     "palm tree",
+     "dates",
+     "oasis"
+    ],
+    "ar": [
+     "نخيل",
+     "تمر",
+     "واحة"
+    ],
+    "de": [
+     "Palme",
+     "Datteln",
+     "Oase"
+    ],
+    "es": [
+     "palmera",
+     "dátiles"
+    ],
+    "ko": [
+     "야자수",
+     "대추야자",
+     "오아시스"
+    ],
+    "pt-BR": [
+     "palmeira",
+     "tâmaras",
+     "oásis"
+    ],
+    "zh-TW": [
+     "棕櫚樹",
+     "椰棗",
+     "綠洲"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-28",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "desert-backdrop",
+   "path": "backdrop/desert-backdrop.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "砂漠の背景",
+    "en": "Desert backdrop",
+    "ar": "خلفية صحراء",
+    "de": "Hintergrund: Wüste",
+    "es": "Fondo de desierto",
+    "ko": "사막 배경",
+    "pt-BR": "Fundo de deserto",
+    "zh-TW": "沙漠背景"
+   },
+   "tags": {
+    "ja": [
+     "背景",
+     "縦長",
+     "砂漠"
+    ],
+    "en": [
+     "backdrop",
+     "portrait",
+     "desert"
+    ],
+    "ar": [
+     "خلفية",
+     "طولي",
+     "صحراء"
+    ],
+    "de": [
+     "Hintergrund",
+     "Hochformat",
+     "Wüste"
+    ],
+    "es": [
+     "fondo",
+     "vertical",
+     "desierto"
+    ],
+    "ko": [
+     "배경",
+     "세로",
+     "사막"
+    ],
+    "pt-BR": [
+     "fundo",
+     "vertical",
+     "deserto"
+    ],
+    "zh-TW": [
+     "背景",
+     "直向",
+     "沙漠"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "はいけい",
+     "たてなが",
+     "さばく",
+     "砂丘",
+     "さきゅう",
+     "太陽",
+     "暑い"
+    ],
+    "en": [
+     "background",
+     "scenery",
+     "sand dunes",
+     "sun",
+     "hot"
+    ],
+    "ar": [
+     "مشهد",
+     "عمودي",
+     "كثبان رملية",
+     "شمس",
+     "طقس حار"
+    ],
+    "de": [
+     "Kulisse",
+     "senkrecht",
+     "Dünen",
+     "Sonne",
+     "heiß"
+    ],
+    "es": [
+     "escenario",
+     "retrato",
+     "dunas",
+     "sol",
+     "calor"
+    ],
+    "ko": [
+     "백그라운드",
+     "세로형",
+     "모래 언덕",
+     "태양",
+     "더위"
+    ],
+    "pt-BR": [
+     "cenário",
+     "retrato",
+     "dunas",
+     "sol",
+     "calor"
+    ],
+    "zh-TW": [
+     "佈景",
+     "縱向",
+     "沙丘",
+     "太陽",
+     "炎熱"
+    ]
+   },
+   "orientation": "portrait",
+   "author": "chronovis",
+   "created": "2026-12-28",
+   "license": "CC0-1.0",
+   "duration_ms": 5000,
+   "fit": "cover"
   },
   {
    "id": "desk-lamp",
@@ -3761,6 +4228,116 @@
    "duration_ms": 5000
   },
   {
+   "id": "easter-egg",
+   "path": "prop/easter-egg.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "イースターエッグ",
+    "en": "Easter egg",
+    "ar": "بيضة عيد الفصح",
+    "de": "Osterei",
+    "es": "Huevo de Pascua",
+    "ko": "부활절 달걀",
+    "pt-BR": "Ovo de Páscoa",
+    "zh-TW": "復活節彩蛋"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "行事",
+     "卵"
+    ],
+    "en": [
+     "prop",
+     "event",
+     "egg"
+    ],
+    "ar": [
+     "غرض",
+     "مناسبة",
+     "بيضة"
+    ],
+    "de": [
+     "Requisite",
+     "Anlass",
+     "Ei"
+    ],
+    "es": [
+     "accesorio",
+     "evento",
+     "huevo"
+    ],
+    "ko": [
+     "소품",
+     "행사",
+     "달걀"
+    ],
+    "pt-BR": [
+     "objeto",
+     "evento",
+     "ovo"
+    ],
+    "zh-TW": [
+     "道具",
+     "節慶",
+     "蛋"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "ぎょうじ",
+     "イベント",
+     "たまご",
+     "エッグ",
+     "イースター",
+     "復活祭"
+    ],
+    "en": [
+     "holiday",
+     "celebration",
+     "easter",
+     "painted egg"
+    ],
+    "ar": [
+     "احتفال",
+     "عيد الفصح",
+     "بيض ملون"
+    ],
+    "de": [
+     "Feier",
+     "Ostern",
+     "bemaltes Ei"
+    ],
+    "es": [
+     "fiesta",
+     "celebración",
+     "Pascua",
+     "huevo pintado"
+    ],
+    "ko": [
+     "축제",
+     "기념일",
+     "부활절",
+     "색칠 달걀"
+    ],
+    "pt-BR": [
+     "celebração",
+     "Páscoa",
+     "ovo pintado"
+    ],
+    "zh-TW": [
+     "節日",
+     "慶典",
+     "復活節"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-28",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "elephant",
    "path": "character/elephant.json",
    "kind": "shape_composite",
@@ -4186,6 +4763,124 @@
    "duration_ms": 5000
   },
   {
+   "id": "fanous",
+   "path": "prop/fanous.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ファヌース",
+    "en": "Fanous lantern",
+    "ar": "فانوس",
+    "de": "Fanous-Laterne",
+    "es": "Farol fanús",
+    "ko": "파누스 등불",
+    "pt-BR": "Lanterna fanous",
+    "zh-TW": "法努斯燈籠"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "行事",
+     "ランタン"
+    ],
+    "en": [
+     "prop",
+     "event",
+     "lantern"
+    ],
+    "ar": [
+     "غرض",
+     "مناسبة",
+     "فانوس"
+    ],
+    "de": [
+     "Requisite",
+     "Anlass",
+     "Laterne"
+    ],
+    "es": [
+     "accesorio",
+     "evento",
+     "farol"
+    ],
+    "ko": [
+     "소품",
+     "행사",
+     "랜턴"
+    ],
+    "pt-BR": [
+     "objeto",
+     "evento",
+     "lanterna"
+    ],
+    "zh-TW": [
+     "道具",
+     "節慶",
+     "燈籠"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "ぎょうじ",
+     "イベント",
+     "灯籠",
+     "とうろう",
+     "ランプ",
+     "あかり",
+     "ラマダン"
+    ],
+    "en": [
+     "holiday",
+     "celebration",
+     "fanous",
+     "lamp",
+     "light",
+     "ramadan"
+    ],
+    "ar": [
+     "احتفال",
+     "مصباح",
+     "رمضان"
+    ],
+    "de": [
+     "Feier",
+     "Lampe",
+     "Licht"
+    ],
+    "es": [
+     "fiesta",
+     "celebración",
+     "lámpara",
+     "luz",
+     "ramadán"
+    ],
+    "ko": [
+     "축제",
+     "기념일",
+     "등불",
+     "조명",
+     "라마단"
+    ],
+    "pt-BR": [
+     "celebração",
+     "lamparina",
+     "luz",
+     "ramadã"
+    ],
+    "zh-TW": [
+     "節日",
+     "慶典",
+     "燈",
+     "提燈",
+     "齋戒月"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-28",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "fish",
    "path": "character/fish.json",
    "kind": "shape_composite",
@@ -4386,6 +5081,103 @@
    },
    "author": "chronovis",
    "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "folding-fan",
+   "path": "prop/folding-fan.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "扇子",
+    "en": "Folding fan",
+    "ar": "مروحة قابلة للطي",
+    "de": "Faltfächer",
+    "es": "Abanico plegable",
+    "ko": "접부채",
+    "pt-BR": "Leque dobrável",
+    "zh-TW": "摺扇"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "扇子"
+    ],
+    "en": [
+     "prop",
+     "hand-fan"
+    ],
+    "ar": [
+     "غرض",
+     "مروحة يدوية"
+    ],
+    "de": [
+     "Requisite",
+     "Fächer"
+    ],
+    "es": [
+     "accesorio",
+     "abanico"
+    ],
+    "ko": [
+     "소품",
+     "부채"
+    ],
+    "pt-BR": [
+     "objeto",
+     "leque"
+    ],
+    "zh-TW": [
+     "道具",
+     "扇子"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "スペイン",
+     "せんす",
+     "おうぎ",
+     "扇",
+     "アバニコ"
+    ],
+    "en": [
+     "spain",
+     "spanish",
+     "abanico",
+     "fan"
+    ],
+    "ar": [
+     "إسبانيا",
+     "مروحة اليد"
+    ],
+    "de": [
+     "Spanien",
+     "spanisch",
+     "Handfächer"
+    ],
+    "es": [
+     "España",
+     "español",
+     "abanico de mano"
+    ],
+    "ko": [
+     "스페인",
+     "손부채"
+    ],
+    "pt-BR": [
+     "Espanha",
+     "espanhol",
+     "leque de mão"
+    ],
+    "zh-TW": [
+     "西班牙",
+     "折扇",
+     "西班牙扇"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-28",
    "license": "CC0-1.0",
    "duration_ms": 5000
   },
@@ -5598,6 +6390,98 @@
    "duration_ms": 5000
   },
   {
+   "id": "half-timbered-house",
+   "path": "prop/half-timbered-house.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "木組みの家",
+    "en": "Half-timbered house",
+    "ar": "منزل بهيكل خشبي",
+    "de": "Fachwerkhaus",
+    "es": "Casa con entramado de madera",
+    "ko": "목조 골조 집",
+    "pt-BR": "Casa enxaimel",
+    "zh-TW": "半木結構房屋"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "家"
+    ],
+    "en": [
+     "prop",
+     "house"
+    ],
+    "ar": [
+     "غرض",
+     "منزل"
+    ],
+    "de": [
+     "Requisite",
+     "Haus"
+    ],
+    "es": [
+     "accesorio",
+     "casa"
+    ],
+    "ko": [
+     "소품",
+     "집"
+    ],
+    "pt-BR": [
+     "objeto",
+     "casa"
+    ],
+    "zh-TW": [
+     "道具",
+     "房屋"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "きぐみ",
+     "ハーフティンバー",
+     "建物",
+     "洋館"
+    ],
+    "en": [
+     "timber frame",
+     "building",
+     "cottage"
+    ],
+    "ar": [
+     "كوخ",
+     "مبنى"
+    ],
+    "de": [
+     "Fachwerk",
+     "Gebäude"
+    ],
+    "es": [
+     "casa rústica",
+     "edificio"
+    ],
+    "ko": [
+     "하프팀버",
+     "건물",
+     "오두막"
+    ],
+    "pt-BR": [
+     "casa rústica",
+     "construção"
+    ],
+    "zh-TW": [
+     "木屋",
+     "建築"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-28",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "halloween-pumpkin",
    "path": "prop/halloween-pumpkin.json",
    "kind": "shape_composite",
@@ -5849,6 +6733,111 @@
    },
    "author": "chronovis",
    "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "hanok",
+   "path": "prop/hanok.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "韓屋",
+    "en": "Hanok house",
+    "ar": "منزل هانوك",
+    "de": "Hanok-Haus",
+    "es": "Casa hanok",
+    "ko": "한옥",
+    "pt-BR": "Casa hanok",
+    "zh-TW": "韓屋"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "家"
+    ],
+    "en": [
+     "prop",
+     "house"
+    ],
+    "ar": [
+     "غرض",
+     "منزل"
+    ],
+    "de": [
+     "Requisite",
+     "Haus"
+    ],
+    "es": [
+     "accesorio",
+     "casa"
+    ],
+    "ko": [
+     "소품",
+     "집"
+    ],
+    "pt-BR": [
+     "objeto",
+     "casa"
+    ],
+    "zh-TW": [
+     "道具",
+     "房屋"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "韓国",
+     "かんこく",
+     "ハノク",
+     "かんおく",
+     "瓦屋根",
+     "建物"
+    ],
+    "en": [
+     "korea",
+     "korean",
+     "hanok",
+     "tiled roof",
+     "building"
+    ],
+    "ar": [
+     "كوريا",
+     "هانوك",
+     "سطح قرميدي",
+     "مبنى"
+    ],
+    "de": [
+     "koreanisch",
+     "Ziegeldach",
+     "Gebäude"
+    ],
+    "es": [
+     "Corea",
+     "coreano",
+     "tejado",
+     "edificio"
+    ],
+    "ko": [
+     "한국",
+     "기와집",
+     "전통가옥",
+     "건물"
+    ],
+    "pt-BR": [
+     "Coreia",
+     "coreano",
+     "telhado",
+     "construção"
+    ],
+    "zh-TW": [
+     "韓國",
+     "瓦屋",
+     "傳統建築"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-28",
    "license": "CC0-1.0",
    "duration_ms": 5000
   },
@@ -8286,6 +9275,159 @@
    "duration_ms": 5000
   },
   {
+   "id": "mooncake",
+   "path": "prop/mooncake.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "月餅",
+    "en": "Mooncake",
+    "ar": "كعكة القمر",
+    "de": "Mondkuchen",
+    "es": "Pastel de luna",
+    "ko": "월병",
+    "pt-BR": "Bolo lunar",
+    "zh-TW": "月餅"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "行事",
+     "月餅",
+     "中秋節",
+     "秋",
+     "食べ物",
+     "季節"
+    ],
+    "en": [
+     "prop",
+     "event",
+     "mooncake",
+     "mid-autumn",
+     "autumn",
+     "food",
+     "season"
+    ],
+    "ar": [
+     "غرض",
+     "مناسبة",
+     "كعكة القمر",
+     "مهرجان منتصف الخريف",
+     "خريف",
+     "طعام",
+     "موسم"
+    ],
+    "de": [
+     "Requisite",
+     "Anlass",
+     "Mondkuchen",
+     "Mondfest",
+     "Herbst",
+     "Essen",
+     "Jahreszeit"
+    ],
+    "es": [
+     "accesorio",
+     "evento",
+     "pastel de luna",
+     "fiesta del medio otoño",
+     "otoño",
+     "comida",
+     "estación"
+    ],
+    "ko": [
+     "소품",
+     "행사",
+     "월병",
+     "중추절",
+     "가을",
+     "음식",
+     "계절"
+    ],
+    "pt-BR": [
+     "objeto",
+     "evento",
+     "bolo lunar",
+     "festival do meio do outono",
+     "outono",
+     "comida",
+     "estação"
+    ],
+    "zh-TW": [
+     "道具",
+     "節慶",
+     "月餅",
+     "中秋節",
+     "秋天",
+     "食物",
+     "季節"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "ぎょうじ",
+     "イベント",
+     "たべもの",
+     "料理",
+     "きせつ",
+     "げっぺい",
+     "お菓子",
+     "おかし",
+     "お月見"
+    ],
+    "en": [
+     "holiday",
+     "celebration",
+     "meal",
+     "moon cake",
+     "pastry",
+     "sweets"
+    ],
+    "ar": [
+     "احتفال",
+     "أكل",
+     "حلوى",
+     "معجنات"
+    ],
+    "de": [
+     "Feier",
+     "Speise",
+     "Gebäck",
+     "Süßigkeit"
+    ],
+    "es": [
+     "fiesta",
+     "celebración",
+     "alimento",
+     "dulce",
+     "pastelito"
+    ],
+    "ko": [
+     "축제",
+     "기념일",
+     "먹거리",
+     "과자"
+    ],
+    "pt-BR": [
+     "celebração",
+     "alimento",
+     "doce",
+     "bolinho"
+    ],
+    "zh-TW": [
+     "節日",
+     "慶典",
+     "餐點",
+     "中秋",
+     "糕點",
+     "甜點"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-28",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "moonlit-school-backdrop",
    "path": "backdrop/moonlit-school-backdrop.json",
    "kind": "shape_composite",
@@ -9397,6 +10539,125 @@
    "duration_ms": 5000
   },
   {
+   "id": "paella",
+   "path": "prop/paella.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "パエリア",
+    "en": "Paella",
+    "ar": "باييا",
+    "de": "Paella",
+    "es": "Paella",
+    "ko": "파에야",
+    "pt-BR": "Paella",
+    "zh-TW": "西班牙燉飯"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "パエリア",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "paella",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "باييا",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Paella",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "paella",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "파에야",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "paella",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "西班牙燉飯",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "スペイン",
+     "パエージャ",
+     "米料理",
+     "魚介"
+    ],
+    "en": [
+     "meal",
+     "spain",
+     "spanish",
+     "seafood",
+     "rice dish",
+     "pan"
+    ],
+    "ar": [
+     "أكل",
+     "إسبانيا",
+     "أرز بالمأكولات البحرية",
+     "مقلاة"
+    ],
+    "de": [
+     "Speise",
+     "Spanien",
+     "spanisch",
+     "Reispfanne",
+     "Meeresfrüchte"
+    ],
+    "es": [
+     "alimento",
+     "España",
+     "español",
+     "arroz",
+     "mariscos",
+     "paellera"
+    ],
+    "ko": [
+     "먹거리",
+     "스페인",
+     "해산물 파에야",
+     "빠에야"
+    ],
+    "pt-BR": [
+     "alimento",
+     "Espanha",
+     "espanhol",
+     "arroz",
+     "frutos do mar"
+    ],
+    "zh-TW": [
+     "餐點",
+     "西班牙",
+     "西班牙海鮮飯"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-28",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "panda",
    "path": "character/panda.json",
    "kind": "shape_composite",
@@ -10443,6 +11704,115 @@
    "duration_ms": 5000
   },
   {
+   "id": "pinata",
+   "path": "prop/pinata.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ピニャータ",
+    "en": "Piñata",
+    "ar": "بينياتا",
+    "de": "Piñata",
+    "es": "Piñata",
+    "ko": "피냐타",
+    "pt-BR": "Pinhata",
+    "zh-TW": "皮納塔"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "行事",
+     "ピニャータ"
+    ],
+    "en": [
+     "prop",
+     "event",
+     "pinata"
+    ],
+    "ar": [
+     "غرض",
+     "مناسبة",
+     "بينياتا"
+    ],
+    "de": [
+     "Requisite",
+     "Anlass",
+     "Piñata"
+    ],
+    "es": [
+     "accesorio",
+     "evento",
+     "piñata"
+    ],
+    "ko": [
+     "소품",
+     "행사",
+     "피냐타"
+    ],
+    "pt-BR": [
+     "objeto",
+     "evento",
+     "pinhata"
+    ],
+    "zh-TW": [
+     "道具",
+     "節慶",
+     "皮納塔"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "ぎょうじ",
+     "イベント",
+     "星",
+     "パーティー"
+    ],
+    "en": [
+     "holiday",
+     "celebration",
+     "party",
+     "star"
+    ],
+    "ar": [
+     "احتفال",
+     "حفلة",
+     "نجمة"
+    ],
+    "de": [
+     "Feier",
+     "Stern"
+    ],
+    "es": [
+     "fiesta",
+     "celebración",
+     "estrella",
+     "cumpleaños"
+    ],
+    "ko": [
+     "축제",
+     "기념일",
+     "파티",
+     "별"
+    ],
+    "pt-BR": [
+     "celebração",
+     "festa",
+     "estrela",
+     "aniversário"
+    ],
+    "zh-TW": [
+     "節日",
+     "慶典",
+     "派對",
+     "星星"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-28",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "pine-tree",
    "path": "prop/pine-tree.json",
    "kind": "shape_composite",
@@ -10789,6 +12159,112 @@
    },
    "author": "chronovis",
    "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "pretzel",
+   "path": "prop/pretzel.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "プレッツェル",
+    "en": "Pretzel",
+    "ar": "بريتزل",
+    "de": "Brezel",
+    "es": "Pretzel",
+    "ko": "프레첼",
+    "pt-BR": "Pretzel",
+    "zh-TW": "德式蝴蝶餅"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "プレッツェル",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "pretzel",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "بريتزل",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Brezel",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "pretzel",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "프레첼",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "pretzel",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "蝴蝶餅",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "パン",
+     "ブレッツェル",
+     "おやつ"
+    ],
+    "en": [
+     "meal",
+     "bread",
+     "snack"
+    ],
+    "ar": [
+     "أكل",
+     "خبز",
+     "وجبة خفيفة"
+    ],
+    "de": [
+     "Speise",
+     "Laugenbrezel"
+    ],
+    "es": [
+     "alimento",
+     "pan",
+     "aperitivo"
+    ],
+    "ko": [
+     "먹거리",
+     "빵",
+     "간식"
+    ],
+    "pt-BR": [
+     "alimento",
+     "pão",
+     "lanche"
+    ],
+    "zh-TW": [
+     "餐點",
+     "麵包",
+     "點心",
+     "椒鹽捲餅"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-28",
    "license": "CC0-1.0",
    "duration_ms": 5000
   },
@@ -11282,6 +12758,140 @@
    },
    "author": "chronovis",
    "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "red-lantern",
+   "path": "prop/red-lantern.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "赤いランタン",
+    "en": "Red lantern",
+    "ar": "فانوس أحمر",
+    "de": "Rote Laterne",
+    "es": "Farol de papel rojo",
+    "ko": "붉은 등롱",
+    "pt-BR": "Lanterna de papel vermelha",
+    "zh-TW": "紅燈籠"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "行事",
+     "ランタン",
+     "旧正月",
+     "季節"
+    ],
+    "en": [
+     "prop",
+     "event",
+     "lantern",
+     "lunar-new-year",
+     "season"
+    ],
+    "ar": [
+     "غرض",
+     "مناسبة",
+     "فانوس",
+     "رأس السنة القمرية",
+     "موسم"
+    ],
+    "de": [
+     "Requisite",
+     "Anlass",
+     "Laterne",
+     "Mondneujahr",
+     "Jahreszeit"
+    ],
+    "es": [
+     "accesorio",
+     "evento",
+     "farol",
+     "año nuevo lunar",
+     "estación"
+    ],
+    "ko": [
+     "소품",
+     "행사",
+     "랜턴",
+     "음력 설",
+     "계절"
+    ],
+    "pt-BR": [
+     "objeto",
+     "evento",
+     "lanterna",
+     "ano novo lunar",
+     "estação"
+    ],
+    "zh-TW": [
+     "道具",
+     "節慶",
+     "燈籠",
+     "農曆新年",
+     "季節"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "ぎょうじ",
+     "イベント",
+     "きせつ",
+     "提灯",
+     "ちょうちん",
+     "赤",
+     "飾り",
+     "きゅうしょうがつ"
+    ],
+    "en": [
+     "holiday",
+     "celebration",
+     "paper lantern",
+     "red",
+     "decoration"
+    ],
+    "ar": [
+     "احتفال",
+     "فانوس ورقي",
+     "أحمر",
+     "زينة"
+    ],
+    "de": [
+     "Feier",
+     "Lampion",
+     "rot",
+     "Dekoration"
+    ],
+    "es": [
+     "fiesta",
+     "celebración",
+     "farolillo",
+     "rojo",
+     "adorno"
+    ],
+    "ko": [
+     "축제",
+     "기념일",
+     "빨강",
+     "장식"
+    ],
+    "pt-BR": [
+     "celebração",
+     "vermelho",
+     "enfeite"
+    ],
+    "zh-TW": [
+     "節日",
+     "慶典",
+     "紅色",
+     "春節",
+     "裝飾"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-28",
    "license": "CC0-1.0",
    "duration_ms": 5000
   },
@@ -12695,6 +14305,263 @@
    "duration_ms": 5000
   },
   {
+   "id": "sombrero",
+   "path": "prop/sombrero.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ソンブレロ",
+    "en": "Sombrero",
+    "ar": "قبعة سومبريرو",
+    "de": "Sombrero",
+    "es": "Sombrero mexicano",
+    "ko": "솜브레로",
+    "pt-BR": "Sombreiro",
+    "zh-TW": "墨西哥帽"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "ソンブレロ"
+    ],
+    "en": [
+     "prop",
+     "sombrero"
+    ],
+    "ar": [
+     "غرض",
+     "قبعة سومبريرو"
+    ],
+    "de": [
+     "Requisite",
+     "Sombrero"
+    ],
+    "es": [
+     "accesorio",
+     "sombrero"
+    ],
+    "ko": [
+     "소품",
+     "솜브레로"
+    ],
+    "pt-BR": [
+     "objeto",
+     "sombreiro"
+    ],
+    "zh-TW": [
+     "道具",
+     "墨西哥帽"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "メキシコ",
+     "帽子",
+     "つば広帽子",
+     "ぼうし"
+    ],
+    "en": [
+     "mexico",
+     "mexican",
+     "hat",
+     "wide-brimmed hat"
+    ],
+    "ar": [
+     "المكسيك",
+     "قبعة",
+     "قبعة عريضة الحواف"
+    ],
+    "de": [
+     "Mexiko",
+     "mexikanisch",
+     "Hut",
+     "breitkrempiger Hut"
+    ],
+    "es": [
+     "México",
+     "mexicano",
+     "sombrero de charro",
+     "sombrero de ala ancha"
+    ],
+    "ko": [
+     "멕시코",
+     "모자",
+     "챙 넓은 모자"
+    ],
+    "pt-BR": [
+     "México",
+     "mexicano",
+     "chapéu",
+     "chapéu de aba larga"
+    ],
+    "zh-TW": [
+     "墨西哥",
+     "帽子",
+     "寬邊帽"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-28",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "songpyeon",
+   "path": "prop/songpyeon.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "松餅",
+    "en": "Songpyeon",
+    "ar": "سونغبيون",
+    "de": "Songpyeon",
+    "es": "Songpyeon",
+    "ko": "송편",
+    "pt-BR": "Songpyeon",
+    "zh-TW": "韓式松片"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "行事",
+     "松餅",
+     "秋夕",
+     "秋",
+     "食べ物",
+     "季節"
+    ],
+    "en": [
+     "prop",
+     "event",
+     "songpyeon",
+     "chuseok",
+     "autumn",
+     "food",
+     "season"
+    ],
+    "ar": [
+     "غرض",
+     "مناسبة",
+     "سونغبيون",
+     "تشوسوك",
+     "خريف",
+     "طعام",
+     "موسم"
+    ],
+    "de": [
+     "Requisite",
+     "Anlass",
+     "Songpyeon",
+     "Chuseok",
+     "Herbst",
+     "Essen",
+     "Jahreszeit"
+    ],
+    "es": [
+     "accesorio",
+     "evento",
+     "songpyeon",
+     "chuseok",
+     "otoño",
+     "comida",
+     "estación"
+    ],
+    "ko": [
+     "소품",
+     "행사",
+     "송편",
+     "추석",
+     "가을",
+     "음식",
+     "계절"
+    ],
+    "pt-BR": [
+     "objeto",
+     "evento",
+     "songpyeon",
+     "chuseok",
+     "outono",
+     "comida",
+     "estação"
+    ],
+    "zh-TW": [
+     "道具",
+     "節慶",
+     "韓式松片",
+     "秋夕",
+     "秋天",
+     "食物",
+     "季節"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "ぎょうじ",
+     "イベント",
+     "たべもの",
+     "料理",
+     "きせつ",
+     "韓国",
+     "かんこく",
+     "ソンピョン",
+     "まつもち",
+     "餅",
+     "もち"
+    ],
+    "en": [
+     "holiday",
+     "celebration",
+     "meal",
+     "korea",
+     "korean",
+     "rice cake"
+    ],
+    "ar": [
+     "احتفال",
+     "أكل",
+     "كوريا",
+     "كعكة الأرز"
+    ],
+    "de": [
+     "Feier",
+     "Speise",
+     "koreanisch",
+     "Reiskuchen"
+    ],
+    "es": [
+     "fiesta",
+     "celebración",
+     "alimento",
+     "Corea",
+     "coreano",
+     "pastel de arroz"
+    ],
+    "ko": [
+     "축제",
+     "기념일",
+     "먹거리",
+     "한국",
+     "떡"
+    ],
+    "pt-BR": [
+     "celebração",
+     "alimento",
+     "Coreia",
+     "coreano"
+    ],
+    "zh-TW": [
+     "節日",
+     "慶典",
+     "餐點",
+     "韓國",
+     "年糕"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-28",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "sparkles",
    "path": "effect/sparkles.json",
    "kind": "shape_composite",
@@ -13663,6 +15530,158 @@
    },
    "author": "chronovis",
    "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "thanksgiving-pie",
+   "path": "prop/thanksgiving-pie.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "感謝祭のパイ",
+    "en": "Thanksgiving pie",
+    "ar": "فطيرة عيد الشكر",
+    "de": "Thanksgiving-Pie",
+    "es": "Tarta de Acción de Gracias",
+    "ko": "추수감사절 파이",
+    "pt-BR": "Torta de Ação de Graças",
+    "zh-TW": "感恩節南瓜派"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "行事",
+     "パイ",
+     "感謝祭",
+     "秋",
+     "食べ物",
+     "季節"
+    ],
+    "en": [
+     "prop",
+     "event",
+     "pie",
+     "thanksgiving",
+     "autumn",
+     "food",
+     "season"
+    ],
+    "ar": [
+     "غرض",
+     "مناسبة",
+     "فطيرة",
+     "عيد الشكر",
+     "خريف",
+     "طعام",
+     "موسم"
+    ],
+    "de": [
+     "Requisite",
+     "Anlass",
+     "Pie",
+     "Thanksgiving",
+     "Herbst",
+     "Essen",
+     "Jahreszeit"
+    ],
+    "es": [
+     "accesorio",
+     "evento",
+     "tarta",
+     "día de acción de gracias",
+     "otoño",
+     "comida",
+     "estación"
+    ],
+    "ko": [
+     "소품",
+     "행사",
+     "파이",
+     "추수감사절",
+     "가을",
+     "음식",
+     "계절"
+    ],
+    "pt-BR": [
+     "objeto",
+     "evento",
+     "torta",
+     "ação de graças",
+     "outono",
+     "comida",
+     "estação"
+    ],
+    "zh-TW": [
+     "道具",
+     "節慶",
+     "派",
+     "感恩節",
+     "秋天",
+     "食物",
+     "季節"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "ぎょうじ",
+     "イベント",
+     "たべもの",
+     "料理",
+     "きせつ",
+     "かぼちゃパイ",
+     "パンプキンパイ",
+     "お菓子",
+     "スイーツ"
+    ],
+    "en": [
+     "holiday",
+     "celebration",
+     "meal",
+     "pumpkin pie",
+     "dessert"
+    ],
+    "ar": [
+     "احتفال",
+     "أكل",
+     "فطيرة اليقطين",
+     "حلوى"
+    ],
+    "de": [
+     "Feier",
+     "Speise",
+     "Kürbiskuchen",
+     "Nachtisch"
+    ],
+    "es": [
+     "fiesta",
+     "celebración",
+     "alimento",
+     "tarta de calabaza",
+     "postre"
+    ],
+    "ko": [
+     "축제",
+     "기념일",
+     "먹거리",
+     "호박파이",
+     "디저트"
+    ],
+    "pt-BR": [
+     "celebração",
+     "alimento",
+     "torta de abóbora",
+     "sobremesa"
+    ],
+    "zh-TW": [
+     "節日",
+     "慶典",
+     "餐點",
+     "南瓜派",
+     "甜點"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-28",
    "license": "CC0-1.0",
    "duration_ms": 5000
   },

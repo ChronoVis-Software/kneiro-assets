@@ -1,0 +1,569 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "red-lantern",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "赤いランタン",
+  "en": "Red lantern",
+  "ar": "فانوس أحمر",
+  "de": "Rote Laterne",
+  "es": "Farol de papel rojo",
+  "ko": "붉은 등롱",
+  "pt-BR": "Lanterna de papel vermelha",
+  "zh-TW": "紅燈籠"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "行事",
+   "ランタン",
+   "旧正月",
+   "季節"
+  ],
+  "en": [
+   "prop",
+   "event",
+   "lantern",
+   "lunar-new-year",
+   "season"
+  ],
+  "ar": [
+   "غرض",
+   "مناسبة",
+   "فانوس",
+   "رأس السنة القمرية",
+   "موسم"
+  ],
+  "de": [
+   "Requisite",
+   "Anlass",
+   "Laterne",
+   "Mondneujahr",
+   "Jahreszeit"
+  ],
+  "es": [
+   "accesorio",
+   "evento",
+   "farol",
+   "año nuevo lunar",
+   "estación"
+  ],
+  "ko": [
+   "소품",
+   "행사",
+   "랜턴",
+   "음력 설",
+   "계절"
+  ],
+  "pt-BR": [
+   "objeto",
+   "evento",
+   "lanterna",
+   "ano novo lunar",
+   "estação"
+  ],
+  "zh-TW": [
+   "道具",
+   "節慶",
+   "燈籠",
+   "農曆新年",
+   "季節"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "ぎょうじ",
+   "イベント",
+   "きせつ",
+   "提灯",
+   "ちょうちん",
+   "赤",
+   "飾り",
+   "きゅうしょうがつ"
+  ],
+  "en": [
+   "holiday",
+   "celebration",
+   "paper lantern",
+   "red",
+   "decoration"
+  ],
+  "ar": [
+   "احتفال",
+   "فانوس ورقي",
+   "أحمر",
+   "زينة"
+  ],
+  "de": [
+   "Feier",
+   "Lampion",
+   "rot",
+   "Dekoration"
+  ],
+  "es": [
+   "fiesta",
+   "celebración",
+   "farolillo",
+   "rojo",
+   "adorno"
+  ],
+  "ko": [
+   "축제",
+   "기념일",
+   "빨강",
+   "장식"
+  ],
+  "pt-BR": [
+   "celebração",
+   "vermelho",
+   "enfeite"
+  ],
+  "zh-TW": [
+   "節日",
+   "慶典",
+   "紅色",
+   "春節",
+   "裝飾"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-28",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 45,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        30
+       ],
+       [
+        500,
+        170
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#8a6420",
+       "width": 3
+      },
+      "smooth": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        890,
+        500
+       ],
+       [
+        860,
+        615
+       ],
+       [
+        776,
+        712
+       ],
+       [
+        649,
+        777
+       ],
+       [
+        500,
+        800
+       ],
+       [
+        351,
+        777
+       ],
+       [
+        224,
+        712
+       ],
+       [
+        140,
+        615
+       ],
+       [
+        110,
+        500
+       ],
+       [
+        140,
+        385
+       ],
+       [
+        224,
+        288
+       ],
+       [
+        351,
+        223
+       ],
+       [
+        500,
+        200
+       ],
+       [
+        649,
+        223
+       ],
+       [
+        776,
+        288
+       ],
+       [
+        860,
+        385
+       ]
+      ],
+      "stroke": {
+       "color": "#7a0f16",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#f0453a",
+       "to": "#b3121f",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        205
+       ],
+       [
+        305,
+        290
+       ],
+       [
+        240,
+        500
+       ],
+       [
+        305,
+        710
+       ],
+       [
+        500,
+        795
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#ff8a6e",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        205
+       ],
+       [
+        695,
+        290
+       ],
+       [
+        760,
+        500
+       ],
+       [
+        695,
+        710
+       ],
+       [
+        500,
+        795
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#ff8a6e",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        205
+       ],
+       [
+        405,
+        330
+       ],
+       [
+        375,
+        500
+       ],
+       [
+        405,
+        670
+       ],
+       [
+        500,
+        795
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#ff8a6e",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        205
+       ],
+       [
+        595,
+        330
+       ],
+       [
+        625,
+        500
+       ],
+       [
+        595,
+        670
+       ],
+       [
+        500,
+        795
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#ff8a6e",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        355,
+        165
+       ],
+       [
+        645,
+        165
+       ],
+       [
+        645,
+        225
+       ],
+       [
+        355,
+        225
+       ]
+      ],
+      "color": "#f0b93a",
+      "stroke": {
+       "color": "#8a6420",
+       "width": 2
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        355,
+        775
+       ],
+       [
+        645,
+        775
+       ],
+       [
+        645,
+        835
+       ],
+       [
+        355,
+        835
+       ]
+      ],
+      "color": "#f0b93a",
+      "stroke": {
+       "color": "#8a6420",
+       "width": 2
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        455,
+        860
+       ],
+       [
+        545,
+        860
+       ],
+       [
+        580,
+        990
+       ],
+       [
+        420,
+        990
+       ]
+      ],
+      "color": "#e0262c",
+      "stroke": {
+       "color": "#7a0f16",
+       "width": 1
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        475,
+        890
+       ],
+       [
+        462,
+        985
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#ff8a6e",
+       "width": 2
+      },
+      "smooth": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        525,
+        890
+       ],
+       [
+        538,
+        985
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#ff8a6e",
+       "width": 2
+      },
+      "smooth": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        542,
+        858
+       ],
+       [
+        534,
+        876
+       ],
+       [
+        513,
+        887
+       ],
+       [
+        487,
+        887
+       ],
+       [
+        466,
+        876
+       ],
+       [
+        458,
+        858
+       ],
+       [
+        466,
+        840
+       ],
+       [
+        487,
+        829
+       ],
+       [
+        513,
+        829
+       ],
+       [
+        534,
+        840
+       ]
+      ],
+      "color": "#f0b93a",
+      "stroke": {
+       "color": "#8a6420",
+       "width": 2
+      },
+      "smooth": true
+     }
+    ]
+   }
+  ]
+ }
+}

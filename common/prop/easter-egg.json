@@ -1,0 +1,520 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "easter-egg",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "イースターエッグ",
+  "en": "Easter egg",
+  "ar": "بيضة عيد الفصح",
+  "de": "Osterei",
+  "es": "Huevo de Pascua",
+  "ko": "부활절 달걀",
+  "pt-BR": "Ovo de Páscoa",
+  "zh-TW": "復活節彩蛋"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "行事",
+   "卵"
+  ],
+  "en": [
+   "prop",
+   "event",
+   "egg"
+  ],
+  "ar": [
+   "غرض",
+   "مناسبة",
+   "بيضة"
+  ],
+  "de": [
+   "Requisite",
+   "Anlass",
+   "Ei"
+  ],
+  "es": [
+   "accesorio",
+   "evento",
+   "huevo"
+  ],
+  "ko": [
+   "소품",
+   "행사",
+   "달걀"
+  ],
+  "pt-BR": [
+   "objeto",
+   "evento",
+   "ovo"
+  ],
+  "zh-TW": [
+   "道具",
+   "節慶",
+   "蛋"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "ぎょうじ",
+   "イベント",
+   "たまご",
+   "エッグ",
+   "イースター",
+   "復活祭"
+  ],
+  "en": [
+   "holiday",
+   "celebration",
+   "easter",
+   "painted egg"
+  ],
+  "ar": [
+   "احتفال",
+   "عيد الفصح",
+   "بيض ملون"
+  ],
+  "de": [
+   "Feier",
+   "Ostern",
+   "bemaltes Ei"
+  ],
+  "es": [
+   "fiesta",
+   "celebración",
+   "Pascua",
+   "huevo pintado"
+  ],
+  "ko": [
+   "축제",
+   "기념일",
+   "부활절",
+   "색칠 달걀"
+  ],
+  "pt-BR": [
+   "celebração",
+   "Páscoa",
+   "ovo pintado"
+  ],
+  "zh-TW": [
+   "節日",
+   "慶典",
+   "復活節"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-28",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 40,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        70
+       ],
+       [
+        622,
+        104
+       ],
+       [
+        730,
+        202
+       ],
+       [
+        811,
+        348
+       ],
+       [
+        850,
+        520
+       ],
+       [
+        836,
+        692
+       ],
+       [
+        765,
+        838
+       ],
+       [
+        646,
+        936
+       ],
+       [
+        500,
+        970
+       ],
+       [
+        354,
+        936
+       ],
+       [
+        235,
+        838
+       ],
+       [
+        164,
+        692
+       ],
+       [
+        150,
+        520
+       ],
+       [
+        189,
+        348
+       ],
+       [
+        270,
+        202
+       ],
+       [
+        378,
+        104
+       ]
+      ],
+      "stroke": {
+       "color": "#3a5f9a",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#a9dcff",
+       "to": "#6fb4f0",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        205,
+        300
+       ],
+       [
+        350,
+        345
+       ],
+       [
+        500,
+        355
+       ],
+       [
+        650,
+        345
+       ],
+       [
+        795,
+        300
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#ffffff",
+       "width": 10
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        165,
+        520
+       ],
+       [
+        221,
+        465
+       ],
+       [
+        277,
+        520
+       ],
+       [
+        333,
+        465
+       ],
+       [
+        388,
+        520
+       ],
+       [
+        444,
+        465
+       ],
+       [
+        500,
+        520
+       ],
+       [
+        556,
+        465
+       ],
+       [
+        612,
+        520
+       ],
+       [
+        668,
+        465
+       ],
+       [
+        723,
+        520
+       ],
+       [
+        779,
+        465
+       ],
+       [
+        835,
+        520
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#ffd23c",
+       "width": 10
+      },
+      "smooth": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        160,
+        590
+       ],
+       [
+        217,
+        535
+       ],
+       [
+        273,
+        590
+       ],
+       [
+        330,
+        535
+       ],
+       [
+        387,
+        590
+       ],
+       [
+        443,
+        535
+       ],
+       [
+        500,
+        590
+       ],
+       [
+        557,
+        535
+       ],
+       [
+        613,
+        590
+       ],
+       [
+        670,
+        535
+       ],
+       [
+        727,
+        590
+       ],
+       [
+        783,
+        535
+       ],
+       [
+        840,
+        590
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#ff6f9c",
+       "width": 10
+      },
+      "smooth": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        180,
+        710
+       ],
+       [
+        340,
+        765
+       ],
+       [
+        500,
+        778
+       ],
+       [
+        660,
+        765
+       ],
+       [
+        820,
+        710
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#ffffff",
+       "width": 10
+      },
+      "smooth": true
+     },
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 21,
+      "size_percent": 5,
+      "color": "#ff6f9c",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 66,
+      "cy": 23,
+      "size_percent": 5,
+      "color": "#ffd23c",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 30,
+      "cy": 41,
+      "size_percent": 5,
+      "color": "#7fd97f",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 43,
+      "cy": 42,
+      "size_percent": 5,
+      "color": "#ff6f9c",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 57,
+      "cy": 42,
+      "size_percent": 5,
+      "color": "#ffd23c",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 70,
+      "cy": 41,
+      "size_percent": 5,
+      "color": "#7fd97f",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 33,
+      "cy": 65,
+      "size_percent": 5,
+      "color": "#ff6f9c",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 66,
+      "size_percent": 5,
+      "color": "#ffd23c",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 67,
+      "cy": 65,
+      "size_percent": 5,
+      "color": "#7fd97f",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 42,
+      "cy": 87,
+      "size_percent": 5,
+      "color": "#ff6f9c",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 58,
+      "cy": 87,
+      "size_percent": 5,
+      "color": "#ffd23c",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        300,
+        210
+       ],
+       [
+        360,
+        140
+       ],
+       [
+        430,
+        105
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#ffffff",
+       "width": 6
+      },
+      "smooth": true
+     }
+    ]
+   }
+  ]
+ }
+}
