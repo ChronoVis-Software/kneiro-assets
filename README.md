@@ -138,6 +138,13 @@ node --test "scripts/test/*.test.mjs"
 
 語の意味の確認の対象は `node scripts/list-words-to-check.mjs [--known <表.tsv>]... [--by-work] [--lang <言語,...>]` で書き出す（読み取りのみ）。`origin/main` と比べて変えた作品（未コミットと `main` だけの commit を含む）の題名・タグ・`keywords` を、既定では `言語<TAB>語`（ja・en 以外、`--known` の表にある組を除く）で出し、`--by-work` は作品ごとの全8言語を `id・言語・語・判定・由来` で出す。表は1列目が言語・2列目が語・3列目が指すもの・5列目が判定の TSV（3列目も判定も空の行は確認済みにしない）。件数・作品 id・直す判定の語が残る警告は標準エラーに出る。
 
+明白な卑語は `node scripts/check-bad-words.mjs --lists <git 管理外のフォルダ> [--fetch]` でふるう。全作品の題名・タグ・`keywords` を、公開の一覧2つ（下記）の8言語分と照合し、当たり（作品 id・言語・語・当たった一覧の語・一覧名）と要約（作品・語・一覧・確認済みで除いた件数）を出す。終了コードは 0=未確認の当たりなし、1=あり、2=検査できなかった。`--fetch` は、フォルダに無い一覧だけを固定した commit から取得する（このスクリプトが通信するのはこのときだけ）。一覧は毎回 sha256 を照合し、git の管理下のフォルダへは取得しない。
+
+- 照合は単語一致（大文字小文字・全角半角・区切りの違いは吸収）。語の区切りが無い ja・ko・zh-TW は、一覧の2文字以上の語の部分一致も見る。en の一覧は LDNOOBW の分だけ、他の言語の語にも当てる。
+- 当たった語が問題ないと確かめたら、`scripts/bad-words-allow.tsv` に `言語・語・理由` の行を足す。一覧の commit を上げるときは、表を全件見直す。
+- **この検査に通っても、語の意味や固有名の確認は省けない**。拾えないもの: 意味の取り違え、固有名・商標、複合語・活用形（ドイツ語など）、接頭辞や母音記号の付いた形（アラビア語）、かな・カナなどの表記違い、他の言語に混じる英語の卑語のうち LDNOOBW の en に無いもの、記号で伏せた形（`a$$` など）に括弧・句読点・かなが接したもの。繁体字は V2 の一覧に頼る（LDNOOBW の zh は主に簡体字）。作品の `id`・`author` は検査しない。
+- 一覧はこのリポジトリに含めない（再配布しない）。出典: [LDNOOBW — List of Dirty, Naughty, Obscene, and Otherwise Bad Words](https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words)（CC BY 4.0）、[LDNOOBW V2](https://github.com/LDNOOBWV2/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words_V2)（CC0-1.0 の表記。元データには他の許諾のものが含まれる）。
+
 `index.html` は作品を埋め込まず、`common/manifest.json` で一覧を作り、作品ファイルはカードが画面に近づいたときに取得する。作品由来の文字列は `textContent` だけで表示する。
 
 ## 下見する（メンテナ専用）
