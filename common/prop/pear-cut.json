@@ -1,0 +1,447 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "pear-cut",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "洋なし（切り口）",
+  "en": "Halved pear",
+  "ar": "نصف كمثرى",
+  "de": "Birnenhälfte",
+  "es": "Media pera",
+  "ko": "반으로 자른 서양배",
+  "pt-BR": "Meia pera",
+  "zh-TW": "西洋梨剖面"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "洋なし",
+   "果物",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "pear",
+   "fruit",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "كمثرى",
+   "فاكهة",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Birne",
+   "Obst",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "pera",
+   "fruta",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "서양배",
+   "과일",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "pera",
+   "fruta",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "西洋梨",
+   "水果",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "ようなし",
+   "洋梨",
+   "フルーツ",
+   "くだもの",
+   "はんぶん",
+   "断面",
+   "芯",
+   "たね"
+  ],
+  "en": [
+   "meal",
+   "pears",
+   "fruits",
+   "cross section",
+   "core",
+   "seeds"
+  ],
+  "ar": [
+   "أكل",
+   "إجاص",
+   "فواكه",
+   "بذور"
+  ],
+  "de": [
+   "Speise",
+   "Birnen",
+   "Früchte",
+   "Querschnitt",
+   "Kerne"
+  ],
+  "es": [
+   "alimento",
+   "peras",
+   "frutas",
+   "semillas"
+  ],
+  "ko": [
+   "먹거리",
+   "단면"
+  ],
+  "pt-BR": [
+   "alimento",
+   "peras",
+   "frutas",
+   "miolo",
+   "sementes"
+  ],
+  "zh-TW": [
+   "餐點",
+   "洋梨",
+   "剖半",
+   "果核",
+   "籽"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-30",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 45,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        190
+       ],
+       [
+        600,
+        240
+       ],
+       [
+        640,
+        380
+       ],
+       [
+        690,
+        500
+       ],
+       [
+        800,
+        630
+       ],
+       [
+        800,
+        790
+       ],
+       [
+        680,
+        910
+       ],
+       [
+        500,
+        940
+       ],
+       [
+        320,
+        910
+       ],
+       [
+        200,
+        790
+       ],
+       [
+        200,
+        630
+       ],
+       [
+        310,
+        500
+       ],
+       [
+        360,
+        380
+       ],
+       [
+        400,
+        240
+       ]
+      ],
+      "color": "#c3d83a",
+      "stroke": {
+       "color": "#6f8a14",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        237
+       ],
+       [
+        589,
+        282
+       ],
+       [
+        625,
+        406
+       ],
+       [
+        669,
+        513
+       ],
+       [
+        767,
+        629
+       ],
+       [
+        767,
+        771
+       ],
+       [
+        660,
+        878
+       ],
+       [
+        500,
+        905
+       ],
+       [
+        340,
+        878
+       ],
+       [
+        233,
+        771
+       ],
+       [
+        233,
+        629
+       ],
+       [
+        331,
+        513
+       ],
+       [
+        375,
+        406
+       ],
+       [
+        411,
+        282
+       ]
+      ],
+      "color": "#fffbe0",
+      "stroke": {
+       "color": "#e2dc9a",
+       "width": 2
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        230
+       ],
+       [
+        500,
+        540
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#c9bf6a",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        830
+       ],
+       [
+        500,
+        910
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#c9bf6a",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        540
+       ],
+       [
+        590,
+        620
+       ],
+       [
+        590,
+        730
+       ],
+       [
+        500,
+        830
+       ],
+       [
+        410,
+        730
+       ],
+       [
+        410,
+        620
+       ]
+      ],
+      "color": "#f4edb0",
+      "stroke": {
+       "color": "#c9bf6a",
+       "width": 2
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        467,
+        638
+       ],
+       [
+        475,
+        709
+       ],
+       [
+        436,
+        733
+       ],
+       [
+        418,
+        690
+       ]
+      ],
+      "color": "#5a3012",
+      "stroke": {
+       "color": "#3a1c08",
+       "width": 1
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        533,
+        638
+       ],
+       [
+        582,
+        690
+       ],
+       [
+        564,
+        733
+       ],
+       [
+        525,
+        709
+       ]
+      ],
+      "color": "#5a3012",
+      "stroke": {
+       "color": "#3a1c08",
+       "width": 1
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        200
+       ],
+       [
+        505,
+        110
+       ],
+       [
+        560,
+        50
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#6b4226",
+       "width": 8
+      },
+      "smooth": true
+     }
+    ]
+   }
+  ]
+ }
+}

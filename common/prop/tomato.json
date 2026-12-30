@@ -1,0 +1,317 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "tomato",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "トマト",
+  "en": "Tomato",
+  "ar": "طماطم",
+  "de": "Tomate",
+  "es": "Tomate",
+  "ko": "토마토",
+  "pt-BR": "Tomate",
+  "zh-TW": "番茄"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "トマト",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "tomato",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "طماطم",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Tomate",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "tomate",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "토마토",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "tomate",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "番茄",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "とまと",
+   "野菜",
+   "やさい",
+   "まるごと",
+   "完熟"
+  ],
+  "en": [
+   "meal",
+   "tomatoes",
+   "vegetable",
+   "whole",
+   "ripe"
+  ],
+  "ar": [
+   "أكل",
+   "بندورة",
+   "خضار",
+   "ناضجة"
+  ],
+  "de": [
+   "Speise",
+   "Tomaten",
+   "Gemüse",
+   "reif"
+  ],
+  "es": [
+   "alimento",
+   "jitomate",
+   "verdura",
+   "entero"
+  ],
+  "ko": [
+   "먹거리",
+   "채소",
+   "야채",
+   "통토마토"
+  ],
+  "pt-BR": [
+   "alimento",
+   "legume",
+   "inteiro"
+  ],
+  "zh-TW": [
+   "餐點",
+   "蔬菜",
+   "整顆",
+   "成熟"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-30",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 45,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        920,
+        570
+       ],
+       [
+        864,
+        750
+       ],
+       [
+        710,
+        882
+       ],
+       [
+        500,
+        930
+       ],
+       [
+        290,
+        882
+       ],
+       [
+        136,
+        750
+       ],
+       [
+        80,
+        570
+       ],
+       [
+        136,
+        390
+       ],
+       [
+        290,
+        258
+       ],
+       [
+        500,
+        210
+       ],
+       [
+        710,
+        258
+       ],
+       [
+        864,
+        390
+       ]
+      ],
+      "stroke": {
+       "color": "#8a0f0a",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#ff5a3a",
+       "to": "#cc1c14",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        366,
+        380
+       ],
+       [
+        363,
+        429
+       ],
+       [
+        312,
+        485
+       ],
+       [
+        241,
+        514
+       ],
+       [
+        194,
+        500
+       ],
+       [
+        197,
+        451
+       ],
+       [
+        248,
+        395
+       ],
+       [
+        319,
+        366
+       ]
+      ],
+      "color": "#ffffff",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.5
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        207
+       ],
+       [
+        572,
+        189
+       ],
+       [
+        752,
+        171
+       ],
+       [
+        614,
+        267
+       ],
+       [
+        656,
+        399
+       ],
+       [
+        518,
+        321
+       ],
+       [
+        392,
+        411
+       ],
+       [
+        410,
+        273
+       ],
+       [
+        248,
+        207
+       ],
+       [
+        428,
+        195
+       ]
+      ],
+      "color": "#3f9a32",
+      "stroke": {
+       "color": "#215f1a",
+       "width": 2
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        255
+       ],
+       [
+        506,
+        159
+       ],
+       [
+        548,
+        99
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#3f7a22",
+       "width": 10
+      },
+      "smooth": true
+     }
+    ]
+   }
+  ]
+ }
+}

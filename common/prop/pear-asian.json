@@ -1,0 +1,441 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "pear-asian",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "和なし",
+  "en": "Nashi pear",
+  "ar": "إجاص آسيوي",
+  "de": "Nashi-Birne",
+  "es": "Pera asiática",
+  "ko": "배",
+  "pt-BR": "Pera asiática",
+  "zh-TW": "水梨"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "和なし",
+   "果物",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "nashi-pear",
+   "fruit",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "إجاص آسيوي",
+   "فاكهة",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Nashi-Birne",
+   "Obst",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "pera asiática",
+   "fruta",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "배",
+   "과일",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "pera asiática",
+   "fruta",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "水梨",
+   "水果",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "わなし",
+   "梨",
+   "なし",
+   "フルーツ",
+   "くだもの",
+   "秋",
+   "日本"
+  ],
+  "en": [
+   "meal",
+   "nashi",
+   "pears",
+   "fruits",
+   "autumn",
+   "japanese"
+  ],
+  "ar": [
+   "أكل",
+   "فواكه",
+   "خريف"
+  ],
+  "de": [
+   "Speise",
+   "Nashi",
+   "asiatische Birne",
+   "Früchte",
+   "Herbst",
+   "japanisch"
+  ],
+  "es": [
+   "alimento",
+   "nashi",
+   "pera japonesa",
+   "frutas",
+   "otoño"
+  ],
+  "ko": [
+   "먹거리",
+   "한국배",
+   "가을"
+  ],
+  "pt-BR": [
+   "alimento",
+   "nashi",
+   "pera japonesa",
+   "frutas",
+   "outono"
+  ],
+  "zh-TW": [
+   "餐點",
+   "梨子",
+   "日本梨",
+   "秋天",
+   "日本"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-30",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 45,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        915,
+        560
+       ],
+       [
+        859,
+        750
+       ],
+       [
+        708,
+        889
+       ],
+       [
+        500,
+        940
+       ],
+       [
+        293,
+        889
+       ],
+       [
+        141,
+        750
+       ],
+       [
+        85,
+        560
+       ],
+       [
+        141,
+        370
+       ],
+       [
+        292,
+        231
+       ],
+       [
+        500,
+        180
+       ],
+       [
+        708,
+        231
+       ],
+       [
+        859,
+        370
+       ]
+      ],
+      "stroke": {
+       "color": "#7d5414",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#e8c46a",
+       "to": "#b9842c",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 28,
+      "cy": 46,
+      "size_percent": 2,
+      "color": "#fff0c0",
+      "stroke": false,
+      "opacity": 0.85
+     },
+     {
+      "shape_id": "circle",
+      "cx": 38,
+      "cy": 36,
+      "size_percent": 2,
+      "color": "#fff0c0",
+      "stroke": false,
+      "opacity": 0.85
+     },
+     {
+      "shape_id": "circle",
+      "cx": 52,
+      "cy": 30,
+      "size_percent": 2,
+      "color": "#fff0c0",
+      "stroke": false,
+      "opacity": 0.85
+     },
+     {
+      "shape_id": "circle",
+      "cx": 66,
+      "cy": 38,
+      "size_percent": 2,
+      "color": "#fff0c0",
+      "stroke": false,
+      "opacity": 0.85
+     },
+     {
+      "shape_id": "circle",
+      "cx": 76,
+      "cy": 50,
+      "size_percent": 2,
+      "color": "#fff0c0",
+      "stroke": false,
+      "opacity": 0.85
+     },
+     {
+      "shape_id": "circle",
+      "cx": 24,
+      "cy": 60,
+      "size_percent": 2,
+      "color": "#fff0c0",
+      "stroke": false,
+      "opacity": 0.85
+     },
+     {
+      "shape_id": "circle",
+      "cx": 42,
+      "cy": 52,
+      "size_percent": 2,
+      "color": "#fff0c0",
+      "stroke": false,
+      "opacity": 0.85
+     },
+     {
+      "shape_id": "circle",
+      "cx": 58,
+      "cy": 50,
+      "size_percent": 2,
+      "color": "#fff0c0",
+      "stroke": false,
+      "opacity": 0.85
+     },
+     {
+      "shape_id": "circle",
+      "cx": 34,
+      "cy": 68,
+      "size_percent": 2,
+      "color": "#fff0c0",
+      "stroke": false,
+      "opacity": 0.85
+     },
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 65,
+      "size_percent": 2,
+      "color": "#fff0c0",
+      "stroke": false,
+      "opacity": 0.85
+     },
+     {
+      "shape_id": "circle",
+      "cx": 68,
+      "cy": 62,
+      "size_percent": 2,
+      "color": "#fff0c0",
+      "stroke": false,
+      "opacity": 0.85
+     },
+     {
+      "shape_id": "circle",
+      "cx": 78,
+      "cy": 68,
+      "size_percent": 2,
+      "color": "#fff0c0",
+      "stroke": false,
+      "opacity": 0.85
+     },
+     {
+      "shape_id": "circle",
+      "cx": 28,
+      "cy": 78,
+      "size_percent": 2,
+      "color": "#fff0c0",
+      "stroke": false,
+      "opacity": 0.85
+     },
+     {
+      "shape_id": "circle",
+      "cx": 44,
+      "cy": 80,
+      "size_percent": 2,
+      "color": "#fff0c0",
+      "stroke": false,
+      "opacity": 0.85
+     },
+     {
+      "shape_id": "circle",
+      "cx": 60,
+      "cy": 76,
+      "size_percent": 2,
+      "color": "#fff0c0",
+      "stroke": false,
+      "opacity": 0.85
+     },
+     {
+      "shape_id": "circle",
+      "cx": 72,
+      "cy": 80,
+      "size_percent": 2,
+      "color": "#fff0c0",
+      "stroke": false,
+      "opacity": 0.85
+     },
+     {
+      "shape_id": "circle",
+      "cx": 52,
+      "cy": 88,
+      "size_percent": 2,
+      "color": "#fff0c0",
+      "stroke": false,
+      "opacity": 0.85
+     },
+     {
+      "shape_id": "circle",
+      "cx": 38,
+      "cy": 88,
+      "size_percent": 2,
+      "color": "#fff0c0",
+      "stroke": false,
+      "opacity": 0.85
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        360,
+        351
+       ],
+       [
+        357,
+        392
+       ],
+       [
+        316,
+        437
+       ],
+       [
+        259,
+        461
+       ],
+       [
+        220,
+        449
+       ],
+       [
+        223,
+        408
+       ],
+       [
+        264,
+        363
+       ],
+       [
+        321,
+        339
+       ]
+      ],
+      "color": "#ffffff",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.4
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        225
+       ],
+       [
+        495,
+        130
+       ],
+       [
+        530,
+        60
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#6b4226",
+       "width": 10
+      },
+      "smooth": true
+     }
+    ]
+   }
+  ]
+ }
+}

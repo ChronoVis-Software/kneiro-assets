@@ -1,0 +1,370 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "lemon-cut",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "カットレモン",
+  "en": "Cut lemon",
+  "ar": "ليمون مقطع",
+  "de": "Geschnittene Zitrone",
+  "es": "Limón cortado",
+  "ko": "자른 레몬",
+  "pt-BR": "Limão-siciliano cortado",
+  "zh-TW": "切好的檸檬"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "レモン",
+   "果物",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "lemon",
+   "fruit",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "ليمون",
+   "فاكهة",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Zitrone",
+   "Obst",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "limón",
+   "fruta",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "레몬",
+   "과일",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "limão-siciliano",
+   "fruta",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "檸檬",
+   "水果",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "れもん",
+   "檸檬",
+   "フルーツ",
+   "くだもの",
+   "はんげつ",
+   "半月切り",
+   "カット"
+  ],
+  "en": [
+   "meal",
+   "citrus",
+   "lemons",
+   "fruits",
+   "half slice",
+   "cut"
+  ],
+  "ar": [
+   "أكل",
+   "حمضيات",
+   "فواكه",
+   "قطعة"
+  ],
+  "de": [
+   "Speise",
+   "Zitrus",
+   "Zitronen",
+   "Früchte",
+   "Zitronenstück"
+  ],
+  "es": [
+   "alimento",
+   "cítrico",
+   "limones",
+   "frutas",
+   "trozo"
+  ],
+  "ko": [
+   "먹거리",
+   "레몬 조각"
+  ],
+  "pt-BR": [
+   "alimento",
+   "cítrico",
+   "frutas",
+   "pedaço"
+  ],
+  "zh-TW": [
+   "餐點",
+   "黃檸檬",
+   "切塊"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-30",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 45,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        70,
+        330
+       ],
+       [
+        500,
+        330
+       ],
+       [
+        930,
+        330
+       ],
+       [
+        500,
+        760,
+        -470
+       ],
+       [
+        70,
+        330,
+        -470
+       ]
+      ],
+      "color": "#ffd814",
+      "stroke": {
+       "color": "#b98f00",
+       "width": 3
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        130,
+        330
+       ],
+       [
+        500,
+        330
+       ],
+       [
+        870,
+        330
+       ],
+       [
+        500,
+        690,
+        -440
+       ],
+       [
+        130,
+        330,
+        -440
+       ]
+      ],
+      "color": "#fffbe0",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        175,
+        345
+       ],
+       [
+        500,
+        345
+       ],
+       [
+        825,
+        345
+       ],
+       [
+        500,
+        645,
+        -415
+       ],
+       [
+        175,
+        345,
+        -415
+       ]
+      ],
+      "color": "#ffe85a",
+      "stroke": {
+       "color": "#e6c41a",
+       "width": 2
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        345
+       ],
+       [
+        210,
+        440
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#fffbe0",
+       "width": 5
+      },
+      "smooth": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        345
+       ],
+       [
+        330,
+        590
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#fffbe0",
+       "width": 5
+      },
+      "smooth": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        345
+       ],
+       [
+        500,
+        645
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#fffbe0",
+       "width": 5
+      },
+      "smooth": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        345
+       ],
+       [
+        670,
+        590
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#fffbe0",
+       "width": 5
+      },
+      "smooth": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        345
+       ],
+       [
+        790,
+        440
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#fffbe0",
+       "width": 5
+      },
+      "smooth": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 36,
+      "cy": 45,
+      "size_percent": 3,
+      "color": "#fff6c0",
+      "stroke": false,
+      "aspect": 0.6,
+      "rotation_deg": 50
+     },
+     {
+      "shape_id": "circle",
+      "cx": 62,
+      "cy": 46,
+      "size_percent": 3,
+      "color": "#fff6c0",
+      "stroke": false,
+      "aspect": 0.6,
+      "rotation_deg": -50
+     }
+    ]
+   }
+  ]
+ }
+}

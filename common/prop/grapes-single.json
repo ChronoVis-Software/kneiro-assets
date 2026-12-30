@@ -1,0 +1,279 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "grapes-single",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "ぶどう（1粒）",
+  "en": "Single grape",
+  "ar": "حبة عنب",
+  "de": "Weinbeere",
+  "es": "Uva suelta",
+  "ko": "포도알",
+  "pt-BR": "Bago de uva",
+  "zh-TW": "一顆葡萄"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "ぶどう",
+   "果物",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "grape",
+   "fruit",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "عنب",
+   "فاكهة",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Traube",
+   "Obst",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "uva",
+   "fruta",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "포도",
+   "과일",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "uva",
+   "fruta",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "葡萄",
+   "水果",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "ブドウ",
+   "葡萄",
+   "グレープ",
+   "フルーツ",
+   "くだもの",
+   "ひとつぶ",
+   "つぶ"
+  ],
+  "en": [
+   "meal",
+   "grapes",
+   "fruits",
+   "grape berry"
+  ],
+  "ar": [
+   "أكل",
+   "أعناب",
+   "فواكه"
+  ],
+  "de": [
+   "Speise",
+   "Weintraube",
+   "Weintrauben",
+   "Früchte",
+   "Beere"
+  ],
+  "es": [
+   "alimento",
+   "uvas",
+   "frutas",
+   "grano de uva"
+  ],
+  "ko": [
+   "먹거리",
+   "포도송이"
+  ],
+  "pt-BR": [
+   "alimento",
+   "uvas",
+   "cacho de uva",
+   "frutas"
+  ],
+  "zh-TW": [
+   "餐點",
+   "葡萄粒"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-30",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 32,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        230
+       ],
+       [
+        510,
+        140
+       ],
+       [
+        570,
+        70
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#6b7a2a",
+       "width": 10
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        800,
+        560
+       ],
+       [
+        760,
+        733
+       ],
+       [
+        650,
+        859
+       ],
+       [
+        500,
+        905
+       ],
+       [
+        350,
+        859
+       ],
+       [
+        240,
+        733
+       ],
+       [
+        200,
+        560
+       ],
+       [
+        240,
+        388
+       ],
+       [
+        350,
+        261
+       ],
+       [
+        500,
+        215
+       ],
+       [
+        650,
+        261
+       ],
+       [
+        760,
+        387
+       ]
+      ],
+      "stroke": {
+       "color": "#3d1a63",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#b97ae6",
+       "to": "#4e2080",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        438,
+        448
+       ],
+       [
+        387,
+        504
+       ],
+       [
+        338,
+        511
+       ],
+       [
+        319,
+        465
+       ],
+       [
+        342,
+        393
+       ],
+       [
+        393,
+        336
+       ],
+       [
+        443,
+        329
+       ],
+       [
+        461,
+        375
+       ]
+      ],
+      "color": "#ffffff",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.5
+     },
+     {
+      "shape_id": "circle",
+      "cx": 38,
+      "cy": 68,
+      "size_percent": 6,
+      "color": "#ffffff",
+      "stroke": false,
+      "opacity": 0.35
+     }
+    ]
+   }
+  ]
+ }
+}

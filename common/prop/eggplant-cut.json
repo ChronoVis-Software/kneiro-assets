@@ -1,0 +1,360 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "eggplant-cut",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "なす（切り口）",
+  "en": "Halved eggplant",
+  "ar": "نصف باذنجان",
+  "de": "Aubergine, halbiert",
+  "es": "Media berenjena",
+  "ko": "반으로 자른 가지",
+  "pt-BR": "Meia berinjela",
+  "zh-TW": "茄子剖面"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "なす",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "eggplant",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "باذنجان",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Aubergine",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "berenjena",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "가지",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "berinjela",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "茄子",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "ナス",
+   "茄子",
+   "野菜",
+   "やさい",
+   "はんぶん",
+   "断面",
+   "たね"
+  ],
+  "en": [
+   "meal",
+   "aubergine",
+   "vegetable",
+   "cross section",
+   "seeds"
+  ],
+  "ar": [
+   "أكل",
+   "خضار",
+   "بذور"
+  ],
+  "de": [
+   "Speise",
+   "Gemüse",
+   "Querschnitt",
+   "Kerne"
+  ],
+  "es": [
+   "alimento",
+   "verdura",
+   "semillas"
+  ],
+  "ko": [
+   "먹거리",
+   "채소",
+   "야채",
+   "단면"
+  ],
+  "pt-BR": [
+   "alimento",
+   "legume",
+   "sementes"
+  ],
+  "zh-TW": [
+   "餐點",
+   "蔬菜",
+   "剖半",
+   "籽"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-30",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 45,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        640,
+        250
+       ],
+       [
+        750,
+        340
+       ],
+       [
+        790,
+        480
+       ],
+       [
+        730,
+        660
+       ],
+       [
+        590,
+        820
+       ],
+       [
+        410,
+        920
+       ],
+       [
+        240,
+        910
+       ],
+       [
+        170,
+        800
+       ],
+       [
+        200,
+        670
+       ],
+       [
+        330,
+        590
+       ],
+       [
+        440,
+        500
+       ],
+       [
+        500,
+        360
+       ],
+       [
+        550,
+        270
+       ]
+      ],
+      "color": "#4a1c7a",
+      "stroke": {
+       "color": "#241040",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        620,
+        302
+       ],
+       [
+        715,
+        379
+       ],
+       [
+        749,
+        500
+       ],
+       [
+        698,
+        654
+       ],
+       [
+        577,
+        792
+       ],
+       [
+        423,
+        878
+       ],
+       [
+        276,
+        869
+       ],
+       [
+        216,
+        775
+       ],
+       [
+        242,
+        663
+       ],
+       [
+        354,
+        594
+       ],
+       [
+        448,
+        517
+       ],
+       [
+        500,
+        396
+       ],
+       [
+        543,
+        319
+       ]
+      ],
+      "color": "#fdf6dc",
+      "stroke": {
+       "color": "#d9c9a0",
+       "width": 2
+      },
+      "smooth": true
+     },
+     {
+      "shape_id": "circle",
+      "cx": 62,
+      "cy": 45,
+      "size_percent": 3,
+      "color": "#c9a05a",
+      "stroke": false,
+      "aspect": 0.7,
+      "rotation_deg": 40
+     },
+     {
+      "shape_id": "circle",
+      "cx": 68,
+      "cy": 52,
+      "size_percent": 3,
+      "color": "#c9a05a",
+      "stroke": false,
+      "aspect": 0.7,
+      "rotation_deg": 40
+     },
+     {
+      "shape_id": "circle",
+      "cx": 60,
+      "cy": 57,
+      "size_percent": 3,
+      "color": "#c9a05a",
+      "stroke": false,
+      "aspect": 0.7,
+      "rotation_deg": 40
+     },
+     {
+      "shape_id": "circle",
+      "cx": 55,
+      "cy": 66,
+      "size_percent": 3,
+      "color": "#c9a05a",
+      "stroke": false,
+      "aspect": 0.7,
+      "rotation_deg": 40
+     },
+     {
+      "shape_id": "circle",
+      "cx": 64,
+      "cy": 65,
+      "size_percent": 3,
+      "color": "#c9a05a",
+      "stroke": false,
+      "aspect": 0.7,
+      "rotation_deg": 40
+     },
+     {
+      "shape_id": "circle",
+      "cx": 46,
+      "cy": 72,
+      "size_percent": 3,
+      "color": "#c9a05a",
+      "stroke": false,
+      "aspect": 0.7,
+      "rotation_deg": 40
+     },
+     {
+      "shape_id": "circle",
+      "cx": 54,
+      "cy": 76,
+      "size_percent": 3,
+      "color": "#c9a05a",
+      "stroke": false,
+      "aspect": 0.7,
+      "rotation_deg": 40
+     },
+     {
+      "shape_id": "circle",
+      "cx": 36,
+      "cy": 77,
+      "size_percent": 3,
+      "color": "#c9a05a",
+      "stroke": false,
+      "aspect": 0.7,
+      "rotation_deg": 40
+     },
+     {
+      "shape_id": "circle",
+      "cx": 43,
+      "cy": 83,
+      "size_percent": 3,
+      "color": "#c9a05a",
+      "stroke": false,
+      "aspect": 0.7,
+      "rotation_deg": 40
+     },
+     {
+      "shape_id": "circle",
+      "cx": 30,
+      "cy": 84,
+      "size_percent": 3,
+      "color": "#c9a05a",
+      "stroke": false,
+      "aspect": 0.7,
+      "rotation_deg": 40
+     }
+    ]
+   }
+  ]
+ }
+}

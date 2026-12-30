@@ -1,0 +1,312 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "eggplant",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "なす",
+  "en": "Eggplant",
+  "ar": "باذنجان",
+  "de": "Aubergine",
+  "es": "Berenjena",
+  "ko": "가지",
+  "pt-BR": "Berinjela",
+  "zh-TW": "茄子"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "なす",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "eggplant",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "باذنجان",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Aubergine",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "berenjena",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "가지",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "berinjela",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "茄子",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "ナス",
+   "茄子",
+   "野菜",
+   "やさい",
+   "1本",
+   "まるごと"
+  ],
+  "en": [
+   "meal",
+   "aubergine",
+   "vegetable"
+  ],
+  "ar": [
+   "أكل",
+   "خضار",
+   "باذنجانة"
+  ],
+  "de": [
+   "Speise",
+   "Gemüse",
+   "ganze Aubergine"
+  ],
+  "es": [
+   "alimento",
+   "verdura",
+   "berenjena entera"
+  ],
+  "ko": [
+   "먹거리",
+   "채소",
+   "야채",
+   "통가지"
+  ],
+  "pt-BR": [
+   "alimento",
+   "legume",
+   "berinjela inteira"
+  ],
+  "zh-TW": [
+   "餐點",
+   "蔬菜",
+   "整條"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-30",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 45,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        640,
+        250
+       ],
+       [
+        750,
+        340
+       ],
+       [
+        790,
+        480
+       ],
+       [
+        730,
+        660
+       ],
+       [
+        590,
+        820
+       ],
+       [
+        410,
+        920
+       ],
+       [
+        240,
+        910
+       ],
+       [
+        170,
+        800
+       ],
+       [
+        200,
+        670
+       ],
+       [
+        330,
+        590
+       ],
+       [
+        440,
+        500
+       ],
+       [
+        500,
+        360
+       ],
+       [
+        550,
+        270
+       ]
+      ],
+      "stroke": {
+       "color": "#241040",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#8a4ac0",
+       "to": "#3a1466",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        700,
+        420
+       ],
+       [
+        670,
+        590
+       ],
+       [
+        500,
+        780
+       ],
+       [
+        350,
+        860
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#b98ae0",
+       "width": 8
+      },
+      "smooth": true,
+      "opacity": 0.6
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        710,
+        179
+       ],
+       [
+        779,
+        257
+       ],
+       [
+        786,
+        376
+       ],
+       [
+        739,
+        501
+       ],
+       [
+        707,
+        381
+       ],
+       [
+        621,
+        420
+       ],
+       [
+        627,
+        322
+       ],
+       [
+        541,
+        361
+       ],
+       [
+        547,
+        263
+       ],
+       [
+        438,
+        276
+       ],
+       [
+        542,
+        184
+       ],
+       [
+        622,
+        154
+       ]
+      ],
+      "color": "#4f7a2a",
+      "stroke": {
+       "color": "#294a12",
+       "width": 2
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        699,
+        198
+       ],
+       [
+        757,
+        130
+       ],
+       [
+        827,
+        107
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#4f7a2a",
+       "width": 10
+      },
+      "smooth": true
+     }
+    ]
+   }
+  ]
+ }
+}

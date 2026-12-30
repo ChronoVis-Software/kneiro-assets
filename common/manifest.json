@@ -298,6 +298,976 @@
    "duration_ms": 5000
   },
   {
+   "id": "apple-cut",
+   "path": "prop/apple-cut.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "りんご（切り口）",
+    "en": "Halved apple",
+    "ar": "نصف تفاحة",
+    "de": "Apfelhälfte",
+    "es": "Media manzana",
+    "ko": "반으로 자른 사과",
+    "pt-BR": "Meia maçã",
+    "zh-TW": "蘋果剖面"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "りんご",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "apple",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "تفاح",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Apfel",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "manzana",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "사과",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "maçã",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "蘋果",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "リンゴ",
+     "林檎",
+     "フルーツ",
+     "くだもの",
+     "はんぶん",
+     "断面",
+     "芯",
+     "たね"
+    ],
+    "en": [
+     "meal",
+     "apples",
+     "fruits",
+     "cross section",
+     "core",
+     "seeds"
+    ],
+    "ar": [
+     "أكل",
+     "تفاحة",
+     "فواكه",
+     "بذور"
+    ],
+    "de": [
+     "Speise",
+     "Äpfel",
+     "Früchte",
+     "Querschnitt",
+     "Kerne"
+    ],
+    "es": [
+     "alimento",
+     "manzanas",
+     "frutas",
+     "semillas"
+    ],
+    "ko": [
+     "먹거리",
+     "능금",
+     "단면"
+    ],
+    "pt-BR": [
+     "alimento",
+     "maçãs",
+     "frutas",
+     "miolo",
+     "sementes"
+    ],
+    "zh-TW": [
+     "餐點",
+     "剖半",
+     "果核",
+     "籽"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "apple-peeled",
+   "path": "prop/apple-peeled.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "りんご（うさぎ切り）",
+    "en": "Apple bunny",
+    "ar": "تفاح على شكل أرنب",
+    "de": "Apfelhäschen",
+    "es": "Conejito de manzana",
+    "ko": "토끼 사과",
+    "pt-BR": "Coelhinho de maçã",
+    "zh-TW": "兔子蘋果"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "りんご",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "apple",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "تفاح",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Apfel",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "manzana",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "사과",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "maçã",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "蘋果",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "リンゴ",
+     "林檎",
+     "フルーツ",
+     "くだもの",
+     "うさぎ",
+     "お弁当",
+     "飾り切り"
+    ],
+    "en": [
+     "meal",
+     "apples",
+     "fruits",
+     "rabbit",
+     "bunny apple",
+     "lunch box"
+    ],
+    "ar": [
+     "أكل",
+     "تفاحة",
+     "فواكه",
+     "أرنب"
+    ],
+    "de": [
+     "Speise",
+     "Äpfel",
+     "Früchte",
+     "Hase",
+     "Brotdose"
+    ],
+    "es": [
+     "alimento",
+     "manzanas",
+     "frutas",
+     "lonchera"
+    ],
+    "ko": [
+     "먹거리",
+     "능금",
+     "토끼",
+     "도시락"
+    ],
+    "pt-BR": [
+     "alimento",
+     "maçãs",
+     "frutas",
+     "coelho",
+     "lancheira"
+    ],
+    "zh-TW": [
+     "餐點",
+     "兔子",
+     "便當"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "avocado",
+   "path": "prop/avocado.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "アボカド",
+    "en": "Avocado",
+    "ar": "أفوكادو",
+    "de": "Avocado",
+    "es": "Aguacate",
+    "ko": "아보카도",
+    "pt-BR": "Abacate",
+    "zh-TW": "酪梨"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "アボカド",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "avocado",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "أفوكادو",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Avocado",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "aguacate",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "아보카도",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "abacate",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "酪梨",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "あぼかど",
+     "フルーツ",
+     "くだもの",
+     "まるごと",
+     "皮"
+    ],
+    "en": [
+     "meal",
+     "avocados",
+     "fruits",
+     "whole avocado"
+    ],
+    "ar": [
+     "أكل",
+     "زبدية",
+     "فواكه",
+     "أفوكادو كاملة"
+    ],
+    "de": [
+     "Speise",
+     "Avocados",
+     "Früchte",
+     "ganze Avocado"
+    ],
+    "es": [
+     "alimento",
+     "palta",
+     "frutas",
+     "aguacate entero"
+    ],
+    "ko": [
+     "먹거리",
+     "통아보카도"
+    ],
+    "pt-BR": [
+     "alimento",
+     "abacates",
+     "frutas",
+     "abacate inteiro"
+    ],
+    "zh-TW": [
+     "餐點",
+     "整顆"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "avocado-half",
+   "path": "prop/avocado-half.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "アボカド（半分）",
+    "en": "Halved avocado",
+    "ar": "نصف أفوكادو",
+    "de": "Halbe Avocado",
+    "es": "Medio aguacate",
+    "ko": "반으로 자른 아보카도",
+    "pt-BR": "Meio abacate",
+    "zh-TW": "酪梨剖半"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "アボカド",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "avocado",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "أفوكادو",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Avocado",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "aguacate",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "아보카도",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "abacate",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "酪梨",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "あぼかど",
+     "フルーツ",
+     "くだもの",
+     "はんぶん",
+     "断面",
+     "たね"
+    ],
+    "en": [
+     "meal",
+     "avocados",
+     "fruits",
+     "half",
+     "pit",
+     "cross section"
+    ],
+    "ar": [
+     "أكل",
+     "زبدية",
+     "فواكه",
+     "نصف",
+     "نواة"
+    ],
+    "de": [
+     "Speise",
+     "Avocados",
+     "Früchte",
+     "Hälfte",
+     "Kern"
+    ],
+    "es": [
+     "alimento",
+     "palta",
+     "frutas",
+     "mitad"
+    ],
+    "ko": [
+     "먹거리"
+    ],
+    "pt-BR": [
+     "alimento",
+     "abacates",
+     "frutas",
+     "metade",
+     "caroço"
+    ],
+    "zh-TW": [
+     "餐點",
+     "半顆",
+     "果核"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "avocado-slice",
+   "path": "prop/avocado-slice.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "アボカド（薄切り）",
+    "en": "Avocado slices",
+    "ar": "شرائح أفوكادو",
+    "de": "Avocadospalten",
+    "es": "Láminas de aguacate",
+    "ko": "아보카도 슬라이스",
+    "pt-BR": "Fatias de abacate",
+    "zh-TW": "酪梨切片"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "アボカド",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "avocado",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "أفوكادو",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Avocado",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "aguacate",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "아보카도",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "abacate",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "酪梨",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "あぼかど",
+     "フルーツ",
+     "くだもの",
+     "うすぎり",
+     "スライス"
+    ],
+    "en": [
+     "meal",
+     "avocados",
+     "fruits",
+     "sliced"
+    ],
+    "ar": [
+     "أكل",
+     "زبدية",
+     "فواكه"
+    ],
+    "de": [
+     "Speise",
+     "Avocados",
+     "Früchte"
+    ],
+    "es": [
+     "alimento",
+     "palta",
+     "frutas",
+     "rebanadas"
+    ],
+    "ko": [
+     "먹거리",
+     "얇게 썬"
+    ],
+    "pt-BR": [
+     "alimento",
+     "abacates",
+     "frutas"
+    ],
+    "zh-TW": [
+     "餐點",
+     "薄片",
+     "切片"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "banana",
+   "path": "prop/banana.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "バナナ",
+    "en": "Banana",
+    "ar": "موز",
+    "de": "Banane",
+    "es": "Plátano",
+    "ko": "바나나",
+    "pt-BR": "Banana",
+    "zh-TW": "香蕉"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "バナナ",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "banana",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "موز",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Banane",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "plátano",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "바나나",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "banana",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "香蕉",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ばなな",
+     "フルーツ",
+     "くだもの",
+     "1本",
+     "いっぽん"
+    ],
+    "en": [
+     "meal",
+     "bananas",
+     "fruits",
+     "single banana"
+    ],
+    "ar": [
+     "أكل",
+     "فواكه",
+     "موزة واحدة"
+    ],
+    "de": [
+     "Speise",
+     "Bananen",
+     "Früchte",
+     "eine Banane"
+    ],
+    "es": [
+     "alimento",
+     "frutas"
+    ],
+    "ko": [
+     "먹거리",
+     "바나나 한 개"
+    ],
+    "pt-BR": [
+     "alimento",
+     "bananas",
+     "frutas",
+     "uma banana"
+    ],
+    "zh-TW": [
+     "餐點",
+     "一根香蕉"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "banana-bunch",
+   "path": "prop/banana-bunch.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "バナナ（房）",
+    "en": "Banana bunch",
+    "ar": "حزمة موز",
+    "de": "Bananenbüschel",
+    "es": "Racimo de plátanos",
+    "ko": "바나나 한 송이",
+    "pt-BR": "Cacho de bananas",
+    "zh-TW": "一串香蕉"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "バナナ",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "banana",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "موز",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Banane",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "plátano",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "바나나",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "banana",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "香蕉",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ばなな",
+     "フルーツ",
+     "くだもの",
+     "ふさ",
+     "一房"
+    ],
+    "en": [
+     "meal",
+     "bananas",
+     "fruits",
+     "bunch",
+     "hand of bananas"
+    ],
+    "ar": [
+     "أكل",
+     "فواكه",
+     "عنقود"
+    ],
+    "de": [
+     "Speise",
+     "Bananen",
+     "Früchte",
+     "Büschel"
+    ],
+    "es": [
+     "alimento",
+     "frutas",
+     "racimo",
+     "manojo"
+    ],
+    "ko": [
+     "먹거리"
+    ],
+    "pt-BR": [
+     "alimento",
+     "bananas",
+     "frutas",
+     "penca"
+    ],
+    "zh-TW": [
+     "餐點"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "banana-peeled",
+   "path": "prop/banana-peeled.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "バナナ（むいた）",
+    "en": "Peeled banana",
+    "ar": "موزة مقشرة",
+    "de": "Geschälte Banane",
+    "es": "Plátano pelado",
+    "ko": "껍질 깐 바나나",
+    "pt-BR": "Banana descascada",
+    "zh-TW": "剝皮香蕉"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "バナナ",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "banana",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "موز",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Banane",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "plátano",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "바나나",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "banana",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "香蕉",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ばなな",
+     "フルーツ",
+     "くだもの",
+     "かわむき",
+     "皮"
+    ],
+    "en": [
+     "meal",
+     "bananas",
+     "fruits",
+     "peel"
+    ],
+    "ar": [
+     "أكل",
+     "فواكه",
+     "قشر"
+    ],
+    "de": [
+     "Speise",
+     "Bananen",
+     "Früchte",
+     "offen"
+    ],
+    "es": [
+     "alimento",
+     "frutas",
+     "cáscara",
+     "abierto"
+    ],
+    "ko": [
+     "먹거리",
+     "껍질"
+    ],
+    "pt-BR": [
+     "alimento",
+     "bananas",
+     "frutas",
+     "casca"
+    ],
+    "zh-TW": [
+     "餐點",
+     "果皮",
+     "剝開"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "bare-tree",
    "path": "prop/bare-tree.json",
    "kind": "shape_composite",
@@ -840,6 +1810,381 @@
    "license": "CC0-1.0",
    "duration_ms": 5000,
    "fit": "cover"
+  },
+  {
+   "id": "blueberry",
+   "path": "prop/blueberry.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ブルーベリー",
+    "en": "Blueberries",
+    "ar": "توت أزرق",
+    "de": "Heidelbeeren",
+    "es": "Arándanos",
+    "ko": "블루베리",
+    "pt-BR": "Mirtilos",
+    "zh-TW": "藍莓"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "ブルーベリー",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "blueberry",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "توت أزرق",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Heidelbeere",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "arándano",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "블루베리",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "mirtilo",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "藍莓",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ぶるーべりー",
+     "ベリー",
+     "フルーツ",
+     "くだもの",
+     "つぶ",
+     "実"
+    ],
+    "en": [
+     "meal",
+     "berry",
+     "fruits",
+     "three berries"
+    ],
+    "ar": [
+     "أكل",
+     "فواكه",
+     "حبات"
+    ],
+    "de": [
+     "Speise",
+     "Blaubeere",
+     "Beeren",
+     "Früchte",
+     "drei Beeren"
+    ],
+    "es": [
+     "alimento",
+     "mora azul",
+     "frutas",
+     "bayas"
+    ],
+    "ko": [
+     "먹거리",
+     "베리",
+     "열매"
+    ],
+    "pt-BR": [
+     "alimento",
+     "frutas"
+    ],
+    "zh-TW": [
+     "餐點",
+     "果實"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "blueberry-bowl",
+   "path": "prop/blueberry-bowl.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ブルーベリー（器）",
+    "en": "Bowl of blueberries",
+    "ar": "وعاء توت أزرق",
+    "de": "Schale Heidelbeeren",
+    "es": "Cuenco de arándanos",
+    "ko": "블루베리 그릇",
+    "pt-BR": "Tigela de mirtilos",
+    "zh-TW": "藍莓碗"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "ブルーベリー",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "blueberry",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "توت أزرق",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Heidelbeere",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "arándano",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "블루베리",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "mirtilo",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "藍莓",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ぶるーべりー",
+     "ベリー",
+     "フルーツ",
+     "くだもの",
+     "うつわ",
+     "ボウル",
+     "朝食"
+    ],
+    "en": [
+     "meal",
+     "blueberries",
+     "berry",
+     "fruits",
+     "bowl",
+     "breakfast"
+    ],
+    "ar": [
+     "أكل",
+     "فواكه",
+     "وعاء"
+    ],
+    "de": [
+     "Speise",
+     "Blaubeere",
+     "Beeren",
+     "Früchte",
+     "Schüssel",
+     "Frühstück"
+    ],
+    "es": [
+     "alimento",
+     "arándanos",
+     "mora azul",
+     "frutas",
+     "bol",
+     "desayuno"
+    ],
+    "ko": [
+     "먹거리",
+     "베리"
+    ],
+    "pt-BR": [
+     "alimento",
+     "mirtilos",
+     "frutas",
+     "café da manhã"
+    ],
+    "zh-TW": [
+     "餐點",
+     "碗",
+     "早餐"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "blueberry-branch",
+   "path": "prop/blueberry-branch.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ブルーベリー（枝）",
+    "en": "Blueberry branch",
+    "ar": "غصن توت أزرق",
+    "de": "Heidelbeerzweig",
+    "es": "Rama de arándanos",
+    "ko": "블루베리 가지",
+    "pt-BR": "Galho de mirtilos",
+    "zh-TW": "藍莓枝"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "ブルーベリー",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "blueberry",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "توت أزرق",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Heidelbeere",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "arándano",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "블루베리",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "mirtilo",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "藍莓",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ぶるーべりー",
+     "ベリー",
+     "フルーツ",
+     "くだもの",
+     "えだ",
+     "葉",
+     "実り"
+    ],
+    "en": [
+     "meal",
+     "blueberries",
+     "berry",
+     "fruits",
+     "branch",
+     "leaves"
+    ],
+    "ar": [
+     "أكل",
+     "فواكه",
+     "غصن"
+    ],
+    "de": [
+     "Speise",
+     "Blaubeere",
+     "Beeren",
+     "Früchte",
+     "Zweig",
+     "Blätter"
+    ],
+    "es": [
+     "alimento",
+     "arándanos",
+     "mora azul",
+     "frutas",
+     "rama"
+    ],
+    "ko": [
+     "먹거리",
+     "베리",
+     "나뭇가지",
+     "잎"
+    ],
+    "pt-BR": [
+     "alimento",
+     "mirtilos",
+     "frutas",
+     "galho",
+     "folhas"
+    ],
+    "zh-TW": [
+     "餐點",
+     "樹枝",
+     "葉子"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
   },
   {
    "id": "blush-lines",
@@ -2335,6 +3680,120 @@
    "duration_ms": 5000
   },
   {
+   "id": "cherry",
+   "path": "prop/cherry.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "さくらんぼ",
+    "en": "Cherries",
+    "ar": "كرز",
+    "de": "Kirschen",
+    "es": "Cerezas",
+    "ko": "체리",
+    "pt-BR": "Cerejas",
+    "zh-TW": "櫻桃"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "さくらんぼ",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "cherry",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "كرز",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Kirsche",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "cereza",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "체리",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "cereja",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "櫻桃",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "サクランボ",
+     "桜桃",
+     "チェリー",
+     "フルーツ",
+     "くだもの",
+     "ふたつ"
+    ],
+    "en": [
+     "meal",
+     "fruits"
+    ],
+    "ar": [
+     "أكل",
+     "كريز",
+     "فواكه"
+    ],
+    "de": [
+     "Speise",
+     "Früchte",
+     "Kirschpaar"
+    ],
+    "es": [
+     "alimento",
+     "frutas"
+    ],
+    "ko": [
+     "먹거리",
+     "버찌",
+     "두 알"
+    ],
+    "pt-BR": [
+     "alimento",
+     "frutas",
+     "par"
+    ],
+    "zh-TW": [
+     "餐點",
+     "一對"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "cherry-blossom",
    "path": "prop/cherry-blossom.json",
    "kind": "shape_composite",
@@ -2461,6 +3920,256 @@
    },
    "author": "chronovis",
    "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "cherry-branch",
+   "path": "prop/cherry-branch.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "さくらんぼ（枝）",
+    "en": "Cherry branch",
+    "ar": "غصن كرز",
+    "de": "Kirschzweig",
+    "es": "Rama de cerezas",
+    "ko": "체리 가지",
+    "pt-BR": "Galho de cerejas",
+    "zh-TW": "櫻桃樹枝"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "さくらんぼ",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "cherry",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "كرز",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Kirsche",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "cereza",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "체리",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "cereja",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "櫻桃",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "サクランボ",
+     "桜桃",
+     "チェリー",
+     "フルーツ",
+     "くだもの",
+     "えだ",
+     "木",
+     "果樹"
+    ],
+    "en": [
+     "meal",
+     "cherries",
+     "fruits",
+     "branch",
+     "tree"
+    ],
+    "ar": [
+     "أكل",
+     "كريز",
+     "فواكه",
+     "شجرة"
+    ],
+    "de": [
+     "Speise",
+     "Kirschen",
+     "Früchte",
+     "Zweig",
+     "Baum"
+    ],
+    "es": [
+     "alimento",
+     "cerezas",
+     "frutas",
+     "rama",
+     "árbol"
+    ],
+    "ko": [
+     "먹거리",
+     "버찌",
+     "나뭇가지",
+     "과수"
+    ],
+    "pt-BR": [
+     "alimento",
+     "cerejas",
+     "frutas",
+     "galho",
+     "árvore"
+    ],
+    "zh-TW": [
+     "餐點",
+     "樹枝",
+     "果樹"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "cherry-single",
+   "path": "prop/cherry-single.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "さくらんぼ（1粒）",
+    "en": "Single cherry",
+    "ar": "حبة كرز",
+    "de": "Einzelne Kirsche",
+    "es": "Cereza suelta",
+    "ko": "체리 한 알",
+    "pt-BR": "Uma cereja",
+    "zh-TW": "一顆櫻桃"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "さくらんぼ",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "cherry",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "كرز",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Kirsche",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "cereza",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "체리",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "cereja",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "櫻桃",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "サクランボ",
+     "桜桃",
+     "チェリー",
+     "フルーツ",
+     "くだもの",
+     "ひとつぶ",
+     "トッピング"
+    ],
+    "en": [
+     "meal",
+     "cherries",
+     "fruits",
+     "one cherry",
+     "topping"
+    ],
+    "ar": [
+     "أكل",
+     "كريز",
+     "فواكه"
+    ],
+    "de": [
+     "Speise",
+     "Kirschen",
+     "Früchte",
+     "Deko-Kirsche"
+    ],
+    "es": [
+     "alimento",
+     "cerezas",
+     "frutas",
+     "guinda"
+    ],
+    "ko": [
+     "먹거리",
+     "버찌",
+     "토핑"
+    ],
+    "pt-BR": [
+     "alimento",
+     "cerejas",
+     "frutas"
+    ],
+    "zh-TW": [
+     "餐點",
+     "裝飾"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
    "license": "CC0-1.0",
    "duration_ms": 5000
   },
@@ -3082,6 +4791,402 @@
    "license": "CC0-1.0",
    "duration_ms": 5000,
    "fit": "cover"
+  },
+  {
+   "id": "coconut",
+   "path": "prop/coconut.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ココナッツ",
+    "en": "Coconut",
+    "ar": "جوز الهند",
+    "de": "Kokosnuss",
+    "es": "Coco",
+    "ko": "코코넛",
+    "pt-BR": "Coco",
+    "zh-TW": "椰子"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "ココナッツ",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "coconut",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "جوز الهند",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Kokosnuss",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "coco",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "코코넛",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "coco",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "椰子",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ココナツ",
+     "椰子",
+     "やし",
+     "フルーツ",
+     "くだもの",
+     "まるごと",
+     "南国"
+    ],
+    "en": [
+     "meal",
+     "coconuts",
+     "fruits",
+     "whole",
+     "tropical"
+    ],
+    "ar": [
+     "أكل",
+     "فواكه",
+     "استوائي"
+    ],
+    "de": [
+     "Speise",
+     "Kokos",
+     "Kokosnüsse",
+     "Früchte",
+     "tropisch"
+    ],
+    "es": [
+     "alimento",
+     "frutas",
+     "entero",
+     "tropical"
+    ],
+    "ko": [
+     "먹거리",
+     "야자열매",
+     "통코코넛",
+     "열대"
+    ],
+    "pt-BR": [
+     "alimento",
+     "frutas",
+     "inteiro",
+     "tropical"
+    ],
+    "zh-TW": [
+     "餐點",
+     "整顆",
+     "熱帶"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "coconut-drink",
+   "path": "prop/coconut-drink.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ココナッツドリンク",
+    "en": "Coconut drink",
+    "ar": "مشروب جوز الهند",
+    "de": "Kokosnussgetränk",
+    "es": "Bebida de coco",
+    "ko": "코코넛 음료",
+    "pt-BR": "Água de coco",
+    "zh-TW": "椰子水"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "ココナッツ",
+     "果物",
+     "食べ物",
+     "飲み物"
+    ],
+    "en": [
+     "prop",
+     "coconut",
+     "fruit",
+     "food",
+     "drink"
+    ],
+    "ar": [
+     "غرض",
+     "جوز الهند",
+     "فاكهة",
+     "طعام",
+     "مشروب"
+    ],
+    "de": [
+     "Requisite",
+     "Kokosnuss",
+     "Obst",
+     "Essen",
+     "Getränk"
+    ],
+    "es": [
+     "accesorio",
+     "coco",
+     "fruta",
+     "comida",
+     "bebida"
+    ],
+    "ko": [
+     "소품",
+     "코코넛",
+     "과일",
+     "음식",
+     "음료"
+    ],
+    "pt-BR": [
+     "objeto",
+     "coco",
+     "fruta",
+     "comida",
+     "bebida"
+    ],
+    "zh-TW": [
+     "道具",
+     "椰子",
+     "水果",
+     "食物",
+     "飲料"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ココナツ",
+     "椰子",
+     "やし",
+     "フルーツ",
+     "くだもの",
+     "ジュース",
+     "ストロー",
+     "のみもの",
+     "ドリンク"
+    ],
+    "en": [
+     "meal",
+     "coconuts",
+     "fruits",
+     "coconut water",
+     "straw",
+     "vacation",
+     "beverage"
+    ],
+    "ar": [
+     "أكل",
+     "فواكه",
+     "ماء جوز الهند",
+     "عطلة",
+     "مشروبات"
+    ],
+    "de": [
+     "Speise",
+     "Kokos",
+     "Kokosnüsse",
+     "Früchte",
+     "Kokoswasser",
+     "Urlaub",
+     "Trinken"
+    ],
+    "es": [
+     "alimento",
+     "frutas",
+     "agua de coco",
+     "vacaciones",
+     "bebidas"
+    ],
+    "ko": [
+     "먹거리",
+     "야자열매",
+     "코코넛 워터",
+     "휴가",
+     "마실거리"
+    ],
+    "pt-BR": [
+     "alimento",
+     "frutas",
+     "canudo",
+     "férias",
+     "bebidas"
+    ],
+    "zh-TW": [
+     "餐點",
+     "吸管",
+     "度假",
+     "飲品"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "coconut-half",
+   "path": "prop/coconut-half.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ココナッツ（半分）",
+    "en": "Halved coconut",
+    "ar": "نصف جوز هند",
+    "de": "Halbe Kokosnuss",
+    "es": "Medio coco",
+    "ko": "반으로 자른 코코넛",
+    "pt-BR": "Meio coco",
+    "zh-TW": "椰子剖半"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "ココナッツ",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "coconut",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "جوز الهند",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Kokosnuss",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "coco",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "코코넛",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "coco",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "椰子",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ココナツ",
+     "椰子",
+     "やし",
+     "フルーツ",
+     "くだもの",
+     "はんぶん",
+     "断面",
+     "果肉"
+    ],
+    "en": [
+     "meal",
+     "coconuts",
+     "fruits",
+     "half",
+     "coconut meat"
+    ],
+    "ar": [
+     "أكل",
+     "فواكه",
+     "نصف"
+    ],
+    "de": [
+     "Speise",
+     "Kokos",
+     "Kokosnüsse",
+     "Früchte",
+     "Hälfte",
+     "Fruchtfleisch"
+    ],
+    "es": [
+     "alimento",
+     "frutas",
+     "mitad",
+     "pulpa"
+    ],
+    "ko": [
+     "먹거리",
+     "야자열매",
+     "과육"
+    ],
+    "pt-BR": [
+     "alimento",
+     "frutas",
+     "metade",
+     "polpa"
+    ],
+    "zh-TW": [
+     "餐點",
+     "半顆",
+     "椰肉"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
   },
   {
    "id": "coffee",
@@ -4334,6 +6439,338 @@
    },
    "author": "chronovis",
    "created": "2026-12-28",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "eggplant",
+   "path": "prop/eggplant.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "なす",
+    "en": "Eggplant",
+    "ar": "باذنجان",
+    "de": "Aubergine",
+    "es": "Berenjena",
+    "ko": "가지",
+    "pt-BR": "Berinjela",
+    "zh-TW": "茄子"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "なす",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "eggplant",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "باذنجان",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Aubergine",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "berenjena",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "가지",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "berinjela",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "茄子",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ナス",
+     "茄子",
+     "野菜",
+     "やさい",
+     "1本",
+     "まるごと"
+    ],
+    "en": [
+     "meal",
+     "aubergine",
+     "vegetable"
+    ],
+    "ar": [
+     "أكل",
+     "خضار",
+     "باذنجانة"
+    ],
+    "de": [
+     "Speise",
+     "Gemüse",
+     "ganze Aubergine"
+    ],
+    "es": [
+     "alimento",
+     "verdura",
+     "berenjena entera"
+    ],
+    "ko": [
+     "먹거리",
+     "채소",
+     "야채",
+     "통가지"
+    ],
+    "pt-BR": [
+     "alimento",
+     "legume",
+     "berinjela inteira"
+    ],
+    "zh-TW": [
+     "餐點",
+     "蔬菜",
+     "整條"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "eggplant-cut",
+   "path": "prop/eggplant-cut.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "なす（切り口）",
+    "en": "Halved eggplant",
+    "ar": "نصف باذنجان",
+    "de": "Aubergine, halbiert",
+    "es": "Media berenjena",
+    "ko": "반으로 자른 가지",
+    "pt-BR": "Meia berinjela",
+    "zh-TW": "茄子剖面"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "なす",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "eggplant",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "باذنجان",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Aubergine",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "berenjena",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "가지",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "berinjela",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "茄子",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ナス",
+     "茄子",
+     "野菜",
+     "やさい",
+     "はんぶん",
+     "断面",
+     "たね"
+    ],
+    "en": [
+     "meal",
+     "aubergine",
+     "vegetable",
+     "cross section",
+     "seeds"
+    ],
+    "ar": [
+     "أكل",
+     "خضار",
+     "بذور"
+    ],
+    "de": [
+     "Speise",
+     "Gemüse",
+     "Querschnitt",
+     "Kerne"
+    ],
+    "es": [
+     "alimento",
+     "verdura",
+     "semillas"
+    ],
+    "ko": [
+     "먹거리",
+     "채소",
+     "야채",
+     "단면"
+    ],
+    "pt-BR": [
+     "alimento",
+     "legume",
+     "sementes"
+    ],
+    "zh-TW": [
+     "餐點",
+     "蔬菜",
+     "剖半",
+     "籽"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "eggplant-pair",
+   "path": "prop/eggplant-pair.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "なす（2本）",
+    "en": "Two eggplants",
+    "ar": "حبتا باذنجان",
+    "de": "Zwei Auberginen",
+    "es": "Dos berenjenas",
+    "ko": "가지 두 개",
+    "pt-BR": "Duas berinjelas",
+    "zh-TW": "兩條茄子"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "なす",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "eggplant",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "باذنجان",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Aubergine",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "berenjena",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "가지",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "berinjela",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "茄子",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ナス",
+     "茄子",
+     "野菜",
+     "やさい",
+     "2本"
+    ],
+    "en": [
+     "meal",
+     "aubergine",
+     "vegetable"
+    ],
+    "ar": [
+     "أكل",
+     "خضار"
+    ],
+    "de": [
+     "Speise",
+     "Gemüse",
+     "Paar"
+    ],
+    "es": [
+     "alimento",
+     "verdura"
+    ],
+    "ko": [
+     "먹거리",
+     "채소",
+     "야채",
+     "한 쌍"
+    ],
+    "pt-BR": [
+     "alimento",
+     "legume",
+     "par"
+    ],
+    "zh-TW": [
+     "餐點",
+     "蔬菜",
+     "一對"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
    "license": "CC0-1.0",
    "duration_ms": 5000
   },
@@ -6390,6 +8827,378 @@
    "duration_ms": 5000
   },
   {
+   "id": "grapes",
+   "path": "prop/grapes.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ぶどう",
+    "en": "Grapes",
+    "ar": "عنب",
+    "de": "Trauben",
+    "es": "Uvas",
+    "ko": "포도",
+    "pt-BR": "Uvas",
+    "zh-TW": "葡萄"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "ぶどう",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "grape",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "عنب",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Traube",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "uva",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "포도",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "uva",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "葡萄",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ブドウ",
+     "葡萄",
+     "グレープ",
+     "フルーツ",
+     "くだもの",
+     "ふさ",
+     "房"
+    ],
+    "en": [
+     "meal",
+     "fruits",
+     "bunch of grapes"
+    ],
+    "ar": [
+     "أكل",
+     "أعناب",
+     "فواكه",
+     "عنقود عنب"
+    ],
+    "de": [
+     "Speise",
+     "Weintraube",
+     "Weintrauben",
+     "Früchte",
+     "Rebe"
+    ],
+    "es": [
+     "alimento",
+     "frutas",
+     "racimo de uvas"
+    ],
+    "ko": [
+     "먹거리",
+     "포도송이"
+    ],
+    "pt-BR": [
+     "alimento",
+     "cacho de uva",
+     "frutas"
+    ],
+    "zh-TW": [
+     "餐點",
+     "一串葡萄"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "grapes-basket",
+   "path": "prop/grapes-basket.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ぶどう（かご）",
+    "en": "Grapes in a basket",
+    "ar": "عنب في سلة",
+    "de": "Trauben im Korb",
+    "es": "Uvas en cesta",
+    "ko": "바구니에 담긴 포도",
+    "pt-BR": "Uvas na cesta",
+    "zh-TW": "籃裝葡萄"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "ぶどう",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "grape",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "عنب",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Traube",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "uva",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "포도",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "uva",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "葡萄",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ブドウ",
+     "葡萄",
+     "グレープ",
+     "フルーツ",
+     "くだもの",
+     "かご",
+     "バスケット",
+     "収穫"
+    ],
+    "en": [
+     "meal",
+     "grapes",
+     "fruits",
+     "basket",
+     "harvest"
+    ],
+    "ar": [
+     "أكل",
+     "أعناب",
+     "فواكه",
+     "سلة",
+     "حصاد"
+    ],
+    "de": [
+     "Speise",
+     "Weintraube",
+     "Weintrauben",
+     "Früchte",
+     "Korb",
+     "Ernte"
+    ],
+    "es": [
+     "alimento",
+     "uvas",
+     "frutas",
+     "cesta",
+     "cosecha"
+    ],
+    "ko": [
+     "먹거리",
+     "포도송이",
+     "바구니",
+     "수확"
+    ],
+    "pt-BR": [
+     "alimento",
+     "uvas",
+     "cacho de uva",
+     "frutas",
+     "cesta",
+     "colheita"
+    ],
+    "zh-TW": [
+     "餐點",
+     "籃子",
+     "採收"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "grapes-single",
+   "path": "prop/grapes-single.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ぶどう（1粒）",
+    "en": "Single grape",
+    "ar": "حبة عنب",
+    "de": "Weinbeere",
+    "es": "Uva suelta",
+    "ko": "포도알",
+    "pt-BR": "Bago de uva",
+    "zh-TW": "一顆葡萄"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "ぶどう",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "grape",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "عنب",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Traube",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "uva",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "포도",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "uva",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "葡萄",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ブドウ",
+     "葡萄",
+     "グレープ",
+     "フルーツ",
+     "くだもの",
+     "ひとつぶ",
+     "つぶ"
+    ],
+    "en": [
+     "meal",
+     "grapes",
+     "fruits",
+     "grape berry"
+    ],
+    "ar": [
+     "أكل",
+     "أعناب",
+     "فواكه"
+    ],
+    "de": [
+     "Speise",
+     "Weintraube",
+     "Weintrauben",
+     "Früchte",
+     "Beere"
+    ],
+    "es": [
+     "alimento",
+     "uvas",
+     "frutas",
+     "grano de uva"
+    ],
+    "ko": [
+     "먹거리",
+     "포도송이"
+    ],
+    "pt-BR": [
+     "alimento",
+     "uvas",
+     "cacho de uva",
+     "frutas"
+    ],
+    "zh-TW": [
+     "餐點",
+     "葡萄粒"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "half-timbered-house",
    "path": "prop/half-timbered-house.json",
    "kind": "shape_composite",
@@ -7650,6 +10459,365 @@
    "duration_ms": 5000
   },
   {
+   "id": "kiwi",
+   "path": "prop/kiwi.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "キウイ",
+    "en": "Kiwi",
+    "ar": "كيوي",
+    "de": "Kiwi",
+    "es": "Kiwi",
+    "ko": "키위",
+    "pt-BR": "Kiwi",
+    "zh-TW": "奇異果"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "キウイ",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "kiwi",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "كيوي",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Kiwi",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "kiwi",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "키위",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "kiwi",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "奇異果",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "きうい",
+     "キウイフルーツ",
+     "フルーツ",
+     "くだもの",
+     "まるごと",
+     "皮"
+    ],
+    "en": [
+     "meal",
+     "kiwifruit",
+     "fruits",
+     "whole kiwi"
+    ],
+    "ar": [
+     "أكل",
+     "فواكه",
+     "كيوي كاملة"
+    ],
+    "de": [
+     "Speise",
+     "Kiwifrucht",
+     "Früchte",
+     "ganze Kiwi"
+    ],
+    "es": [
+     "alimento",
+     "frutas",
+     "kiwi entero"
+    ],
+    "ko": [
+     "먹거리",
+     "참다래",
+     "통키위"
+    ],
+    "pt-BR": [
+     "alimento",
+     "kiwis",
+     "frutas",
+     "kiwi inteiro"
+    ],
+    "zh-TW": [
+     "餐點",
+     "整顆"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "kiwi-half",
+   "path": "prop/kiwi-half.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "キウイ（半分）",
+    "en": "Halved kiwi",
+    "ar": "نصف كيوي",
+    "de": "Halbe Kiwi",
+    "es": "Medio kiwi",
+    "ko": "반으로 자른 키위",
+    "pt-BR": "Meio kiwi",
+    "zh-TW": "奇異果剖半"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "キウイ",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "kiwi",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "كيوي",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Kiwi",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "kiwi",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "키위",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "kiwi",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "奇異果",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "きうい",
+     "キウイフルーツ",
+     "フルーツ",
+     "くだもの",
+     "はんぶん"
+    ],
+    "en": [
+     "meal",
+     "kiwifruit",
+     "fruits",
+     "half"
+    ],
+    "ar": [
+     "أكل",
+     "فواكه",
+     "نصف"
+    ],
+    "de": [
+     "Speise",
+     "Kiwifrucht",
+     "Früchte",
+     "Hälfte"
+    ],
+    "es": [
+     "alimento",
+     "frutas",
+     "mitad"
+    ],
+    "ko": [
+     "먹거리",
+     "참다래"
+    ],
+    "pt-BR": [
+     "alimento",
+     "kiwis",
+     "frutas",
+     "metade"
+    ],
+    "zh-TW": [
+     "餐點",
+     "半顆"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "kiwi-slice",
+   "path": "prop/kiwi-slice.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "キウイ（輪切り）",
+    "en": "Kiwi slice",
+    "ar": "شريحة كيوي",
+    "de": "Kiwischeibe",
+    "es": "Rodaja de kiwi",
+    "ko": "키위 슬라이스",
+    "pt-BR": "Rodela de kiwi",
+    "zh-TW": "奇異果切片"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "キウイ",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "kiwi",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "كيوي",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Kiwi",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "kiwi",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "키위",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "kiwi",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "奇異果",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "きうい",
+     "キウイフルーツ",
+     "フルーツ",
+     "くだもの",
+     "わぎり",
+     "断面",
+     "たね"
+    ],
+    "en": [
+     "meal",
+     "kiwifruit",
+     "fruits",
+     "cross section",
+     "seeds"
+    ],
+    "ar": [
+     "أكل",
+     "فواكه",
+     "بذور"
+    ],
+    "de": [
+     "Speise",
+     "Kiwifrucht",
+     "Früchte",
+     "Querschnitt",
+     "Kerne"
+    ],
+    "es": [
+     "alimento",
+     "frutas",
+     "semillas"
+    ],
+    "ko": [
+     "먹거리",
+     "참다래",
+     "단면"
+    ],
+    "pt-BR": [
+     "alimento",
+     "kiwis",
+     "frutas",
+     "sementes"
+    ],
+    "zh-TW": [
+     "餐點",
+     "剖面",
+     "籽"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "koinobori",
    "path": "prop/koinobori.json",
    "kind": "shape_composite",
@@ -7768,6 +10936,381 @@
    },
    "author": "chronovis",
    "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "lemon",
+   "path": "prop/lemon.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "レモン",
+    "en": "Lemon",
+    "ar": "ليمون",
+    "de": "Zitrone",
+    "es": "Limón",
+    "ko": "레몬",
+    "pt-BR": "Limão-siciliano",
+    "zh-TW": "檸檬"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "レモン",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "lemon",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "ليمون",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Zitrone",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "limón",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "레몬",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "limão-siciliano",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "檸檬",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "れもん",
+     "檸檬",
+     "フルーツ",
+     "くだもの",
+     "まるごと",
+     "すっぱい"
+    ],
+    "en": [
+     "meal",
+     "citrus",
+     "lemons",
+     "fruits",
+     "whole",
+     "sour"
+    ],
+    "ar": [
+     "أكل",
+     "حمضيات",
+     "فواكه"
+    ],
+    "de": [
+     "Speise",
+     "Zitrus",
+     "Zitronen",
+     "Früchte",
+     "ganze Zitrone"
+    ],
+    "es": [
+     "alimento",
+     "cítrico",
+     "limones",
+     "frutas",
+     "entero"
+    ],
+    "ko": [
+     "먹거리",
+     "통레몬"
+    ],
+    "pt-BR": [
+     "alimento",
+     "cítrico",
+     "frutas",
+     "inteiro",
+     "azedo"
+    ],
+    "zh-TW": [
+     "餐點",
+     "黃檸檬",
+     "整顆"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "lemon-cut",
+   "path": "prop/lemon-cut.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "カットレモン",
+    "en": "Cut lemon",
+    "ar": "ليمون مقطع",
+    "de": "Geschnittene Zitrone",
+    "es": "Limón cortado",
+    "ko": "자른 레몬",
+    "pt-BR": "Limão-siciliano cortado",
+    "zh-TW": "切好的檸檬"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "レモン",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "lemon",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "ليمون",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Zitrone",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "limón",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "레몬",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "limão-siciliano",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "檸檬",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "れもん",
+     "檸檬",
+     "フルーツ",
+     "くだもの",
+     "はんげつ",
+     "半月切り",
+     "カット"
+    ],
+    "en": [
+     "meal",
+     "citrus",
+     "lemons",
+     "fruits",
+     "half slice",
+     "cut"
+    ],
+    "ar": [
+     "أكل",
+     "حمضيات",
+     "فواكه",
+     "قطعة"
+    ],
+    "de": [
+     "Speise",
+     "Zitrus",
+     "Zitronen",
+     "Früchte",
+     "Zitronenstück"
+    ],
+    "es": [
+     "alimento",
+     "cítrico",
+     "limones",
+     "frutas",
+     "trozo"
+    ],
+    "ko": [
+     "먹거리",
+     "레몬 조각"
+    ],
+    "pt-BR": [
+     "alimento",
+     "cítrico",
+     "frutas",
+     "pedaço"
+    ],
+    "zh-TW": [
+     "餐點",
+     "黃檸檬",
+     "切塊"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "lemon-slice",
+   "path": "prop/lemon-slice.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "レモン（輪切り）",
+    "en": "Lemon slice",
+    "ar": "شريحة ليمون",
+    "de": "Zitronenscheibe",
+    "es": "Rodaja de limón",
+    "ko": "레몬 슬라이스",
+    "pt-BR": "Rodela de limão-siciliano",
+    "zh-TW": "檸檬片"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "レモン",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "lemon",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "ليمون",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Zitrone",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "limón",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "레몬",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "limão-siciliano",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "檸檬",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "れもん",
+     "檸檬",
+     "フルーツ",
+     "くだもの",
+     "わぎり",
+     "断面",
+     "すっぱい"
+    ],
+    "en": [
+     "meal",
+     "citrus",
+     "lemons",
+     "fruits",
+     "cross section",
+     "sour"
+    ],
+    "ar": [
+     "أكل",
+     "حمضيات",
+     "فواكه"
+    ],
+    "de": [
+     "Speise",
+     "Zitrus",
+     "Zitronen",
+     "Früchte",
+     "Querschnitt"
+    ],
+    "es": [
+     "alimento",
+     "cítrico",
+     "limones",
+     "frutas"
+    ],
+    "ko": [
+     "먹거리",
+     "단면"
+    ],
+    "pt-BR": [
+     "alimento",
+     "cítrico",
+     "frutas",
+     "azedo"
+    ],
+    "zh-TW": [
+     "餐點",
+     "黃檸檬",
+     "剖面"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
    "license": "CC0-1.0",
    "duration_ms": 5000
   },
@@ -8905,6 +12448,387 @@
    "duration_ms": 5000
   },
   {
+   "id": "mango",
+   "path": "prop/mango.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "マンゴー",
+    "en": "Mango",
+    "ar": "مانجو",
+    "de": "Mango",
+    "es": "Mango",
+    "ko": "망고",
+    "pt-BR": "Manga",
+    "zh-TW": "芒果"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "マンゴー",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "mango",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "مانجو",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Mango",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "mango",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "망고",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "manga",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "芒果",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "まんごー",
+     "フルーツ",
+     "くだもの",
+     "まるごと",
+     "南国"
+    ],
+    "en": [
+     "meal",
+     "mangoes",
+     "mangos",
+     "fruits",
+     "whole",
+     "tropical"
+    ],
+    "ar": [
+     "أكل",
+     "مانغو",
+     "فواكه",
+     "استوائي"
+    ],
+    "de": [
+     "Speise",
+     "Mangos",
+     "Mangofrucht",
+     "Früchte",
+     "ganze Mango",
+     "tropisch"
+    ],
+    "es": [
+     "alimento",
+     "mangos",
+     "frutas",
+     "entero",
+     "tropical"
+    ],
+    "ko": [
+     "먹거리",
+     "애플망고",
+     "통망고",
+     "열대"
+    ],
+    "pt-BR": [
+     "alimento",
+     "mangas",
+     "frutas",
+     "inteira",
+     "tropical"
+    ],
+    "zh-TW": [
+     "餐點",
+     "檨仔",
+     "整顆",
+     "熱帶"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "mango-cut",
+   "path": "prop/mango-cut.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "マンゴー（さいの目）",
+    "en": "Diced mango",
+    "ar": "مكعبات مانجو",
+    "de": "Mangowürfel",
+    "es": "Mango en dados",
+    "ko": "깍둑썬 망고",
+    "pt-BR": "Manga em cubos",
+    "zh-TW": "芒果丁"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "マンゴー",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "mango",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "مانجو",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Mango",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "mango",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "망고",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "manga",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "芒果",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "まんごー",
+     "フルーツ",
+     "くだもの",
+     "さいのめ",
+     "花切り",
+     "カット"
+    ],
+    "en": [
+     "meal",
+     "mangoes",
+     "mangos",
+     "fruits",
+     "hedgehog cut",
+     "cubes"
+    ],
+    "ar": [
+     "أكل",
+     "مانغو",
+     "فواكه",
+     "مكعبات"
+    ],
+    "de": [
+     "Speise",
+     "Mangos",
+     "Mangofrucht",
+     "Früchte"
+    ],
+    "es": [
+     "alimento",
+     "mangos",
+     "frutas"
+    ],
+    "ko": [
+     "먹거리",
+     "애플망고",
+     "격자"
+    ],
+    "pt-BR": [
+     "alimento",
+     "mangas",
+     "frutas",
+     "cubos"
+    ],
+    "zh-TW": [
+     "餐點",
+     "檨仔",
+     "切丁"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "mango-half",
+   "path": "prop/mango-half.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "マンゴー（半分）",
+    "en": "Halved mango",
+    "ar": "نصف مانجو",
+    "de": "Halbe Mango",
+    "es": "Medio mango",
+    "ko": "반으로 자른 망고",
+    "pt-BR": "Meia manga",
+    "zh-TW": "芒果剖半"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "マンゴー",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "mango",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "مانجو",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Mango",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "mango",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "망고",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "manga",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "芒果",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "まんごー",
+     "フルーツ",
+     "くだもの",
+     "はんぶん",
+     "断面",
+     "たね"
+    ],
+    "en": [
+     "meal",
+     "mangoes",
+     "mangos",
+     "fruits",
+     "half",
+     "cross section"
+    ],
+    "ar": [
+     "أكل",
+     "مانغو",
+     "فواكه",
+     "نصف",
+     "نواة"
+    ],
+    "de": [
+     "Speise",
+     "Mangos",
+     "Mangofrucht",
+     "Früchte",
+     "Hälfte",
+     "Kern"
+    ],
+    "es": [
+     "alimento",
+     "mangos",
+     "frutas",
+     "mitad"
+    ],
+    "ko": [
+     "먹거리",
+     "애플망고",
+     "단면"
+    ],
+    "pt-BR": [
+     "alimento",
+     "mangas",
+     "frutas",
+     "metade",
+     "caroço"
+    ],
+    "zh-TW": [
+     "餐點",
+     "檨仔",
+     "半顆",
+     "果核"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "maple-leaf",
    "path": "prop/maple-leaf.json",
    "kind": "shape_composite",
@@ -9019,6 +12943,386 @@
    },
    "author": "chronovis",
    "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "melon",
+   "path": "prop/melon.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "メロン",
+    "en": "Melon",
+    "ar": "شمام",
+    "de": "Melone",
+    "es": "Melón",
+    "ko": "멜론",
+    "pt-BR": "Melão",
+    "zh-TW": "哈密瓜"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "メロン",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "melon",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "شمام",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Melone",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "melón",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "멜론",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "melão",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "哈密瓜",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "めろん",
+     "フルーツ",
+     "くだもの",
+     "まるごと"
+    ],
+    "en": [
+     "meal",
+     "cantaloupe",
+     "muskmelon",
+     "fruits",
+     "whole melon"
+    ],
+    "ar": [
+     "أكل",
+     "بطيخ أصفر",
+     "فواكه",
+     "شمامة"
+    ],
+    "de": [
+     "Speise",
+     "Honigmelone",
+     "Zuckermelone",
+     "Früchte",
+     "Netzmelone"
+    ],
+    "es": [
+     "alimento",
+     "frutas"
+    ],
+    "ko": [
+     "먹거리",
+     "머스크멜론",
+     "통멜론"
+    ],
+    "pt-BR": [
+     "alimento",
+     "melões",
+     "frutas",
+     "melão inteiro"
+    ],
+    "zh-TW": [
+     "餐點",
+     "香瓜",
+     "洋香瓜",
+     "網紋瓜"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "melon-cut",
+   "path": "prop/melon-cut.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "メロン（くし切り）",
+    "en": "Melon wedge",
+    "ar": "شريحة شمام",
+    "de": "Melonenspalte",
+    "es": "Tajada de melón",
+    "ko": "멜론 조각",
+    "pt-BR": "Fatia de melão",
+    "zh-TW": "哈密瓜切片"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "メロン",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "melon",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "شمام",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Melone",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "melón",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "멜론",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "melão",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "哈密瓜",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "めろん",
+     "フルーツ",
+     "くだもの",
+     "くしぎり",
+     "一切れ",
+     "カット"
+    ],
+    "en": [
+     "meal",
+     "cantaloupe",
+     "muskmelon",
+     "fruits",
+     "slice",
+     "cut"
+    ],
+    "ar": [
+     "أكل",
+     "بطيخ أصفر",
+     "فواكه",
+     "قطعة"
+    ],
+    "de": [
+     "Speise",
+     "Honigmelone",
+     "Zuckermelone",
+     "Früchte",
+     "Schnitz"
+    ],
+    "es": [
+     "alimento",
+     "frutas",
+     "rodaja",
+     "trozo"
+    ],
+    "ko": [
+     "먹거리",
+     "머스크멜론"
+    ],
+    "pt-BR": [
+     "alimento",
+     "melões",
+     "frutas",
+     "pedaço",
+     "gomo"
+    ],
+    "zh-TW": [
+     "餐點",
+     "香瓜",
+     "洋香瓜",
+     "一片"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "melon-half",
+   "path": "prop/melon-half.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "メロン（半分）",
+    "en": "Halved melon",
+    "ar": "نصف شمام",
+    "de": "Halbe Melone",
+    "es": "Medio melón",
+    "ko": "반으로 자른 멜론",
+    "pt-BR": "Meio melão",
+    "zh-TW": "哈密瓜剖半"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "メロン",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "melon",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "شمام",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Melone",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "melón",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "멜론",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "melão",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "哈密瓜",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "めろん",
+     "フルーツ",
+     "くだもの",
+     "はんぶん",
+     "断面",
+     "たね"
+    ],
+    "en": [
+     "meal",
+     "cantaloupe",
+     "muskmelon",
+     "fruits",
+     "half",
+     "cross section",
+     "seeds"
+    ],
+    "ar": [
+     "أكل",
+     "بطيخ أصفر",
+     "فواكه",
+     "نصف",
+     "بذور"
+    ],
+    "de": [
+     "Speise",
+     "Honigmelone",
+     "Zuckermelone",
+     "Früchte",
+     "Hälfte",
+     "Querschnitt",
+     "Kerne"
+    ],
+    "es": [
+     "alimento",
+     "frutas",
+     "mitad",
+     "semillas"
+    ],
+    "ko": [
+     "먹거리",
+     "머스크멜론",
+     "단면"
+    ],
+    "pt-BR": [
+     "alimento",
+     "melões",
+     "frutas",
+     "metade",
+     "sementes"
+    ],
+    "zh-TW": [
+     "餐點",
+     "香瓜",
+     "洋香瓜",
+     "半顆",
+     "剖面",
+     "籽"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
    "license": "CC0-1.0",
    "duration_ms": 5000
   },
@@ -10234,6 +14538,342 @@
    "duration_ms": 5000
   },
   {
+   "id": "olive",
+   "path": "prop/olive.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "オリーブ",
+    "en": "Olives",
+    "ar": "زيتون",
+    "de": "Oliven",
+    "es": "Aceitunas",
+    "ko": "올리브",
+    "pt-BR": "Azeitonas",
+    "zh-TW": "橄欖"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "オリーブ",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "olive",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "زيتون",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Olive",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "aceituna",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "올리브",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "azeitona",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "橄欖",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "おりーぶ",
+     "オリーブの実"
+    ],
+    "en": [
+     "meal",
+     "green olive",
+     "black olive"
+    ],
+    "ar": [
+     "أكل",
+     "زيتونة",
+     "زيتون أخضر",
+     "زيتون أسود"
+    ],
+    "de": [
+     "Speise",
+     "grüne Olive",
+     "schwarze Olive"
+    ],
+    "es": [
+     "alimento",
+     "oliva",
+     "aceituna verde",
+     "aceituna negra"
+    ],
+    "ko": [
+     "먹거리",
+     "그린 올리브",
+     "블랙 올리브"
+    ],
+    "pt-BR": [
+     "alimento",
+     "oliva",
+     "azeitona verde",
+     "azeitona preta"
+    ],
+    "zh-TW": [
+     "餐點",
+     "油橄欖",
+     "綠橄欖",
+     "黑橄欖"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "olive-branch",
+   "path": "prop/olive-branch.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "オリーブ（枝）",
+    "en": "Olive branch",
+    "ar": "غصن زيتون",
+    "de": "Olivenzweig",
+    "es": "Rama de olivo",
+    "ko": "올리브 가지",
+    "pt-BR": "Ramo de oliveira",
+    "zh-TW": "橄欖枝"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "オリーブ",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "olive",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "زيتون",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Olive",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "aceituna",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "올리브",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "azeitona",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "橄欖",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "おりーぶ",
+     "えだ",
+     "平和"
+    ],
+    "en": [
+     "meal",
+     "olives",
+     "branch",
+     "peace"
+    ],
+    "ar": [
+     "أكل",
+     "زيتونة"
+    ],
+    "de": [
+     "Speise",
+     "Oliven",
+     "Zweig",
+     "Frieden"
+    ],
+    "es": [
+     "alimento",
+     "oliva",
+     "aceitunas",
+     "olivo",
+     "paz"
+    ],
+    "ko": [
+     "먹거리",
+     "평화",
+     "나뭇가지"
+    ],
+    "pt-BR": [
+     "alimento",
+     "oliva",
+     "azeitonas",
+     "paz",
+     "galho"
+    ],
+    "zh-TW": [
+     "餐點",
+     "油橄欖",
+     "和平",
+     "樹枝"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "olive-oil",
+   "path": "prop/olive-oil.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "オリーブオイル",
+    "en": "Olive oil",
+    "ar": "زيت زيتون",
+    "de": "Olivenöl",
+    "es": "Aceite de oliva",
+    "ko": "올리브유",
+    "pt-BR": "Azeite de oliva",
+    "zh-TW": "橄欖油"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "オリーブ",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "olive",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "زيتون",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Olive",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "aceituna",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "올리브",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "azeitona",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "橄欖",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "おりーぶ",
+     "油",
+     "あぶら",
+     "調味料",
+     "瓶"
+    ],
+    "en": [
+     "meal",
+     "olives",
+     "oil",
+     "bottle",
+     "cooking"
+    ],
+    "ar": [
+     "أكل",
+     "زيتونة",
+     "زيت",
+     "زجاجة"
+    ],
+    "de": [
+     "Speise",
+     "Oliven",
+     "Öl"
+    ],
+    "es": [
+     "alimento",
+     "oliva",
+     "aceitunas",
+     "aceite",
+     "botella"
+    ],
+    "ko": [
+     "먹거리",
+     "기름"
+    ],
+    "pt-BR": [
+     "alimento",
+     "oliva",
+     "azeitonas",
+     "óleo",
+     "garrafa"
+    ],
+    "zh-TW": [
+     "餐點",
+     "油橄欖",
+     "油",
+     "瓶"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "onigiri",
    "path": "prop/onigiri.json",
    "kind": "shape_composite",
@@ -11194,6 +15834,642 @@
    "duration_ms": 5000
   },
   {
+   "id": "peach-branch",
+   "path": "prop/peach-branch.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "桃（枝つき）",
+    "en": "Peach on a branch",
+    "ar": "خوخ على الغصن",
+    "de": "Pfirsich am Zweig",
+    "es": "Melocotón en la rama",
+    "ko": "가지에 달린 복숭아",
+    "pt-BR": "Pêssego no galho",
+    "zh-TW": "枝上桃子"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "桃",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "peach",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "خوخ",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Pfirsich",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "melocotón",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "복숭아",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "pêssego",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "桃子",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "もも",
+     "モモ",
+     "ピーチ",
+     "フルーツ",
+     "くだもの",
+     "えだ",
+     "木",
+     "果樹"
+    ],
+    "en": [
+     "meal",
+     "peaches",
+     "fruits",
+     "branch",
+     "tree"
+    ],
+    "ar": [
+     "أكل",
+     "دراق",
+     "فواكه",
+     "غصن",
+     "شجرة"
+    ],
+    "de": [
+     "Speise",
+     "Pfirsiche",
+     "Früchte",
+     "Zweig",
+     "Baum"
+    ],
+    "es": [
+     "alimento",
+     "durazno",
+     "melocotones",
+     "frutas",
+     "rama",
+     "árbol"
+    ],
+    "ko": [
+     "먹거리",
+     "나뭇가지",
+     "과수"
+    ],
+    "pt-BR": [
+     "alimento",
+     "pêssegos",
+     "frutas",
+     "galho",
+     "árvore"
+    ],
+    "zh-TW": [
+     "餐點",
+     "水蜜桃",
+     "樹枝",
+     "果樹"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "peach-cut",
+   "path": "prop/peach-cut.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "桃（切り口）",
+    "en": "Halved peach",
+    "ar": "نصف خوخ",
+    "de": "Pfirsichhälfte",
+    "es": "Medio melocotón",
+    "ko": "반으로 자른 복숭아",
+    "pt-BR": "Meio pêssego",
+    "zh-TW": "桃子剖面"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "桃",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "peach",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "خوخ",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Pfirsich",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "melocotón",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "복숭아",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "pêssego",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "桃子",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "もも",
+     "モモ",
+     "ピーチ",
+     "フルーツ",
+     "くだもの",
+     "はんぶん",
+     "断面",
+     "たね"
+    ],
+    "en": [
+     "meal",
+     "peaches",
+     "fruits",
+     "cross section",
+     "pit"
+    ],
+    "ar": [
+     "أكل",
+     "دراق",
+     "فواكه",
+     "نواة"
+    ],
+    "de": [
+     "Speise",
+     "Pfirsiche",
+     "Früchte",
+     "Querschnitt"
+    ],
+    "es": [
+     "alimento",
+     "durazno",
+     "melocotones",
+     "frutas"
+    ],
+    "ko": [
+     "먹거리",
+     "단면"
+    ],
+    "pt-BR": [
+     "alimento",
+     "pêssegos",
+     "frutas",
+     "caroço"
+    ],
+    "zh-TW": [
+     "餐點",
+     "水蜜桃",
+     "剖半",
+     "果核"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "pear",
+   "path": "prop/pear.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "洋なし",
+    "en": "Pear",
+    "ar": "كمثرى",
+    "de": "Birne",
+    "es": "Pera",
+    "ko": "서양배",
+    "pt-BR": "Pera",
+    "zh-TW": "西洋梨"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "洋なし",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "pear",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "كمثرى",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Birne",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "pera",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "서양배",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "pera",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "西洋梨",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ようなし",
+     "洋梨",
+     "フルーツ",
+     "くだもの",
+     "まるごと",
+     "ラフランス"
+    ],
+    "en": [
+     "meal",
+     "pears",
+     "fruits",
+     "whole pear"
+    ],
+    "ar": [
+     "أكل",
+     "إجاص",
+     "فواكه",
+     "كمثرى كاملة"
+    ],
+    "de": [
+     "Speise",
+     "Birnen",
+     "Früchte",
+     "ganze Birne"
+    ],
+    "es": [
+     "alimento",
+     "peras",
+     "frutas",
+     "pera entera"
+    ],
+    "ko": [
+     "먹거리",
+     "통 서양배"
+    ],
+    "pt-BR": [
+     "alimento",
+     "peras",
+     "frutas",
+     "pera inteira"
+    ],
+    "zh-TW": [
+     "餐點",
+     "洋梨",
+     "整顆"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "pear-asian",
+   "path": "prop/pear-asian.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "和なし",
+    "en": "Nashi pear",
+    "ar": "إجاص آسيوي",
+    "de": "Nashi-Birne",
+    "es": "Pera asiática",
+    "ko": "배",
+    "pt-BR": "Pera asiática",
+    "zh-TW": "水梨"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "和なし",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "nashi-pear",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "إجاص آسيوي",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Nashi-Birne",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "pera asiática",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "배",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "pera asiática",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "水梨",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "わなし",
+     "梨",
+     "なし",
+     "フルーツ",
+     "くだもの",
+     "秋",
+     "日本"
+    ],
+    "en": [
+     "meal",
+     "nashi",
+     "pears",
+     "fruits",
+     "autumn",
+     "japanese"
+    ],
+    "ar": [
+     "أكل",
+     "فواكه",
+     "خريف"
+    ],
+    "de": [
+     "Speise",
+     "Nashi",
+     "asiatische Birne",
+     "Früchte",
+     "Herbst",
+     "japanisch"
+    ],
+    "es": [
+     "alimento",
+     "nashi",
+     "pera japonesa",
+     "frutas",
+     "otoño"
+    ],
+    "ko": [
+     "먹거리",
+     "한국배",
+     "가을"
+    ],
+    "pt-BR": [
+     "alimento",
+     "nashi",
+     "pera japonesa",
+     "frutas",
+     "outono"
+    ],
+    "zh-TW": [
+     "餐點",
+     "梨子",
+     "日本梨",
+     "秋天",
+     "日本"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "pear-cut",
+   "path": "prop/pear-cut.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "洋なし（切り口）",
+    "en": "Halved pear",
+    "ar": "نصف كمثرى",
+    "de": "Birnenhälfte",
+    "es": "Media pera",
+    "ko": "반으로 자른 서양배",
+    "pt-BR": "Meia pera",
+    "zh-TW": "西洋梨剖面"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "洋なし",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "pear",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "كمثرى",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Birne",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "pera",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "서양배",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "pera",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "西洋梨",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ようなし",
+     "洋梨",
+     "フルーツ",
+     "くだもの",
+     "はんぶん",
+     "断面",
+     "芯",
+     "たね"
+    ],
+    "en": [
+     "meal",
+     "pears",
+     "fruits",
+     "cross section",
+     "core",
+     "seeds"
+    ],
+    "ar": [
+     "أكل",
+     "إجاص",
+     "فواكه",
+     "بذور"
+    ],
+    "de": [
+     "Speise",
+     "Birnen",
+     "Früchte",
+     "Querschnitt",
+     "Kerne"
+    ],
+    "es": [
+     "alimento",
+     "peras",
+     "frutas",
+     "semillas"
+    ],
+    "ko": [
+     "먹거리",
+     "단면"
+    ],
+    "pt-BR": [
+     "alimento",
+     "peras",
+     "frutas",
+     "miolo",
+     "sementes"
+    ],
+    "zh-TW": [
+     "餐點",
+     "洋梨",
+     "剖半",
+     "果核",
+     "籽"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "penguin",
    "path": "character/penguin.json",
    "kind": "shape_composite",
@@ -11928,6 +17204,388 @@
    },
    "author": "chronovis",
    "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "pineapple",
+   "path": "prop/pineapple.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "パイナップル",
+    "en": "Pineapple",
+    "ar": "أناناس",
+    "de": "Ananas",
+    "es": "Piña",
+    "ko": "파인애플",
+    "pt-BR": "Abacaxi",
+    "zh-TW": "鳳梨"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "パイナップル",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "pineapple",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "أناناس",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Ananas",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "piña",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "파인애플",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "abacaxi",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "鳳梨",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ぱいなっぷる",
+     "パイン",
+     "フルーツ",
+     "くだもの",
+     "まるごと",
+     "南国"
+    ],
+    "en": [
+     "meal",
+     "ananas",
+     "pineapples",
+     "fruits",
+     "whole",
+     "tropical"
+    ],
+    "ar": [
+     "أكل",
+     "أنناس",
+     "فواكه",
+     "استوائي"
+    ],
+    "de": [
+     "Speise",
+     "Ananasfrucht",
+     "Früchte",
+     "ganze Ananas",
+     "tropisch"
+    ],
+    "es": [
+     "alimento",
+     "ananás",
+     "piñas",
+     "frutas",
+     "entera",
+     "tropical"
+    ],
+    "ko": [
+     "먹거리",
+     "통파인애플",
+     "열대"
+    ],
+    "pt-BR": [
+     "alimento",
+     "ananás",
+     "frutas",
+     "inteiro",
+     "tropical"
+    ],
+    "zh-TW": [
+     "餐點",
+     "旺來",
+     "整顆",
+     "熱帶"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "pineapple-cut",
+   "path": "prop/pineapple-cut.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "パイナップル（いちょう切り）",
+    "en": "Pineapple wedge",
+    "ar": "قطعة أناناس",
+    "de": "Ananasstück",
+    "es": "Triángulo de piña",
+    "ko": "부채꼴 파인애플 조각",
+    "pt-BR": "Pedaço de abacaxi",
+    "zh-TW": "鳳梨扇形切片"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "パイナップル",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "pineapple",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "أناناس",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Ananas",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "piña",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "파인애플",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "abacaxi",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "鳳梨",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ぱいなっぷる",
+     "パイン",
+     "フルーツ",
+     "くだもの",
+     "いちょうぎり",
+     "一切れ",
+     "カット"
+    ],
+    "en": [
+     "meal",
+     "ananas",
+     "pineapples",
+     "fruits",
+     "piece",
+     "cut"
+    ],
+    "ar": [
+     "أكل",
+     "أنناس",
+     "فواكه",
+     "مثلث"
+    ],
+    "de": [
+     "Speise",
+     "Ananasfrucht",
+     "Früchte"
+    ],
+    "es": [
+     "alimento",
+     "ananás",
+     "piñas",
+     "frutas",
+     "trozo",
+     "cuña"
+    ],
+    "ko": [
+     "먹거리",
+     "은행잎 썰기"
+    ],
+    "pt-BR": [
+     "alimento",
+     "ananás",
+     "frutas",
+     "fatia",
+     "triângulo"
+    ],
+    "zh-TW": [
+     "餐點",
+     "旺來",
+     "一片",
+     "切塊"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "pineapple-slice",
+   "path": "prop/pineapple-slice.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "パイナップル（輪切り）",
+    "en": "Pineapple ring",
+    "ar": "حلقة أناناس",
+    "de": "Ananasring",
+    "es": "Rodaja de piña",
+    "ko": "파인애플 링",
+    "pt-BR": "Rodela de abacaxi",
+    "zh-TW": "鳳梨圈"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "パイナップル",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "pineapple",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "أناناس",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Ananas",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "piña",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "파인애플",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "abacaxi",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "鳳梨",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ぱいなっぷる",
+     "パイン",
+     "フルーツ",
+     "くだもの",
+     "わぎり",
+     "缶詰"
+    ],
+    "en": [
+     "meal",
+     "ananas",
+     "pineapples",
+     "fruits",
+     "canned"
+    ],
+    "ar": [
+     "أكل",
+     "أنناس",
+     "فواكه",
+     "معلب"
+    ],
+    "de": [
+     "Speise",
+     "Ananasfrucht",
+     "Früchte",
+     "Dosenananas"
+    ],
+    "es": [
+     "alimento",
+     "ananás",
+     "piñas",
+     "frutas",
+     "aro",
+     "almíbar"
+    ],
+    "ko": [
+     "먹거리",
+     "슬라이스",
+     "통조림"
+    ],
+    "pt-BR": [
+     "alimento",
+     "ananás",
+     "frutas",
+     "em calda"
+    ],
+    "zh-TW": [
+     "餐點",
+     "旺來",
+     "切片",
+     "罐頭"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
    "license": "CC0-1.0",
    "duration_ms": 5000
   },
@@ -14900,6 +20558,388 @@
    "fit": "cover"
   },
   {
+   "id": "strawberry",
+   "path": "prop/strawberry.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "いちご",
+    "en": "Strawberry",
+    "ar": "فراولة",
+    "de": "Erdbeere",
+    "es": "Fresa",
+    "ko": "딸기",
+    "pt-BR": "Morango",
+    "zh-TW": "草莓"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "いちご",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "strawberry",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "فراولة",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Erdbeere",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "fresa",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "딸기",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "morango",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "草莓",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "イチゴ",
+     "苺",
+     "ストロベリー",
+     "フルーツ",
+     "くだもの",
+     "まるごと",
+     "へた"
+    ],
+    "en": [
+     "meal",
+     "strawberries",
+     "fruits",
+     "whole strawberry"
+    ],
+    "ar": [
+     "أكل",
+     "فريز",
+     "فواكه",
+     "حبة فراولة"
+    ],
+    "de": [
+     "Speise",
+     "Erdbeeren",
+     "Früchte",
+     "ganze Erdbeere"
+    ],
+    "es": [
+     "alimento",
+     "fresas",
+     "frutilla",
+     "frutas",
+     "fresa entera"
+    ],
+    "ko": [
+     "먹거리",
+     "스트로베리",
+     "통딸기"
+    ],
+    "pt-BR": [
+     "alimento",
+     "morangos",
+     "frutas",
+     "morango inteiro"
+    ],
+    "zh-TW": [
+     "餐點",
+     "整顆"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "strawberry-basket",
+   "path": "prop/strawberry-basket.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "いちご（かご）",
+    "en": "Strawberries in a basket",
+    "ar": "فراولة في سلة",
+    "de": "Erdbeeren im Korb",
+    "es": "Fresas en cesta",
+    "ko": "바구니에 담긴 딸기",
+    "pt-BR": "Morangos na cesta",
+    "zh-TW": "籃裝草莓"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "いちご",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "strawberry",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "فراولة",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Erdbeere",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "fresa",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "딸기",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "morango",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "草莓",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "イチゴ",
+     "苺",
+     "ストロベリー",
+     "フルーツ",
+     "くだもの",
+     "かご",
+     "いちご狩り"
+    ],
+    "en": [
+     "meal",
+     "strawberries",
+     "fruits",
+     "basket",
+     "strawberry picking"
+    ],
+    "ar": [
+     "أكل",
+     "فريز",
+     "فواكه",
+     "سلة",
+     "قطف"
+    ],
+    "de": [
+     "Speise",
+     "Erdbeeren",
+     "Früchte",
+     "Korb",
+     "Pflücken"
+    ],
+    "es": [
+     "alimento",
+     "fresas",
+     "frutilla",
+     "frutas",
+     "cesta"
+    ],
+    "ko": [
+     "먹거리",
+     "스트로베리",
+     "바구니",
+     "딸기 따기"
+    ],
+    "pt-BR": [
+     "alimento",
+     "morangos",
+     "frutas",
+     "cesta",
+     "colheita"
+    ],
+    "zh-TW": [
+     "餐點",
+     "籃子",
+     "採草莓"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "strawberry-choco",
+   "path": "prop/strawberry-choco.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "いちご（チョコがけ）",
+    "en": "Chocolate strawberry",
+    "ar": "فراولة بالشوكولاتة",
+    "de": "Schokoerdbeere",
+    "es": "Fresa con chocolate",
+    "ko": "초콜릿 딸기",
+    "pt-BR": "Morango com chocolate",
+    "zh-TW": "巧克力草莓"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "いちご",
+     "果物",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "strawberry",
+     "fruit",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "فراولة",
+     "فاكهة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Erdbeere",
+     "Obst",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "fresa",
+     "fruta",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "딸기",
+     "과일",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "morango",
+     "fruta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "草莓",
+     "水果",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "イチゴ",
+     "苺",
+     "ストロベリー",
+     "フルーツ",
+     "くだもの",
+     "チョコレート",
+     "バレンタイン",
+     "スイーツ"
+    ],
+    "en": [
+     "meal",
+     "strawberries",
+     "fruits",
+     "chocolate covered",
+     "valentine",
+     "dessert"
+    ],
+    "ar": [
+     "أكل",
+     "فريز",
+     "فواكه",
+     "شوكولاتة",
+     "حلوى"
+    ],
+    "de": [
+     "Speise",
+     "Erdbeeren",
+     "Früchte",
+     "Schokolade",
+     "Dessert"
+    ],
+    "es": [
+     "alimento",
+     "fresas",
+     "frutilla",
+     "frutas",
+     "postre"
+    ],
+    "ko": [
+     "먹거리",
+     "스트로베리",
+     "초코",
+     "디저트"
+    ],
+    "pt-BR": [
+     "alimento",
+     "morangos",
+     "frutas",
+     "sobremesa"
+    ],
+    "zh-TW": [
+     "餐點",
+     "沾巧克力",
+     "甜點"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "street-lamp",
    "path": "prop/street-lamp.json",
    "kind": "shape_composite",
@@ -15534,6 +21574,470 @@
    "duration_ms": 5000
   },
   {
+   "id": "tangerine",
+   "path": "prop/tangerine.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "みかん",
+    "en": "Tangerine",
+    "ar": "يوسفي",
+    "de": "Mandarine",
+    "es": "Mandarina",
+    "ko": "귤",
+    "pt-BR": "Tangerina",
+    "zh-TW": "橘子"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "みかん",
+     "果物",
+     "食べ物",
+     "季節",
+     "冬"
+    ],
+    "en": [
+     "prop",
+     "tangerine",
+     "fruit",
+     "food",
+     "season",
+     "winter"
+    ],
+    "ar": [
+     "غرض",
+     "يوسفي",
+     "فاكهة",
+     "طعام",
+     "موسم",
+     "شتاء"
+    ],
+    "de": [
+     "Requisite",
+     "Mandarine",
+     "Obst",
+     "Essen",
+     "Jahreszeit",
+     "Winter"
+    ],
+    "es": [
+     "accesorio",
+     "mandarina",
+     "fruta",
+     "comida",
+     "estación",
+     "invierno"
+    ],
+    "ko": [
+     "소품",
+     "귤",
+     "과일",
+     "음식",
+     "계절",
+     "겨울"
+    ],
+    "pt-BR": [
+     "objeto",
+     "tangerina",
+     "fruta",
+     "comida",
+     "estação",
+     "inverno"
+    ],
+    "zh-TW": [
+     "道具",
+     "橘子",
+     "水果",
+     "食物",
+     "季節",
+     "冬天"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ミカン",
+     "蜜柑",
+     "フルーツ",
+     "くだもの",
+     "まるごと",
+     "ふゆ",
+     "きせつ"
+    ],
+    "en": [
+     "meal",
+     "mandarin",
+     "clementine",
+     "satsuma",
+     "fruits",
+     "whole tangerine",
+     "wintertime"
+    ],
+    "ar": [
+     "أكل",
+     "مندرين",
+     "فواكه",
+     "كاملة",
+     "شتوي"
+    ],
+    "de": [
+     "Speise",
+     "Clementine",
+     "Satsuma",
+     "Früchte",
+     "ganze Mandarine",
+     "winterlich"
+    ],
+    "es": [
+     "alimento",
+     "clementina",
+     "mandarinas",
+     "frutas",
+     "entera",
+     "invernal"
+    ],
+    "ko": [
+     "먹거리",
+     "감귤",
+     "밀감",
+     "통귤",
+     "겨울철"
+    ],
+    "pt-BR": [
+     "alimento",
+     "mexerica",
+     "frutas",
+     "inteira",
+     "invernal"
+    ],
+    "zh-TW": [
+     "餐點",
+     "蜜柑",
+     "柑橘",
+     "整顆",
+     "冬日"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "tangerine-peeled",
+   "path": "prop/tangerine-peeled.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "みかん（むいた房）",
+    "en": "Peeled tangerine segments",
+    "ar": "فصوص يوسفي",
+    "de": "Mandarinenspalten",
+    "es": "Gajos de mandarina",
+    "ko": "귤 조각",
+    "pt-BR": "Gomos de tangerina",
+    "zh-TW": "橘瓣"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "みかん",
+     "果物",
+     "食べ物",
+     "季節",
+     "冬"
+    ],
+    "en": [
+     "prop",
+     "tangerine",
+     "fruit",
+     "food",
+     "season",
+     "winter"
+    ],
+    "ar": [
+     "غرض",
+     "يوسفي",
+     "فاكهة",
+     "طعام",
+     "موسم",
+     "شتاء"
+    ],
+    "de": [
+     "Requisite",
+     "Mandarine",
+     "Obst",
+     "Essen",
+     "Jahreszeit",
+     "Winter"
+    ],
+    "es": [
+     "accesorio",
+     "mandarina",
+     "fruta",
+     "comida",
+     "estación",
+     "invierno"
+    ],
+    "ko": [
+     "소품",
+     "귤",
+     "과일",
+     "음식",
+     "계절",
+     "겨울"
+    ],
+    "pt-BR": [
+     "objeto",
+     "tangerina",
+     "fruta",
+     "comida",
+     "estação",
+     "inverno"
+    ],
+    "zh-TW": [
+     "道具",
+     "橘子",
+     "水果",
+     "食物",
+     "季節",
+     "冬天"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ミカン",
+     "蜜柑",
+     "フルーツ",
+     "くだもの",
+     "ふさ",
+     "むき身",
+     "ふゆ",
+     "きせつ"
+    ],
+    "en": [
+     "meal",
+     "mandarin",
+     "clementine",
+     "satsuma",
+     "fruits",
+     "segments",
+     "peeled",
+     "wintertime"
+    ],
+    "ar": [
+     "أكل",
+     "مندرين",
+     "فواكه",
+     "فصوص",
+     "شتوي"
+    ],
+    "de": [
+     "Speise",
+     "Clementine",
+     "Satsuma",
+     "Früchte",
+     "geschält",
+     "winterlich"
+    ],
+    "es": [
+     "alimento",
+     "clementina",
+     "mandarinas",
+     "frutas",
+     "gajos",
+     "invernal"
+    ],
+    "ko": [
+     "먹거리",
+     "감귤",
+     "밀감",
+     "알맹이",
+     "깐 귤",
+     "겨울철"
+    ],
+    "pt-BR": [
+     "alimento",
+     "mexerica",
+     "frutas",
+     "gomos",
+     "descascada",
+     "invernal"
+    ],
+    "zh-TW": [
+     "餐點",
+     "蜜柑",
+     "柑橘",
+     "果瓣",
+     "剝皮",
+     "冬日"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "tangerine-slice",
+   "path": "prop/tangerine-slice.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "みかん（輪切り）",
+    "en": "Tangerine slice",
+    "ar": "شريحة يوسفي",
+    "de": "Mandarinenscheibe",
+    "es": "Rodaja de mandarina",
+    "ko": "귤 단면",
+    "pt-BR": "Rodela de tangerina",
+    "zh-TW": "橘子切片"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "みかん",
+     "果物",
+     "食べ物",
+     "季節",
+     "冬"
+    ],
+    "en": [
+     "prop",
+     "tangerine",
+     "fruit",
+     "food",
+     "season",
+     "winter"
+    ],
+    "ar": [
+     "غرض",
+     "يوسفي",
+     "فاكهة",
+     "طعام",
+     "موسم",
+     "شتاء"
+    ],
+    "de": [
+     "Requisite",
+     "Mandarine",
+     "Obst",
+     "Essen",
+     "Jahreszeit",
+     "Winter"
+    ],
+    "es": [
+     "accesorio",
+     "mandarina",
+     "fruta",
+     "comida",
+     "estación",
+     "invierno"
+    ],
+    "ko": [
+     "소품",
+     "귤",
+     "과일",
+     "음식",
+     "계절",
+     "겨울"
+    ],
+    "pt-BR": [
+     "objeto",
+     "tangerina",
+     "fruta",
+     "comida",
+     "estação",
+     "inverno"
+    ],
+    "zh-TW": [
+     "道具",
+     "橘子",
+     "水果",
+     "食物",
+     "季節",
+     "冬天"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ミカン",
+     "蜜柑",
+     "フルーツ",
+     "くだもの",
+     "わぎり",
+     "断面",
+     "ふゆ",
+     "きせつ"
+    ],
+    "en": [
+     "meal",
+     "mandarin",
+     "clementine",
+     "satsuma",
+     "fruits",
+     "cross section",
+     "round slice",
+     "wintertime"
+    ],
+    "ar": [
+     "أكل",
+     "مندرين",
+     "فواكه",
+     "شتوي"
+    ],
+    "de": [
+     "Speise",
+     "Clementine",
+     "Satsuma",
+     "Früchte",
+     "Querschnitt",
+     "winterlich"
+    ],
+    "es": [
+     "alimento",
+     "clementina",
+     "mandarinas",
+     "frutas",
+     "rodaja",
+     "invernal"
+    ],
+    "ko": [
+     "먹거리",
+     "감귤",
+     "밀감",
+     "단면",
+     "슬라이스",
+     "겨울철"
+    ],
+    "pt-BR": [
+     "alimento",
+     "mexerica",
+     "frutas",
+     "rodela",
+     "invernal"
+    ],
+    "zh-TW": [
+     "餐點",
+     "蜜柑",
+     "柑橘",
+     "剖面",
+     "圓片",
+     "冬日"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "thanksgiving-pie",
    "path": "prop/thanksgiving-pie.json",
    "kind": "shape_composite",
@@ -15682,6 +22186,352 @@
    },
    "author": "chronovis",
    "created": "2026-12-28",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "tomato",
+   "path": "prop/tomato.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "トマト",
+    "en": "Tomato",
+    "ar": "طماطم",
+    "de": "Tomate",
+    "es": "Tomate",
+    "ko": "토마토",
+    "pt-BR": "Tomate",
+    "zh-TW": "番茄"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "トマト",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "tomato",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "طماطم",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Tomate",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "tomate",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "토마토",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "tomate",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "番茄",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "とまと",
+     "野菜",
+     "やさい",
+     "まるごと",
+     "完熟"
+    ],
+    "en": [
+     "meal",
+     "tomatoes",
+     "vegetable",
+     "whole",
+     "ripe"
+    ],
+    "ar": [
+     "أكل",
+     "بندورة",
+     "خضار",
+     "ناضجة"
+    ],
+    "de": [
+     "Speise",
+     "Tomaten",
+     "Gemüse",
+     "reif"
+    ],
+    "es": [
+     "alimento",
+     "jitomate",
+     "verdura",
+     "entero"
+    ],
+    "ko": [
+     "먹거리",
+     "채소",
+     "야채",
+     "통토마토"
+    ],
+    "pt-BR": [
+     "alimento",
+     "legume",
+     "inteiro"
+    ],
+    "zh-TW": [
+     "餐點",
+     "蔬菜",
+     "整顆",
+     "成熟"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "tomato-cherry",
+   "path": "prop/tomato-cherry.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ミニトマト",
+    "en": "Cherry tomatoes",
+    "ar": "طماطم كرزية",
+    "de": "Kirschtomaten",
+    "es": "Tomates cherry",
+    "ko": "방울토마토",
+    "pt-BR": "Tomates-cereja",
+    "zh-TW": "小番茄"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "トマト",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "tomato",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "طماطم",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Tomate",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "tomate",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "토마토",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "tomate",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "番茄",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "とまと",
+     "野菜",
+     "やさい",
+     "プチトマト",
+     "房"
+    ],
+    "en": [
+     "meal",
+     "tomatoes",
+     "vegetable",
+     "vine tomatoes"
+    ],
+    "ar": [
+     "أكل",
+     "بندورة",
+     "خضار",
+     "عنقود"
+    ],
+    "de": [
+     "Speise",
+     "Tomaten",
+     "Gemüse",
+     "Rispentomaten"
+    ],
+    "es": [
+     "alimento",
+     "jitomate",
+     "verdura",
+     "tomatitos",
+     "ensalada"
+    ],
+    "ko": [
+     "먹거리",
+     "채소",
+     "야채",
+     "송이토마토",
+     "샐러드"
+    ],
+    "pt-BR": [
+     "alimento",
+     "legume",
+     "tomatinhos",
+     "salada"
+    ],
+    "zh-TW": [
+     "餐點",
+     "蔬菜",
+     "聖女番茄",
+     "串收番茄"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "tomato-slice",
+   "path": "prop/tomato-slice.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "トマト（輪切り）",
+    "en": "Tomato slice",
+    "ar": "شريحة طماطم",
+    "de": "Tomatenscheibe",
+    "es": "Rodaja de tomate",
+    "ko": "토마토 슬라이스",
+    "pt-BR": "Rodela de tomate",
+    "zh-TW": "番茄切片"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "トマト",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "tomato",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "طماطم",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Tomate",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "tomate",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "토마토",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "tomate",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "番茄",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "とまと",
+     "野菜",
+     "やさい",
+     "わぎり",
+     "断面"
+    ],
+    "en": [
+     "meal",
+     "tomatoes",
+     "vegetable",
+     "cross section"
+    ],
+    "ar": [
+     "أكل",
+     "بندورة",
+     "خضار"
+    ],
+    "de": [
+     "Speise",
+     "Tomaten",
+     "Gemüse",
+     "Querschnitt"
+    ],
+    "es": [
+     "alimento",
+     "jitomate",
+     "verdura",
+     "ensalada"
+    ],
+    "ko": [
+     "먹거리",
+     "채소",
+     "야채",
+     "단면",
+     "샐러드"
+    ],
+    "pt-BR": [
+     "alimento",
+     "legume",
+     "salada"
+    ],
+    "zh-TW": [
+     "餐點",
+     "蔬菜",
+     "剖面",
+     "沙拉"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
    "license": "CC0-1.0",
    "duration_ms": 5000
   },
@@ -16057,6 +22907,458 @@
    },
    "author": "chronovis",
    "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "watermelon",
+   "path": "prop/watermelon.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "すいか",
+    "en": "Watermelon",
+    "ar": "بطيخ",
+    "de": "Wassermelone",
+    "es": "Sandía",
+    "ko": "수박",
+    "pt-BR": "Melancia",
+    "zh-TW": "西瓜"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "すいか",
+     "果物",
+     "食べ物",
+     "季節",
+     "夏"
+    ],
+    "en": [
+     "prop",
+     "watermelon",
+     "fruit",
+     "food",
+     "season",
+     "summer"
+    ],
+    "ar": [
+     "غرض",
+     "بطيخ",
+     "فاكهة",
+     "طعام",
+     "موسم",
+     "صيف"
+    ],
+    "de": [
+     "Requisite",
+     "Wassermelone",
+     "Obst",
+     "Essen",
+     "Jahreszeit",
+     "Sommer"
+    ],
+    "es": [
+     "accesorio",
+     "sandía",
+     "fruta",
+     "comida",
+     "estación",
+     "verano"
+    ],
+    "ko": [
+     "소품",
+     "수박",
+     "과일",
+     "음식",
+     "계절",
+     "여름"
+    ],
+    "pt-BR": [
+     "objeto",
+     "melancia",
+     "fruta",
+     "comida",
+     "estação",
+     "verão"
+    ],
+    "zh-TW": [
+     "道具",
+     "西瓜",
+     "水果",
+     "食物",
+     "季節",
+     "夏天"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "スイカ",
+     "西瓜",
+     "フルーツ",
+     "くだもの",
+     "まるごと",
+     "しま模様",
+     "なつ",
+     "きせつ"
+    ],
+    "en": [
+     "meal",
+     "fruits",
+     "whole",
+     "stripes",
+     "summertime"
+    ],
+    "ar": [
+     "أكل",
+     "دلاع",
+     "حبحب",
+     "فواكه",
+     "كاملة",
+     "صيفي"
+    ],
+    "de": [
+     "Speise",
+     "Wassermelonen",
+     "Früchte",
+     "Streifen",
+     "sommerlich"
+    ],
+    "es": [
+     "alimento",
+     "sandías",
+     "frutas",
+     "entera",
+     "rayas",
+     "veraniego"
+    ],
+    "ko": [
+     "먹거리",
+     "통수박",
+     "줄무늬",
+     "여름철"
+    ],
+    "pt-BR": [
+     "alimento",
+     "melancias",
+     "frutas",
+     "inteira",
+     "listras"
+    ],
+    "zh-TW": [
+     "餐點",
+     "整顆",
+     "條紋",
+     "夏日"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "watermelon-half",
+   "path": "prop/watermelon-half.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "すいか（半分）",
+    "en": "Halved watermelon",
+    "ar": "نصف بطيخة",
+    "de": "Halbe Wassermelone",
+    "es": "Media sandía",
+    "ko": "반으로 자른 수박",
+    "pt-BR": "Meia melancia",
+    "zh-TW": "西瓜剖半"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "すいか",
+     "果物",
+     "食べ物",
+     "季節",
+     "夏"
+    ],
+    "en": [
+     "prop",
+     "watermelon",
+     "fruit",
+     "food",
+     "season",
+     "summer"
+    ],
+    "ar": [
+     "غرض",
+     "بطيخ",
+     "فاكهة",
+     "طعام",
+     "موسم",
+     "صيف"
+    ],
+    "de": [
+     "Requisite",
+     "Wassermelone",
+     "Obst",
+     "Essen",
+     "Jahreszeit",
+     "Sommer"
+    ],
+    "es": [
+     "accesorio",
+     "sandía",
+     "fruta",
+     "comida",
+     "estación",
+     "verano"
+    ],
+    "ko": [
+     "소품",
+     "수박",
+     "과일",
+     "음식",
+     "계절",
+     "여름"
+    ],
+    "pt-BR": [
+     "objeto",
+     "melancia",
+     "fruta",
+     "comida",
+     "estação",
+     "verão"
+    ],
+    "zh-TW": [
+     "道具",
+     "西瓜",
+     "水果",
+     "食物",
+     "季節",
+     "夏天"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "スイカ",
+     "西瓜",
+     "フルーツ",
+     "くだもの",
+     "はんぶん",
+     "断面",
+     "たね",
+     "なつ",
+     "きせつ"
+    ],
+    "en": [
+     "meal",
+     "fruits",
+     "half",
+     "cross section",
+     "seeds",
+     "summertime"
+    ],
+    "ar": [
+     "أكل",
+     "دلاع",
+     "حبحب",
+     "فواكه",
+     "نصف",
+     "بذور",
+     "صيفي"
+    ],
+    "de": [
+     "Speise",
+     "Wassermelonen",
+     "Früchte",
+     "Hälfte",
+     "Querschnitt",
+     "Kerne",
+     "sommerlich"
+    ],
+    "es": [
+     "alimento",
+     "sandías",
+     "frutas",
+     "mitad",
+     "semillas",
+     "veraniego"
+    ],
+    "ko": [
+     "먹거리",
+     "단면",
+     "여름철"
+    ],
+    "pt-BR": [
+     "alimento",
+     "melancias",
+     "frutas",
+     "metade",
+     "sementes"
+    ],
+    "zh-TW": [
+     "餐點",
+     "半顆",
+     "剖面",
+     "籽",
+     "夏日"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "watermelon-slice",
+   "path": "prop/watermelon-slice.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "すいか（三角切り）",
+    "en": "Watermelon slice",
+    "ar": "شريحة بطيخ",
+    "de": "Wassermelonenstück",
+    "es": "Triángulo de sandía",
+    "ko": "수박 조각",
+    "pt-BR": "Fatia de melancia",
+    "zh-TW": "西瓜切片"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "すいか",
+     "果物",
+     "食べ物",
+     "季節",
+     "夏"
+    ],
+    "en": [
+     "prop",
+     "watermelon",
+     "fruit",
+     "food",
+     "season",
+     "summer"
+    ],
+    "ar": [
+     "غرض",
+     "بطيخ",
+     "فاكهة",
+     "طعام",
+     "موسم",
+     "صيف"
+    ],
+    "de": [
+     "Requisite",
+     "Wassermelone",
+     "Obst",
+     "Essen",
+     "Jahreszeit",
+     "Sommer"
+    ],
+    "es": [
+     "accesorio",
+     "sandía",
+     "fruta",
+     "comida",
+     "estación",
+     "verano"
+    ],
+    "ko": [
+     "소품",
+     "수박",
+     "과일",
+     "음식",
+     "계절",
+     "여름"
+    ],
+    "pt-BR": [
+     "objeto",
+     "melancia",
+     "fruta",
+     "comida",
+     "estação",
+     "verão"
+    ],
+    "zh-TW": [
+     "道具",
+     "西瓜",
+     "水果",
+     "食物",
+     "季節",
+     "夏天"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "スイカ",
+     "西瓜",
+     "フルーツ",
+     "くだもの",
+     "三角",
+     "一切れ",
+     "カット",
+     "なつ",
+     "きせつ"
+    ],
+    "en": [
+     "meal",
+     "fruits",
+     "wedge",
+     "triangle",
+     "summertime"
+    ],
+    "ar": [
+     "أكل",
+     "دلاع",
+     "حبحب",
+     "فواكه",
+     "مثلث",
+     "صيفي"
+    ],
+    "de": [
+     "Speise",
+     "Wassermelonen",
+     "Früchte",
+     "Dreieck",
+     "sommerlich"
+    ],
+    "es": [
+     "alimento",
+     "sandías",
+     "frutas",
+     "rodaja",
+     "triángulo",
+     "veraniego"
+    ],
+    "ko": [
+     "먹거리",
+     "삼각",
+     "여름철"
+    ],
+    "pt-BR": [
+     "alimento",
+     "melancias",
+     "frutas",
+     "triângulo",
+     "pedaço"
+    ],
+    "zh-TW": [
+     "餐點",
+     "三角",
+     "一片",
+     "夏日"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2026-12-30",
    "license": "CC0-1.0",
    "duration_ms": 5000
   },

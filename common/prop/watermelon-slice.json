@@ -1,0 +1,320 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "watermelon-slice",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "すいか（三角切り）",
+  "en": "Watermelon slice",
+  "ar": "شريحة بطيخ",
+  "de": "Wassermelonenstück",
+  "es": "Triángulo de sandía",
+  "ko": "수박 조각",
+  "pt-BR": "Fatia de melancia",
+  "zh-TW": "西瓜切片"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "すいか",
+   "果物",
+   "食べ物",
+   "季節",
+   "夏"
+  ],
+  "en": [
+   "prop",
+   "watermelon",
+   "fruit",
+   "food",
+   "season",
+   "summer"
+  ],
+  "ar": [
+   "غرض",
+   "بطيخ",
+   "فاكهة",
+   "طعام",
+   "موسم",
+   "صيف"
+  ],
+  "de": [
+   "Requisite",
+   "Wassermelone",
+   "Obst",
+   "Essen",
+   "Jahreszeit",
+   "Sommer"
+  ],
+  "es": [
+   "accesorio",
+   "sandía",
+   "fruta",
+   "comida",
+   "estación",
+   "verano"
+  ],
+  "ko": [
+   "소품",
+   "수박",
+   "과일",
+   "음식",
+   "계절",
+   "여름"
+  ],
+  "pt-BR": [
+   "objeto",
+   "melancia",
+   "fruta",
+   "comida",
+   "estação",
+   "verão"
+  ],
+  "zh-TW": [
+   "道具",
+   "西瓜",
+   "水果",
+   "食物",
+   "季節",
+   "夏天"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "スイカ",
+   "西瓜",
+   "フルーツ",
+   "くだもの",
+   "三角",
+   "一切れ",
+   "カット",
+   "なつ",
+   "きせつ"
+  ],
+  "en": [
+   "meal",
+   "fruits",
+   "wedge",
+   "triangle",
+   "summertime"
+  ],
+  "ar": [
+   "أكل",
+   "دلاع",
+   "حبحب",
+   "فواكه",
+   "مثلث",
+   "صيفي"
+  ],
+  "de": [
+   "Speise",
+   "Wassermelonen",
+   "Früchte",
+   "Dreieck",
+   "sommerlich"
+  ],
+  "es": [
+   "alimento",
+   "sandías",
+   "frutas",
+   "rodaja",
+   "triángulo",
+   "veraniego"
+  ],
+  "ko": [
+   "먹거리",
+   "삼각",
+   "여름철"
+  ],
+  "pt-BR": [
+   "alimento",
+   "melancias",
+   "frutas",
+   "triângulo",
+   "pedaço"
+  ],
+  "zh-TW": [
+   "餐點",
+   "三角",
+   "一片",
+   "夏日"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-30",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 46,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        80
+       ],
+       [
+        920,
+        790
+       ],
+       [
+        80,
+        790,
+        -330
+       ]
+      ],
+      "color": "#2f8a3a",
+      "stroke": {
+       "color": "#14502a",
+       "width": 3
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        80
+       ],
+       [
+        885,
+        732
+       ],
+       [
+        115,
+        732,
+        -320
+       ]
+      ],
+      "color": "#f3f6d8",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        80
+       ],
+       [
+        850,
+        672
+       ],
+       [
+        150,
+        672,
+        -300
+       ]
+      ],
+      "stroke": {
+       "color": "#c92a36",
+       "width": 2
+      },
+      "fill": {
+       "from": "#ff6b6f",
+       "to": "#e22d3c",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 30,
+      "size_percent": 4,
+      "color": "#241a14",
+      "stroke": false,
+      "aspect": 0.65,
+      "rotation_deg": 0
+     },
+     {
+      "shape_id": "circle",
+      "cx": 40,
+      "cy": 46,
+      "size_percent": 4,
+      "color": "#241a14",
+      "stroke": false,
+      "aspect": 0.65,
+      "rotation_deg": 25
+     },
+     {
+      "shape_id": "circle",
+      "cx": 60,
+      "cy": 46,
+      "size_percent": 4,
+      "color": "#241a14",
+      "stroke": false,
+      "aspect": 0.65,
+      "rotation_deg": -25
+     },
+     {
+      "shape_id": "circle",
+      "cx": 32,
+      "cy": 62,
+      "size_percent": 4,
+      "color": "#241a14",
+      "stroke": false,
+      "aspect": 0.65,
+      "rotation_deg": 30
+     },
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 60,
+      "size_percent": 4,
+      "color": "#241a14",
+      "stroke": false,
+      "aspect": 0.65,
+      "rotation_deg": 0
+     },
+     {
+      "shape_id": "circle",
+      "cx": 68,
+      "cy": 62,
+      "size_percent": 4,
+      "color": "#241a14",
+      "stroke": false,
+      "aspect": 0.65,
+      "rotation_deg": -30
+     },
+     {
+      "shape_id": "circle",
+      "cx": 42,
+      "cy": 72,
+      "size_percent": 4,
+      "color": "#241a14",
+      "stroke": false,
+      "aspect": 0.65,
+      "rotation_deg": 10
+     },
+     {
+      "shape_id": "circle",
+      "cx": 58,
+      "cy": 72,
+      "size_percent": 4,
+      "color": "#241a14",
+      "stroke": false,
+      "aspect": 0.65,
+      "rotation_deg": -10
+     }
+    ]
+   }
+  ]
+ }
+}

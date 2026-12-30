@@ -1,0 +1,419 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "tangerine",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "みかん",
+  "en": "Tangerine",
+  "ar": "يوسفي",
+  "de": "Mandarine",
+  "es": "Mandarina",
+  "ko": "귤",
+  "pt-BR": "Tangerina",
+  "zh-TW": "橘子"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "みかん",
+   "果物",
+   "食べ物",
+   "季節",
+   "冬"
+  ],
+  "en": [
+   "prop",
+   "tangerine",
+   "fruit",
+   "food",
+   "season",
+   "winter"
+  ],
+  "ar": [
+   "غرض",
+   "يوسفي",
+   "فاكهة",
+   "طعام",
+   "موسم",
+   "شتاء"
+  ],
+  "de": [
+   "Requisite",
+   "Mandarine",
+   "Obst",
+   "Essen",
+   "Jahreszeit",
+   "Winter"
+  ],
+  "es": [
+   "accesorio",
+   "mandarina",
+   "fruta",
+   "comida",
+   "estación",
+   "invierno"
+  ],
+  "ko": [
+   "소품",
+   "귤",
+   "과일",
+   "음식",
+   "계절",
+   "겨울"
+  ],
+  "pt-BR": [
+   "objeto",
+   "tangerina",
+   "fruta",
+   "comida",
+   "estação",
+   "inverno"
+  ],
+  "zh-TW": [
+   "道具",
+   "橘子",
+   "水果",
+   "食物",
+   "季節",
+   "冬天"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "ミカン",
+   "蜜柑",
+   "フルーツ",
+   "くだもの",
+   "まるごと",
+   "ふゆ",
+   "きせつ"
+  ],
+  "en": [
+   "meal",
+   "mandarin",
+   "clementine",
+   "satsuma",
+   "fruits",
+   "whole tangerine",
+   "wintertime"
+  ],
+  "ar": [
+   "أكل",
+   "مندرين",
+   "فواكه",
+   "كاملة",
+   "شتوي"
+  ],
+  "de": [
+   "Speise",
+   "Clementine",
+   "Satsuma",
+   "Früchte",
+   "ganze Mandarine",
+   "winterlich"
+  ],
+  "es": [
+   "alimento",
+   "clementina",
+   "mandarinas",
+   "frutas",
+   "entera",
+   "invernal"
+  ],
+  "ko": [
+   "먹거리",
+   "감귤",
+   "밀감",
+   "통귤",
+   "겨울철"
+  ],
+  "pt-BR": [
+   "alimento",
+   "mexerica",
+   "frutas",
+   "inteira",
+   "invernal"
+  ],
+  "zh-TW": [
+   "餐點",
+   "蜜柑",
+   "柑橘",
+   "整顆",
+   "冬日"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-30",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 40,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        920,
+        560
+       ],
+       [
+        864,
+        738
+       ],
+       [
+        710,
+        867
+       ],
+       [
+        500,
+        915
+       ],
+       [
+        290,
+        867
+       ],
+       [
+        136,
+        738
+       ],
+       [
+        80,
+        560
+       ],
+       [
+        136,
+        383
+       ],
+       [
+        290,
+        253
+       ],
+       [
+        500,
+        205
+       ],
+       [
+        710,
+        253
+       ],
+       [
+        864,
+        382
+       ]
+      ],
+      "stroke": {
+       "color": "#b85a06",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#ffb43a",
+       "to": "#f07f10",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 30,
+      "cy": 58,
+      "size_percent": 2,
+      "color": "#c96a08",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 38,
+      "cy": 70,
+      "size_percent": 2,
+      "color": "#c96a08",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 62,
+      "cy": 72,
+      "size_percent": 2,
+      "color": "#c96a08",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 70,
+      "cy": 56,
+      "size_percent": 2,
+      "color": "#c96a08",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 80,
+      "size_percent": 2,
+      "color": "#c96a08",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 58,
+      "cy": 46,
+      "size_percent": 2,
+      "color": "#c96a08",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 34,
+      "cy": 45,
+      "size_percent": 2,
+      "color": "#c96a08",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        369,
+        380
+       ],
+       [
+        367,
+        422
+       ],
+       [
+        325,
+        463
+       ],
+       [
+        269,
+        479
+       ],
+       [
+        231,
+        460
+       ],
+       [
+        233,
+        418
+       ],
+       [
+        275,
+        377
+       ],
+       [
+        331,
+        361
+       ]
+      ],
+      "color": "#ffffff",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.5
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        235
+       ],
+       [
+        529,
+        106
+       ],
+       [
+        643,
+        81
+       ],
+       [
+        745,
+        121
+       ],
+       [
+        709,
+        224
+       ],
+       [
+        618,
+        296
+       ]
+      ],
+      "color": "#4faa48",
+      "stroke": {
+       "color": "#2b6e2a",
+       "width": 2
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        235
+       ],
+       [
+        701,
+        141
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#2b6e2a",
+       "width": 1
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        255
+       ],
+       [
+        500,
+        180
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#5f7a22",
+       "width": 10
+      },
+      "smooth": true
+     }
+    ]
+   }
+  ]
+ }
+}

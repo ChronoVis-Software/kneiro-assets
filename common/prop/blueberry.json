@@ -1,0 +1,330 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "blueberry",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "ブルーベリー",
+  "en": "Blueberries",
+  "ar": "توت أزرق",
+  "de": "Heidelbeeren",
+  "es": "Arándanos",
+  "ko": "블루베리",
+  "pt-BR": "Mirtilos",
+  "zh-TW": "藍莓"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "ブルーベリー",
+   "果物",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "blueberry",
+   "fruit",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "توت أزرق",
+   "فاكهة",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Heidelbeere",
+   "Obst",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "arándano",
+   "fruta",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "블루베리",
+   "과일",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "mirtilo",
+   "fruta",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "藍莓",
+   "水果",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "ぶるーべりー",
+   "ベリー",
+   "フルーツ",
+   "くだもの",
+   "つぶ",
+   "実"
+  ],
+  "en": [
+   "meal",
+   "berry",
+   "fruits",
+   "three berries"
+  ],
+  "ar": [
+   "أكل",
+   "فواكه",
+   "حبات"
+  ],
+  "de": [
+   "Speise",
+   "Blaubeere",
+   "Beeren",
+   "Früchte",
+   "drei Beeren"
+  ],
+  "es": [
+   "alimento",
+   "mora azul",
+   "frutas",
+   "bayas"
+  ],
+  "ko": [
+   "먹거리",
+   "베리",
+   "열매"
+  ],
+  "pt-BR": [
+   "alimento",
+   "frutas"
+  ],
+  "zh-TW": [
+   "餐點",
+   "果實"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-30",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 42,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        330
+       ],
+       [
+        470,
+        172
+       ],
+       [
+        586,
+        82
+       ],
+       [
+        719,
+        70
+       ],
+       [
+        729,
+        203
+       ],
+       [
+        661,
+        332
+       ]
+      ],
+      "color": "#4faa48",
+      "stroke": {
+       "color": "#2b6e2a",
+       "width": 2
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        330
+       ],
+       [
+        679,
+        116
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#2b6e2a",
+       "width": 1
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        470,
+        340
+       ],
+       [
+        329,
+        354
+       ],
+       [
+        259,
+        246
+       ],
+       [
+        258,
+        128
+       ],
+       [
+        376,
+        129
+       ],
+       [
+        484,
+        199
+       ]
+      ],
+      "color": "#4faa48",
+      "stroke": {
+       "color": "#2b6e2a",
+       "width": 2
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        470,
+        340
+       ],
+       [
+        296,
+        166
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#2b6e2a",
+       "width": 1
+      },
+      "smooth": true
+     },
+     {
+      "shape_id": "circle",
+      "cx": 33,
+      "cy": 55,
+      "size_percent": 38,
+      "fill": {
+       "from": "#7f9cf0",
+       "to": "#35429a",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#222a6a",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "star",
+      "cx": 33,
+      "cy": 48,
+      "size_percent": 14,
+      "color": "#2a2f6e",
+      "stroke": {
+       "color": "#9fb0f0",
+       "width": 1
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 68,
+      "cy": 55,
+      "size_percent": 38,
+      "fill": {
+       "from": "#7f9cf0",
+       "to": "#35429a",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#222a6a",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "star",
+      "cx": 68,
+      "cy": 48,
+      "size_percent": 14,
+      "color": "#2a2f6e",
+      "stroke": {
+       "color": "#9fb0f0",
+       "width": 1
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 74,
+      "size_percent": 40,
+      "fill": {
+       "from": "#7f9cf0",
+       "to": "#35429a",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#222a6a",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "star",
+      "cx": 50,
+      "cy": 67,
+      "size_percent": 14,
+      "color": "#2a2f6e",
+      "stroke": {
+       "color": "#9fb0f0",
+       "width": 1
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

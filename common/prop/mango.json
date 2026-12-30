@@ -1,0 +1,329 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "mango",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "マンゴー",
+  "en": "Mango",
+  "ar": "مانجو",
+  "de": "Mango",
+  "es": "Mango",
+  "ko": "망고",
+  "pt-BR": "Manga",
+  "zh-TW": "芒果"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "マンゴー",
+   "果物",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "mango",
+   "fruit",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "مانجو",
+   "فاكهة",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Mango",
+   "Obst",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "mango",
+   "fruta",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "망고",
+   "과일",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "manga",
+   "fruta",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "芒果",
+   "水果",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "まんごー",
+   "フルーツ",
+   "くだもの",
+   "まるごと",
+   "南国"
+  ],
+  "en": [
+   "meal",
+   "mangoes",
+   "mangos",
+   "fruits",
+   "whole",
+   "tropical"
+  ],
+  "ar": [
+   "أكل",
+   "مانغو",
+   "فواكه",
+   "استوائي"
+  ],
+  "de": [
+   "Speise",
+   "Mangos",
+   "Mangofrucht",
+   "Früchte",
+   "ganze Mango",
+   "tropisch"
+  ],
+  "es": [
+   "alimento",
+   "mangos",
+   "frutas",
+   "entero",
+   "tropical"
+  ],
+  "ko": [
+   "먹거리",
+   "애플망고",
+   "통망고",
+   "열대"
+  ],
+  "pt-BR": [
+   "alimento",
+   "mangas",
+   "frutas",
+   "inteira",
+   "tropical"
+  ],
+  "zh-TW": [
+   "餐點",
+   "檨仔",
+   "整顆",
+   "熱帶"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-30",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 45,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        150,
+        610
+       ],
+       [
+        220,
+        390
+       ],
+       [
+        420,
+        260
+       ],
+       [
+        660,
+        230
+       ],
+       [
+        850,
+        340
+       ],
+       [
+        890,
+        540
+       ],
+       [
+        790,
+        730
+       ],
+       [
+        570,
+        850
+       ],
+       [
+        330,
+        850
+       ],
+       [
+        180,
+        760
+       ]
+      ],
+      "stroke": {
+       "color": "#a8480a",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#ff5a3a",
+       "to": "#ffc21a",
+       "angle": 120
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        466,
+        355
+       ],
+       [
+        460,
+        412
+       ],
+       [
+        394,
+        479
+       ],
+       [
+        309,
+        517
+       ],
+       [
+        254,
+        505
+       ],
+       [
+        260,
+        448
+       ],
+       [
+        326,
+        381
+       ],
+       [
+        411,
+        343
+       ]
+      ],
+      "color": "#ffffff",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.5
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        700,
+        240
+       ],
+       [
+        730,
+        160
+       ],
+       [
+        790,
+        110
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#6b4226",
+       "width": 8
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        720,
+        190
+       ],
+       [
+        595,
+        275
+       ],
+       [
+        468,
+        212
+       ],
+       [
+        401,
+        105
+       ],
+       [
+        513,
+        45
+       ],
+       [
+        654,
+        53
+       ]
+      ],
+      "color": "#4faa48",
+      "stroke": {
+       "color": "#2b6e2a",
+       "width": 2
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        720,
+        190
+       ],
+       [
+        459,
+        120
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#2b6e2a",
+       "width": 1
+      },
+      "smooth": true
+     }
+    ]
+   }
+  ]
+ }
+}

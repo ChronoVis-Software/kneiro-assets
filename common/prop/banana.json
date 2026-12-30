@@ -1,0 +1,289 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "banana",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "バナナ",
+  "en": "Banana",
+  "ar": "موز",
+  "de": "Banane",
+  "es": "Plátano",
+  "ko": "바나나",
+  "pt-BR": "Banana",
+  "zh-TW": "香蕉"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "バナナ",
+   "果物",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "banana",
+   "fruit",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "موز",
+   "فاكهة",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Banane",
+   "Obst",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "plátano",
+   "fruta",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "바나나",
+   "과일",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "banana",
+   "fruta",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "香蕉",
+   "水果",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "ばなな",
+   "フルーツ",
+   "くだもの",
+   "1本",
+   "いっぽん"
+  ],
+  "en": [
+   "meal",
+   "bananas",
+   "fruits",
+   "single banana"
+  ],
+  "ar": [
+   "أكل",
+   "فواكه",
+   "موزة واحدة"
+  ],
+  "de": [
+   "Speise",
+   "Bananen",
+   "Früchte",
+   "eine Banane"
+  ],
+  "es": [
+   "alimento",
+   "frutas"
+  ],
+  "ko": [
+   "먹거리",
+   "바나나 한 개"
+  ],
+  "pt-BR": [
+   "alimento",
+   "bananas",
+   "frutas",
+   "uma banana"
+  ],
+  "zh-TW": [
+   "餐點",
+   "一根香蕉"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-30",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 50,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        105,
+        419
+       ],
+       [
+        230,
+        518
+       ],
+       [
+        416,
+        547
+       ],
+       [
+        612,
+        509
+       ],
+       [
+        774,
+        401
+       ],
+       [
+        856,
+        263
+       ],
+       [
+        921,
+        299
+       ],
+       [
+        914,
+        502
+       ],
+       [
+        788,
+        682
+       ],
+       [
+        571,
+        793
+       ],
+       [
+        318,
+        788
+       ],
+       [
+        138,
+        652
+       ],
+       [
+        69,
+        485
+       ]
+      ],
+      "stroke": {
+       "color": "#9a7400",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#ffe95a",
+       "to": "#f2bd10",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        153,
+        549
+       ],
+       [
+        333,
+        675
+       ],
+       [
+        547,
+        690
+       ],
+       [
+        756,
+        600
+       ],
+       [
+        883,
+        386
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#d9a100",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        845,
+        295
+       ],
+       [
+        858,
+        212
+       ],
+       [
+        909,
+        215
+       ],
+       [
+        922,
+        304
+       ]
+      ],
+      "color": "#6b5a14",
+      "stroke": {
+       "color": "#453a0a",
+       "width": 2
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        110,
+        442
+       ],
+       [
+        69,
+        454
+       ],
+       [
+        55,
+        492
+       ],
+       [
+        81,
+        503
+       ]
+      ],
+      "color": "#5a4210",
+      "stroke": false,
+      "smooth": true
+     }
+    ]
+   }
+  ]
+ }
+}

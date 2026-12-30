@@ -1,0 +1,497 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "blueberry-bowl",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "ブルーベリー（器）",
+  "en": "Bowl of blueberries",
+  "ar": "وعاء توت أزرق",
+  "de": "Schale Heidelbeeren",
+  "es": "Cuenco de arándanos",
+  "ko": "블루베리 그릇",
+  "pt-BR": "Tigela de mirtilos",
+  "zh-TW": "藍莓碗"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "ブルーベリー",
+   "果物",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "blueberry",
+   "fruit",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "توت أزرق",
+   "فاكهة",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Heidelbeere",
+   "Obst",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "arándano",
+   "fruta",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "블루베리",
+   "과일",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "mirtilo",
+   "fruta",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "藍莓",
+   "水果",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "ぶるーべりー",
+   "ベリー",
+   "フルーツ",
+   "くだもの",
+   "うつわ",
+   "ボウル",
+   "朝食"
+  ],
+  "en": [
+   "meal",
+   "blueberries",
+   "berry",
+   "fruits",
+   "bowl",
+   "breakfast"
+  ],
+  "ar": [
+   "أكل",
+   "فواكه",
+   "وعاء"
+  ],
+  "de": [
+   "Speise",
+   "Blaubeere",
+   "Beeren",
+   "Früchte",
+   "Schüssel",
+   "Frühstück"
+  ],
+  "es": [
+   "alimento",
+   "arándanos",
+   "mora azul",
+   "frutas",
+   "bol",
+   "desayuno"
+  ],
+  "ko": [
+   "먹거리",
+   "베리"
+  ],
+  "pt-BR": [
+   "alimento",
+   "mirtilos",
+   "frutas",
+   "café da manhã"
+  ],
+  "zh-TW": [
+   "餐點",
+   "碗",
+   "早餐"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-30",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 50,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "shape_id": "circle",
+      "cx": 37,
+      "cy": 34,
+      "size_percent": 20,
+      "fill": {
+       "from": "#7f9cf0",
+       "to": "#35429a",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#222a6a",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "star",
+      "cx": 37,
+      "cy": 30,
+      "size_percent": 7,
+      "color": "#2a2f6e",
+      "stroke": {
+       "color": "#9fb0f0",
+       "width": 1
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 56,
+      "cy": 33,
+      "size_percent": 21,
+      "fill": {
+       "from": "#7f9cf0",
+       "to": "#35429a",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#222a6a",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "star",
+      "cx": 56,
+      "cy": 29,
+      "size_percent": 8,
+      "color": "#2a2f6e",
+      "stroke": {
+       "color": "#9fb0f0",
+       "width": 1
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 27,
+      "cy": 43,
+      "size_percent": 20,
+      "fill": {
+       "from": "#7f9cf0",
+       "to": "#35429a",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#222a6a",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "star",
+      "cx": 27,
+      "cy": 39,
+      "size_percent": 7,
+      "color": "#2a2f6e",
+      "stroke": {
+       "color": "#9fb0f0",
+       "width": 1
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 46,
+      "cy": 42,
+      "size_percent": 21,
+      "fill": {
+       "from": "#7f9cf0",
+       "to": "#35429a",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#222a6a",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "star",
+      "cx": 46,
+      "cy": 38,
+      "size_percent": 8,
+      "color": "#2a2f6e",
+      "stroke": {
+       "color": "#9fb0f0",
+       "width": 1
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 65,
+      "cy": 43,
+      "size_percent": 20,
+      "fill": {
+       "from": "#7f9cf0",
+       "to": "#35429a",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#222a6a",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "star",
+      "cx": 65,
+      "cy": 39,
+      "size_percent": 7,
+      "color": "#2a2f6e",
+      "stroke": {
+       "color": "#9fb0f0",
+       "width": 1
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 78,
+      "cy": 49,
+      "size_percent": 18,
+      "fill": {
+       "from": "#7f9cf0",
+       "to": "#35429a",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#222a6a",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "star",
+      "cx": 78,
+      "cy": 46,
+      "size_percent": 6,
+      "color": "#2a2f6e",
+      "stroke": {
+       "color": "#9fb0f0",
+       "width": 1
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 36,
+      "cy": 52,
+      "size_percent": 21,
+      "fill": {
+       "from": "#7f9cf0",
+       "to": "#35429a",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#222a6a",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "star",
+      "cx": 36,
+      "cy": 48,
+      "size_percent": 8,
+      "color": "#2a2f6e",
+      "stroke": {
+       "color": "#9fb0f0",
+       "width": 1
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 55,
+      "cy": 52,
+      "size_percent": 22,
+      "fill": {
+       "from": "#7f9cf0",
+       "to": "#35429a",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#222a6a",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "star",
+      "cx": 55,
+      "cy": 48,
+      "size_percent": 8,
+      "color": "#2a2f6e",
+      "stroke": {
+       "color": "#9fb0f0",
+       "width": 1
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 70,
+      "cy": 54,
+      "size_percent": 20,
+      "fill": {
+       "from": "#7f9cf0",
+       "to": "#35429a",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#222a6a",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "star",
+      "cx": 70,
+      "cy": 50,
+      "size_percent": 7,
+      "color": "#2a2f6e",
+      "stroke": {
+       "color": "#9fb0f0",
+       "width": 1
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 21,
+      "cy": 53,
+      "size_percent": 17,
+      "fill": {
+       "from": "#7f9cf0",
+       "to": "#35429a",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#222a6a",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "star",
+      "cx": 21,
+      "cy": 50,
+      "size_percent": 6,
+      "color": "#2a2f6e",
+      "stroke": {
+       "color": "#9fb0f0",
+       "width": 1
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        70,
+        570
+       ],
+       [
+        930,
+        570
+       ],
+       [
+        850,
+        780
+       ],
+       [
+        670,
+        900
+       ],
+       [
+        330,
+        900
+       ],
+       [
+        150,
+        780
+       ]
+      ],
+      "stroke": {
+       "color": "#8a94a8",
+       "width": 3
+      },
+      "smooth": false,
+      "fill": {
+       "from": "#ffffff",
+       "to": "#c6d0e2",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        120,
+        660
+       ],
+       [
+        500,
+        690
+       ],
+       [
+        880,
+        660
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#4a7ad0",
+       "width": 8
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        390,
+        895
+       ],
+       [
+        610,
+        895
+       ],
+       [
+        640,
+        945
+       ],
+       [
+        360,
+        945
+       ]
+      ],
+      "color": "#c6d0e2",
+      "stroke": {
+       "color": "#8a94a8",
+       "width": 3
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

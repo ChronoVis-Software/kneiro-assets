@@ -1,0 +1,720 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "grapes-basket",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "ぶどう（かご）",
+  "en": "Grapes in a basket",
+  "ar": "عنب في سلة",
+  "de": "Trauben im Korb",
+  "es": "Uvas en cesta",
+  "ko": "바구니에 담긴 포도",
+  "pt-BR": "Uvas na cesta",
+  "zh-TW": "籃裝葡萄"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "ぶどう",
+   "果物",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "grape",
+   "fruit",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "عنب",
+   "فاكهة",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Traube",
+   "Obst",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "uva",
+   "fruta",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "포도",
+   "과일",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "uva",
+   "fruta",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "葡萄",
+   "水果",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "ブドウ",
+   "葡萄",
+   "グレープ",
+   "フルーツ",
+   "くだもの",
+   "かご",
+   "バスケット",
+   "収穫"
+  ],
+  "en": [
+   "meal",
+   "grapes",
+   "fruits",
+   "basket",
+   "harvest"
+  ],
+  "ar": [
+   "أكل",
+   "أعناب",
+   "فواكه",
+   "سلة",
+   "حصاد"
+  ],
+  "de": [
+   "Speise",
+   "Weintraube",
+   "Weintrauben",
+   "Früchte",
+   "Korb",
+   "Ernte"
+  ],
+  "es": [
+   "alimento",
+   "uvas",
+   "frutas",
+   "cesta",
+   "cosecha"
+  ],
+  "ko": [
+   "먹거리",
+   "포도송이",
+   "바구니",
+   "수확"
+  ],
+  "pt-BR": [
+   "alimento",
+   "uvas",
+   "cacho de uva",
+   "frutas",
+   "cesta",
+   "colheita"
+  ],
+  "zh-TW": [
+   "餐點",
+   "籃子",
+   "採收"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-30",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 50,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        520,
+        190
+       ],
+       [
+        406,
+        279
+       ],
+       [
+        296,
+        219
+       ],
+       [
+        240,
+        115
+       ],
+       [
+        341,
+        53
+       ],
+       [
+        466,
+        56
+       ]
+      ],
+      "color": "#4faa48",
+      "stroke": {
+       "color": "#2b6e2a",
+       "width": 2
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        520,
+        190
+       ],
+       [
+        290,
+        128
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#2b6e2a",
+       "width": 1
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        300
+       ],
+       [
+        500,
+        190
+       ],
+       [
+        560,
+        110
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#6b4226",
+       "width": 8
+      },
+      "smooth": true
+     },
+     {
+      "shape_id": "circle",
+      "cx": 31,
+      "cy": 28,
+      "size_percent": 16,
+      "fill": {
+       "from": "#a86bd6",
+       "to": "#5b2a8c",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#3d1a63",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 27,
+      "cy": 24,
+      "size_percent": 4,
+      "color": "#ffffff",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 44,
+      "cy": 26,
+      "size_percent": 16,
+      "fill": {
+       "from": "#a86bd6",
+       "to": "#5b2a8c",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#3d1a63",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 40,
+      "cy": 22,
+      "size_percent": 4,
+      "color": "#ffffff",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 57,
+      "cy": 26,
+      "size_percent": 16,
+      "fill": {
+       "from": "#a86bd6",
+       "to": "#5b2a8c",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#3d1a63",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 53,
+      "cy": 22,
+      "size_percent": 4,
+      "color": "#ffffff",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 70,
+      "cy": 28,
+      "size_percent": 16,
+      "fill": {
+       "from": "#a86bd6",
+       "to": "#5b2a8c",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#3d1a63",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 66,
+      "cy": 24,
+      "size_percent": 4,
+      "color": "#ffffff",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 37,
+      "cy": 39,
+      "size_percent": 16,
+      "fill": {
+       "from": "#a86bd6",
+       "to": "#5b2a8c",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#3d1a63",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 33,
+      "cy": 35,
+      "size_percent": 4,
+      "color": "#ffffff",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 38,
+      "size_percent": 16,
+      "fill": {
+       "from": "#a86bd6",
+       "to": "#5b2a8c",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#3d1a63",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 46,
+      "cy": 34,
+      "size_percent": 4,
+      "color": "#ffffff",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 63,
+      "cy": 39,
+      "size_percent": 16,
+      "fill": {
+       "from": "#a86bd6",
+       "to": "#5b2a8c",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#3d1a63",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 59,
+      "cy": 35,
+      "size_percent": 4,
+      "color": "#ffffff",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 43,
+      "cy": 50,
+      "size_percent": 16,
+      "fill": {
+       "from": "#a86bd6",
+       "to": "#5b2a8c",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#3d1a63",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 39,
+      "cy": 46,
+      "size_percent": 4,
+      "color": "#ffffff",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 57,
+      "cy": 50,
+      "size_percent": 16,
+      "fill": {
+       "from": "#a86bd6",
+       "to": "#5b2a8c",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#3d1a63",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 53,
+      "cy": 46,
+      "size_percent": 4,
+      "color": "#ffffff",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 61,
+      "size_percent": 16,
+      "fill": {
+       "from": "#a86bd6",
+       "to": "#5b2a8c",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#3d1a63",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 46,
+      "cy": 57,
+      "size_percent": 4,
+      "color": "#ffffff",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        110,
+        610
+       ],
+       [
+        890,
+        610
+       ],
+       [
+        790,
+        930
+       ],
+       [
+        210,
+        930
+       ]
+      ],
+      "stroke": {
+       "color": "#6e4318",
+       "width": 3
+      },
+      "fill": {
+       "from": "#d9a45a",
+       "to": "#a96c2a",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        160,
+        706
+       ],
+       [
+        500,
+        724
+       ],
+       [
+        840,
+        706
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#8a551f",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        185,
+        786
+       ],
+       [
+        500,
+        804
+       ],
+       [
+        815,
+        786
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#8a551f",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        210,
+        866
+       ],
+       [
+        500,
+        884
+       ],
+       [
+        790,
+        866
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#8a551f",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        260,
+        635
+       ],
+       [
+        308,
+        920
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#8a551f",
+       "width": 2
+      },
+      "smooth": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        380,
+        635
+       ],
+       [
+        404,
+        920
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#8a551f",
+       "width": 2
+      },
+      "smooth": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        635
+       ],
+       [
+        500,
+        920
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#8a551f",
+       "width": 2
+      },
+      "smooth": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        620,
+        635
+       ],
+       [
+        596,
+        920
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#8a551f",
+       "width": 2
+      },
+      "smooth": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        740,
+        635
+       ],
+       [
+        692,
+        920
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#8a551f",
+       "width": 2
+      },
+      "smooth": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        80,
+        580
+       ],
+       [
+        920,
+        580
+       ],
+       [
+        905,
+        640
+       ],
+       [
+        95,
+        640
+       ]
+      ],
+      "color": "#c58b3f",
+      "stroke": {
+       "color": "#6e4318",
+       "width": 3
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

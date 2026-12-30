@@ -1,0 +1,343 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "lemon",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "レモン",
+  "en": "Lemon",
+  "ar": "ليمون",
+  "de": "Zitrone",
+  "es": "Limón",
+  "ko": "레몬",
+  "pt-BR": "Limão-siciliano",
+  "zh-TW": "檸檬"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "レモン",
+   "果物",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "lemon",
+   "fruit",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "ليمون",
+   "فاكهة",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Zitrone",
+   "Obst",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "limón",
+   "fruta",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "레몬",
+   "과일",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "limão-siciliano",
+   "fruta",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "檸檬",
+   "水果",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "れもん",
+   "檸檬",
+   "フルーツ",
+   "くだもの",
+   "まるごと",
+   "すっぱい"
+  ],
+  "en": [
+   "meal",
+   "citrus",
+   "lemons",
+   "fruits",
+   "whole",
+   "sour"
+  ],
+  "ar": [
+   "أكل",
+   "حمضيات",
+   "فواكه"
+  ],
+  "de": [
+   "Speise",
+   "Zitrus",
+   "Zitronen",
+   "Früchte",
+   "ganze Zitrone"
+  ],
+  "es": [
+   "alimento",
+   "cítrico",
+   "limones",
+   "frutas",
+   "entero"
+  ],
+  "ko": [
+   "먹거리",
+   "통레몬"
+  ],
+  "pt-BR": [
+   "alimento",
+   "cítrico",
+   "frutas",
+   "inteiro",
+   "azedo"
+  ],
+  "zh-TW": [
+   "餐點",
+   "黃檸檬",
+   "整顆"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-30",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 45,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        60,
+        540
+       ],
+       [
+        130,
+        470
+       ],
+       [
+        260,
+        300
+       ],
+       [
+        500,
+        240
+       ],
+       [
+        740,
+        300
+       ],
+       [
+        870,
+        450
+       ],
+       [
+        945,
+        500
+       ],
+       [
+        880,
+        580
+       ],
+       [
+        750,
+        750
+       ],
+       [
+        510,
+        820
+       ],
+       [
+        270,
+        760
+       ],
+       [
+        135,
+        600
+       ]
+      ],
+      "stroke": {
+       "color": "#b98f00",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#fff05a",
+       "to": "#f2c200",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        434,
+        330
+       ],
+       [
+        419,
+        375
+       ],
+       [
+        353,
+        429
+       ],
+       [
+        272,
+        460
+       ],
+       [
+        226,
+        450
+       ],
+       [
+        241,
+        405
+       ],
+       [
+        308,
+        351
+       ],
+       [
+        388,
+        320
+       ]
+      ],
+      "color": "#ffffff",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.5
+     },
+     {
+      "shape_id": "circle",
+      "cx": 35,
+      "cy": 66,
+      "size_percent": 2,
+      "color": "#c99a00",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 72,
+      "size_percent": 2,
+      "color": "#c99a00",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 66,
+      "cy": 64,
+      "size_percent": 2,
+      "color": "#c99a00",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 74,
+      "cy": 50,
+      "size_percent": 2,
+      "color": "#c99a00",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        860,
+        440
+       ],
+       [
+        787,
+        334
+       ],
+       [
+        848,
+        244
+       ],
+       [
+        946,
+        205
+       ],
+       [
+        996,
+        298
+       ],
+       [
+        984,
+        405
+       ]
+      ],
+      "color": "#4faa48",
+      "stroke": {
+       "color": "#2b6e2a",
+       "width": 2
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        860,
+        440
+       ],
+       [
+        930,
+        247
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#2b6e2a",
+       "width": 1
+      },
+      "smooth": true
+     }
+    ]
+   }
+  ]
+ }
+}

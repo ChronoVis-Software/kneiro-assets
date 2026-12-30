@@ -1,0 +1,382 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "avocado-half",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "アボカド（半分）",
+  "en": "Halved avocado",
+  "ar": "نصف أفوكادو",
+  "de": "Halbe Avocado",
+  "es": "Medio aguacate",
+  "ko": "반으로 자른 아보카도",
+  "pt-BR": "Meio abacate",
+  "zh-TW": "酪梨剖半"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "アボカド",
+   "果物",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "avocado",
+   "fruit",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "أفوكادو",
+   "فاكهة",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Avocado",
+   "Obst",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "aguacate",
+   "fruta",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "아보카도",
+   "과일",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "abacate",
+   "fruta",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "酪梨",
+   "水果",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "あぼかど",
+   "フルーツ",
+   "くだもの",
+   "はんぶん",
+   "断面",
+   "たね"
+  ],
+  "en": [
+   "meal",
+   "avocados",
+   "fruits",
+   "half",
+   "pit",
+   "cross section"
+  ],
+  "ar": [
+   "أكل",
+   "زبدية",
+   "فواكه",
+   "نصف",
+   "نواة"
+  ],
+  "de": [
+   "Speise",
+   "Avocados",
+   "Früchte",
+   "Hälfte",
+   "Kern"
+  ],
+  "es": [
+   "alimento",
+   "palta",
+   "frutas",
+   "mitad"
+  ],
+  "ko": [
+   "먹거리"
+  ],
+  "pt-BR": [
+   "alimento",
+   "abacates",
+   "frutas",
+   "metade",
+   "caroço"
+  ],
+  "zh-TW": [
+   "餐點",
+   "半顆",
+   "果核"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-30",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 45,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        70
+       ],
+       [
+        620,
+        110
+       ],
+       [
+        680,
+        270
+       ],
+       [
+        750,
+        430
+       ],
+       [
+        830,
+        600
+       ],
+       [
+        810,
+        780
+       ],
+       [
+        680,
+        910
+       ],
+       [
+        500,
+        950
+       ],
+       [
+        320,
+        910
+       ],
+       [
+        190,
+        780
+       ],
+       [
+        170,
+        600
+       ],
+       [
+        250,
+        430
+       ],
+       [
+        320,
+        270
+       ],
+       [
+        380,
+        110
+       ]
+      ],
+      "color": "#2f4210",
+      "stroke": {
+       "color": "#17240a",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        119
+       ],
+       [
+        608,
+        155
+       ],
+       [
+        662,
+        299
+       ],
+       [
+        725,
+        443
+       ],
+       [
+        797,
+        596
+       ],
+       [
+        779,
+        758
+       ],
+       [
+        662,
+        875
+       ],
+       [
+        500,
+        911
+       ],
+       [
+        338,
+        875
+       ],
+       [
+        221,
+        758
+       ],
+       [
+        203,
+        596
+       ],
+       [
+        275,
+        443
+       ],
+       [
+        338,
+        299
+       ],
+       [
+        392,
+        155
+       ]
+      ],
+      "stroke": {
+       "color": "#8ab02a",
+       "width": 2
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#eef2a0",
+       "to": "#c3da50",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        690,
+        660
+       ],
+       [
+        654,
+        775
+       ],
+       [
+        559,
+        845
+       ],
+       [
+        441,
+        845
+       ],
+       [
+        346,
+        775
+       ],
+       [
+        310,
+        660
+       ],
+       [
+        346,
+        545
+       ],
+       [
+        441,
+        475
+       ],
+       [
+        559,
+        475
+       ],
+       [
+        654,
+        545
+       ]
+      ],
+      "stroke": {
+       "color": "#4f2a0c",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#b4763a",
+       "to": "#6e3e14",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        475,
+        610
+       ],
+       [
+        442,
+        644
+       ],
+       [
+        408,
+        646
+       ],
+       [
+        393,
+        616
+       ],
+       [
+        405,
+        570
+       ],
+       [
+        438,
+        536
+       ],
+       [
+        473,
+        534
+       ],
+       [
+        487,
+        564
+       ]
+      ],
+      "color": "#ffffff",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.5
+     }
+    ]
+   }
+  ]
+ }
+}

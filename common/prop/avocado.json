@@ -1,0 +1,380 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "avocado",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "アボカド",
+  "en": "Avocado",
+  "ar": "أفوكادو",
+  "de": "Avocado",
+  "es": "Aguacate",
+  "ko": "아보카도",
+  "pt-BR": "Abacate",
+  "zh-TW": "酪梨"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "アボカド",
+   "果物",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "avocado",
+   "fruit",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "أفوكادو",
+   "فاكهة",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Avocado",
+   "Obst",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "aguacate",
+   "fruta",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "아보카도",
+   "과일",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "abacate",
+   "fruta",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "酪梨",
+   "水果",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "あぼかど",
+   "フルーツ",
+   "くだもの",
+   "まるごと",
+   "皮"
+  ],
+  "en": [
+   "meal",
+   "avocados",
+   "fruits",
+   "whole avocado"
+  ],
+  "ar": [
+   "أكل",
+   "زبدية",
+   "فواكه",
+   "أفوكادو كاملة"
+  ],
+  "de": [
+   "Speise",
+   "Avocados",
+   "Früchte",
+   "ganze Avocado"
+  ],
+  "es": [
+   "alimento",
+   "palta",
+   "frutas",
+   "aguacate entero"
+  ],
+  "ko": [
+   "먹거리",
+   "통아보카도"
+  ],
+  "pt-BR": [
+   "alimento",
+   "abacates",
+   "frutas",
+   "abacate inteiro"
+  ],
+  "zh-TW": [
+   "餐點",
+   "整顆"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-30",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 45,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        70
+       ],
+       [
+        620,
+        110
+       ],
+       [
+        680,
+        270
+       ],
+       [
+        750,
+        430
+       ],
+       [
+        830,
+        600
+       ],
+       [
+        810,
+        780
+       ],
+       [
+        680,
+        910
+       ],
+       [
+        500,
+        950
+       ],
+       [
+        320,
+        910
+       ],
+       [
+        190,
+        780
+       ],
+       [
+        170,
+        600
+       ],
+       [
+        250,
+        430
+       ],
+       [
+        320,
+        270
+       ],
+       [
+        380,
+        110
+       ]
+      ],
+      "stroke": {
+       "color": "#1c2a0c",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#5f7a2a",
+       "to": "#24360e",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 38,
+      "cy": 44,
+      "size_percent": 3,
+      "color": "#8aa84a",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 56,
+      "cy": 36,
+      "size_percent": 3,
+      "color": "#8aa84a",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 66,
+      "cy": 54,
+      "size_percent": 3,
+      "color": "#8aa84a",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 32,
+      "cy": 62,
+      "size_percent": 3,
+      "color": "#8aa84a",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 58,
+      "size_percent": 3,
+      "color": "#8aa84a",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 60,
+      "cy": 70,
+      "size_percent": 3,
+      "color": "#8aa84a",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 42,
+      "cy": 76,
+      "size_percent": 3,
+      "color": "#8aa84a",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 72,
+      "cy": 72,
+      "size_percent": 3,
+      "color": "#8aa84a",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 28,
+      "cy": 76,
+      "size_percent": 3,
+      "color": "#8aa84a",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 54,
+      "cy": 86,
+      "size_percent": 3,
+      "color": "#8aa84a",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 46,
+      "cy": 24,
+      "size_percent": 3,
+      "color": "#8aa84a",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 60,
+      "cy": 22,
+      "size_percent": 3,
+      "color": "#8aa84a",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        351,
+        579
+       ],
+       [
+        306,
+        644
+       ],
+       [
+        264,
+        660
+       ],
+       [
+        248,
+        617
+       ],
+       [
+        269,
+        541
+       ],
+       [
+        314,
+        476
+       ],
+       [
+        356,
+        460
+       ],
+       [
+        372,
+        503
+       ]
+      ],
+      "color": "#ffffff",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.35
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        80
+       ],
+       [
+        505,
+        35
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#6b4a22",
+       "width": 10
+      },
+      "smooth": true
+     }
+    ]
+   }
+  ]
+ }
+}

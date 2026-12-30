@@ -1,0 +1,374 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "banana-peeled",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "バナナ（むいた）",
+  "en": "Peeled banana",
+  "ar": "موزة مقشرة",
+  "de": "Geschälte Banane",
+  "es": "Plátano pelado",
+  "ko": "껍질 깐 바나나",
+  "pt-BR": "Banana descascada",
+  "zh-TW": "剝皮香蕉"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "バナナ",
+   "果物",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "banana",
+   "fruit",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "موز",
+   "فاكهة",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Banane",
+   "Obst",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "plátano",
+   "fruta",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "바나나",
+   "과일",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "banana",
+   "fruta",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "香蕉",
+   "水果",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "ばなな",
+   "フルーツ",
+   "くだもの",
+   "かわむき",
+   "皮"
+  ],
+  "en": [
+   "meal",
+   "bananas",
+   "fruits",
+   "peel"
+  ],
+  "ar": [
+   "أكل",
+   "فواكه",
+   "قشر"
+  ],
+  "de": [
+   "Speise",
+   "Bananen",
+   "Früchte",
+   "offen"
+  ],
+  "es": [
+   "alimento",
+   "frutas",
+   "cáscara",
+   "abierto"
+  ],
+  "ko": [
+   "먹거리",
+   "껍질"
+  ],
+  "pt-BR": [
+   "alimento",
+   "bananas",
+   "frutas",
+   "casca"
+  ],
+  "zh-TW": [
+   "餐點",
+   "果皮",
+   "剝開"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-30",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 52,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        420,
+        560
+       ],
+       [
+        260,
+        500
+       ],
+       [
+        120,
+        580
+       ],
+       [
+        90,
+        760
+       ],
+       [
+        190,
+        640
+       ],
+       [
+        300,
+        660
+       ],
+       [
+        420,
+        720
+       ]
+      ],
+      "stroke": {
+       "color": "#9a7400",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#ffe95a",
+       "to": "#eab40a",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        400,
+        720
+       ],
+       [
+        385,
+        420
+       ],
+       [
+        410,
+        170
+       ],
+       [
+        500,
+        70
+       ],
+       [
+        590,
+        170
+       ],
+       [
+        615,
+        420
+       ],
+       [
+        600,
+        720
+       ],
+       [
+        500,
+        760
+       ]
+      ],
+      "stroke": {
+       "color": "#c9a94a",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#fffbe4",
+       "to": "#f7e7a6",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        110
+       ],
+       [
+        520,
+        300
+       ],
+       [
+        515,
+        600
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#e2cd85",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        580,
+        560
+       ],
+       [
+        740,
+        500
+       ],
+       [
+        880,
+        580
+       ],
+       [
+        910,
+        760
+       ],
+       [
+        810,
+        640
+       ],
+       [
+        700,
+        660
+       ],
+       [
+        580,
+        720
+       ]
+      ],
+      "stroke": {
+       "color": "#9a7400",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#ffe95a",
+       "to": "#eab40a",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        390,
+        640
+       ],
+       [
+        500,
+        680
+       ],
+       [
+        610,
+        640
+       ],
+       [
+        630,
+        790
+       ],
+       [
+        560,
+        930
+       ],
+       [
+        500,
+        970
+       ],
+       [
+        440,
+        930
+       ],
+       [
+        370,
+        790
+       ]
+      ],
+      "stroke": {
+       "color": "#9a7400",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#ffe95a",
+       "to": "#eab40a",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        465,
+        930
+       ],
+       [
+        535,
+        930
+       ],
+       [
+        525,
+        990
+       ],
+       [
+        475,
+        990
+       ]
+      ],
+      "color": "#6b5a14",
+      "stroke": false,
+      "smooth": true
+     }
+    ]
+   }
+  ]
+ }
+}

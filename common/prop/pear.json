@@ -1,0 +1,369 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "pear",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "洋なし",
+  "en": "Pear",
+  "ar": "كمثرى",
+  "de": "Birne",
+  "es": "Pera",
+  "ko": "서양배",
+  "pt-BR": "Pera",
+  "zh-TW": "西洋梨"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "洋なし",
+   "果物",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "pear",
+   "fruit",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "كمثرى",
+   "فاكهة",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Birne",
+   "Obst",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "pera",
+   "fruta",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "서양배",
+   "과일",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "pera",
+   "fruta",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "西洋梨",
+   "水果",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "ようなし",
+   "洋梨",
+   "フルーツ",
+   "くだもの",
+   "まるごと",
+   "ラフランス"
+  ],
+  "en": [
+   "meal",
+   "pears",
+   "fruits",
+   "whole pear"
+  ],
+  "ar": [
+   "أكل",
+   "إجاص",
+   "فواكه",
+   "كمثرى كاملة"
+  ],
+  "de": [
+   "Speise",
+   "Birnen",
+   "Früchte",
+   "ganze Birne"
+  ],
+  "es": [
+   "alimento",
+   "peras",
+   "frutas",
+   "pera entera"
+  ],
+  "ko": [
+   "먹거리",
+   "통 서양배"
+  ],
+  "pt-BR": [
+   "alimento",
+   "peras",
+   "frutas",
+   "pera inteira"
+  ],
+  "zh-TW": [
+   "餐點",
+   "洋梨",
+   "整顆"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-30",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 45,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        190
+       ],
+       [
+        600,
+        240
+       ],
+       [
+        640,
+        380
+       ],
+       [
+        690,
+        500
+       ],
+       [
+        800,
+        630
+       ],
+       [
+        800,
+        790
+       ],
+       [
+        680,
+        910
+       ],
+       [
+        500,
+        940
+       ],
+       [
+        320,
+        910
+       ],
+       [
+        200,
+        790
+       ],
+       [
+        200,
+        630
+       ],
+       [
+        310,
+        500
+       ],
+       [
+        360,
+        380
+       ],
+       [
+        400,
+        240
+       ]
+      ],
+      "stroke": {
+       "color": "#6f8a14",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#e6ee6a",
+       "to": "#a9c622",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        382,
+        719
+       ],
+       [
+        338,
+        793
+       ],
+       [
+        289,
+        813
+       ],
+       [
+        264,
+        766
+       ],
+       [
+        278,
+        681
+       ],
+       [
+        322,
+        607
+       ],
+       [
+        371,
+        587
+       ],
+       [
+        396,
+        634
+       ]
+      ],
+      "color": "#ffffff",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.5
+     },
+     {
+      "shape_id": "circle",
+      "cx": 55,
+      "cy": 62,
+      "size_percent": 2,
+      "color": "#7a8a1a",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 62,
+      "cy": 74,
+      "size_percent": 2,
+      "color": "#7a8a1a",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 45,
+      "cy": 80,
+      "size_percent": 2,
+      "color": "#7a8a1a",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 58,
+      "cy": 48,
+      "size_percent": 2,
+      "color": "#7a8a1a",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        200
+       ],
+       [
+        505,
+        110
+       ],
+       [
+        560,
+        50
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#6b4226",
+       "width": 8
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        510,
+        150
+       ],
+       [
+        556,
+        32
+       ],
+       [
+        675,
+        14
+       ],
+       [
+        773,
+        54
+       ],
+       [
+        724,
+        148
+       ],
+       [
+        621,
+        211
+       ]
+      ],
+      "color": "#4faa48",
+      "stroke": {
+       "color": "#2b6e2a",
+       "width": 2
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        510,
+        150
+       ],
+       [
+        726,
+        71
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#2b6e2a",
+       "width": 1
+      },
+      "smooth": true
+     }
+    ]
+   }
+  ]
+ }
+}

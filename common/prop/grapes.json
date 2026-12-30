@@ -1,0 +1,459 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "grapes",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "ぶどう",
+  "en": "Grapes",
+  "ar": "عنب",
+  "de": "Trauben",
+  "es": "Uvas",
+  "ko": "포도",
+  "pt-BR": "Uvas",
+  "zh-TW": "葡萄"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "ぶどう",
+   "果物",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "grape",
+   "fruit",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "عنب",
+   "فاكهة",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Traube",
+   "Obst",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "uva",
+   "fruta",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "포도",
+   "과일",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "uva",
+   "fruta",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "葡萄",
+   "水果",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "ブドウ",
+   "葡萄",
+   "グレープ",
+   "フルーツ",
+   "くだもの",
+   "ふさ",
+   "房"
+  ],
+  "en": [
+   "meal",
+   "fruits",
+   "bunch of grapes"
+  ],
+  "ar": [
+   "أكل",
+   "أعناب",
+   "فواكه",
+   "عنقود عنب"
+  ],
+  "de": [
+   "Speise",
+   "Weintraube",
+   "Weintrauben",
+   "Früchte",
+   "Rebe"
+  ],
+  "es": [
+   "alimento",
+   "frutas",
+   "racimo de uvas"
+  ],
+  "ko": [
+   "먹거리",
+   "포도송이"
+  ],
+  "pt-BR": [
+   "alimento",
+   "cacho de uva",
+   "frutas"
+  ],
+  "zh-TW": [
+   "餐點",
+   "一串葡萄"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-30",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 45,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        330
+       ],
+       [
+        500,
+        200
+       ],
+       [
+        560,
+        90
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#6b4226",
+       "width": 8
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        505,
+        215
+       ],
+       [
+        379,
+        297
+       ],
+       [
+        271,
+        226
+       ],
+       [
+        223,
+        112
+       ],
+       [
+        333,
+        57
+       ],
+       [
+        461,
+        71
+       ]
+      ],
+      "color": "#4faa48",
+      "stroke": {
+       "color": "#2b6e2a",
+       "width": 2
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        505,
+        215
+       ],
+       [
+        274,
+        131
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#2b6e2a",
+       "width": 1
+      },
+      "smooth": true
+     },
+     {
+      "shape_id": "circle",
+      "cx": 28,
+      "cy": 36,
+      "size_percent": 19,
+      "fill": {
+       "from": "#a86bd6",
+       "to": "#5b2a8c",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#3d1a63",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 24,
+      "cy": 32,
+      "size_percent": 4,
+      "color": "#ffffff",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 43,
+      "cy": 34,
+      "size_percent": 19,
+      "fill": {
+       "from": "#a86bd6",
+       "to": "#5b2a8c",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#3d1a63",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 39,
+      "cy": 30,
+      "size_percent": 4,
+      "color": "#ffffff",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 58,
+      "cy": 34,
+      "size_percent": 19,
+      "fill": {
+       "from": "#a86bd6",
+       "to": "#5b2a8c",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#3d1a63",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 54,
+      "cy": 30,
+      "size_percent": 4,
+      "color": "#ffffff",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 73,
+      "cy": 36,
+      "size_percent": 19,
+      "fill": {
+       "from": "#a86bd6",
+       "to": "#5b2a8c",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#3d1a63",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 69,
+      "cy": 32,
+      "size_percent": 4,
+      "color": "#ffffff",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 35,
+      "cy": 49,
+      "size_percent": 19,
+      "fill": {
+       "from": "#a86bd6",
+       "to": "#5b2a8c",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#3d1a63",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 31,
+      "cy": 45,
+      "size_percent": 4,
+      "color": "#ffffff",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 48,
+      "size_percent": 19,
+      "fill": {
+       "from": "#a86bd6",
+       "to": "#5b2a8c",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#3d1a63",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 46,
+      "cy": 44,
+      "size_percent": 4,
+      "color": "#ffffff",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 65,
+      "cy": 49,
+      "size_percent": 19,
+      "fill": {
+       "from": "#a86bd6",
+       "to": "#5b2a8c",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#3d1a63",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 61,
+      "cy": 45,
+      "size_percent": 4,
+      "color": "#ffffff",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 42,
+      "cy": 62,
+      "size_percent": 19,
+      "fill": {
+       "from": "#a86bd6",
+       "to": "#5b2a8c",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#3d1a63",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 38,
+      "cy": 58,
+      "size_percent": 4,
+      "color": "#ffffff",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 58,
+      "cy": 62,
+      "size_percent": 19,
+      "fill": {
+       "from": "#a86bd6",
+       "to": "#5b2a8c",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#3d1a63",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 54,
+      "cy": 58,
+      "size_percent": 4,
+      "color": "#ffffff",
+      "stroke": false,
+      "opacity": 0.55
+     },
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 75,
+      "size_percent": 19,
+      "fill": {
+       "from": "#a86bd6",
+       "to": "#5b2a8c",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#3d1a63",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 46,
+      "cy": 71,
+      "size_percent": 4,
+      "color": "#ffffff",
+      "stroke": false,
+      "opacity": 0.55
+     }
+    ]
+   }
+  ]
+ }
+}

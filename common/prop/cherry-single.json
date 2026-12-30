@@ -1,0 +1,228 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "cherry-single",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "さくらんぼ（1粒）",
+  "en": "Single cherry",
+  "ar": "حبة كرز",
+  "de": "Einzelne Kirsche",
+  "es": "Cereza suelta",
+  "ko": "체리 한 알",
+  "pt-BR": "Uma cereja",
+  "zh-TW": "一顆櫻桃"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "さくらんぼ",
+   "果物",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "cherry",
+   "fruit",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "كرز",
+   "فاكهة",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Kirsche",
+   "Obst",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "cereza",
+   "fruta",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "체리",
+   "과일",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "cereja",
+   "fruta",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "櫻桃",
+   "水果",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "サクランボ",
+   "桜桃",
+   "チェリー",
+   "フルーツ",
+   "くだもの",
+   "ひとつぶ",
+   "トッピング"
+  ],
+  "en": [
+   "meal",
+   "cherries",
+   "fruits",
+   "one cherry",
+   "topping"
+  ],
+  "ar": [
+   "أكل",
+   "كريز",
+   "فواكه"
+  ],
+  "de": [
+   "Speise",
+   "Kirschen",
+   "Früchte",
+   "Deko-Kirsche"
+  ],
+  "es": [
+   "alimento",
+   "cerezas",
+   "frutas",
+   "guinda"
+  ],
+  "ko": [
+   "먹거리",
+   "버찌",
+   "토핑"
+  ],
+  "pt-BR": [
+   "alimento",
+   "cerejas",
+   "frutas"
+  ],
+  "zh-TW": [
+   "餐點",
+   "裝飾"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2026-12-30",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 35,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        420
+       ],
+       [
+        530,
+        240
+       ],
+       [
+        650,
+        80
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#5f8a22",
+       "width": 10
+      },
+      "smooth": true
+     },
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 66,
+      "size_percent": 60,
+      "fill": {
+       "from": "#ff4a5a",
+       "to": "#a80f28",
+       "angle": 90
+      },
+      "stroke": {
+       "color": "#6e0818",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 39,
+      "cy": 54,
+      "size_percent": 12,
+      "color": "#ffffff",
+      "stroke": false,
+      "opacity": 0.6
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        575,
+        385
+       ],
+       [
+        553,
+        406
+       ],
+       [
+        500,
+        415
+       ],
+       [
+        447,
+        406
+       ],
+       [
+        425,
+        385
+       ],
+       [
+        447,
+        364
+       ],
+       [
+        500,
+        355
+       ],
+       [
+        553,
+        364
+       ]
+      ],
+      "color": "#8a0c20",
+      "stroke": false,
+      "smooth": true
+     }
+    ]
+   }
+  ]
+ }
+}
