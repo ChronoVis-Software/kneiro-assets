@@ -60,6 +60,43 @@ test('list は作品ファイルを id 順に1作品1行で出し、言語の欠
   assert.throws(() => listLines(root, { genre: 'x' }), /--genre/);
 });
 
+test('list の語は指定言語に加えて英語の題名・タグ・keywords にも当たり、行は指定言語のまま', (t) => {
+  const { root } = sandbox(t, {
+    'prop/lamp.json': named('prop/lamp.json', { title: { ja: '灯籠', de: 'Laterne', en: 'Fanous lantern' }, tags: { ja: ['小物'], de: ['Requisite'], en: ['object'] }, keywords: { ja: ['ラマダン'], de: ['Licht'], en: ['Ramadan'] } }),
+    'prop/no-en.json': named('prop/no-en.json', { title: { ja: '提灯', de: 'Lampion' }, tags: { ja: ['祭'], de: ['Fest'] }, keywords: { ja: ['夜'], de: ['Nacht'] } }),
+    'prop/no-de-tags.json': named('prop/no-de-tags.json', { title: { de: 'Kerze', en: 'Candle' }, tags: { en: ['wax'] } }),
+  });
+  assert.deepEqual(listLines(root, { lang: 'de', words: ['candle'] }), ['prop/no-de-tags.json | Kerze | wax']);
+  const line = 'prop/lamp.json | Laterne | Requisite | Licht';
+  for (const words of [['FANOUS'], ['object'], ['ramadan'], ['laterne', 'ramadan']]) assert.deepEqual(listLines(root, { lang: 'de', words }), [line], words.join(' '));
+  assert.deepEqual(listLines(root, { lang: 'de', words: ['ramadan', 'nothing'] }), []);
+  // 指定言語と en 以外（ja）の語には当たらない
+  assert.deepEqual(listLines(root, { lang: 'de', words: ['ラマダン'] }), []);
+  // 英語の欄が無いとき、ja で代用して当てない
+  for (const word of ['提灯', '祭', '夜']) assert.deepEqual(listLines(root, { lang: 'de', words: [word] }), [], word);
+});
+
+test('list は指定言語で当たる作品を先に出し、英語だけの当たりに押し出されない', (t) => {
+  const files = Object.fromEntries(Object.entries(many(LIST_MAX + 1)).map(([path, item]) => [path, { ...item, title: { de: 'Ding', en: 'Lamp' } }]));
+  files['prop/zz.json'] = named('prop/zz.json', { title: { de: 'Lampe' } });
+  const { root } = sandbox(t, files);
+  const ids = listLines(root, { lang: 'de', words: ['lamp'] }).map((l) => l.split(' | ')[0]);
+  assert.deepEqual(ids.slice(0, 3), ['prop/zz.json', 'prop/ball-000.json', 'prop/ball-001.json']);
+  assert.equal(ids.length, LIST_MAX + 2);
+  const r = runIn(root, 'list', 'lamp', '--lang', 'de');
+  assert.match(r.stdout, /^prop\/zz\.json \| Lampe /);
+  assert.equal(r.stdout.trim().split('\n').length, LIST_MAX);
+  assert.match(r.stderr, /^note: showing 100 of 102 items\./);
+});
+
+test('list の先頭は、指定言語の行だけで全語が当たる作品（一部の語だけの当たりは後）', (t) => {
+  const { root } = sandbox(t, {
+    'prop/aa.json': named('prop/aa.json', { title: { de: 'Laterne', en: 'Fanous' } }),
+    'prop/bb.json': named('prop/bb.json', { title: { de: 'Laterne Fanous', en: 'Lamp' } }),
+  });
+  assert.deepEqual(listLines(root, { lang: 'de', words: ['laterne', 'fanous'] }).map((l) => l.split(' | ')[0]), ['prop/bb.json', 'prop/aa.json']);
+});
+
 test('list は読めない作品を飛ばして件数を知らせ、対象外の kind は数えず、知らない schema は更新を促す', (t) => {
   const { root } = sandbox(t, {
     'prop/ball.json': named('prop/ball.json'),

@@ -4,6 +4,7 @@
  *   node scripts/use-item.mjs get <genre>/<id>.json --out <ops.json> [--start ms] [--end ms]
  *        [--cx N] [--cy N] [--size N] [--color <旧RRGGBB>=<新RRGGBB>]... [--canvas <W>x<H>] [--ref <名前>]
  * list は作品ファイルを直接読み、1作品1行で「path | 題名 | タグ | keywords | 向き | fit」（欄はある分だけ）。語はすべて含む作品に絞る。
+ * 語は指定言語の行に加えて英語の題名・タグ・keywords にも当てる（行は指定言語のまま）。指定言語の行だけで当たる作品を先に、残りを後に出す（各 id 順）。
  * 出力は100行まで。打ち切りと、読めずに飛ばした作品の件数は標準エラーに出す。
  * get は検査に通った作品だけを書き出す。--out はこのリポジトリの外で、まだ無いファイルにする。
  * fit: "cover" の背景は --canvas が必須で、追加・拡大・最背面への移動を1ファイルにまとめる（1ファイル1背景。複数は --ops を分ける）。
@@ -48,10 +49,8 @@ const isPositiveInt = (v) => Number.isSafeInteger(v) && v > 0;
 const oneLine = (s) => String(s).replace(/[\p{Cc}\p{Cf}\u2028\u2029|]+/gu, ' ').slice(0, 200);
 /** 表示言語 → en → ja（アプリの pickByLang と同じ） */
 const pickByLang = (dict, lang) => (isRecord(dict) ? dict[lang] ?? dict.en ?? dict.ja : undefined);
-const wordList = (dict, lang) => {
-  const list = pickByLang(dict, lang);
-  return Array.isArray(list) ? list.filter((w) => typeof w === 'string').map(oneLine) : [];
-};
+const strings = (list) => (Array.isArray(list) ? list.filter((w) => typeof w === 'string').map(oneLine) : []);
+const wordList = (dict, lang) => strings(pickByLang(dict, lang));
 
 function readJson(file, maxBytes, label) {
   let size;
@@ -72,13 +71,14 @@ function importError(item, path) {
   return null;
 }
 
-/** 作品ファイルを id 順に読んで一覧の行を作る。skipped は読めない・不正、unknownSchema は新しい版の作品の件数 */
+/** 作品ファイルを読んで一覧の行を作る（並びは先頭コメント）。skipped は読めない・不正、unknownSchema は新しい版の作品の件数 */
 export function scanWorks(root, { lang = 'ja', genre, words = [] } = {}) {
   if (!LANGS.includes(lang)) throw new Error(`--lang must be one of: ${LANGS.join(', ')}`);
   if (genre !== undefined && !GENRES.includes(genre)) throw new Error(`--genre must be one of: ${GENRES.join(', ')}`);
   if (!existsSync(join(root, 'common'))) throw new Error('common/ not found');
   const needles = words.map((w) => w.toLowerCase());
   const lines = [];
+  const enOnly = [];
   let skipped = 0;
   let unknownSchema = 0;
   for (const f of listWorks(root).files) {
@@ -90,14 +90,18 @@ export function scanWorks(root, { lang = 'ja', genre, words = [] } = {}) {
     if (isRecord(i) && i.schema === SCHEMA && typeof i.kind === 'string' && Object.hasOwn(KIND_OP, i.kind) && !KINDS.includes(i.kind)) continue;
     if (importError(i, f.path) !== null) { skipped++; continue; }
     let line;
+    let english;
     // 題名などが文字列にできない形（{"toString":1} など）の作品も、一覧全体を止めずに飛ばす
     try {
       const fields = [f.path, oneLine(pickByLang(i.title, lang) ?? ''), wordList(i.tags, lang).join(','), wordList(i.keywords, lang).join(','), oneLine(i.orientation ?? ''), i.fit === 'cover' ? 'cover' : ''];
       line = fields.filter(Boolean).join(' | ');
+      english = [oneLine(i.title?.en ?? ''), strings(i.tags?.en).join(','), strings(i.keywords?.en).join(',')].join(' | ');
     } catch { skipped++; continue; }
-    if (needles.every((n) => line.toLowerCase().includes(n))) lines.push(line);
+    const own = line.toLowerCase();
+    if (needles.every((n) => own.includes(n))) lines.push(line);
+    else if (needles.every((n) => own.includes(n) || english.toLowerCase().includes(n))) enOnly.push(line);
   }
-  return { lines, skipped, unknownSchema };
+  return { lines: lines.concat(enOnly), skipped, unknownSchema };
 }
 
 export const listLines = (root, options) => scanWorks(root, options).lines;
