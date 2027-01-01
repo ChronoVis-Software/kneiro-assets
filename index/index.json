@@ -1,0 +1,63 @@
+{
+ "schema": "kneiro-asset-index/1",
+ "kit_sha256": "3147b6eae9a70cd360c6b5672999290354a7caf82d11f19aca7da7083bff977f",
+ "count": 268,
+ "languages": {
+  "ja": [
+   {
+    "path": "ja/1.json",
+    "sha256": "363940cb13e34b71652d8f12abcc3ac730277e38a90c44d4f5149a1f5346eced",
+    "count": 268
+   }
+  ],
+  "en": [
+   {
+    "path": "en/1.json",
+    "sha256": "8b303fd50df9480168a716336097608fc8c1da0ba362aa35080d8cb5354efd92",
+    "count": 268
+   }
+  ],
+  "ar": [
+   {
+    "path": "ar/1.json",
+    "sha256": "7b1368751771aa76d0c8f6021a5a8bcc73635e28ad15c85959af28741ad8260d",
+    "count": 268
+   }
+  ],
+  "de": [
+   {
+    "path": "de/1.json",
+    "sha256": "f7ee9cf2578c08b58dcc38642d45fae1d1215e9cec96c765ece2bf3c1aa86e95",
+    "count": 268
+   }
+  ],
+  "es": [
+   {
+    "path": "es/1.json",
+    "sha256": "5ba4c5585c03ab8f990eb4f61dc565c8d76d746b54fec8ecfcfab74f2cf1a2b3",
+    "count": 268
+   }
+  ],
+  "ko": [
+   {
+    "path": "ko/1.json",
+    "sha256": "7e0069146dc9042f35abe12647f94cb0e3c4afd4e3d37bad953e038a2f3bd4c6",
+    "count": 268
+   }
+  ],
+  "pt-BR": [
+   {
+    "path": "pt-BR/1.json",
+    "sha256": "f8605a1c3eae89e14d1a1ba214c1c1d07c973f27e97615b46914309d5dfbe91d",
+    "count": 268
+   }
+  ],
+  "zh-TW": [
+   {
+    "path": "zh-TW/1.json",
+    "sha256": "73b9b145fe887018abe749e8707596826357343b6132895564aca80aa49088f4",
+    "count": 268
+   }
+  ]
+ }
+}
