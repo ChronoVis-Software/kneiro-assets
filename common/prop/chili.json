@@ -1,0 +1,298 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "chili",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "唐辛子",
+  "en": "Chili pepper",
+  "ar": "فلفل حار",
+  "de": "Rote Chilischote",
+  "es": "Chile rojo",
+  "ko": "고추",
+  "pt-BR": "Pimenta vermelha fresca",
+  "zh-TW": "紅辣椒"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "唐辛子",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "chili-pepper",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "فلفل حار",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Chili",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "chile",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "고추",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "pimenta",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "辣椒",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "とうがらし",
+   "トウガラシ",
+   "たかのつめ",
+   "野菜",
+   "やさい",
+   "辛い",
+   "激辛"
+  ],
+  "en": [
+   "meal",
+   "chilli",
+   "hot pepper",
+   "vegetable",
+   "spicy",
+   "hot"
+  ],
+  "ar": [
+   "أكل",
+   "خضروات"
+  ],
+  "de": [
+   "Speise",
+   "Chilischote",
+   "Gemüse",
+   "scharf"
+  ],
+  "es": [
+   "alimento",
+   "guindilla",
+   "ají",
+   "verdura",
+   "picante"
+  ],
+  "ko": [
+   "먹거리",
+   "칠리",
+   "채소",
+   "야채",
+   "매운"
+  ],
+  "pt-BR": [
+   "alimento",
+   "pimenta vermelha",
+   "legume",
+   "picante",
+   "ardida"
+  ],
+  "zh-TW": [
+   "餐點",
+   "蔬菜",
+   "辣",
+   "麻辣"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2027-01-01",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 45,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        492,
+        256
+       ],
+       [
+        616,
+        250
+       ],
+       [
+        703,
+        327
+       ],
+       [
+        683,
+        502
+       ],
+       [
+        614,
+        702
+       ],
+       [
+        486,
+        858
+       ],
+       [
+        303,
+        948
+       ],
+       [
+        169,
+        947
+       ],
+       [
+        320,
+        851
+       ],
+       [
+        404,
+        721
+       ],
+       [
+        428,
+        557
+       ],
+       [
+        424,
+        389
+       ]
+      ],
+      "stroke": {
+       "color": "#7a0a10",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#ff4a3a",
+       "to": "#c2101c",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        617,
+        367
+       ],
+       [
+        599,
+        565
+       ],
+       [
+        507,
+        739
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#ffffff",
+       "width": 5
+      },
+      "smooth": true,
+      "opacity": 0.45
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        467,
+        268
+       ],
+       [
+        525,
+        195
+       ],
+       [
+        616,
+        188
+       ],
+       [
+        695,
+        247
+       ],
+       [
+        713,
+        334
+       ],
+       [
+        643,
+        288
+       ],
+       [
+        583,
+        311
+       ],
+       [
+        535,
+        263
+       ]
+      ],
+      "color": "#4f9a32",
+      "stroke": {
+       "color": "#27601a",
+       "width": 2
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        601,
+        208
+       ],
+       [
+        627,
+        123
+       ],
+       [
+        712,
+        82
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#3f7a22",
+       "width": 10
+      },
+      "smooth": true
+     }
+    ]
+   }
+  ]
+ }
+}

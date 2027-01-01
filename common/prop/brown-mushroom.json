@@ -1,0 +1,323 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "brown-mushroom",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "しいたけ",
+  "en": "Shiitake mushroom",
+  "ar": "فطر شيتاكي",
+  "de": "Shiitake-Pilz",
+  "es": "Seta shiitake",
+  "ko": "표고버섯",
+  "pt-BR": "Cogumelo shiitake",
+  "zh-TW": "香菇"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "しいたけ",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "shiitake",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "فطر شيتاكي",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Shiitake",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "shiitake",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "표고버섯",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "shiitake",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "香菇",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "シイタケ",
+   "椎茸",
+   "きのこ",
+   "野菜",
+   "やさい",
+   "まるごと",
+   "十字"
+  ],
+  "en": [
+   "meal",
+   "mushroom",
+   "vegetable",
+   "whole mushroom"
+  ],
+  "ar": [
+   "أكل",
+   "عيش الغراب",
+   "خضروات",
+   "حبة فطر"
+  ],
+  "de": [
+   "Speise",
+   "Pilz",
+   "Gemüse",
+   "ganzer Pilz"
+  ],
+  "es": [
+   "alimento",
+   "seta",
+   "champiñón",
+   "verdura",
+   "seta entera"
+  ],
+  "ko": [
+   "먹거리",
+   "버섯",
+   "채소",
+   "야채",
+   "생표고"
+  ],
+  "pt-BR": [
+   "alimento",
+   "cogumelo",
+   "legume",
+   "cogumelo inteiro"
+  ],
+  "zh-TW": [
+   "餐點",
+   "蕈菇",
+   "冬菇",
+   "蔬菜",
+   "整朵"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2027-01-01",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 45,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        362,
+        480
+       ],
+       [
+        638,
+        480
+       ],
+       [
+        615,
+        699
+       ],
+       [
+        650,
+        860
+       ],
+       [
+        500,
+        906
+       ],
+       [
+        351,
+        860
+       ],
+       [
+        385,
+        699
+       ]
+      ],
+      "stroke": {
+       "color": "#8a6a42",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#f6e6c4",
+       "to": "#d2b483",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        40,
+        526
+       ],
+       [
+        75,
+        308
+       ],
+       [
+        270,
+        147
+       ],
+       [
+        500,
+        101
+       ],
+       [
+        730,
+        147
+       ],
+       [
+        926,
+        308
+       ],
+       [
+        960,
+        526
+       ],
+       [
+        730,
+        595
+       ],
+       [
+        500,
+        612
+       ],
+       [
+        270,
+        595
+       ]
+      ],
+      "stroke": {
+       "color": "#3a1c08",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#a8682a",
+       "to": "#5e300e",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        351,
+        239
+       ],
+       [
+        500,
+        319
+       ],
+       [
+        650,
+        233
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#e8cf9a",
+       "width": 10
+      },
+      "smooth": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        362,
+        423
+       ],
+       [
+        500,
+        319
+       ],
+       [
+        644,
+        417
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#e8cf9a",
+       "width": 10
+      },
+      "smooth": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        121,
+        543
+       ],
+       [
+        328,
+        589
+       ],
+       [
+        500,
+        601
+       ],
+       [
+        673,
+        589
+       ],
+       [
+        880,
+        543
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#f0dcb4",
+       "width": 5
+      },
+      "smooth": true
+     }
+    ]
+   }
+  ]
+ }
+}

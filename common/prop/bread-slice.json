@@ -1,0 +1,363 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "bread-slice",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "食パン（1枚）",
+  "en": "Slice of bread",
+  "ar": "شريحة خبز",
+  "de": "Scheibe Brot",
+  "es": "Rebanada de pan",
+  "ko": "식빵 한 장",
+  "pt-BR": "Fatia de pão",
+  "zh-TW": "一片吐司"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "パン",
+   "食パン",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "bread",
+   "sandwich-bread",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "خبز",
+   "خبز التوست",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Brot",
+   "Toastbrot",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "pan",
+   "pan de molde",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "빵",
+   "식빵",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "pão",
+   "pão de forma",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "麵包",
+   "吐司",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "しょくぱん",
+   "ブレッド",
+   "ぱん",
+   "ベーカリー",
+   "朝食",
+   "いちまい",
+   "トースト前"
+  ],
+  "en": [
+   "meal",
+   "loaf",
+   "white bread",
+   "bakery",
+   "breakfast",
+   "bread slice",
+   "sandwich bread"
+  ],
+  "ar": [
+   "أكل",
+   "رغيف",
+   "مخبز",
+   "فطور الصباح",
+   "خبز السندويش"
+  ],
+  "de": [
+   "Speise",
+   "Kastenbrot",
+   "Bäckerei",
+   "Frühstück",
+   "Brotscheibe"
+  ],
+  "es": [
+   "alimento",
+   "pan blanco",
+   "panadería",
+   "desayuno",
+   "rodaja de pan"
+  ],
+  "ko": [
+   "먹거리",
+   "베이커리",
+   "아침 식사",
+   "빵 한 조각"
+  ],
+  "pt-BR": [
+   "alimento",
+   "pão branco",
+   "padaria",
+   "café da manhã",
+   "pão fatiado"
+  ],
+  "zh-TW": [
+   "餐點",
+   "土司",
+   "白麵包",
+   "烘焙",
+   "早餐",
+   "切片吐司"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2027-01-01",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 45,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        200,
+        420
+       ],
+       [
+        110,
+        310
+       ],
+       [
+        160,
+        180
+       ],
+       [
+        330,
+        110
+       ],
+       [
+        500,
+        130
+       ],
+       [
+        670,
+        110
+       ],
+       [
+        840,
+        180
+       ],
+       [
+        890,
+        310
+       ],
+       [
+        800,
+        420
+       ],
+       [
+        815,
+        650
+       ],
+       [
+        810,
+        850
+       ],
+       [
+        750,
+        905
+       ],
+       [
+        500,
+        915
+       ],
+       [
+        250,
+        905
+       ],
+       [
+        190,
+        850
+       ],
+       [
+        185,
+        650
+       ]
+      ],
+      "color": "#c2801f",
+      "stroke": {
+       "color": "#7a4308",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        242,
+        435
+       ],
+       [
+        165,
+        341
+       ],
+       [
+        208,
+        229
+       ],
+       [
+        354,
+        169
+       ],
+       [
+        500,
+        186
+       ],
+       [
+        646,
+        169
+       ],
+       [
+        792,
+        229
+       ],
+       [
+        835,
+        341
+       ],
+       [
+        758,
+        435
+       ],
+       [
+        771,
+        633
+       ],
+       [
+        767,
+        805
+       ],
+       [
+        715,
+        853
+       ],
+       [
+        500,
+        861
+       ],
+       [
+        285,
+        853
+       ],
+       [
+        233,
+        805
+       ],
+       [
+        229,
+        633
+       ]
+      ],
+      "stroke": {
+       "color": "#fffaf0",
+       "width": 2
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#fffaf0",
+       "to": "#f8e8c0",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 32,
+      "cy": 38,
+      "size_percent": 3,
+      "color": "#e6cf98",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 62,
+      "cy": 32,
+      "size_percent": 3,
+      "color": "#e6cf98",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 44,
+      "cy": 60,
+      "size_percent": 3,
+      "color": "#e6cf98",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 70,
+      "cy": 55,
+      "size_percent": 3,
+      "color": "#e6cf98",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 35,
+      "cy": 75,
+      "size_percent": 3,
+      "color": "#e6cf98",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 58,
+      "cy": 78,
+      "size_percent": 3,
+      "color": "#e6cf98",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 52,
+      "cy": 44,
+      "size_percent": 3,
+      "color": "#e6cf98",
+      "stroke": false
+     }
+    ]
+   }
+  ]
+ }
+}

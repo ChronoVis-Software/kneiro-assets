@@ -1,0 +1,448 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "garlic",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "にんにく",
+  "en": "Garlic",
+  "ar": "ثوم",
+  "de": "Knoblauch",
+  "es": "Ajo",
+  "ko": "마늘",
+  "pt-BR": "Alho",
+  "zh-TW": "大蒜"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "にんにく",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "garlic",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "ثوم",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Knoblauch",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "ajo",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "마늘",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "alho",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "大蒜",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "ニンニク",
+   "大蒜",
+   "ガーリック",
+   "野菜",
+   "やさい",
+   "まるごと",
+   "薬味",
+   "スタミナ"
+  ],
+  "en": [
+   "meal",
+   "garlic bulb",
+   "vegetable",
+   "whole garlic",
+   "seasoning"
+  ],
+  "ar": [
+   "أكل",
+   "فص ثوم",
+   "خضروات",
+   "رأس ثوم",
+   "توابل"
+  ],
+  "de": [
+   "Speise",
+   "Knolle",
+   "Gemüse",
+   "Knoblauchknolle",
+   "Würze"
+  ],
+  "es": [
+   "alimento",
+   "ajos",
+   "verdura",
+   "cabeza de ajo",
+   "condimento"
+  ],
+  "ko": [
+   "먹거리",
+   "갈릭",
+   "채소",
+   "야채",
+   "통마늘",
+   "양념"
+  ],
+  "pt-BR": [
+   "alimento",
+   "alhos",
+   "legume",
+   "cabeça de alho",
+   "tempero"
+  ],
+  "zh-TW": [
+   "餐點",
+   "蒜頭",
+   "蔬菜",
+   "整顆",
+   "調味"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2027-01-01",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 45,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        421,
+        850
+       ],
+       [
+        368,
+        898
+       ],
+       [
+        328,
+        916
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#a8885a",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        460,
+        850
+       ],
+       [
+        434,
+        898
+       ],
+       [
+        414,
+        916
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#a8885a",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        850
+       ],
+       [
+        500,
+        898
+       ],
+       [
+        500,
+        916
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#a8885a",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        540,
+        850
+       ],
+       [
+        566,
+        898
+       ],
+       [
+        586,
+        916
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#a8885a",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        579,
+        850
+       ],
+       [
+        632,
+        898
+       ],
+       [
+        672,
+        916
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#a8885a",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        454,
+        141
+       ],
+       [
+        535,
+        141
+       ],
+       [
+        569,
+        290
+       ],
+       [
+        765,
+        417
+       ],
+       [
+        880,
+        612
+       ],
+       [
+        822,
+        819
+       ],
+       [
+        638,
+        900
+       ],
+       [
+        362,
+        900
+       ],
+       [
+        178,
+        819
+       ],
+       [
+        121,
+        612
+       ],
+       [
+        236,
+        417
+       ],
+       [
+        431,
+        290
+       ]
+      ],
+      "stroke": {
+       "color": "#a8987a",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#fffdf6",
+       "to": "#e8dcc8",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        489,
+        233
+       ],
+       [
+        282,
+        509
+       ],
+       [
+        293,
+        750
+       ],
+       [
+        385,
+        888
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#bfa6b8",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        233
+       ],
+       [
+        420,
+        543
+       ],
+       [
+        443,
+        888
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#bfa6b8",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        512,
+        233
+       ],
+       [
+        627,
+        543
+       ],
+       [
+        592,
+        888
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#bfa6b8",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        523,
+        233
+       ],
+       [
+        753,
+        520
+       ],
+       [
+        719,
+        762
+       ],
+       [
+        615,
+        888
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#bfa6b8",
+       "width": 3
+      },
+      "smooth": true
+     }
+    ]
+   }
+  ]
+ }
+}

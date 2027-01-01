@@ -1,0 +1,325 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "garlic-clove",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "にんにく（1かけ）",
+  "en": "Garlic clove",
+  "ar": "فص ثوم",
+  "de": "Knoblauchzehe",
+  "es": "Diente de ajo",
+  "ko": "마늘 한 쪽",
+  "pt-BR": "Dente de alho",
+  "zh-TW": "蒜瓣"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "にんにく",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "garlic",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "ثوم",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Knoblauch",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "ajo",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "마늘",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "alho",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "大蒜",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "ニンニク",
+   "大蒜",
+   "ガーリック",
+   "野菜",
+   "やさい",
+   "ひとかけ",
+   "かけら"
+  ],
+  "en": [
+   "meal",
+   "garlic bulb",
+   "vegetable",
+   "one clove"
+  ],
+  "ar": [
+   "أكل",
+   "خضروات",
+   "توابل"
+  ],
+  "de": [
+   "Speise",
+   "Knolle",
+   "Gemüse"
+  ],
+  "es": [
+   "alimento",
+   "ajos",
+   "verdura"
+  ],
+  "ko": [
+   "먹거리",
+   "갈릭",
+   "채소",
+   "야채",
+   "마늘 쪽"
+  ],
+  "pt-BR": [
+   "alimento",
+   "alhos",
+   "legume"
+  ],
+  "zh-TW": [
+   "餐點",
+   "蒜頭",
+   "蔬菜",
+   "一瓣"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2027-01-01",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 38,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        560,
+        70
+       ],
+       [
+        590,
+        200
+       ],
+       [
+        720,
+        340
+       ],
+       [
+        790,
+        560
+       ],
+       [
+        720,
+        780
+       ],
+       [
+        540,
+        900
+       ],
+       [
+        340,
+        870
+       ],
+       [
+        250,
+        750
+       ],
+       [
+        330,
+        690
+       ],
+       [
+        430,
+        560
+       ],
+       [
+        500,
+        360
+       ],
+       [
+        520,
+        180
+       ]
+      ],
+      "stroke": {
+       "color": "#a8788a",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#fffaf0",
+       "to": "#e6cdd0",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        565,
+        130
+       ],
+       [
+        640,
+        380
+       ],
+       [
+        660,
+        600
+       ],
+       [
+        540,
+        830
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#c89ab0",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        545,
+        240
+       ],
+       [
+        560,
+        470
+       ],
+       [
+        450,
+        700
+       ],
+       [
+        330,
+        780
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#c89ab0",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        245,
+        745
+       ],
+       [
+        330,
+        695
+       ],
+       [
+        430,
+        860
+       ],
+       [
+        340,
+        875
+       ]
+      ],
+      "color": "#c9ac82",
+      "stroke": {
+       "color": "#8a6e4a",
+       "width": 3
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        713,
+        508
+       ],
+       [
+        732,
+        591
+       ],
+       [
+        721,
+        633
+       ],
+       [
+        686,
+        608
+       ],
+       [
+        647,
+        532
+       ],
+       [
+        628,
+        449
+       ],
+       [
+        639,
+        407
+       ],
+       [
+        674,
+        432
+       ]
+      ],
+      "color": "#ffffff",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.6
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,414 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "bell-pepper",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "ピーマン",
+  "en": "Bell pepper",
+  "ar": "فلفل رومي",
+  "de": "Grüne Paprika",
+  "es": "Pimiento verde",
+  "ko": "피망",
+  "pt-BR": "Pimentão verde",
+  "zh-TW": "青椒"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "ピーマン",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "bell-pepper",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "فلفل رومي",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Paprika",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "pimiento",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "피망",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "pimentão",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "甜椒",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "ぴーまん",
+   "パプリカ",
+   "野菜",
+   "やさい",
+   "まるごと",
+   "緑"
+  ],
+  "en": [
+   "meal",
+   "capsicum",
+   "sweet pepper",
+   "vegetable",
+   "green pepper"
+  ],
+  "ar": [
+   "أكل",
+   "فليفلة",
+   "خضروات",
+   "فلفل أخضر"
+  ],
+  "de": [
+   "Speise",
+   "Gemüsepaprika",
+   "Gemüse",
+   "ganze Paprika"
+  ],
+  "es": [
+   "alimento",
+   "morrón",
+   "verdura",
+   "pimiento entero"
+  ],
+  "ko": [
+   "먹거리",
+   "파프리카",
+   "채소",
+   "야채",
+   "청피망"
+  ],
+  "pt-BR": [
+   "alimento",
+   "pimentões",
+   "legume",
+   "pimentão inteiro"
+  ],
+  "zh-TW": [
+   "餐點",
+   "彩椒",
+   "蔬菜",
+   "整顆"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2027-01-01",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 45,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        270
+       ],
+       [
+        640,
+        220
+       ],
+       [
+        800,
+        270
+       ],
+       [
+        880,
+        430
+       ],
+       [
+        850,
+        640
+       ],
+       [
+        760,
+        850
+       ],
+       [
+        640,
+        920
+       ],
+       [
+        540,
+        850
+       ],
+       [
+        440,
+        930
+       ],
+       [
+        300,
+        890
+       ],
+       [
+        180,
+        720
+       ],
+       [
+        120,
+        480
+       ],
+       [
+        180,
+        300
+       ],
+       [
+        340,
+        220
+       ]
+      ],
+      "stroke": {
+       "color": "#1f5a14",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#6fc23a",
+       "to": "#2f8a1e",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        360,
+        260
+       ],
+       [
+        290,
+        460
+       ],
+       [
+        320,
+        700
+       ],
+       [
+        440,
+        900
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#2a7018",
+       "width": 5
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        650,
+        250
+       ],
+       [
+        720,
+        440
+       ],
+       [
+        690,
+        680
+       ],
+       [
+        560,
+        860
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#2a7018",
+       "width": 5
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        269,
+        448
+       ],
+       [
+        239,
+        536
+       ],
+       [
+        203,
+        567
+       ],
+       [
+        183,
+        524
+       ],
+       [
+        191,
+        432
+       ],
+       [
+        221,
+        344
+       ],
+       [
+        257,
+        313
+       ],
+       [
+        277,
+        356
+       ]
+      ],
+      "color": "#ffffff",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.5
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        630,
+        270
+       ],
+       [
+        605,
+        302
+       ],
+       [
+        540,
+        322
+       ],
+       [
+        460,
+        322
+       ],
+       [
+        395,
+        302
+       ],
+       [
+        370,
+        270
+       ],
+       [
+        395,
+        238
+       ],
+       [
+        460,
+        218
+       ],
+       [
+        540,
+        218
+       ],
+       [
+        605,
+        238
+       ]
+      ],
+      "color": "#3f8a22",
+      "stroke": {
+       "color": "#1f5a14",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        280
+       ],
+       [
+        500,
+        160
+       ],
+       [
+        590,
+        90
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#4f7a1c",
+       "width": 10
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        270
+       ],
+       [
+        505,
+        170
+       ],
+       [
+        600,
+        100
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#4f7a1c",
+       "width": 10
+      },
+      "smooth": true
+     }
+    ]
+   }
+  ]
+ }
+}

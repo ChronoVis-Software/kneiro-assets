@@ -1,0 +1,330 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "baguette",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "フランスパン",
+  "en": "Baguette",
+  "ar": "خبز باغيت",
+  "de": "Baguette",
+  "es": "Baguete",
+  "ko": "바게트",
+  "pt-BR": "Baguete",
+  "zh-TW": "法國麵包"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "パン",
+   "フランスパン",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "bread",
+   "baguette",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "خبز",
+   "خبز باغيت",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Brot",
+   "Baguette",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "pan",
+   "baguete",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "빵",
+   "바게트",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "pão",
+   "baguete",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "麵包",
+   "法國麵包",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "バゲット",
+   "ばげっと",
+   "ぱん",
+   "ベーカリー",
+   "朝食",
+   "1本",
+   "まるごと"
+  ],
+  "en": [
+   "meal",
+   "french bread",
+   "french stick",
+   "bakery",
+   "breakfast",
+   "whole baguette"
+  ],
+  "ar": [
+   "أكل",
+   "خبز فرنسي",
+   "مخبز",
+   "فطور الصباح",
+   "رغيف كامل"
+  ],
+  "de": [
+   "Speise",
+   "Stangenbrot",
+   "französisches Brot",
+   "Bäckerei",
+   "Frühstück",
+   "ganzes Baguette"
+  ],
+  "es": [
+   "alimento",
+   "barra de pan",
+   "panadería",
+   "desayuno",
+   "baguete entera"
+  ],
+  "ko": [
+   "먹거리",
+   "프랑스빵",
+   "베이커리",
+   "아침 식사",
+   "통바게트"
+  ],
+  "pt-BR": [
+   "alimento",
+   "padaria",
+   "café da manhã",
+   "baguete inteira"
+  ],
+  "zh-TW": [
+   "餐點",
+   "法棍",
+   "長棍麵包",
+   "烘焙",
+   "早餐",
+   "整條"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2027-01-01",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 58,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        122,
+        817
+       ],
+       [
+        101,
+        727
+       ],
+       [
+        188,
+        618
+       ],
+       [
+        426,
+        411
+       ],
+       [
+        670,
+        213
+       ],
+       [
+        793,
+        146
+       ],
+       [
+        878,
+        183
+       ],
+       [
+        895,
+        269
+       ],
+       [
+        809,
+        378
+       ],
+       [
+        571,
+        584
+       ],
+       [
+        326,
+        783
+       ],
+       [
+        204,
+        849
+       ]
+      ],
+      "stroke": {
+       "color": "#7a4206",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#f2b44e",
+       "to": "#b8660f",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        257,
+        733
+       ],
+       [
+        273,
+        589
+       ],
+       [
+        323,
+        534
+       ],
+       [
+        321,
+        679
+       ]
+      ],
+      "color": "#fbe2a4",
+      "stroke": {
+       "color": "#a8620f",
+       "width": 2
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        394,
+        618
+       ],
+       [
+        410,
+        475
+       ],
+       [
+        459,
+        419
+       ],
+       [
+        458,
+        564
+       ]
+      ],
+      "color": "#fbe2a4",
+      "stroke": {
+       "color": "#a8620f",
+       "width": 2
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        530,
+        503
+       ],
+       [
+        547,
+        360
+       ],
+       [
+        596,
+        304
+       ],
+       [
+        595,
+        449
+       ]
+      ],
+      "color": "#fbe2a4",
+      "stroke": {
+       "color": "#a8620f",
+       "width": 2
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        667,
+        389
+       ],
+       [
+        684,
+        245
+       ],
+       [
+        733,
+        189
+       ],
+       [
+        731,
+        335
+       ]
+      ],
+      "color": "#fbe2a4",
+      "stroke": {
+       "color": "#a8620f",
+       "width": 2
+      },
+      "smooth": true
+     }
+    ]
+   }
+  ]
+ }
+}

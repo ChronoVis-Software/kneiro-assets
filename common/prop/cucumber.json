@@ -1,0 +1,323 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "cucumber",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "きゅうり",
+  "en": "Cucumber",
+  "ar": "خيار",
+  "de": "Gurke",
+  "es": "Pepino",
+  "ko": "오이",
+  "pt-BR": "Pepino fresco",
+  "zh-TW": "小黃瓜"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "きゅうり",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "cucumber",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "خيار",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Gurke",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "pepino",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "오이",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "pepino",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "小黃瓜",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "キュウリ",
+   "胡瓜",
+   "野菜",
+   "やさい",
+   "まるごと",
+   "夏野菜"
+  ],
+  "en": [
+   "meal",
+   "cucumbers",
+   "vegetable",
+   "whole cucumber",
+   "summer"
+  ],
+  "ar": [
+   "أكل",
+   "خيارة",
+   "خضروات",
+   "صيف"
+  ],
+  "de": [
+   "Speise",
+   "Salatgurke",
+   "Gemüse",
+   "ganze Gurke",
+   "Sommer"
+  ],
+  "es": [
+   "alimento",
+   "pepinos",
+   "verdura",
+   "pepino entero",
+   "verano"
+  ],
+  "ko": [
+   "먹거리",
+   "채소",
+   "야채",
+   "통오이",
+   "여름"
+  ],
+  "pt-BR": [
+   "alimento",
+   "pepinos",
+   "legume",
+   "pepino inteiro",
+   "verão"
+  ],
+  "zh-TW": [
+   "餐點",
+   "黃瓜",
+   "蔬菜",
+   "整條",
+   "夏天"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2027-01-01",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 55,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        157,
+        733
+       ],
+       [
+        79,
+        778
+       ],
+       [
+        27,
+        777
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#5f7a22",
+       "width": 6
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        102,
+        751
+       ],
+       [
+        112,
+        649
+       ],
+       [
+        271,
+        524
+       ],
+       [
+        510,
+        397
+       ],
+       [
+        687,
+        260
+       ],
+       [
+        774,
+        130
+       ],
+       [
+        861,
+        138
+       ],
+       [
+        898,
+        249
+       ],
+       [
+        796,
+        416
+       ],
+       [
+        607,
+        575
+       ],
+       [
+        393,
+        698
+       ],
+       [
+        206,
+        802
+       ]
+      ],
+      "stroke": {
+       "color": "#0f3a0c",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#3f9a32",
+       "to": "#1c5a18",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        169,
+        691
+       ],
+       [
+        383,
+        528
+       ],
+       [
+        662,
+        380
+       ],
+       [
+        797,
+        182
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#a9d66a",
+       "width": 4
+      },
+      "smooth": true,
+      "opacity": 0.7
+     },
+     {
+      "shape_id": "circle",
+      "cx": 25,
+      "cy": 71,
+      "size_percent": 2,
+      "color": "#c3e68a",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 31,
+      "cy": 56,
+      "size_percent": 2,
+      "color": "#c3e68a",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 48,
+      "cy": 58,
+      "size_percent": 2,
+      "color": "#c3e68a",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 56,
+      "cy": 46,
+      "size_percent": 2,
+      "color": "#c3e68a",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 68,
+      "cy": 43,
+      "size_percent": 2,
+      "color": "#c3e68a",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 75,
+      "cy": 30,
+      "size_percent": 2,
+      "color": "#c3e68a",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 32,
+      "cy": 69,
+      "size_percent": 2,
+      "color": "#c3e68a",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 77,
+      "cy": 24,
+      "size_percent": 2,
+      "color": "#c3e68a",
+      "stroke": false
+     }
+    ]
+   }
+  ]
+ }
+}

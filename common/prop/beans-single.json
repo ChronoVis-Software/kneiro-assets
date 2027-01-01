@@ -1,0 +1,264 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "beans-single",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "豆（1粒）",
+  "en": "Single bean",
+  "ar": "حبة فاصوليا",
+  "de": "Einzelne Bohne",
+  "es": "Un frijol",
+  "ko": "콩 한 알",
+  "pt-BR": "Um grão de feijão",
+  "zh-TW": "一顆豆子"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "豆",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "beans",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "فاصوليا",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Bohne",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "frijol",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "콩",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "feijão",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "豆子",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "まめ",
+   "インゲン豆",
+   "金時豆",
+   "ひとつぶ"
+  ],
+  "en": [
+   "meal",
+   "kidney bean",
+   "legumes",
+   "pulses",
+   "one bean"
+  ],
+  "ar": [
+   "أكل",
+   "بقوليات",
+   "حبة واحدة"
+  ],
+  "de": [
+   "Speise",
+   "Kidneybohne",
+   "Hülsenfrüchte",
+   "Bohnen",
+   "eine Bohne"
+  ],
+  "es": [
+   "alimento",
+   "alubia",
+   "poroto",
+   "legumbre"
+  ],
+  "ko": [
+   "먹거리",
+   "강낭콩",
+   "강낭콩 한 알"
+  ],
+  "pt-BR": [
+   "alimento",
+   "feijão-vermelho",
+   "leguminosa",
+   "um feijão"
+  ],
+  "zh-TW": [
+   "餐點",
+   "豆類",
+   "腰豆",
+   "豆類食材",
+   "單顆"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2027-01-01",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 35,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        207,
+        149
+       ],
+       [
+        444,
+        44
+       ],
+       [
+        669,
+        109
+       ],
+       [
+        800,
+        318
+       ],
+       [
+        872,
+        566
+       ],
+       [
+        829,
+        801
+       ],
+       [
+        627,
+        948
+       ],
+       [
+        371,
+        950
+       ],
+       [
+        252,
+        773
+       ],
+       [
+        290,
+        576
+       ],
+       [
+        150,
+        444
+       ],
+       [
+        105,
+        296
+       ]
+      ],
+      "stroke": {
+       "color": "#3a0c08",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#b93a2a",
+       "to": "#6e160c",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        271,
+        501
+       ],
+       [
+        319,
+        566
+       ],
+       [
+        329,
+        645
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#f6e8d8",
+       "width": 5
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        632,
+        272
+       ],
+       [
+        686,
+        354
+       ],
+       [
+        689,
+        404
+       ],
+       [
+        641,
+        392
+       ],
+       [
+        569,
+        325
+       ],
+       [
+        516,
+        243
+       ],
+       [
+        512,
+        193
+       ],
+       [
+        560,
+        205
+       ]
+      ],
+      "color": "#ffffff",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.45
+     }
+    ]
+   }
+  ]
+ }
+}

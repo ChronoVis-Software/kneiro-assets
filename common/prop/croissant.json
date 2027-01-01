@@ -1,0 +1,420 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "croissant",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "クロワッサン",
+  "en": "Croissant",
+  "ar": "كرواسون",
+  "de": "Croissant",
+  "es": "Cruasán",
+  "ko": "크루아상",
+  "pt-BR": "Croissant",
+  "zh-TW": "可頌"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "パン",
+   "クロワッサン",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "bread",
+   "croissant",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "خبز",
+   "كرواسون",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Brot",
+   "Croissant",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "pan",
+   "cruasán",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "빵",
+   "크루아상",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "pão",
+   "croissant",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "麵包",
+   "可頌",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "くろわっさん",
+   "三日月パン",
+   "ぱん",
+   "ベーカリー",
+   "朝食",
+   "サクサク",
+   "フランス"
+  ],
+  "en": [
+   "meal",
+   "crescent roll",
+   "bakery",
+   "breakfast",
+   "french pastry"
+  ],
+  "ar": [
+   "أكل",
+   "مخبز",
+   "فطور الصباح",
+   "معجنات"
+  ],
+  "de": [
+   "Speise",
+   "Bäckerei",
+   "Frühstück",
+   "Blätterteig",
+   "Gebäck"
+  ],
+  "es": [
+   "alimento",
+   "panadería",
+   "desayuno",
+   "hojaldre"
+  ],
+  "ko": [
+   "먹거리",
+   "베이커리",
+   "아침 식사",
+   "페이스트리"
+  ],
+  "pt-BR": [
+   "alimento",
+   "croissants",
+   "padaria",
+   "café da manhã",
+   "massa folhada"
+  ],
+  "zh-TW": [
+   "餐點",
+   "牛角麵包",
+   "烘焙",
+   "早餐",
+   "酥皮",
+   "法式"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2027-01-01",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 48,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        84,
+        778
+       ],
+       [
+        81,
+        662
+       ],
+       [
+        153,
+        551
+       ],
+       [
+        257,
+        592
+       ],
+       [
+        228,
+        705
+       ]
+      ],
+      "stroke": {
+       "color": "#7a4206",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#ffc95a",
+       "to": "#c9740f",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        979,
+        588
+       ],
+       [
+        935,
+        480
+       ],
+       [
+        824,
+        408
+       ],
+       [
+        746,
+        489
+       ],
+       [
+        818,
+        580
+       ]
+      ],
+      "stroke": {
+       "color": "#7a4206",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#ffc95a",
+       "to": "#c9740f",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        145,
+        563
+       ],
+       [
+        223,
+        430
+       ],
+       [
+        363,
+        389
+       ],
+       [
+        382,
+        630
+       ],
+       [
+        244,
+        680
+       ]
+      ],
+      "stroke": {
+       "color": "#7a4206",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#ffc95a",
+       "to": "#c9740f",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        837,
+        416
+       ],
+       [
+        711,
+        326
+       ],
+       [
+        566,
+        346
+       ],
+       [
+        647,
+        573
+       ],
+       [
+        793,
+        564
+       ]
+      ],
+      "stroke": {
+       "color": "#7a4206",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#ffc95a",
+       "to": "#c9740f",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        328,
+        375
+       ],
+       [
+        452,
+        307
+       ],
+       [
+        593,
+        319
+       ],
+       [
+        631,
+        598
+       ],
+       [
+        523,
+        642
+       ],
+       [
+        407,
+        646
+       ]
+      ],
+      "stroke": {
+       "color": "#7a4206",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#ffc95a",
+       "to": "#c9740f",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        528,
+        374
+       ],
+       [
+        516,
+        396
+       ],
+       [
+        476,
+        414
+       ],
+       [
+        434,
+        418
+       ],
+       [
+        412,
+        406
+       ],
+       [
+        424,
+        384
+       ],
+       [
+        464,
+        366
+       ],
+       [
+        506,
+        362
+       ]
+      ],
+      "color": "#ffffff",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.45
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        321,
+        444
+       ],
+       [
+        320,
+        462
+       ],
+       [
+        302,
+        484
+       ],
+       [
+        277,
+        498
+       ],
+       [
+        259,
+        496
+       ],
+       [
+        260,
+        478
+       ],
+       [
+        278,
+        456
+       ],
+       [
+        303,
+        442
+       ]
+      ],
+      "color": "#ffffff",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.4
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,333 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "chestnut",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "くり",
+  "en": "Chestnut",
+  "ar": "كستناء",
+  "de": "Kastanie",
+  "es": "Castaña",
+  "ko": "밤",
+  "pt-BR": "Castanha-portuguesa",
+  "zh-TW": "栗子"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "くり",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "chestnut",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "كستناء",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Kastanie",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "castaña",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "알밤",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "castanha-portuguesa",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "栗子",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "クリ",
+   "栗",
+   "マロン",
+   "秋",
+   "きせつ",
+   "味覚",
+   "まるごと",
+   "木の実"
+  ],
+  "en": [
+   "meal",
+   "marron",
+   "autumn",
+   "fall",
+   "whole chestnut",
+   "nut"
+  ],
+  "ar": [
+   "أكل",
+   "أبو فروة",
+   "خريف",
+   "مكسرات"
+  ],
+  "de": [
+   "Speise",
+   "Marone",
+   "Esskastanie",
+   "Herbst",
+   "Nuss"
+  ],
+  "es": [
+   "alimento",
+   "castañas",
+   "otoño",
+   "fruto seco"
+  ],
+  "ko": [
+   "먹거리",
+   "밤알",
+   "가을",
+   "견과"
+  ],
+  "pt-BR": [
+   "alimento",
+   "castanha portuguesa",
+   "outono"
+  ],
+  "zh-TW": [
+   "餐點",
+   "板栗",
+   "秋天",
+   "堅果"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2027-01-01",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 42,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        120
+       ],
+       [
+        590,
+        260
+       ],
+       [
+        790,
+        370
+       ],
+       [
+        890,
+        580
+       ],
+       [
+        820,
+        790
+       ],
+       [
+        660,
+        880
+       ],
+       [
+        500,
+        900
+       ],
+       [
+        340,
+        880
+       ],
+       [
+        180,
+        790
+       ],
+       [
+        110,
+        580
+       ],
+       [
+        210,
+        370
+       ],
+       [
+        410,
+        260
+       ]
+      ],
+      "stroke": {
+       "color": "#3a1606",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#a8541c",
+       "to": "#5a2208",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        160,
+        710
+       ],
+       [
+        330,
+        670
+       ],
+       [
+        500,
+        710
+       ],
+       [
+        670,
+        670
+       ],
+       [
+        840,
+        710
+       ],
+       [
+        780,
+        830
+       ],
+       [
+        620,
+        900
+       ],
+       [
+        500,
+        910
+       ],
+       [
+        380,
+        900
+       ],
+       [
+        220,
+        830
+       ]
+      ],
+      "stroke": {
+       "color": "#7a5a2a",
+       "width": 2
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#f0d8a8",
+       "to": "#c9a468",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        323,
+        525
+       ],
+       [
+        265,
+        597
+       ],
+       [
+        215,
+        613
+       ],
+       [
+        203,
+        562
+       ],
+       [
+        237,
+        475
+       ],
+       [
+        295,
+        403
+       ],
+       [
+        345,
+        387
+       ],
+       [
+        357,
+        438
+       ]
+      ],
+      "color": "#ffffff",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.35
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        480,
+        148
+       ],
+       [
+        490,
+        108
+       ],
+       [
+        522,
+        78
+       ],
+       [
+        510,
+        116
+       ],
+       [
+        520,
+        148
+       ]
+      ],
+      "color": "#c9a468",
+      "stroke": {
+       "color": "#7a5a2a",
+       "width": 2
+      },
+      "smooth": true
+     }
+    ]
+   }
+  ]
+ }
+}

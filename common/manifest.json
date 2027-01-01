@@ -916,6 +916,412 @@
    "duration_ms": 5000
   },
   {
+   "id": "baguette",
+   "path": "prop/baguette.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "フランスパン",
+    "en": "Baguette",
+    "ar": "خبز باغيت",
+    "de": "Baguette",
+    "es": "Baguete",
+    "ko": "바게트",
+    "pt-BR": "Baguete",
+    "zh-TW": "法國麵包"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "パン",
+     "フランスパン",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "bread",
+     "baguette",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "خبز",
+     "خبز باغيت",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Brot",
+     "Baguette",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "pan",
+     "baguete",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "빵",
+     "바게트",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "pão",
+     "baguete",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "麵包",
+     "法國麵包",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "バゲット",
+     "ばげっと",
+     "ぱん",
+     "ベーカリー",
+     "朝食",
+     "1本",
+     "まるごと"
+    ],
+    "en": [
+     "meal",
+     "french bread",
+     "french stick",
+     "bakery",
+     "breakfast",
+     "whole baguette"
+    ],
+    "ar": [
+     "أكل",
+     "خبز فرنسي",
+     "مخبز",
+     "فطور الصباح",
+     "رغيف كامل"
+    ],
+    "de": [
+     "Speise",
+     "Stangenbrot",
+     "französisches Brot",
+     "Bäckerei",
+     "Frühstück",
+     "ganzes Baguette"
+    ],
+    "es": [
+     "alimento",
+     "barra de pan",
+     "panadería",
+     "desayuno",
+     "baguete entera"
+    ],
+    "ko": [
+     "먹거리",
+     "프랑스빵",
+     "베이커리",
+     "아침 식사",
+     "통바게트"
+    ],
+    "pt-BR": [
+     "alimento",
+     "padaria",
+     "café da manhã",
+     "baguete inteira"
+    ],
+    "zh-TW": [
+     "餐點",
+     "法棍",
+     "長棍麵包",
+     "烘焙",
+     "早餐",
+     "整條"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "baguette-bag",
+   "path": "prop/baguette-bag.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "フランスパン（紙袋入り）",
+    "en": "Baguettes in a paper bag",
+    "ar": "خبز باغيت في كيس ورقي",
+    "de": "Baguettes in der Papiertüte",
+    "es": "Baguetes en bolsa de papel",
+    "ko": "종이봉투 바게트",
+    "pt-BR": "Baguetes no saco de papel",
+    "zh-TW": "紙袋法國麵包"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "パン",
+     "フランスパン",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "bread",
+     "baguette",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "خبز",
+     "خبز باغيت",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Brot",
+     "Baguette",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "pan",
+     "baguete",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "빵",
+     "바게트",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "pão",
+     "baguete",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "麵包",
+     "法國麵包",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "バゲット",
+     "ばげっと",
+     "ぱん",
+     "ベーカリー",
+     "朝食",
+     "紙袋",
+     "買い物"
+    ],
+    "en": [
+     "meal",
+     "french bread",
+     "french stick",
+     "bakery",
+     "breakfast",
+     "paper bag",
+     "shopping"
+    ],
+    "ar": [
+     "أكل",
+     "خبز فرنسي",
+     "مخبز",
+     "فطور الصباح",
+     "تسوق"
+    ],
+    "de": [
+     "Speise",
+     "Stangenbrot",
+     "französisches Brot",
+     "Bäckerei",
+     "Frühstück",
+     "Einkauf"
+    ],
+    "es": [
+     "alimento",
+     "barra de pan",
+     "panadería",
+     "desayuno",
+     "compras"
+    ],
+    "ko": [
+     "먹거리",
+     "프랑스빵",
+     "베이커리",
+     "아침 식사",
+     "장보기",
+     "종이봉투"
+    ],
+    "pt-BR": [
+     "alimento",
+     "padaria",
+     "café da manhã",
+     "compras"
+    ],
+    "zh-TW": [
+     "餐點",
+     "法棍",
+     "長棍麵包",
+     "烘焙",
+     "早餐",
+     "採買",
+     "紙袋"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "baguette-sliced",
+   "path": "prop/baguette-sliced.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "フランスパン（切り分け）",
+    "en": "Sliced baguette",
+    "ar": "شرائح خبز باغيت",
+    "de": "Baguettescheiben",
+    "es": "Baguete en rodajas",
+    "ko": "자른 바게트",
+    "pt-BR": "Baguete fatiada",
+    "zh-TW": "法國麵包切片"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "パン",
+     "フランスパン",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "bread",
+     "baguette",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "خبز",
+     "خبز باغيت",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Brot",
+     "Baguette",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "pan",
+     "baguete",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "빵",
+     "바게트",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "pão",
+     "baguete",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "麵包",
+     "法國麵包",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "バゲット",
+     "ばげっと",
+     "ぱん",
+     "ベーカリー",
+     "朝食",
+     "スライス",
+     "まな板"
+    ],
+    "en": [
+     "meal",
+     "french bread",
+     "french stick",
+     "bakery",
+     "breakfast",
+     "sliced bread",
+     "cutting board"
+    ],
+    "ar": [
+     "أكل",
+     "خبز فرنسي",
+     "مخبز",
+     "فطور الصباح",
+     "لوح تقطيع"
+    ],
+    "de": [
+     "Speise",
+     "Stangenbrot",
+     "französisches Brot",
+     "Bäckerei",
+     "Frühstück",
+     "Schneidebrett"
+    ],
+    "es": [
+     "alimento",
+     "barra de pan",
+     "panadería",
+     "desayuno",
+     "tabla de cortar"
+    ],
+    "ko": [
+     "먹거리",
+     "프랑스빵",
+     "베이커리",
+     "아침 식사",
+     "도마"
+    ],
+    "pt-BR": [
+     "alimento",
+     "padaria",
+     "café da manhã",
+     "tábua de corte"
+    ],
+    "zh-TW": [
+     "餐點",
+     "法棍",
+     "長棍麵包",
+     "烘焙",
+     "早餐",
+     "砧板"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "banana",
    "path": "prop/banana.json",
    "kind": "shape_composite",
@@ -1393,6 +1799,350 @@
    "duration_ms": 5000
   },
   {
+   "id": "beans",
+   "path": "prop/beans.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "豆",
+    "en": "Beans",
+    "ar": "حبوب فاصوليا",
+    "de": "Rote Bohnen",
+    "es": "Frijoles",
+    "ko": "콩알",
+    "pt-BR": "Grãos de feijão",
+    "zh-TW": "紅腰豆"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "豆",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "beans",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "فاصوليا",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Bohne",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "frijol",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "콩",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "feijão",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "豆子",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "まめ",
+     "インゲン豆",
+     "金時豆",
+     "つぶ",
+     "3粒"
+    ],
+    "en": [
+     "meal",
+     "kidney bean",
+     "legumes",
+     "pulses",
+     "three beans"
+    ],
+    "ar": [
+     "أكل",
+     "بقوليات",
+     "ثلاث حبات"
+    ],
+    "de": [
+     "Speise",
+     "Kidneybohne",
+     "Hülsenfrüchte",
+     "Bohnen",
+     "drei Bohnen"
+    ],
+    "es": [
+     "alimento",
+     "alubia",
+     "poroto",
+     "legumbre"
+    ],
+    "ko": [
+     "먹거리",
+     "강낭콩",
+     "세 알"
+    ],
+    "pt-BR": [
+     "alimento",
+     "feijão-vermelho",
+     "leguminosa"
+    ],
+    "zh-TW": [
+     "餐點",
+     "豆類",
+     "腰豆",
+     "豆類食材",
+     "三顆"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "beans-bowl",
+   "path": "prop/beans-bowl.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "豆（器盛り）",
+    "en": "Bowl of beans",
+    "ar": "وعاء فاصوليا",
+    "de": "Schüssel Bohnen",
+    "es": "Cuenco de frijoles",
+    "ko": "콩 한 그릇",
+    "pt-BR": "Tigela de feijão",
+    "zh-TW": "一碗豆子"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "豆",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "beans",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "فاصوليا",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Bohne",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "frijol",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "콩",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "feijão",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "豆子",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "まめ",
+     "インゲン豆",
+     "金時豆",
+     "うつわ",
+     "ボウル"
+    ],
+    "en": [
+     "meal",
+     "kidney bean",
+     "legumes",
+     "pulses",
+     "bowl"
+    ],
+    "ar": [
+     "أكل",
+     "بقوليات"
+    ],
+    "de": [
+     "Speise",
+     "Kidneybohne",
+     "Hülsenfrüchte",
+     "Bohnen"
+    ],
+    "es": [
+     "alimento",
+     "alubia",
+     "poroto",
+     "legumbre"
+    ],
+    "ko": [
+     "먹거리",
+     "강낭콩",
+     "그릇"
+    ],
+    "pt-BR": [
+     "alimento",
+     "feijão-vermelho",
+     "leguminosa",
+     "prato"
+    ],
+    "zh-TW": [
+     "餐點",
+     "豆類",
+     "腰豆",
+     "豆類食材",
+     "碗裝"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "beans-single",
+   "path": "prop/beans-single.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "豆（1粒）",
+    "en": "Single bean",
+    "ar": "حبة فاصوليا",
+    "de": "Einzelne Bohne",
+    "es": "Un frijol",
+    "ko": "콩 한 알",
+    "pt-BR": "Um grão de feijão",
+    "zh-TW": "一顆豆子"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "豆",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "beans",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "فاصوليا",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Bohne",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "frijol",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "콩",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "feijão",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "豆子",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "まめ",
+     "インゲン豆",
+     "金時豆",
+     "ひとつぶ"
+    ],
+    "en": [
+     "meal",
+     "kidney bean",
+     "legumes",
+     "pulses",
+     "one bean"
+    ],
+    "ar": [
+     "أكل",
+     "بقوليات",
+     "حبة واحدة"
+    ],
+    "de": [
+     "Speise",
+     "Kidneybohne",
+     "Hülsenfrüchte",
+     "Bohnen",
+     "eine Bohne"
+    ],
+    "es": [
+     "alimento",
+     "alubia",
+     "poroto",
+     "legumbre"
+    ],
+    "ko": [
+     "먹거리",
+     "강낭콩",
+     "강낭콩 한 알"
+    ],
+    "pt-BR": [
+     "alimento",
+     "feijão-vermelho",
+     "leguminosa",
+     "um feijão"
+    ],
+    "zh-TW": [
+     "餐點",
+     "豆類",
+     "腰豆",
+     "豆類食材",
+     "單顆"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "bear",
    "path": "character/bear.json",
    "kind": "shape_composite",
@@ -1584,6 +2334,371 @@
    },
    "author": "chronovis",
    "created": "2026-12-27",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "bell-pepper",
+   "path": "prop/bell-pepper.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ピーマン",
+    "en": "Bell pepper",
+    "ar": "فلفل رومي",
+    "de": "Grüne Paprika",
+    "es": "Pimiento verde",
+    "ko": "피망",
+    "pt-BR": "Pimentão verde",
+    "zh-TW": "青椒"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "ピーマン",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "bell-pepper",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "فلفل رومي",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Paprika",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "pimiento",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "피망",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "pimentão",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "甜椒",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ぴーまん",
+     "パプリカ",
+     "野菜",
+     "やさい",
+     "まるごと",
+     "緑"
+    ],
+    "en": [
+     "meal",
+     "capsicum",
+     "sweet pepper",
+     "vegetable",
+     "green pepper"
+    ],
+    "ar": [
+     "أكل",
+     "فليفلة",
+     "خضروات",
+     "فلفل أخضر"
+    ],
+    "de": [
+     "Speise",
+     "Gemüsepaprika",
+     "Gemüse",
+     "ganze Paprika"
+    ],
+    "es": [
+     "alimento",
+     "morrón",
+     "verdura",
+     "pimiento entero"
+    ],
+    "ko": [
+     "먹거리",
+     "파프리카",
+     "채소",
+     "야채",
+     "청피망"
+    ],
+    "pt-BR": [
+     "alimento",
+     "pimentões",
+     "legume",
+     "pimentão inteiro"
+    ],
+    "zh-TW": [
+     "餐點",
+     "彩椒",
+     "蔬菜",
+     "整顆"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "bell-pepper-cut",
+   "path": "prop/bell-pepper-cut.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ピーマン（輪切り）",
+    "en": "Bell pepper rings",
+    "ar": "حلقات فلفل رومي",
+    "de": "Paprikaringe",
+    "es": "Aros de pimiento",
+    "ko": "피망 슬라이스",
+    "pt-BR": "Rodelas de pimentão",
+    "zh-TW": "青椒圈"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "ピーマン",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "bell-pepper",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "فلفل رومي",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Paprika",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "pimiento",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "피망",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "pimentão",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "甜椒",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ぴーまん",
+     "パプリカ",
+     "野菜",
+     "やさい",
+     "わぎり",
+     "断面",
+     "種"
+    ],
+    "en": [
+     "meal",
+     "capsicum",
+     "sweet pepper",
+     "vegetable",
+     "sliced",
+     "seeds"
+    ],
+    "ar": [
+     "أكل",
+     "فليفلة",
+     "خضروات",
+     "بذور"
+    ],
+    "de": [
+     "Speise",
+     "Gemüsepaprika",
+     "Gemüse",
+     "Querschnitt",
+     "Kerne"
+    ],
+    "es": [
+     "alimento",
+     "morrón",
+     "verdura",
+     "semillas"
+    ],
+    "ko": [
+     "먹거리",
+     "파프리카",
+     "채소",
+     "야채",
+     "단면"
+    ],
+    "pt-BR": [
+     "alimento",
+     "pimentões",
+     "legume",
+     "sementes"
+    ],
+    "zh-TW": [
+     "餐點",
+     "青椒",
+     "彩椒",
+     "蔬菜",
+     "剖面",
+     "籽"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "bell-pepper-stuffed",
+   "path": "prop/bell-pepper-stuffed.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ピーマンの肉詰め",
+    "en": "Stuffed pepper",
+    "ar": "فلفل محشي باللحم",
+    "de": "Gefüllte Paprika",
+    "es": "Pimiento relleno",
+    "ko": "고기 채운 피망",
+    "pt-BR": "Pimentão recheado",
+    "zh-TW": "青椒鑲肉"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "ピーマン",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "bell-pepper",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "فلفل رومي",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Paprika",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "pimiento",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "피망",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "pimentão",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "甜椒",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ぴーまん",
+     "パプリカ",
+     "野菜",
+     "やさい",
+     "にくづめ",
+     "おかず",
+     "弁当"
+    ],
+    "en": [
+     "meal",
+     "capsicum",
+     "sweet pepper",
+     "vegetable",
+     "stuffed capsicum",
+     "side dish",
+     "lunch box"
+    ],
+    "ar": [
+     "أكل",
+     "فليفلة",
+     "خضروات"
+    ],
+    "de": [
+     "Speise",
+     "Gemüsepaprika",
+     "Gemüse",
+     "Hackfleisch"
+    ],
+    "es": [
+     "alimento",
+     "morrón",
+     "verdura",
+     "carne molida"
+    ],
+    "ko": [
+     "먹거리",
+     "파프리카",
+     "채소",
+     "야채",
+     "반찬",
+     "도시락"
+    ],
+    "pt-BR": [
+     "alimento",
+     "pimentões",
+     "legume",
+     "carne moída",
+     "marmita"
+    ],
+    "zh-TW": [
+     "餐點",
+     "青椒",
+     "彩椒",
+     "蔬菜",
+     "配菜",
+     "便當"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
    "license": "CC0-1.0",
    "duration_ms": 5000
   },
@@ -2554,6 +3669,1111 @@
    "fit": "cover"
   },
   {
+   "id": "bread",
+   "path": "prop/bread.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "食パン",
+    "en": "Loaf of bread",
+    "ar": "رغيف خبز توست",
+    "de": "Laib Toastbrot",
+    "es": "Pan de molde",
+    "ko": "통식빵",
+    "pt-BR": "Pão de forma",
+    "zh-TW": "吐司麵包"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "パン",
+     "食パン",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "bread",
+     "sandwich-bread",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "خبز",
+     "خبز التوست",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Brot",
+     "Toastbrot",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "pan",
+     "pan de molde",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "빵",
+     "식빵",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "pão",
+     "pão de forma",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "麵包",
+     "吐司",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "しょくぱん",
+     "ブレッド",
+     "ぱん",
+     "ベーカリー",
+     "朝食",
+     "いっきん",
+     "山型"
+    ],
+    "en": [
+     "meal",
+     "loaf",
+     "white bread",
+     "bakery",
+     "breakfast",
+     "bread loaf"
+    ],
+    "ar": [
+     "أكل",
+     "رغيف",
+     "مخبز",
+     "فطور الصباح",
+     "رغيف كامل"
+    ],
+    "de": [
+     "Speise",
+     "Kastenbrot",
+     "Bäckerei",
+     "Frühstück",
+     "Brotlaib"
+    ],
+    "es": [
+     "alimento",
+     "pan blanco",
+     "panadería",
+     "desayuno",
+     "hogaza"
+    ],
+    "ko": [
+     "먹거리",
+     "베이커리",
+     "아침 식사",
+     "식빵 한 덩이"
+    ],
+    "pt-BR": [
+     "alimento",
+     "pão branco",
+     "padaria",
+     "café da manhã",
+     "pão inteiro"
+    ],
+    "zh-TW": [
+     "餐點",
+     "土司",
+     "白麵包",
+     "烘焙",
+     "早餐"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "bread-slice",
+   "path": "prop/bread-slice.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "食パン（1枚）",
+    "en": "Slice of bread",
+    "ar": "شريحة خبز",
+    "de": "Scheibe Brot",
+    "es": "Rebanada de pan",
+    "ko": "식빵 한 장",
+    "pt-BR": "Fatia de pão",
+    "zh-TW": "一片吐司"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "パン",
+     "食パン",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "bread",
+     "sandwich-bread",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "خبز",
+     "خبز التوست",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Brot",
+     "Toastbrot",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "pan",
+     "pan de molde",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "빵",
+     "식빵",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "pão",
+     "pão de forma",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "麵包",
+     "吐司",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "しょくぱん",
+     "ブレッド",
+     "ぱん",
+     "ベーカリー",
+     "朝食",
+     "いちまい",
+     "トースト前"
+    ],
+    "en": [
+     "meal",
+     "loaf",
+     "white bread",
+     "bakery",
+     "breakfast",
+     "bread slice",
+     "sandwich bread"
+    ],
+    "ar": [
+     "أكل",
+     "رغيف",
+     "مخبز",
+     "فطور الصباح",
+     "خبز السندويش"
+    ],
+    "de": [
+     "Speise",
+     "Kastenbrot",
+     "Bäckerei",
+     "Frühstück",
+     "Brotscheibe"
+    ],
+    "es": [
+     "alimento",
+     "pan blanco",
+     "panadería",
+     "desayuno",
+     "rodaja de pan"
+    ],
+    "ko": [
+     "먹거리",
+     "베이커리",
+     "아침 식사",
+     "빵 한 조각"
+    ],
+    "pt-BR": [
+     "alimento",
+     "pão branco",
+     "padaria",
+     "café da manhã",
+     "pão fatiado"
+    ],
+    "zh-TW": [
+     "餐點",
+     "土司",
+     "白麵包",
+     "烘焙",
+     "早餐",
+     "切片吐司"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "bread-toast",
+   "path": "prop/bread-toast.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "バタートースト",
+    "en": "Buttered toast",
+    "ar": "توست بالزبدة",
+    "de": "Toast mit Butter",
+    "es": "Tostada con mantequilla",
+    "ko": "버터 토스트",
+    "pt-BR": "Torrada com manteiga",
+    "zh-TW": "奶油吐司"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "パン",
+     "食パン",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "bread",
+     "sandwich-bread",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "خبز",
+     "خبز التوست",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Brot",
+     "Toastbrot",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "pan",
+     "pan de molde",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "빵",
+     "식빵",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "pão",
+     "pão de forma",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "麵包",
+     "吐司",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "しょくぱん",
+     "ブレッド",
+     "ぱん",
+     "ベーカリー",
+     "朝食",
+     "トースト",
+     "焼いたパン"
+    ],
+    "en": [
+     "meal",
+     "loaf",
+     "white bread",
+     "bakery",
+     "breakfast",
+     "toast",
+     "butter"
+    ],
+    "ar": [
+     "أكل",
+     "رغيف",
+     "مخبز",
+     "فطور الصباح",
+     "زبدة"
+    ],
+    "de": [
+     "Speise",
+     "Kastenbrot",
+     "Bäckerei",
+     "Frühstück",
+     "Butter"
+    ],
+    "es": [
+     "alimento",
+     "pan blanco",
+     "panadería",
+     "desayuno",
+     "mantequilla"
+    ],
+    "ko": [
+     "먹거리",
+     "베이커리",
+     "아침 식사",
+     "토스트"
+    ],
+    "pt-BR": [
+     "alimento",
+     "pão branco",
+     "padaria",
+     "café da manhã",
+     "manteiga"
+    ],
+    "zh-TW": [
+     "餐點",
+     "土司",
+     "白麵包",
+     "烘焙",
+     "早餐",
+     "烤吐司"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "broccoli",
+   "path": "prop/broccoli.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ブロッコリー",
+    "en": "Broccoli",
+    "ar": "بروكلي",
+    "de": "Brokkoli",
+    "es": "Brócoli",
+    "ko": "브로콜리",
+    "pt-BR": "Brócolis",
+    "zh-TW": "青花菜"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "ブロッコリー",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "broccoli",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "بروكلي",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Brokkoli",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "brócoli",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "브로콜리",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "brócolis",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "青花菜",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ぶろっこりー",
+     "野菜",
+     "やさい",
+     "まるごと",
+     "房"
+    ],
+    "en": [
+     "meal",
+     "calabrese",
+     "vegetable",
+     "head of broccoli"
+    ],
+    "ar": [
+     "أكل",
+     "بروكولي",
+     "خضروات",
+     "رأس بروكلي"
+    ],
+    "de": [
+     "Speise",
+     "Gemüse",
+     "Brokkolikopf"
+    ],
+    "es": [
+     "alimento",
+     "brécol",
+     "verdura",
+     "cabeza de brócoli"
+    ],
+    "ko": [
+     "먹거리",
+     "채소",
+     "야채",
+     "한 송이"
+    ],
+    "pt-BR": [
+     "alimento",
+     "legume",
+     "cabeça de brócolis"
+    ],
+    "zh-TW": [
+     "餐點",
+     "綠花椰菜",
+     "蔬菜",
+     "整顆"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "broccoli-cauliflower",
+   "path": "prop/broccoli-cauliflower.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "カリフラワー",
+    "en": "Cauliflower",
+    "ar": "قرنبيط",
+    "de": "Blumenkohl",
+    "es": "Coliflor",
+    "ko": "콜리플라워",
+    "pt-BR": "Couve-flor",
+    "zh-TW": "花椰菜"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "カリフラワー",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "cauliflower",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "قرنبيط",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Blumenkohl",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "coliflor",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "콜리플라워",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "couve-flor",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "花椰菜",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "かりふらわー",
+     "花野菜",
+     "野菜",
+     "やさい",
+     "白い",
+     "葉つき"
+    ],
+    "en": [
+     "meal",
+     "cauliflowers",
+     "vegetable",
+     "white",
+     "with leaves"
+    ],
+    "ar": [
+     "أكل",
+     "خضروات",
+     "أبيض"
+    ],
+    "de": [
+     "Speise",
+     "Karfiol",
+     "Gemüse",
+     "weiß"
+    ],
+    "es": [
+     "alimento",
+     "coliflores",
+     "verdura",
+     "blanca",
+     "con hojas"
+    ],
+    "ko": [
+     "먹거리",
+     "채소",
+     "야채",
+     "흰",
+     "잎"
+    ],
+    "pt-BR": [
+     "alimento",
+     "legume",
+     "branca",
+     "com folhas"
+    ],
+    "zh-TW": [
+     "餐點",
+     "白花椰菜",
+     "蔬菜",
+     "白色",
+     "帶葉"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "broccoli-floret",
+   "path": "prop/broccoli-floret.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ブロッコリー（小房）",
+    "en": "Broccoli florets",
+    "ar": "زهيرات بروكلي",
+    "de": "Brokkoliröschen",
+    "es": "Ramilletes de brócoli",
+    "ko": "브로콜리 송이",
+    "pt-BR": "Floretes de brócolis",
+    "zh-TW": "青花菜小朵"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "ブロッコリー",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "broccoli",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "بروكلي",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Brokkoli",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "brócoli",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "브로콜리",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "brócolis",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "青花菜",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ぶろっこりー",
+     "野菜",
+     "やさい",
+     "こぶさ",
+     "下ごしらえ"
+    ],
+    "en": [
+     "meal",
+     "calabrese",
+     "vegetable",
+     "florets"
+    ],
+    "ar": [
+     "أكل",
+     "بروكولي",
+     "خضروات",
+     "طبخ"
+    ],
+    "de": [
+     "Speise",
+     "Gemüse"
+    ],
+    "es": [
+     "alimento",
+     "brécol",
+     "verdura"
+    ],
+    "ko": [
+     "먹거리",
+     "채소",
+     "야채",
+     "요리"
+    ],
+    "pt-BR": [
+     "alimento",
+     "legume"
+    ],
+    "zh-TW": [
+     "餐點",
+     "綠花椰菜",
+     "蔬菜",
+     "料理"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "brown-mushroom",
+   "path": "prop/brown-mushroom.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "しいたけ",
+    "en": "Shiitake mushroom",
+    "ar": "فطر شيتاكي",
+    "de": "Shiitake-Pilz",
+    "es": "Seta shiitake",
+    "ko": "표고버섯",
+    "pt-BR": "Cogumelo shiitake",
+    "zh-TW": "香菇"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "しいたけ",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "shiitake",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "فطر شيتاكي",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Shiitake",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "shiitake",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "표고버섯",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "shiitake",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "香菇",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "シイタケ",
+     "椎茸",
+     "きのこ",
+     "野菜",
+     "やさい",
+     "まるごと",
+     "十字"
+    ],
+    "en": [
+     "meal",
+     "mushroom",
+     "vegetable",
+     "whole mushroom"
+    ],
+    "ar": [
+     "أكل",
+     "عيش الغراب",
+     "خضروات",
+     "حبة فطر"
+    ],
+    "de": [
+     "Speise",
+     "Pilz",
+     "Gemüse",
+     "ganzer Pilz"
+    ],
+    "es": [
+     "alimento",
+     "seta",
+     "champiñón",
+     "verdura",
+     "seta entera"
+    ],
+    "ko": [
+     "먹거리",
+     "버섯",
+     "채소",
+     "야채",
+     "생표고"
+    ],
+    "pt-BR": [
+     "alimento",
+     "cogumelo",
+     "legume",
+     "cogumelo inteiro"
+    ],
+    "zh-TW": [
+     "餐點",
+     "蕈菇",
+     "冬菇",
+     "蔬菜",
+     "整朵"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "brown-mushroom-cluster",
+   "path": "prop/brown-mushroom-cluster.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "しいたけ（原木）",
+    "en": "Shiitake on a log",
+    "ar": "فطر على جذع",
+    "de": "Shiitake am Holzstamm",
+    "es": "Shiitake en tronco",
+    "ko": "원목 표고버섯",
+    "pt-BR": "Shiitake no tronco",
+    "zh-TW": "段木香菇"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "しいたけ",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "shiitake",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "فطر شيتاكي",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Shiitake",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "shiitake",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "표고버섯",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "shiitake",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "香菇",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "シイタケ",
+     "椎茸",
+     "きのこ",
+     "野菜",
+     "やさい",
+     "げんぼく",
+     "栽培",
+     "ほだ木"
+    ],
+    "en": [
+     "meal",
+     "mushroom",
+     "shiitake mushroom",
+     "vegetable",
+     "mushroom log",
+     "farming"
+    ],
+    "ar": [
+     "أكل",
+     "عيش الغراب",
+     "خضروات",
+     "زراعة الفطر"
+    ],
+    "de": [
+     "Speise",
+     "Pilz",
+     "Gemüse",
+     "Pilzzucht"
+    ],
+    "es": [
+     "alimento",
+     "seta",
+     "champiñón",
+     "verdura",
+     "cultivo de setas"
+    ],
+    "ko": [
+     "먹거리",
+     "버섯",
+     "채소",
+     "야채",
+     "버섯 재배"
+    ],
+    "pt-BR": [
+     "alimento",
+     "cogumelo",
+     "legume",
+     "cultivo de cogumelos"
+    ],
+    "zh-TW": [
+     "餐點",
+     "蕈菇",
+     "冬菇",
+     "蔬菜",
+     "栽培"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "brown-mushroom-slice",
+   "path": "prop/brown-mushroom-slice.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "しいたけ（薄切り）",
+    "en": "Sliced shiitake",
+    "ar": "شرائح فطر شيتاكي",
+    "de": "Shiitake in Scheiben",
+    "es": "Láminas de shiitake",
+    "ko": "표고버섯 슬라이스",
+    "pt-BR": "Shiitake fatiado",
+    "zh-TW": "香菇切片"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "しいたけ",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "shiitake",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "فطر شيتاكي",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Shiitake",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "shiitake",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "표고버섯",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "shiitake",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "香菇",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "シイタケ",
+     "椎茸",
+     "きのこ",
+     "野菜",
+     "やさい",
+     "うすぎり",
+     "スライス"
+    ],
+    "en": [
+     "meal",
+     "mushroom",
+     "shiitake mushroom",
+     "vegetable",
+     "sliced mushrooms"
+    ],
+    "ar": [
+     "أكل",
+     "عيش الغراب",
+     "خضروات",
+     "شرائح الفطر"
+    ],
+    "de": [
+     "Speise",
+     "Pilz",
+     "Gemüse",
+     "Pilzscheiben"
+    ],
+    "es": [
+     "alimento",
+     "seta",
+     "champiñón",
+     "verdura",
+     "setas laminadas"
+    ],
+    "ko": [
+     "먹거리",
+     "버섯",
+     "채소",
+     "야채"
+    ],
+    "pt-BR": [
+     "alimento",
+     "cogumelo",
+     "legume",
+     "cogumelo fatiado"
+    ],
+    "zh-TW": [
+     "餐點",
+     "蕈菇",
+     "冬菇",
+     "蔬菜",
+     "菇片"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "burger",
    "path": "prop/burger.json",
    "kind": "shape_composite",
@@ -3375,6 +5595,365 @@
    },
    "author": "chronovis",
    "created": "2026-12-28",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "carrot",
+   "path": "prop/carrot.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "にんじん",
+    "en": "Carrot",
+    "ar": "جزر",
+    "de": "Karotte",
+    "es": "Zanahoria",
+    "ko": "당근",
+    "pt-BR": "Cenoura",
+    "zh-TW": "胡蘿蔔"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "にんじん",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "carrot",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "جزر",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Karotte",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "zanahoria",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "당근",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "cenoura",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "胡蘿蔔",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ニンジン",
+     "人参",
+     "キャロット",
+     "野菜",
+     "やさい",
+     "葉つき"
+    ],
+    "en": [
+     "meal",
+     "carrots",
+     "vegetable",
+     "with leaves"
+    ],
+    "ar": [
+     "أكل",
+     "جزرة",
+     "خضروات",
+     "بأوراقها"
+    ],
+    "de": [
+     "Speise",
+     "Möhre",
+     "Mohrrübe",
+     "Gemüse",
+     "mit Grün"
+    ],
+    "es": [
+     "alimento",
+     "zanahorias",
+     "verdura",
+     "con hojas"
+    ],
+    "ko": [
+     "먹거리",
+     "채소",
+     "야채",
+     "잎 달린"
+    ],
+    "pt-BR": [
+     "alimento",
+     "cenouras",
+     "legume",
+     "com folhas"
+    ],
+    "zh-TW": [
+     "餐點",
+     "紅蘿蔔",
+     "蔬菜",
+     "帶葉"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "carrot-bunch",
+   "path": "prop/carrot-bunch.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "にんじん（束）",
+    "en": "Bunch of carrots",
+    "ar": "حزمة جزر",
+    "de": "Bund Karotten",
+    "es": "Manojo de zanahorias",
+    "ko": "당근 한 단",
+    "pt-BR": "Maço de cenouras",
+    "zh-TW": "一把胡蘿蔔"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "にんじん",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "carrot",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "جزر",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Karotte",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "zanahoria",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "당근",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "cenoura",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "胡蘿蔔",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ニンジン",
+     "人参",
+     "キャロット",
+     "野菜",
+     "やさい",
+     "たば",
+     "3本",
+     "収穫"
+    ],
+    "en": [
+     "meal",
+     "carrots",
+     "vegetable",
+     "bunch",
+     "harvest"
+    ],
+    "ar": [
+     "أكل",
+     "جزرة",
+     "خضروات",
+     "حصاد"
+    ],
+    "de": [
+     "Speise",
+     "Möhre",
+     "Mohrrübe",
+     "Gemüse",
+     "Ernte"
+    ],
+    "es": [
+     "alimento",
+     "zanahorias",
+     "verdura",
+     "cosecha"
+    ],
+    "ko": [
+     "먹거리",
+     "채소",
+     "야채",
+     "묶음",
+     "수확"
+    ],
+    "pt-BR": [
+     "alimento",
+     "cenouras",
+     "legume",
+     "colheita"
+    ],
+    "zh-TW": [
+     "餐點",
+     "紅蘿蔔",
+     "蔬菜",
+     "成束",
+     "收成"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "carrot-slice",
+   "path": "prop/carrot-slice.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "にんじん（輪切り）",
+    "en": "Carrot slices",
+    "ar": "شرائح جزر",
+    "de": "Karottenscheiben",
+    "es": "Rodajas de zanahoria",
+    "ko": "당근 슬라이스",
+    "pt-BR": "Rodelas de cenoura",
+    "zh-TW": "胡蘿蔔切片"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "にんじん",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "carrot",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "جزر",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Karotte",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "zanahoria",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "당근",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "cenoura",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "胡蘿蔔",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ニンジン",
+     "人参",
+     "キャロット",
+     "野菜",
+     "やさい",
+     "わぎり",
+     "下ごしらえ"
+    ],
+    "en": [
+     "meal",
+     "carrots",
+     "vegetable",
+     "sliced",
+     "cooking"
+    ],
+    "ar": [
+     "أكل",
+     "جزرة",
+     "خضروات",
+     "طبخ"
+    ],
+    "de": [
+     "Speise",
+     "Möhre",
+     "Mohrrübe",
+     "Gemüse",
+     "geschnitten",
+     "Kochen"
+    ],
+    "es": [
+     "alimento",
+     "zanahorias",
+     "verdura"
+    ],
+    "ko": [
+     "먹거리",
+     "채소",
+     "야채",
+     "송송 썬",
+     "요리"
+    ],
+    "pt-BR": [
+     "alimento",
+     "cenouras",
+     "legume",
+     "fatiada"
+    ],
+    "zh-TW": [
+     "餐點",
+     "紅蘿蔔",
+     "蔬菜",
+     "料理"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
    "license": "CC0-1.0",
    "duration_ms": 5000
   },
@@ -4306,6 +6885,367 @@
    "duration_ms": 5000
   },
   {
+   "id": "chestnut",
+   "path": "prop/chestnut.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "くり",
+    "en": "Chestnut",
+    "ar": "كستناء",
+    "de": "Kastanie",
+    "es": "Castaña",
+    "ko": "밤",
+    "pt-BR": "Castanha-portuguesa",
+    "zh-TW": "栗子"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "くり",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "chestnut",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "كستناء",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Kastanie",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "castaña",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "알밤",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "castanha-portuguesa",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "栗子",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "クリ",
+     "栗",
+     "マロン",
+     "秋",
+     "きせつ",
+     "味覚",
+     "まるごと",
+     "木の実"
+    ],
+    "en": [
+     "meal",
+     "marron",
+     "autumn",
+     "fall",
+     "whole chestnut",
+     "nut"
+    ],
+    "ar": [
+     "أكل",
+     "أبو فروة",
+     "خريف",
+     "مكسرات"
+    ],
+    "de": [
+     "Speise",
+     "Marone",
+     "Esskastanie",
+     "Herbst",
+     "Nuss"
+    ],
+    "es": [
+     "alimento",
+     "castañas",
+     "otoño",
+     "fruto seco"
+    ],
+    "ko": [
+     "먹거리",
+     "밤알",
+     "가을",
+     "견과"
+    ],
+    "pt-BR": [
+     "alimento",
+     "castanha portuguesa",
+     "outono"
+    ],
+    "zh-TW": [
+     "餐點",
+     "板栗",
+     "秋天",
+     "堅果"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "chestnut-burr",
+   "path": "prop/chestnut-burr.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "くり（いが）",
+    "en": "Chestnut burr",
+    "ar": "قشرة كستناء شائكة",
+    "de": "Esskastanie in der Stachelhülle",
+    "es": "Erizo de castaña",
+    "ko": "밤송이",
+    "pt-BR": "Ouriço de castanha-portuguesa",
+    "zh-TW": "栗子刺殼"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "くり",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "chestnut",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "كستناء",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Kastanie",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "castaña",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "알밤",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "castanha-portuguesa",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "栗子",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "クリ",
+     "栗",
+     "マロン",
+     "秋",
+     "きせつ",
+     "味覚",
+     "いが",
+     "毬栗",
+     "実り"
+    ],
+    "en": [
+     "meal",
+     "marron",
+     "autumn",
+     "fall",
+     "burr",
+     "husk"
+    ],
+    "ar": [
+     "أكل",
+     "أبو فروة",
+     "خريف",
+     "أشواك"
+    ],
+    "de": [
+     "Speise",
+     "Marone",
+     "Esskastanie",
+     "Herbst"
+    ],
+    "es": [
+     "alimento",
+     "castañas",
+     "otoño",
+     "cáscara espinosa"
+    ],
+    "ko": [
+     "먹거리",
+     "밤알",
+     "가을",
+     "밤나무"
+    ],
+    "pt-BR": [
+     "alimento",
+     "castanha portuguesa",
+     "outono",
+     "casca espinhosa"
+    ],
+    "zh-TW": [
+     "餐點",
+     "板栗",
+     "秋天",
+     "豐收"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "chestnut-peeled",
+   "path": "prop/chestnut-peeled.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "むきぐり",
+    "en": "Peeled chestnuts",
+    "ar": "كستناء مقشرة",
+    "de": "Geschälte Kastanien",
+    "es": "Castañas peladas",
+    "ko": "깐 밤",
+    "pt-BR": "Castanhas-portuguesas descascadas",
+    "zh-TW": "剝殼栗子"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "くり",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "chestnut",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "كستناء",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Kastanie",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "castaña",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "알밤",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "castanha-portuguesa",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "栗子",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "クリ",
+     "栗",
+     "マロン",
+     "秋",
+     "きせつ",
+     "味覚",
+     "甘栗",
+     "栗ごはん"
+    ],
+    "en": [
+     "meal",
+     "marron",
+     "autumn",
+     "fall",
+     "shelled chestnut"
+    ],
+    "ar": [
+     "أكل",
+     "أبو فروة",
+     "خريف",
+     "حلوى الكستناء"
+    ],
+    "de": [
+     "Speise",
+     "Marone",
+     "Esskastanie",
+     "Herbst"
+    ],
+    "es": [
+     "alimento",
+     "castañas",
+     "otoño",
+     "sin cáscara"
+    ],
+    "ko": [
+     "먹거리",
+     "밤알",
+     "가을",
+     "밤 속살"
+    ],
+    "pt-BR": [
+     "alimento",
+     "castanha portuguesa",
+     "outono",
+     "sem casca"
+    ],
+    "zh-TW": [
+     "餐點",
+     "板栗",
+     "秋天",
+     "栗子仁",
+     "甘栗"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "chick",
    "path": "character/chick.json",
    "kind": "shape_composite",
@@ -4504,6 +7444,368 @@
    },
    "author": "chronovis",
    "created": "2026-12-27",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "chili",
+   "path": "prop/chili.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "唐辛子",
+    "en": "Chili pepper",
+    "ar": "فلفل حار",
+    "de": "Rote Chilischote",
+    "es": "Chile rojo",
+    "ko": "고추",
+    "pt-BR": "Pimenta vermelha fresca",
+    "zh-TW": "紅辣椒"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "唐辛子",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "chili-pepper",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "فلفل حار",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Chili",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "chile",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "고추",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "pimenta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "辣椒",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "とうがらし",
+     "トウガラシ",
+     "たかのつめ",
+     "野菜",
+     "やさい",
+     "辛い",
+     "激辛"
+    ],
+    "en": [
+     "meal",
+     "chilli",
+     "hot pepper",
+     "vegetable",
+     "spicy",
+     "hot"
+    ],
+    "ar": [
+     "أكل",
+     "خضروات"
+    ],
+    "de": [
+     "Speise",
+     "Chilischote",
+     "Gemüse",
+     "scharf"
+    ],
+    "es": [
+     "alimento",
+     "guindilla",
+     "ají",
+     "verdura",
+     "picante"
+    ],
+    "ko": [
+     "먹거리",
+     "칠리",
+     "채소",
+     "야채",
+     "매운"
+    ],
+    "pt-BR": [
+     "alimento",
+     "pimenta vermelha",
+     "legume",
+     "picante",
+     "ardida"
+    ],
+    "zh-TW": [
+     "餐點",
+     "蔬菜",
+     "辣",
+     "麻辣"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "chili-dried",
+   "path": "prop/chili-dried.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "干し唐辛子",
+    "en": "Dried chili string",
+    "ar": "فلفل حار مجفف",
+    "de": "Getrocknete Chilis",
+    "es": "Ristra de chiles",
+    "ko": "말린 고추",
+    "pt-BR": "Pimentas secas",
+    "zh-TW": "乾辣椒串"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "唐辛子",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "chili-pepper",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "فلفل حار",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Chili",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "chile",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "고추",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "pimenta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "辣椒",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "とうがらし",
+     "トウガラシ",
+     "たかのつめ",
+     "野菜",
+     "やさい",
+     "ほしとうがらし",
+     "保存食"
+    ],
+    "en": [
+     "meal",
+     "chilli",
+     "hot pepper",
+     "vegetable",
+     "dried chillies",
+     "ristra"
+    ],
+    "ar": [
+     "أكل",
+     "خضروات",
+     "توابل"
+    ],
+    "de": [
+     "Speise",
+     "Chilischote",
+     "Gemüse",
+     "Gewürz"
+    ],
+    "es": [
+     "alimento",
+     "guindilla",
+     "ají",
+     "verdura",
+     "chiles secos",
+     "especia"
+    ],
+    "ko": [
+     "먹거리",
+     "칠리",
+     "채소",
+     "야채",
+     "건고추",
+     "양념"
+    ],
+    "pt-BR": [
+     "alimento",
+     "pimenta vermelha",
+     "legume",
+     "tempero"
+    ],
+    "zh-TW": [
+     "餐點",
+     "蔬菜",
+     "乾貨",
+     "香料"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "chili-pair",
+   "path": "prop/chili-pair.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "唐辛子（2本）",
+    "en": "Two chili peppers",
+    "ar": "قرنا فلفل حار",
+    "de": "Zwei Chilischoten",
+    "es": "Dos chiles",
+    "ko": "고추 두 개",
+    "pt-BR": "Duas pimentas",
+    "zh-TW": "兩根辣椒"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "唐辛子",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "chili-pepper",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "فلفل حار",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Chili",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "chile",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "고추",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "pimenta",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "辣椒",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "とうがらし",
+     "トウガラシ",
+     "たかのつめ",
+     "野菜",
+     "やさい",
+     "青唐辛子",
+     "赤唐辛子"
+    ],
+    "en": [
+     "meal",
+     "chilli",
+     "hot pepper",
+     "vegetable",
+     "green chili",
+     "red chili"
+    ],
+    "ar": [
+     "أكل",
+     "خضروات",
+     "فلفل أخضر حار"
+    ],
+    "de": [
+     "Speise",
+     "Chilischote",
+     "Gemüse",
+     "grüne Chili",
+     "rote Chili"
+    ],
+    "es": [
+     "alimento",
+     "guindilla",
+     "ají",
+     "verdura"
+    ],
+    "ko": [
+     "먹거리",
+     "칠리",
+     "채소",
+     "야채",
+     "풋고추",
+     "홍고추"
+    ],
+    "pt-BR": [
+     "alimento",
+     "pimenta vermelha",
+     "legume",
+     "pimenta verde"
+    ],
+    "zh-TW": [
+     "餐點",
+     "蔬菜",
+     "青辣椒"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
    "license": "CC0-1.0",
    "duration_ms": 5000
   },
@@ -5420,6 +8722,1127 @@
    "license": "CC0-1.0",
    "duration_ms": 5000,
    "fit": "cover"
+  },
+  {
+   "id": "corn",
+   "path": "prop/corn.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "とうもろこし",
+    "en": "Ear of corn",
+    "ar": "كوز ذرة",
+    "de": "Maiskolben mit Blättern",
+    "es": "Mazorca de maíz",
+    "ko": "통옥수수",
+    "pt-BR": "Espiga de milho verde",
+    "zh-TW": "一根玉米"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "とうもろこし",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "corn",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "ذرة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Mais",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "maíz",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "옥수수",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "milho",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "玉米",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "トウモロコシ",
+     "玉蜀黍",
+     "コーン",
+     "野菜",
+     "やさい",
+     "まるごと",
+     "夏野菜"
+    ],
+    "en": [
+     "meal",
+     "maize",
+     "sweetcorn",
+     "vegetable",
+     "corn on the cob",
+     "summer"
+    ],
+    "ar": [
+     "أكل",
+     "ذرة صفراء",
+     "خضروات",
+     "صيف"
+    ],
+    "de": [
+     "Speise",
+     "Maiskolben",
+     "Gemüse",
+     "Sommergemüse"
+    ],
+    "es": [
+     "alimento",
+     "elote",
+     "choclo",
+     "mazorca",
+     "verdura",
+     "verano"
+    ],
+    "ko": [
+     "먹거리",
+     "스위트콘",
+     "채소",
+     "야채",
+     "여름"
+    ],
+    "pt-BR": [
+     "alimento",
+     "espiga de milho",
+     "legume",
+     "verão"
+    ],
+    "zh-TW": [
+     "餐點",
+     "玉蜀黍",
+     "蔬菜",
+     "夏天"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "corn-cut",
+   "path": "prop/corn-cut.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "とうもろこし（輪切り）",
+    "en": "Corn cross section",
+    "ar": "شريحة ذرة مستديرة",
+    "de": "Maisscheibe",
+    "es": "Rodaja de maíz",
+    "ko": "옥수수 단면",
+    "pt-BR": "Rodela de milho",
+    "zh-TW": "玉米切片"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "とうもろこし",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "corn",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "ذرة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Mais",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "maíz",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "옥수수",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "milho",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "玉米",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "トウモロコシ",
+     "玉蜀黍",
+     "コーン",
+     "野菜",
+     "やさい",
+     "わぎり",
+     "断面",
+     "芯"
+    ],
+    "en": [
+     "meal",
+     "maize",
+     "sweetcorn",
+     "vegetable",
+     "round slice",
+     "cob"
+    ],
+    "ar": [
+     "أكل",
+     "ذرة صفراء",
+     "خضروات"
+    ],
+    "de": [
+     "Speise",
+     "Maiskolben",
+     "Gemüse",
+     "Querschnitt"
+    ],
+    "es": [
+     "alimento",
+     "elote",
+     "choclo",
+     "mazorca",
+     "verdura",
+     "olote"
+    ],
+    "ko": [
+     "먹거리",
+     "스위트콘",
+     "채소",
+     "야채",
+     "단면"
+    ],
+    "pt-BR": [
+     "alimento",
+     "espiga de milho",
+     "legume",
+     "sabugo"
+    ],
+    "zh-TW": [
+     "餐點",
+     "玉蜀黍",
+     "蔬菜",
+     "剖面",
+     "玉米芯"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "corn-grilled",
+   "path": "prop/corn-grilled.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "焼きもろこし",
+    "en": "Grilled corn",
+    "ar": "ذرة مشوية",
+    "de": "Gegrillter Mais",
+    "es": "Maíz asado",
+    "ko": "구운 옥수수",
+    "pt-BR": "Milho assado",
+    "zh-TW": "烤玉米"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "とうもろこし",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "corn",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "ذرة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Mais",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "maíz",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "옥수수",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "milho",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "玉米",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "トウモロコシ",
+     "玉蜀黍",
+     "コーン",
+     "野菜",
+     "やさい",
+     "やきとうもろこし",
+     "屋台",
+     "夏祭り"
+    ],
+    "en": [
+     "meal",
+     "maize",
+     "sweetcorn",
+     "vegetable",
+     "roasted corn",
+     "summer stall",
+     "festival"
+    ],
+    "ar": [
+     "أكل",
+     "ذرة صفراء",
+     "خضروات",
+     "شواء"
+    ],
+    "de": [
+     "Speise",
+     "Maiskolben",
+     "Gemüse",
+     "Jahrmarkt"
+    ],
+    "es": [
+     "alimento",
+     "elote",
+     "choclo",
+     "mazorca",
+     "verdura",
+     "elote asado"
+    ],
+    "ko": [
+     "먹거리",
+     "스위트콘",
+     "채소",
+     "야채",
+     "군옥수수",
+     "길거리 음식"
+    ],
+    "pt-BR": [
+     "alimento",
+     "espiga de milho",
+     "legume"
+    ],
+    "zh-TW": [
+     "餐點",
+     "玉蜀黍",
+     "蔬菜",
+     "夜市",
+     "燒烤"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "croissant",
+   "path": "prop/croissant.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "クロワッサン",
+    "en": "Croissant",
+    "ar": "كرواسون",
+    "de": "Croissant",
+    "es": "Cruasán",
+    "ko": "크루아상",
+    "pt-BR": "Croissant",
+    "zh-TW": "可頌"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "パン",
+     "クロワッサン",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "bread",
+     "croissant",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "خبز",
+     "كرواسون",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Brot",
+     "Croissant",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "pan",
+     "cruasán",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "빵",
+     "크루아상",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "pão",
+     "croissant",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "麵包",
+     "可頌",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "くろわっさん",
+     "三日月パン",
+     "ぱん",
+     "ベーカリー",
+     "朝食",
+     "サクサク",
+     "フランス"
+    ],
+    "en": [
+     "meal",
+     "crescent roll",
+     "bakery",
+     "breakfast",
+     "french pastry"
+    ],
+    "ar": [
+     "أكل",
+     "مخبز",
+     "فطور الصباح",
+     "معجنات"
+    ],
+    "de": [
+     "Speise",
+     "Bäckerei",
+     "Frühstück",
+     "Blätterteig",
+     "Gebäck"
+    ],
+    "es": [
+     "alimento",
+     "panadería",
+     "desayuno",
+     "hojaldre"
+    ],
+    "ko": [
+     "먹거리",
+     "베이커리",
+     "아침 식사",
+     "페이스트리"
+    ],
+    "pt-BR": [
+     "alimento",
+     "croissants",
+     "padaria",
+     "café da manhã",
+     "massa folhada"
+    ],
+    "zh-TW": [
+     "餐點",
+     "牛角麵包",
+     "烘焙",
+     "早餐",
+     "酥皮",
+     "法式"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "croissant-basket",
+   "path": "prop/croissant-basket.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "クロワッサン（かご盛り）",
+    "en": "Basket of croissants",
+    "ar": "سلة كرواسون",
+    "de": "Croissants im Korb",
+    "es": "Cesta de cruasanes",
+    "ko": "크루아상 바구니",
+    "pt-BR": "Cesta de croissants",
+    "zh-TW": "一籃可頌"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "パン",
+     "クロワッサン",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "bread",
+     "croissant",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "خبز",
+     "كرواسون",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Brot",
+     "Croissant",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "pan",
+     "cruasán",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "빵",
+     "크루아상",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "pão",
+     "croissant",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "麵包",
+     "可頌",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "くろわっさん",
+     "三日月パン",
+     "ぱん",
+     "ベーカリー",
+     "朝食",
+     "かご",
+     "バスケット"
+    ],
+    "en": [
+     "meal",
+     "crescent roll",
+     "bakery",
+     "breakfast",
+     "bread basket"
+    ],
+    "ar": [
+     "أكل",
+     "مخبز",
+     "فطور الصباح",
+     "سلة خبز"
+    ],
+    "de": [
+     "Speise",
+     "Bäckerei",
+     "Frühstück",
+     "Brotkorb"
+    ],
+    "es": [
+     "alimento",
+     "panadería",
+     "desayuno",
+     "cesta de pan"
+    ],
+    "ko": [
+     "먹거리",
+     "베이커리",
+     "아침 식사",
+     "빵 바구니"
+    ],
+    "pt-BR": [
+     "alimento",
+     "croissants",
+     "padaria",
+     "café da manhã",
+     "cesta de pães"
+    ],
+    "zh-TW": [
+     "餐點",
+     "牛角麵包",
+     "烘焙",
+     "早餐",
+     "麵包籃"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "croissant-filled",
+   "path": "prop/croissant-filled.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "クロワッサンサンド",
+    "en": "Croissant sandwich",
+    "ar": "ساندويتش كرواسون",
+    "de": "Croissant-Sandwich",
+    "es": "Cruasán relleno",
+    "ko": "크루아상 샌드위치",
+    "pt-BR": "Croissant recheado",
+    "zh-TW": "可頌三明治"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "パン",
+     "クロワッサン",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "bread",
+     "croissant",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "خبز",
+     "كرواسون",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Brot",
+     "Croissant",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "pan",
+     "cruasán",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "빵",
+     "크루아상",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "pão",
+     "croissant",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "麵包",
+     "可頌",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "くろわっさん",
+     "三日月パン",
+     "ぱん",
+     "ベーカリー",
+     "朝食",
+     "サンドイッチ",
+     "軽食"
+    ],
+    "en": [
+     "meal",
+     "crescent roll",
+     "bakery",
+     "breakfast",
+     "sandwich",
+     "light meal"
+    ],
+    "ar": [
+     "أكل",
+     "مخبز",
+     "فطور الصباح",
+     "وجبة خفيفة"
+    ],
+    "de": [
+     "Speise",
+     "Bäckerei",
+     "Frühstück",
+     "Snack"
+    ],
+    "es": [
+     "alimento",
+     "panadería",
+     "desayuno",
+     "merienda"
+    ],
+    "ko": [
+     "먹거리",
+     "베이커리",
+     "아침 식사",
+     "샌드위치",
+     "간식"
+    ],
+    "pt-BR": [
+     "alimento",
+     "croissants",
+     "padaria",
+     "café da manhã",
+     "sanduíche",
+     "lanche"
+    ],
+    "zh-TW": [
+     "餐點",
+     "牛角麵包",
+     "烘焙",
+     "早餐",
+     "三明治",
+     "輕食"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "cucumber",
+   "path": "prop/cucumber.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "きゅうり",
+    "en": "Cucumber",
+    "ar": "خيار",
+    "de": "Gurke",
+    "es": "Pepino",
+    "ko": "오이",
+    "pt-BR": "Pepino fresco",
+    "zh-TW": "小黃瓜"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "きゅうり",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "cucumber",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "خيار",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Gurke",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "pepino",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "오이",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "pepino",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "小黃瓜",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "キュウリ",
+     "胡瓜",
+     "野菜",
+     "やさい",
+     "まるごと",
+     "夏野菜"
+    ],
+    "en": [
+     "meal",
+     "cucumbers",
+     "vegetable",
+     "whole cucumber",
+     "summer"
+    ],
+    "ar": [
+     "أكل",
+     "خيارة",
+     "خضروات",
+     "صيف"
+    ],
+    "de": [
+     "Speise",
+     "Salatgurke",
+     "Gemüse",
+     "ganze Gurke",
+     "Sommer"
+    ],
+    "es": [
+     "alimento",
+     "pepinos",
+     "verdura",
+     "pepino entero",
+     "verano"
+    ],
+    "ko": [
+     "먹거리",
+     "채소",
+     "야채",
+     "통오이",
+     "여름"
+    ],
+    "pt-BR": [
+     "alimento",
+     "pepinos",
+     "legume",
+     "pepino inteiro",
+     "verão"
+    ],
+    "zh-TW": [
+     "餐點",
+     "黃瓜",
+     "蔬菜",
+     "整條",
+     "夏天"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "cucumber-pickle",
+   "path": "prop/cucumber-pickle.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "きゅうりの漬物",
+    "en": "Pickles in a jar",
+    "ar": "مخلل خيار",
+    "de": "Gewürzgurken im Glas",
+    "es": "Pepinillos en frasco",
+    "ko": "오이 피클",
+    "pt-BR": "Picles de pepino",
+    "zh-TW": "醃黃瓜"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "きゅうり",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "cucumber",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "خيار",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Gurke",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "pepino",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "오이",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "pepino",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "小黃瓜",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "キュウリ",
+     "胡瓜",
+     "野菜",
+     "やさい",
+     "つけもの",
+     "ピクルス",
+     "瓶詰め"
+    ],
+    "en": [
+     "meal",
+     "cucumbers",
+     "vegetable",
+     "pickled cucumber",
+     "pickle jar"
+    ],
+    "ar": [
+     "أكل",
+     "خيارة",
+     "خضروات",
+     "طرشي"
+    ],
+    "de": [
+     "Speise",
+     "Salatgurke",
+     "Gemüse",
+     "Essiggurken",
+     "Einmachglas"
+    ],
+    "es": [
+     "alimento",
+     "pepinos",
+     "verdura",
+     "encurtidos",
+     "conserva"
+    ],
+    "ko": [
+     "먹거리",
+     "채소",
+     "야채",
+     "장아찌",
+     "병조림"
+    ],
+    "pt-BR": [
+     "alimento",
+     "pepinos",
+     "legume",
+     "conserva"
+    ],
+    "zh-TW": [
+     "餐點",
+     "黃瓜",
+     "蔬菜",
+     "酸黃瓜",
+     "罐裝"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "cucumber-slice",
+   "path": "prop/cucumber-slice.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "きゅうり（輪切り）",
+    "en": "Cucumber slices",
+    "ar": "شرائح خيار",
+    "de": "Gurkenscheiben",
+    "es": "Rodajas de pepino",
+    "ko": "오이 슬라이스",
+    "pt-BR": "Rodelas de pepino",
+    "zh-TW": "小黃瓜切片"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "きゅうり",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "cucumber",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "خيار",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Gurke",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "pepino",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "오이",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "pepino",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "小黃瓜",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "キュウリ",
+     "胡瓜",
+     "野菜",
+     "やさい",
+     "わぎり",
+     "断面"
+    ],
+    "en": [
+     "meal",
+     "cucumbers",
+     "vegetable",
+     "sliced",
+     "cross section"
+    ],
+    "ar": [
+     "أكل",
+     "خيارة",
+     "خضروات",
+     "طبخ"
+    ],
+    "de": [
+     "Speise",
+     "Salatgurke",
+     "Gemüse",
+     "geschnitten",
+     "Querschnitt"
+    ],
+    "es": [
+     "alimento",
+     "pepinos",
+     "verdura"
+    ],
+    "ko": [
+     "먹거리",
+     "채소",
+     "야채",
+     "단면"
+    ],
+    "pt-BR": [
+     "alimento",
+     "pepinos",
+     "legume",
+     "fatiado"
+    ],
+    "zh-TW": [
+     "餐點",
+     "黃瓜",
+     "蔬菜",
+     "剖面"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
   },
   {
    "id": "curry-plate",
@@ -8127,6 +12550,365 @@
    "duration_ms": 5000
   },
   {
+   "id": "garlic",
+   "path": "prop/garlic.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "にんにく",
+    "en": "Garlic",
+    "ar": "ثوم",
+    "de": "Knoblauch",
+    "es": "Ajo",
+    "ko": "마늘",
+    "pt-BR": "Alho",
+    "zh-TW": "大蒜"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "にんにく",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "garlic",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "ثوم",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Knoblauch",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "ajo",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "마늘",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "alho",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "大蒜",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ニンニク",
+     "大蒜",
+     "ガーリック",
+     "野菜",
+     "やさい",
+     "まるごと",
+     "薬味",
+     "スタミナ"
+    ],
+    "en": [
+     "meal",
+     "garlic bulb",
+     "vegetable",
+     "whole garlic",
+     "seasoning"
+    ],
+    "ar": [
+     "أكل",
+     "فص ثوم",
+     "خضروات",
+     "رأس ثوم",
+     "توابل"
+    ],
+    "de": [
+     "Speise",
+     "Knolle",
+     "Gemüse",
+     "Knoblauchknolle",
+     "Würze"
+    ],
+    "es": [
+     "alimento",
+     "ajos",
+     "verdura",
+     "cabeza de ajo",
+     "condimento"
+    ],
+    "ko": [
+     "먹거리",
+     "갈릭",
+     "채소",
+     "야채",
+     "통마늘",
+     "양념"
+    ],
+    "pt-BR": [
+     "alimento",
+     "alhos",
+     "legume",
+     "cabeça de alho",
+     "tempero"
+    ],
+    "zh-TW": [
+     "餐點",
+     "蒜頭",
+     "蔬菜",
+     "整顆",
+     "調味"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "garlic-braid",
+   "path": "prop/garlic-braid.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "にんにく（束）",
+    "en": "Garlic braid",
+    "ar": "ضفيرة ثوم",
+    "de": "Knoblauchzopf",
+    "es": "Ristra de ajos",
+    "ko": "엮은 마늘",
+    "pt-BR": "Réstia de alho",
+    "zh-TW": "大蒜辮"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "にんにく",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "garlic",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "ثوم",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Knoblauch",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "ajo",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "마늘",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "alho",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "大蒜",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ニンニク",
+     "大蒜",
+     "ガーリック",
+     "野菜",
+     "やさい",
+     "たば",
+     "保存",
+     "つるす"
+    ],
+    "en": [
+     "meal",
+     "garlic bulb",
+     "vegetable",
+     "braid",
+     "hanging garlic"
+    ],
+    "ar": [
+     "أكل",
+     "فص ثوم",
+     "خضروات"
+    ],
+    "de": [
+     "Speise",
+     "Knolle",
+     "Gemüse"
+    ],
+    "es": [
+     "alimento",
+     "ajos",
+     "verdura"
+    ],
+    "ko": [
+     "먹거리",
+     "갈릭",
+     "채소",
+     "야채",
+     "묶음",
+     "엮은"
+    ],
+    "pt-BR": [
+     "alimento",
+     "alhos",
+     "legume",
+     "pendurado"
+    ],
+    "zh-TW": [
+     "餐點",
+     "蒜頭",
+     "蔬菜",
+     "蒜串",
+     "吊掛"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "garlic-clove",
+   "path": "prop/garlic-clove.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "にんにく（1かけ）",
+    "en": "Garlic clove",
+    "ar": "فص ثوم",
+    "de": "Knoblauchzehe",
+    "es": "Diente de ajo",
+    "ko": "마늘 한 쪽",
+    "pt-BR": "Dente de alho",
+    "zh-TW": "蒜瓣"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "にんにく",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "garlic",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "ثوم",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Knoblauch",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "ajo",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "마늘",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "alho",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "大蒜",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ニンニク",
+     "大蒜",
+     "ガーリック",
+     "野菜",
+     "やさい",
+     "ひとかけ",
+     "かけら"
+    ],
+    "en": [
+     "meal",
+     "garlic bulb",
+     "vegetable",
+     "one clove"
+    ],
+    "ar": [
+     "أكل",
+     "خضروات",
+     "توابل"
+    ],
+    "de": [
+     "Speise",
+     "Knolle",
+     "Gemüse"
+    ],
+    "es": [
+     "alimento",
+     "ajos",
+     "verdura"
+    ],
+    "ko": [
+     "먹거리",
+     "갈릭",
+     "채소",
+     "야채",
+     "마늘 쪽"
+    ],
+    "pt-BR": [
+     "alimento",
+     "alhos",
+     "legume"
+    ],
+    "zh-TW": [
+     "餐點",
+     "蒜頭",
+     "蔬菜",
+     "一瓣"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "gavel",
    "path": "prop/gavel.json",
    "kind": "shape_composite",
@@ -8342,6 +13124,362 @@
    },
    "author": "chronovis",
    "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "ginger",
+   "path": "prop/ginger.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "しょうが",
+    "en": "Ginger",
+    "ar": "زنجبيل",
+    "de": "Ingwer",
+    "es": "Jengibre",
+    "ko": "생강",
+    "pt-BR": "Gengibre",
+    "zh-TW": "薑"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "しょうが",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "ginger",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "زنجبيل",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Ingwer",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "jengibre",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "생강",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "gengibre",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "薑",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ショウガ",
+     "生姜",
+     "ジンジャー",
+     "野菜",
+     "やさい",
+     "根しょうが",
+     "薬味"
+    ],
+    "en": [
+     "meal",
+     "ginger root",
+     "vegetable",
+     "fresh ginger",
+     "spice"
+    ],
+    "ar": [
+     "أكل",
+     "جنزبيل",
+     "خضروات",
+     "توابل"
+    ],
+    "de": [
+     "Speise",
+     "Ingwerwurzel",
+     "Gemüse",
+     "Gewürz",
+     "Knolle"
+    ],
+    "es": [
+     "alimento",
+     "raíz de jengibre",
+     "verdura",
+     "especia"
+    ],
+    "ko": [
+     "먹거리",
+     "채소",
+     "야채",
+     "양념"
+    ],
+    "pt-BR": [
+     "alimento",
+     "raiz de gengibre",
+     "legume",
+     "tempero"
+    ],
+    "zh-TW": [
+     "餐點",
+     "生薑",
+     "嫩薑",
+     "蔬菜",
+     "老薑",
+     "調味"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "ginger-grated",
+   "path": "prop/ginger-grated.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "おろししょうが",
+    "en": "Grated ginger",
+    "ar": "زنجبيل مبشور",
+    "de": "Geriebener Ingwer",
+    "es": "Jengibre rallado",
+    "ko": "간 생강",
+    "pt-BR": "Gengibre ralado",
+    "zh-TW": "薑泥"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "しょうが",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "ginger",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "زنجبيل",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Ingwer",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "jengibre",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "생강",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "gengibre",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "薑",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ショウガ",
+     "生姜",
+     "ジンジャー",
+     "野菜",
+     "やさい",
+     "すりおろし",
+     "薬味"
+    ],
+    "en": [
+     "meal",
+     "ginger root",
+     "vegetable",
+     "ginger paste",
+     "grated"
+    ],
+    "ar": [
+     "أكل",
+     "جنزبيل",
+     "خضروات",
+     "معجون الزنجبيل"
+    ],
+    "de": [
+     "Speise",
+     "Ingwerwurzel",
+     "Gemüse",
+     "Ingwerpaste"
+    ],
+    "es": [
+     "alimento",
+     "raíz de jengibre",
+     "verdura",
+     "pasta de jengibre"
+    ],
+    "ko": [
+     "먹거리",
+     "채소",
+     "야채",
+     "다진 생강"
+    ],
+    "pt-BR": [
+     "alimento",
+     "raiz de gengibre",
+     "legume",
+     "pasta de gengibre"
+    ],
+    "zh-TW": [
+     "餐點",
+     "生薑",
+     "嫩薑",
+     "蔬菜"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "ginger-slice",
+   "path": "prop/ginger-slice.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "しょうが（薄切り）",
+    "en": "Ginger slices",
+    "ar": "شرائح زنجبيل",
+    "de": "Ingwerscheiben",
+    "es": "Láminas de jengibre",
+    "ko": "생강 슬라이스",
+    "pt-BR": "Fatias de gengibre",
+    "zh-TW": "薑片"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "しょうが",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "ginger",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "زنجبيل",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Ingwer",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "jengibre",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "생강",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "gengibre",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "薑",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ショウガ",
+     "生姜",
+     "ジンジャー",
+     "野菜",
+     "やさい",
+     "うすぎり",
+     "スライス"
+    ],
+    "en": [
+     "meal",
+     "ginger root",
+     "vegetable",
+     "sliced ginger"
+    ],
+    "ar": [
+     "أكل",
+     "جنزبيل",
+     "خضروات",
+     "طبخ"
+    ],
+    "de": [
+     "Speise",
+     "Ingwerwurzel",
+     "Gemüse",
+     "geschnitten"
+    ],
+    "es": [
+     "alimento",
+     "raíz de jengibre",
+     "verdura",
+     "rodajas"
+    ],
+    "ko": [
+     "먹거리",
+     "채소",
+     "야채",
+     "생강 편"
+    ],
+    "pt-BR": [
+     "alimento",
+     "raiz de gengibre",
+     "legume",
+     "fatiado"
+    ],
+    "zh-TW": [
+     "餐點",
+     "生薑",
+     "嫩薑",
+     "蔬菜"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
    "license": "CC0-1.0",
    "duration_ms": 5000
   },
@@ -10936,6 +16074,354 @@
    },
    "author": "chronovis",
    "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "leafy-greens",
+   "path": "prop/leafy-greens.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "青菜",
+    "en": "Leafy greens",
+    "ar": "خضار ورقية",
+    "de": "Blattgemüse-Bund",
+    "es": "Manojo de verduras de hoja",
+    "ko": "푸른 잎채소",
+    "pt-BR": "Maço de verduras",
+    "zh-TW": "青菜"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "葉野菜",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "leafy-greens",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "خضار ورقية",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Blattgemüse",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "verduras de hoja",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "잎채소",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "folhosas",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "葉菜",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "野菜",
+     "やさい",
+     "あおな",
+     "小松菜",
+     "チンゲン菜"
+    ],
+    "en": [
+     "meal",
+     "greens",
+     "vegetable",
+     "bok choy",
+     "chard"
+    ],
+    "ar": [
+     "أكل",
+     "خضروات"
+    ],
+    "de": [
+     "Speise",
+     "Grünzeug",
+     "Gemüse",
+     "Pak Choi",
+     "Mangold"
+    ],
+    "es": [
+     "alimento",
+     "hortalizas",
+     "verdura",
+     "pak choi",
+     "espinaca"
+    ],
+    "ko": [
+     "먹거리",
+     "쌈채소",
+     "채소",
+     "야채",
+     "시금치"
+    ],
+    "pt-BR": [
+     "alimento",
+     "verduras",
+     "legume",
+     "couve-chinesa"
+    ],
+    "zh-TW": [
+     "餐點",
+     "綠葉菜",
+     "蔬菜",
+     "小白菜"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "leafy-greens-cabbage",
+   "path": "prop/leafy-greens-cabbage.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "キャベツ",
+    "en": "Cabbage",
+    "ar": "ملفوف",
+    "de": "Weißkohl",
+    "es": "Repollo",
+    "ko": "양배추",
+    "pt-BR": "Repolho",
+    "zh-TW": "高麗菜"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "葉野菜",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "leafy-greens",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "خضار ورقية",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Blattgemüse",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "verduras de hoja",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "잎채소",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "folhosas",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "葉菜",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "野菜",
+     "やさい",
+     "きゃべつ"
+    ],
+    "en": [
+     "meal",
+     "greens",
+     "vegetable",
+     "head of cabbage"
+    ],
+    "ar": [
+     "أكل",
+     "خضروات",
+     "كرنب"
+    ],
+    "de": [
+     "Speise",
+     "Grünzeug",
+     "Gemüse",
+     "Kohlkopf"
+    ],
+    "es": [
+     "alimento",
+     "hortalizas",
+     "verdura",
+     "col",
+     "berza"
+    ],
+    "ko": [
+     "먹거리",
+     "쌈채소",
+     "채소",
+     "야채"
+    ],
+    "pt-BR": [
+     "alimento",
+     "verduras",
+     "legume"
+    ],
+    "zh-TW": [
+     "餐點",
+     "青菜",
+     "綠葉菜",
+     "蔬菜",
+     "包心菜",
+     "捲心菜"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "leafy-greens-lettuce",
+   "path": "prop/leafy-greens-lettuce.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "レタス",
+    "en": "Lettuce",
+    "ar": "خس",
+    "de": "Salatkopf",
+    "es": "Lechuga",
+    "ko": "상추",
+    "pt-BR": "Alface",
+    "zh-TW": "生菜"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "葉野菜",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "leafy-greens",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "خضار ورقية",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Blattgemüse",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "verduras de hoja",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "잎채소",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "folhosas",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "葉菜",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "野菜",
+     "やさい",
+     "れたす",
+     "サラダ菜"
+    ],
+    "en": [
+     "meal",
+     "greens",
+     "vegetable",
+     "leaf lettuce"
+    ],
+    "ar": [
+     "أكل",
+     "خضروات",
+     "سلطة خضراء"
+    ],
+    "de": [
+     "Speise",
+     "Grünzeug",
+     "Gemüse",
+     "Blattsalat"
+    ],
+    "es": [
+     "alimento",
+     "hortalizas",
+     "verdura",
+     "ensalada"
+    ],
+    "ko": [
+     "먹거리",
+     "쌈채소",
+     "채소",
+     "야채",
+     "양상추",
+     "샐러드"
+    ],
+    "pt-BR": [
+     "alimento",
+     "verduras",
+     "legume",
+     "salada"
+    ],
+    "zh-TW": [
+     "餐點",
+     "青菜",
+     "綠葉菜",
+     "蔬菜",
+     "萵苣",
+     "沙拉"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
    "license": "CC0-1.0",
    "duration_ms": 5000
   },
@@ -14977,6 +20463,364 @@
    "duration_ms": 5000
   },
   {
+   "id": "onion",
+   "path": "prop/onion.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "たまねぎ",
+    "en": "Onion",
+    "ar": "بصل",
+    "de": "Zwiebel",
+    "es": "Cebolla",
+    "ko": "양파",
+    "pt-BR": "Cebola",
+    "zh-TW": "洋蔥"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "たまねぎ",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "onion",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "بصل",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Zwiebel",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "cebolla",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "양파",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "cebola",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "洋蔥",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "タマネギ",
+     "玉ねぎ",
+     "玉葱",
+     "オニオン",
+     "野菜",
+     "やさい",
+     "まるごと",
+     "皮つき"
+    ],
+    "en": [
+     "meal",
+     "onions",
+     "vegetable",
+     "whole onion"
+    ],
+    "ar": [
+     "أكل",
+     "بصلة",
+     "خضروات",
+     "حبة بصل"
+    ],
+    "de": [
+     "Speise",
+     "Speisezwiebel",
+     "Gemüse",
+     "ganze Zwiebel"
+    ],
+    "es": [
+     "alimento",
+     "cebollas",
+     "verdura",
+     "cebolla entera"
+    ],
+    "ko": [
+     "먹거리",
+     "어니언",
+     "채소",
+     "야채",
+     "통양파"
+    ],
+    "pt-BR": [
+     "alimento",
+     "cebolas",
+     "legume",
+     "cebola inteira"
+    ],
+    "zh-TW": [
+     "餐點",
+     "蔬菜",
+     "整顆"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "onion-cut",
+   "path": "prop/onion-cut.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "たまねぎ（半切り）",
+    "en": "Halved onion",
+    "ar": "نصف بصلة",
+    "de": "Halbierte Zwiebel",
+    "es": "Media cebolla",
+    "ko": "반으로 자른 양파",
+    "pt-BR": "Meia cebola",
+    "zh-TW": "洋蔥剖面"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "たまねぎ",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "onion",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "بصل",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Zwiebel",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "cebolla",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "양파",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "cebola",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "洋蔥",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "タマネギ",
+     "玉ねぎ",
+     "玉葱",
+     "オニオン",
+     "野菜",
+     "やさい",
+     "はんぶん",
+     "断面"
+    ],
+    "en": [
+     "meal",
+     "onions",
+     "vegetable",
+     "half",
+     "cross section"
+    ],
+    "ar": [
+     "أكل",
+     "بصلة",
+     "خضروات",
+     "نصف"
+    ],
+    "de": [
+     "Speise",
+     "Speisezwiebel",
+     "Gemüse",
+     "Hälfte",
+     "Querschnitt"
+    ],
+    "es": [
+     "alimento",
+     "cebollas",
+     "verdura",
+     "mitad"
+    ],
+    "ko": [
+     "먹거리",
+     "어니언",
+     "채소",
+     "야채",
+     "단면"
+    ],
+    "pt-BR": [
+     "alimento",
+     "cebolas",
+     "legume",
+     "metade"
+    ],
+    "zh-TW": [
+     "餐點",
+     "蔬菜",
+     "半顆",
+     "剖面"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "onion-slices",
+   "path": "prop/onion-slices.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "たまねぎ（輪切り）",
+    "en": "Onion slices",
+    "ar": "شرائح بصل",
+    "de": "Zwiebelscheiben",
+    "es": "Rodajas de cebolla",
+    "ko": "양파 슬라이스",
+    "pt-BR": "Rodelas de cebola",
+    "zh-TW": "洋蔥切片"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "たまねぎ",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "onion",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "بصل",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Zwiebel",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "cebolla",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "양파",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "cebola",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "洋蔥",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "タマネギ",
+     "玉ねぎ",
+     "玉葱",
+     "オニオン",
+     "野菜",
+     "やさい",
+     "わぎり",
+     "スライス"
+    ],
+    "en": [
+     "meal",
+     "onions",
+     "vegetable",
+     "sliced",
+     "raw onion"
+    ],
+    "ar": [
+     "أكل",
+     "بصلة",
+     "خضروات",
+     "طبخ"
+    ],
+    "de": [
+     "Speise",
+     "Speisezwiebel",
+     "Gemüse",
+     "geschnitten"
+    ],
+    "es": [
+     "alimento",
+     "cebollas",
+     "verdura"
+    ],
+    "ko": [
+     "먹거리",
+     "어니언",
+     "채소",
+     "야채",
+     "송송 썬",
+     "요리"
+    ],
+    "pt-BR": [
+     "alimento",
+     "cebolas",
+     "legume",
+     "fatiada"
+    ],
+    "zh-TW": [
+     "餐點",
+     "蔬菜",
+     "切絲"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "owl",
    "path": "character/owl.json",
    "kind": "shape_composite",
@@ -15716,6 +21560,378 @@
    "duration_ms": 5000
   },
   {
+   "id": "pea-pod",
+   "path": "prop/pea-pod.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "さやえんどう",
+    "en": "Pea pod",
+    "ar": "قرن بازلاء",
+    "de": "Erbsenschote",
+    "es": "Vaina de guisante",
+    "ko": "완두 꼬투리",
+    "pt-BR": "Vagem de ervilha",
+    "zh-TW": "豌豆莢"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "さやえんどう",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "pea-pod",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "قرن بازلاء",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Erbsenschote",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "vaina de guisante",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "완두 꼬투리",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "vagem de ervilha",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "豌豆莢",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "サヤエンドウ",
+     "絹さや",
+     "えんどう豆",
+     "野菜",
+     "やさい",
+     "さや",
+     "春野菜"
+    ],
+    "en": [
+     "meal",
+     "peas",
+     "snow pea",
+     "vegetable",
+     "pod",
+     "spring"
+    ],
+    "ar": [
+     "أكل",
+     "بازلاء",
+     "خضروات",
+     "ربيع"
+    ],
+    "de": [
+     "Speise",
+     "Erbsen",
+     "Zuckerschote",
+     "Gemüse",
+     "Schote",
+     "Frühling"
+    ],
+    "es": [
+     "alimento",
+     "arveja",
+     "chícharo",
+     "verdura",
+     "primavera"
+    ],
+    "ko": [
+     "먹거리",
+     "완두콩",
+     "깍지콩",
+     "채소",
+     "야채",
+     "봄"
+    ],
+    "pt-BR": [
+     "alimento",
+     "ervilhas",
+     "legume",
+     "primavera"
+    ],
+    "zh-TW": [
+     "餐點",
+     "荷蘭豆",
+     "豌豆",
+     "蔬菜",
+     "豆莢",
+     "春天"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "pea-pod-open",
+   "path": "prop/pea-pod-open.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "さやえんどう（開いた）",
+    "en": "Open pea pod",
+    "ar": "قرن بازلاء مفتوح",
+    "de": "Offene Erbsenschote",
+    "es": "Vaina de guisante abierta",
+    "ko": "열린 완두 꼬투리",
+    "pt-BR": "Vagem de ervilha aberta",
+    "zh-TW": "打開的豌豆莢"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "さやえんどう",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "pea-pod",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "قرن بازلاء",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Erbsenschote",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "vaina de guisante",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "완두 꼬투리",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "vagem de ervilha",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "豌豆莢",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "サヤエンドウ",
+     "絹さや",
+     "えんどう豆",
+     "野菜",
+     "やさい",
+     "グリーンピース",
+     "中の豆"
+    ],
+    "en": [
+     "meal",
+     "peas",
+     "snow pea",
+     "vegetable",
+     "green peas"
+    ],
+    "ar": [
+     "أكل",
+     "بازلاء",
+     "خضروات",
+     "حبوب البازلاء"
+    ],
+    "de": [
+     "Speise",
+     "Erbsen",
+     "Zuckerschote",
+     "Gemüse",
+     "grüne Erbsen"
+    ],
+    "es": [
+     "alimento",
+     "arveja",
+     "chícharo",
+     "verdura",
+     "guisantes"
+    ],
+    "ko": [
+     "먹거리",
+     "완두콩",
+     "깍지콩",
+     "채소",
+     "야채"
+    ],
+    "pt-BR": [
+     "alimento",
+     "ervilhas",
+     "legume",
+     "ervilha verde"
+    ],
+    "zh-TW": [
+     "餐點",
+     "荷蘭豆",
+     "豌豆",
+     "蔬菜",
+     "青豆仁"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "pea-pod-pile",
+   "path": "prop/pea-pod-pile.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "さやえんどう（盛り）",
+    "en": "Pile of pea pods",
+    "ar": "كومة قرون بازلاء",
+    "de": "Haufen Erbsenschoten",
+    "es": "Montón de vainas de guisante",
+    "ko": "완두 꼬투리 더미",
+    "pt-BR": "Monte de vagens de ervilha",
+    "zh-TW": "一堆豌豆莢"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "さやえんどう",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "pea-pod",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "قرن بازلاء",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Erbsenschote",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "vaina de guisante",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "완두 꼬투리",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "vagem de ervilha",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "豌豆莢",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "サヤエンドウ",
+     "絹さや",
+     "えんどう豆",
+     "野菜",
+     "やさい",
+     "たくさん",
+     "収穫"
+    ],
+    "en": [
+     "meal",
+     "peas",
+     "snow pea",
+     "vegetable",
+     "many pods",
+     "harvest"
+    ],
+    "ar": [
+     "أكل",
+     "بازلاء",
+     "خضروات",
+     "حصاد"
+    ],
+    "de": [
+     "Speise",
+     "Erbsen",
+     "Zuckerschote",
+     "Gemüse",
+     "Ernte"
+    ],
+    "es": [
+     "alimento",
+     "arveja",
+     "chícharo",
+     "verdura",
+     "cosecha"
+    ],
+    "ko": [
+     "먹거리",
+     "완두콩",
+     "깍지콩",
+     "채소",
+     "야채",
+     "수확"
+    ],
+    "pt-BR": [
+     "alimento",
+     "ervilhas",
+     "legume",
+     "colheita"
+    ],
+    "zh-TW": [
+     "餐點",
+     "荷蘭豆",
+     "豌豆",
+     "蔬菜",
+     "收成"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "peach",
    "path": "prop/peach.json",
    "kind": "shape_composite",
@@ -16086,6 +22302,372 @@
    },
    "author": "chronovis",
    "created": "2026-12-30",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "peanut",
+   "path": "prop/peanut.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "落花生",
+    "en": "Peanut",
+    "ar": "فول سوداني",
+    "de": "Erdnuss",
+    "es": "Cacahuete",
+    "ko": "땅콩",
+    "pt-BR": "Amendoim",
+    "zh-TW": "花生"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "落花生",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "peanut",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "فول سوداني",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Erdnuss",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "cacahuete",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "땅콩",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "amendoim",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "花生",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "らっかせい",
+     "ピーナッツ",
+     "ピーナツ",
+     "ナッツ",
+     "おつまみ",
+     "殻つき"
+    ],
+    "en": [
+     "meal",
+     "peanuts",
+     "groundnut",
+     "nut",
+     "snack",
+     "in shell"
+    ],
+    "ar": [
+     "أكل",
+     "مكسرات",
+     "بقشره"
+    ],
+    "de": [
+     "Speise",
+     "Erdnüsse",
+     "Nuss",
+     "Knabberei",
+     "mit Schale"
+    ],
+    "es": [
+     "alimento",
+     "maní",
+     "cacahuate",
+     "fruto seco",
+     "botana",
+     "con cáscara"
+    ],
+    "ko": [
+     "먹거리",
+     "피넛",
+     "견과류",
+     "안주"
+    ],
+    "pt-BR": [
+     "alimento",
+     "amendoins",
+     "petisco",
+     "com casca"
+    ],
+    "zh-TW": [
+     "餐點",
+     "堅果",
+     "零食",
+     "帶殼"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "peanut-open",
+   "path": "prop/peanut-open.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "落花生（殻を割った）",
+    "en": "Cracked peanut",
+    "ar": "فول سوداني مقشور",
+    "de": "Geknackte Erdnuss",
+    "es": "Cacahuete abierto",
+    "ko": "깐 땅콩",
+    "pt-BR": "Amendoim aberto",
+    "zh-TW": "剝殼花生"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "落花生",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "peanut",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "فول سوداني",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Erdnuss",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "cacahuete",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "땅콩",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "amendoim",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "花生",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "らっかせい",
+     "ピーナッツ",
+     "ピーナツ",
+     "ナッツ",
+     "おつまみ",
+     "からをわる",
+     "中身"
+    ],
+    "en": [
+     "meal",
+     "peanuts",
+     "groundnut",
+     "nut",
+     "snack",
+     "open shell",
+     "kernels"
+    ],
+    "ar": [
+     "أكل",
+     "مكسرات",
+     "لب المكسرات"
+    ],
+    "de": [
+     "Speise",
+     "Erdnüsse",
+     "Nuss",
+     "Knabberei",
+     "Erdnusskerne"
+    ],
+    "es": [
+     "alimento",
+     "maní",
+     "cacahuate",
+     "fruto seco",
+     "botana"
+    ],
+    "ko": [
+     "먹거리",
+     "피넛",
+     "견과류",
+     "안주",
+     "땅콩 알"
+    ],
+    "pt-BR": [
+     "alimento",
+     "amendoins",
+     "petisco",
+     "descascado",
+     "grãos"
+    ],
+    "zh-TW": [
+     "餐點",
+     "堅果",
+     "零食",
+     "花生仁"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "peanut-pile",
+   "path": "prop/peanut-pile.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "落花生（盛り）",
+    "en": "Pile of peanuts",
+    "ar": "كومة فول سوداني",
+    "de": "Haufen Erdnüsse",
+    "es": "Montón de cacahuetes",
+    "ko": "땅콩 더미",
+    "pt-BR": "Monte de amendoins",
+    "zh-TW": "一堆花生"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "落花生",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "peanut",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "فول سوداني",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Erdnuss",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "cacahuete",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "땅콩",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "amendoim",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "花生",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "らっかせい",
+     "ピーナッツ",
+     "ピーナツ",
+     "ナッツ",
+     "おつまみ",
+     "たくさん",
+     "節分"
+    ],
+    "en": [
+     "meal",
+     "peanuts",
+     "groundnut",
+     "nut",
+     "snack",
+     "many peanuts"
+    ],
+    "ar": [
+     "أكل",
+     "مكسرات",
+     "كثير"
+    ],
+    "de": [
+     "Speise",
+     "Erdnüsse",
+     "Nuss",
+     "Knabberei",
+     "viele"
+    ],
+    "es": [
+     "alimento",
+     "maní",
+     "cacahuate",
+     "fruto seco",
+     "botana",
+     "muchos"
+    ],
+    "ko": [
+     "먹거리",
+     "피넛",
+     "견과류",
+     "안주",
+     "수북한",
+     "잔뜩"
+    ],
+    "pt-BR": [
+     "alimento",
+     "amendoins",
+     "petisco",
+     "muitos"
+    ],
+    "zh-TW": [
+     "餐點",
+     "堅果",
+     "零食",
+     "很多"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
    "license": "CC0-1.0",
    "duration_ms": 5000
   },
@@ -17821,6 +24403,367 @@
    "duration_ms": 5000
   },
   {
+   "id": "potato",
+   "path": "prop/potato.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "じゃがいも",
+    "en": "Potato",
+    "ar": "بطاطس",
+    "de": "Kartoffel",
+    "es": "Patata",
+    "ko": "감자",
+    "pt-BR": "Batata",
+    "zh-TW": "馬鈴薯"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "じゃがいも",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "potato",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "بطاطس",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Kartoffel",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "patata",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "감자",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "batata",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "馬鈴薯",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ジャガイモ",
+     "馬鈴薯",
+     "ポテト",
+     "野菜",
+     "やさい",
+     "まるごと"
+    ],
+    "en": [
+     "meal",
+     "potatoes",
+     "spud",
+     "vegetable",
+     "whole potato"
+    ],
+    "ar": [
+     "أكل",
+     "خضروات",
+     "حبة بطاطس"
+    ],
+    "de": [
+     "Speise",
+     "Erdapfel",
+     "Gemüse",
+     "ganze Kartoffel"
+    ],
+    "es": [
+     "alimento",
+     "papa",
+     "verdura",
+     "patata entera"
+    ],
+    "ko": [
+     "먹거리",
+     "포테이토",
+     "채소",
+     "야채",
+     "통감자"
+    ],
+    "pt-BR": [
+     "alimento",
+     "batata inglesa",
+     "legume",
+     "batata inteira"
+    ],
+    "zh-TW": [
+     "餐點",
+     "洋芋",
+     "蔬菜",
+     "整顆"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "potato-cut",
+   "path": "prop/potato-cut.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "じゃがいも（切り口）",
+    "en": "Halved potato",
+    "ar": "نصف حبة بطاطس",
+    "de": "Halbierte Kartoffel",
+    "es": "Patata partida",
+    "ko": "반으로 자른 감자",
+    "pt-BR": "Batata ao meio",
+    "zh-TW": "馬鈴薯剖面"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "じゃがいも",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "potato",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "بطاطس",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Kartoffel",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "patata",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "감자",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "batata",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "馬鈴薯",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ジャガイモ",
+     "馬鈴薯",
+     "ポテト",
+     "野菜",
+     "やさい",
+     "はんぶん",
+     "断面"
+    ],
+    "en": [
+     "meal",
+     "potatoes",
+     "spud",
+     "vegetable",
+     "half",
+     "cross section"
+    ],
+    "ar": [
+     "أكل",
+     "خضروات",
+     "نصف"
+    ],
+    "de": [
+     "Speise",
+     "Erdapfel",
+     "Gemüse",
+     "Hälfte",
+     "Querschnitt"
+    ],
+    "es": [
+     "alimento",
+     "papa",
+     "verdura",
+     "mitad"
+    ],
+    "ko": [
+     "먹거리",
+     "포테이토",
+     "채소",
+     "야채",
+     "단면"
+    ],
+    "pt-BR": [
+     "alimento",
+     "batata inglesa",
+     "legume",
+     "metade"
+    ],
+    "zh-TW": [
+     "餐點",
+     "洋芋",
+     "蔬菜",
+     "半顆",
+     "剖面"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "potato-sack",
+   "path": "prop/potato-sack.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "じゃがいも（袋入り）",
+    "en": "Sack of potatoes",
+    "ar": "كيس من حبات البطاطس",
+    "de": "Sack Kartoffeln",
+    "es": "Saco de patatas",
+    "ko": "감자 자루",
+    "pt-BR": "Saco de batatas",
+    "zh-TW": "袋裝馬鈴薯"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "じゃがいも",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "potato",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "بطاطس",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Kartoffel",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "patata",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "감자",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "batata",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "馬鈴薯",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ジャガイモ",
+     "馬鈴薯",
+     "ポテト",
+     "野菜",
+     "やさい",
+     "麻袋",
+     "収穫"
+    ],
+    "en": [
+     "meal",
+     "potatoes",
+     "spud",
+     "vegetable",
+     "sack",
+     "harvest"
+    ],
+    "ar": [
+     "أكل",
+     "خضروات",
+     "حصاد"
+    ],
+    "de": [
+     "Speise",
+     "Erdapfel",
+     "Gemüse",
+     "Jutesack",
+     "Ernte"
+    ],
+    "es": [
+     "alimento",
+     "papa",
+     "verdura",
+     "costal",
+     "cosecha"
+    ],
+    "ko": [
+     "먹거리",
+     "포테이토",
+     "채소",
+     "야채",
+     "포대",
+     "수확"
+    ],
+    "pt-BR": [
+     "alimento",
+     "batata inglesa",
+     "legume",
+     "colheita"
+    ],
+    "zh-TW": [
+     "餐點",
+     "洋芋",
+     "蔬菜",
+     "麻袋",
+     "收成"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "pretzel",
    "path": "prop/pretzel.json",
    "kind": "shape_composite",
@@ -18221,6 +25164,369 @@
    },
    "author": "chronovis",
    "created": "2026-12-26",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "radish",
+   "path": "prop/radish.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ラディッシュ",
+    "en": "Radish",
+    "ar": "فجل أحمر",
+    "de": "Radieschen",
+    "es": "Rabanito",
+    "ko": "래디시",
+    "pt-BR": "Rabanete",
+    "zh-TW": "櫻桃蘿蔔"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "ラディッシュ",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "radish",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "فجل أحمر",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Radieschen",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "rabanito",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "래디시",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "rabanete",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "櫻桃蘿蔔",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "はつか大根",
+     "二十日大根",
+     "野菜",
+     "やさい",
+     "赤い",
+     "葉つき"
+    ],
+    "en": [
+     "meal",
+     "red radish",
+     "radishes",
+     "vegetable",
+     "red",
+     "with leaves"
+    ],
+    "ar": [
+     "أكل",
+     "فجل",
+     "خضروات",
+     "أحمر"
+    ],
+    "de": [
+     "Speise",
+     "Radies",
+     "Gemüse",
+     "rot"
+    ],
+    "es": [
+     "alimento",
+     "rábanos",
+     "verdura",
+     "rojo",
+     "con hojas"
+    ],
+    "ko": [
+     "먹거리",
+     "적환무",
+     "채소",
+     "야채",
+     "빨간",
+     "잎"
+    ],
+    "pt-BR": [
+     "alimento",
+     "rabanetes",
+     "legume",
+     "vermelho",
+     "com folhas"
+    ],
+    "zh-TW": [
+     "餐點",
+     "小蘿蔔",
+     "蔬菜",
+     "紅色",
+     "帶葉"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "radish-bunch",
+   "path": "prop/radish-bunch.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ラディッシュの束",
+    "en": "Bunch of radishes",
+    "ar": "حزمة فجل",
+    "de": "Bund Radieschen",
+    "es": "Manojo de rabanitos",
+    "ko": "래디시 한 단",
+    "pt-BR": "Maço de rabanetes",
+    "zh-TW": "一把櫻桃蘿蔔"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "ラディッシュ",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "radish",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "فجل أحمر",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Radieschen",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "rabanito",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "래디시",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "rabanete",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "櫻桃蘿蔔",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "はつか大根",
+     "二十日大根",
+     "野菜",
+     "やさい",
+     "たば",
+     "収穫"
+    ],
+    "en": [
+     "meal",
+     "red radish",
+     "radishes",
+     "vegetable",
+     "harvest"
+    ],
+    "ar": [
+     "أكل",
+     "فجل",
+     "خضروات",
+     "حصاد"
+    ],
+    "de": [
+     "Speise",
+     "Radies",
+     "Gemüse",
+     "Ernte"
+    ],
+    "es": [
+     "alimento",
+     "rábanos",
+     "verdura",
+     "cosecha"
+    ],
+    "ko": [
+     "먹거리",
+     "적환무",
+     "채소",
+     "야채",
+     "묶음",
+     "수확"
+    ],
+    "pt-BR": [
+     "alimento",
+     "rabanetes",
+     "legume",
+     "colheita"
+    ],
+    "zh-TW": [
+     "餐點",
+     "小蘿蔔",
+     "蔬菜",
+     "成束",
+     "收成"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "radish-daikon",
+   "path": "prop/radish-daikon.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "大根",
+    "en": "Daikon",
+    "ar": "فجل أبيض",
+    "de": "Daikon-Rettich",
+    "es": "Rábano daikon",
+    "ko": "무",
+    "pt-BR": "Nabo japonês",
+    "zh-TW": "白蘿蔔"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "大根",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "daikon",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "فجل أبيض",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Daikon-Rettich",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "rábano daikon",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "무",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "nabo japonês",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "白蘿蔔",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "だいこん",
+     "ダイコン",
+     "野菜",
+     "やさい",
+     "白い",
+     "冬野菜",
+     "おでん"
+    ],
+    "en": [
+     "meal",
+     "white radish",
+     "japanese radish",
+     "vegetable",
+     "winter vegetable"
+    ],
+    "ar": [
+     "أكل",
+     "فجل ياباني",
+     "خضروات",
+     "شتاء"
+    ],
+    "de": [
+     "Speise",
+     "Rettich",
+     "Gemüse",
+     "Wintergemüse"
+    ],
+    "es": [
+     "alimento",
+     "rábano blanco",
+     "verdura",
+     "invierno"
+    ],
+    "ko": [
+     "먹거리",
+     "조선무",
+     "채소",
+     "야채",
+     "겨울"
+    ],
+    "pt-BR": [
+     "alimento",
+     "rabanete branco",
+     "legume",
+     "inverno"
+    ],
+    "zh-TW": [
+     "餐點",
+     "蘿蔔",
+     "菜頭",
+     "蔬菜",
+     "冬天"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-01",
    "license": "CC0-1.0",
    "duration_ms": 5000
   },
