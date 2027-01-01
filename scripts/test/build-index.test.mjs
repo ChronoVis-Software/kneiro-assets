@@ -7,7 +7,7 @@ import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, 
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { checkItem, checkManifestSize, collect, ITEM_MAX_BYTES, MANIFEST_MAX_BYTES, MANIFEST_MAX_ITEMS, listWorks, loadKit, makeHtml, makeManifest, verifyKit, GENRES, LANGS, ORIENTATION_WORDS, FIXED_IDS_FILE, FIXED_IDS_MAX, INDEX_PART_MAX_BYTES, MANIFEST_WARN_BYTES, checkIndexPartSize } from '../lib.mjs';
+import { checkItem, checkManifestSize, collect, ITEM_MAX_BYTES, MANIFEST_MAX_BYTES, MANIFEST_MAX_ITEMS, listWorks, loadKit, makeHtml, makeManifest, verifyKit, GENRES, LANGS, ORIENTATION_WORDS, FIXED_IDS_FILE, FIXED_IDS_MAX, INDEX_PART_MAX_BYTES, MANIFEST_WARN_BYTES, checkIndexPartSize, checkIndexSize, makeIndex, INDEX_MAX_BYTES, INDEX_MAX_PARTS } from '../lib.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const kit = loadKit(ROOT);
@@ -670,6 +670,19 @@ test('index/ の分割ファイルは 1MB ちょうどまで合格', () => {
   assert.equal(INDEX_PART_MAX_BYTES, 1048576);
   assert.deepEqual(checkIndexPartSize('a'.repeat(INDEX_PART_MAX_BYTES)), []);
   assert.deepEqual(checkIndexPartSize('a'.repeat(INDEX_PART_MAX_BYTES + 1)), ['index_part_too_large']);
+});
+
+test('index/ の親は 64KB ちょうどまで合格', () => {
+  assert.equal(INDEX_MAX_BYTES, 65536);
+  assert.deepEqual(checkIndexSize('a'.repeat(INDEX_MAX_BYTES)), []);
+  assert.deepEqual(checkIndexSize('a'.repeat(INDEX_MAX_BYTES + 1)), ['index_too_large']);
+});
+
+test('index/ は1言語20分割まで。21分割は生成の問題にする', () => {
+  assert.equal(INDEX_MAX_PARTS, 20);
+  const make = (count) => makeIndex(Array.from({ length: count }, (_, i) => ({ id: `w${i}` })), new Map(), { sha256: 'x' });
+  assert.deepEqual(make(10_000).problems, []);
+  assert.deepEqual(make(10_001).problems, LANGS.map((l) => `index/${l}: index_too_many_parts`));
 });
 
 test('--check は index/ の古い・不足・余分を失敗にし、再生成で余分を消す', () => {

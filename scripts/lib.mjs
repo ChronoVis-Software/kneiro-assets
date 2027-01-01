@@ -32,11 +32,14 @@ export const FIXED_IDS_FILE = 'manifest-ids.txt';
 export const FIXED_IDS_MAX = 500;
 /** 旧一覧がこのバイト数を超えたら知らせる（上限 MANIFEST_MAX_BYTES の手前） */
 export const MANIFEST_WARN_BYTES = 900_000;
-/** 全件の目録 index/。形式を確定するまでは内部用（README） */
+/** 全件の目録 index/（公開の形式。README の「全件の目録」） */
 export const INDEX_SCHEMA = 'kneiro-asset-index/1';
 export const INDEX_PART_SCHEMA = 'kneiro-asset-index-part/1';
 export const INDEX_PART_MAX_ITEMS = 500;
 export const INDEX_PART_MAX_BYTES = 1024 * 1024;
+/** 読む側（KiraNeiro のギャラリー）が受け付ける上限。app/src/lib/assetGallery/data.ts の GALLERY_INDEX_* と同じ値 */
+export const INDEX_MAX_PARTS = 20;
+export const INDEX_MAX_BYTES = 64 * 1024;
 const ID_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 const WIN_RESERVED = /^(con|prn|aux|nul|com[1-9]|lpt[1-9])$/;
@@ -208,6 +211,8 @@ export function readFixedIds(root, known) {
 
 export const checkIndexPartSize = (text) => (Buffer.byteLength(text, 'utf8') > INDEX_PART_MAX_BYTES ? ['index_part_too_large'] : []);
 
+export const checkIndexSize = (text) => (Buffer.byteLength(text, 'utf8') > INDEX_MAX_BYTES ? ['index_too_large'] : []);
+
 /** 全件の目録。files は リポジトリからの相対パス → 内容 */
 export function makeIndex(items, paths, kitMeta) {
   const files = {};
@@ -225,9 +230,11 @@ export function makeIndex(items, paths, kitMeta) {
       files[`index/${path}`] = text;
       parts.push({ path, sha256: createHash('sha256').update(text).digest('hex'), count: chunk.length });
     }
+    if (parts.length > INDEX_MAX_PARTS) problems.push(`index/${lang}: index_too_many_parts`);
     languages[lang] = parts;
   }
   files['index/index.json'] = JSON.stringify({ schema: INDEX_SCHEMA, kit_sha256: kitMeta.sha256, count: items.length, languages }, null, 1) + '\n';
+  for (const e of checkIndexSize(files['index/index.json'])) problems.push(`index/index.json: ${e}`);
   return { files, problems };
 }
 

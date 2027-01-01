@@ -80,9 +80,10 @@ node kneiro.mjs get objects my.kneiro                  # 2. 追加した図形�
 
 ### 利用側の約束
 
-- 一覧は `common/manifest.json`（`kneiro-asset-manifest/1`）から取得し、各項目の `path`（`common/` 内の相対パス。`..` と絶対 URL は拒否する）をたどる。作品ファイルの直接 URL は保証しない。
-- `common/manifest.json` に載るのは `manifest-ids.txt` の作品（500件まで）だけで、全作品ではない。全件の目録 `index/` は**内部用**で、形式を確定するまで互換を約束しない（読むのはこのリポジトリのビューアだけ）。
-- 知らない `schema` の manifest は、取得失敗と同じに扱う。不正な項目は1件ずつ飛ばす。
+- 作品の一覧は、全件の目録 `index/`（下の「全件の目録」）か、旧一覧 `common/manifest.json`（`kneiro-asset-manifest/1`）から取得し、各項目の `path`（`common/` 内の相対パス。`..` と絶対 URL は拒否する）をたどる。作品ファイルの直接 URL は保証しない。
+- `common/manifest.json` に載るのは `manifest-ids.txt` の作品（500件まで）だけで、全作品ではない。全作品は `index/` にある。
+- 知らない `schema` の目録・manifest は、取得失敗と同じに扱う。不正な項目は1件ずつ飛ばす。
+- 互換: 利用側が無視できる欄の追加は版（`schema`）を上げない。意味や読み方が変わる変更は `schema` を変える。
 
 **時刻は取り込み側で調整する**: 作品の時刻は正規化してある（`start_time_ms=0`、図形は `end_time_ms=duration_ms`、効果音は `end_time_ms` なし・`track: "main"`）。長さ 3 分近くの元の時刻をそのまま持たないので、通常のプロジェクト（既定 120 秒）では `time_invalid` にならない。ただし
 
@@ -122,11 +123,13 @@ node kneiro.mjs get objects my.kneiro                  # 2. 追加した図形�
 
 `common/manifest.json` は生成物（`kit_sha256` と、`manifest-ids.txt` の各作品の id・`path`・kind・title・tags・keywords・orientation・author・created・license・duration_ms・fit。id 順。0件でも置く）。
 
-### 全件の目録 `index/`（内部用）
+### 全件の目録 `index/`
 
-- 親 `index/index.json`（`kneiro-asset-index/1`）: `kit_sha256`・全件数 `count`・言語ごとの分割ファイルの `path`（`index/` からの相対）・`sha256`・`count`。
+- 親 `index/index.json`（`kneiro-asset-index/1`）: `kit_sha256`・全件数 `count`・言語ごとの分割ファイルの `path`（`index/` からの相対）・`sha256`・`count`。`path` は `<言語>/<連番>.json` で連番は 1 から順、`sha256` は小文字の16進64桁（違う目録は形式の不正として扱う）。
 - 分割 `index/<言語>/<連番>.json`（`kneiro-asset-index-part/1`）: `items`。id 順で1ファイル500件まで・1MB まで、1項目1行。欄は旧一覧と同じで、`title`・`tags`・`keywords` はその言語と `en` だけ（`en` は `en` のみ）。項目の `path` は `common/` からの相対。
-- 読む側は分割ファイルを `?v=<sha256>`（古いキャッシュを避ける指定。内容の照合はしない）で取得し、件数が親と違えば失敗とする。
+- 読む側は分割ファイルを `?v=<sha256>`（古いキャッシュを避ける指定）で取得し、件数が親と違えば失敗とする。`sha256` は分割ファイルの版の識別で、内容の照合は任意。
+- 上限: 親 64KB、分割 1MB・500件、1言語 20 分割（1万件）。超える生成は `build-index` が失敗にする。
+- KiraNeiro のギャラリーは、`index/` を読めないとき（通信の失敗・404・形式の不正・上限超え・件数の不一致）は旧一覧に戻る。
 
 プレビュー: `shape`・`shape_composite`・`sound` は描画・試聴できる。`line` 系は JSON の検査（構造のみ）とコピーだけ（プレビュー未対応）。
 
