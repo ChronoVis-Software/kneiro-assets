@@ -1,14 +1,21 @@
 // ビューア本体。依存なし。作品由来の文字列は textContent のみで出す（innerHTML は使わない）。
-// 作品は埋め込まない。同じ配信元の common/manifest.json で一覧を作り、作品ファイルはカードが画面に近づいたときに取得する。
+// 作品は埋め込まない。同じ配信元の目録 index/ で一覧を作り、作品ファイルはカードが画面に近づいたときに取得する。
 (function () {
   'use strict';
   var grid = document.getElementById('grid');
   var bar = document.getElementById('bar');
   var countEl = document.getElementById('count');
+  var pager = document.getElementById('pager');
+  var PAGE_SIZE = 60;
+  var TAG_BUTTONS = 40;
+  var page = 0;
   var items = [];
 
   // 配信規約（README「利用側の約束」）: 知らない schema の目録は失敗、不正な項目は1件ずつ飛ばす
-  var MANIFEST_SCHEMA = 'kneiro-asset-manifest/1';
+  var INDEX_SCHEMA = 'kneiro-asset-index/1';
+  var PART_SCHEMA = 'kneiro-asset-index-part/1';
+  var PART_PATH_RE = /^[A-Za-z]{2}(-[A-Za-z]{2})?\/[1-9][0-9]*\.json$/;
+  var SHA_RE = /^[0-9a-f]{64}$/;
   var ITEM_SCHEMA = 'kneiro-asset/1';
   var PATH_RE = /^[a-z]+\/[a-z0-9]+(-[a-z0-9]+)*\.json$/;
   var ID_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
@@ -66,10 +73,28 @@
     }).then(function (v) { done(); return v; }, function (e) { done(); throw e; });
   }
 
-  function readManifest(json) {
-    if (!isObj(json) || json.schema !== MANIFEST_SCHEMA || !Array.isArray(json.items)) throw new Error('manifest');
+  // 目録: 親 index/index.json → 表示言語の分割ファイル。どれか1つでも読めない・件数が合わないときは全体を失敗にする
+  function loadIndex() {
+    return getJson('index/index.json').then(function (top) {
+      var parts = isObj(top) && top.schema === INDEX_SCHEMA && isObj(top.languages) ? top.languages[lang] : null;
+      if (!Array.isArray(parts)) throw new Error('index');
+      return Promise.all(parts.map(function (p) {
+        if (!isObj(p) || typeof p.path !== 'string' || !PART_PATH_RE.test(p.path) || !SHA_RE.test(p.sha256)) throw new Error('index');
+        // ?v= は古いキャッシュを使わないための指定（内容の照合はしない）
+        return getJson('index/' + p.path + '?v=' + p.sha256).then(function (json) {
+          if (!isObj(json) || json.schema !== PART_SCHEMA || !Array.isArray(json.items) || json.items.length !== p.count) throw new Error('index part');
+          return json.items;
+        });
+      })).then(function (lists) {
+        var all = [].concat.apply([], lists);
+        if (all.length !== top.count) throw new Error('index count');
+        return readItems(all);
+      });
+    });
+  }
+  function readItems(list) {
     var seen = new Set();
-    return json.items.filter(function (x) {
+    return list.filter(function (x) {
       var ok = isObj(x) && typeof x.id === 'string' && ID_RE.test(x.id) && !seen.has(x.id)
         && typeof x.path === 'string' && PATH_RE.test(x.path)
         && typeof x.kind === 'string' && x.kind in KIND_OP
@@ -112,18 +137,26 @@
     b.dataset.value = value;
     b.addEventListener('click', function () {
       filter[group] = filter[group] === value ? '' : value;
+      page = 0;
       refreshBar();
       render();
     });
     bar.appendChild(b);
     return b;
   }
+  var extraTags = [], showAllTags = false, moreButton = null;
   function refreshBar() {
     Array.prototype.forEach.call(bar.children, function (b) {
-      b.setAttribute('aria-pressed', String(filter[b.dataset.group] === b.dataset.value));
+      if (b.dataset.group) b.setAttribute('aria-pressed', String(filter[b.dataset.group] === b.dataset.value));
     });
+    // 畳んでいても、選んでいるタグは隠さない
+    extraTags.forEach(function (b) { b.hidden = !showAllTags && filter.tag !== b.dataset.value; });
+    if (moreButton) {
+      moreButton.textContent = showAllTags ? '少なく表示' : 'すべて表示';
+      moreButton.setAttribute('aria-expanded', String(showAllTags));
+    }
   }
-  // タグのボタンは、表示言語で2件以上の作品が使う語だけ（カード内には全部出す）
+  // タグのボタンは、表示言語で2件以上の作品が使う語のうち多い順に40語。残りは「すべて表示」で出す（カード内には全部出す）
   function buildBar() {
     var kinds = [], uses = new Map(), tagLang = new Map();
     items.forEach(function (it) {
@@ -135,9 +168,19 @@
       });
     });
     kinds.forEach(function (k) { chip(KIND_LABEL[k], 'kind', k); });
-    Array.from(uses.keys()).filter(function (t) { return uses.get(t) >= 2; }).sort().forEach(function (t) {
-      mark(chip('#' + t, 'tag', t), tagLang.get(t));
+    var tags = Array.from(uses.keys()).filter(function (t) { return uses.get(t) >= 2; }).sort();
+    var top = new Set(tags.slice().sort(function (a, b) { return uses.get(b) - uses.get(a); }).slice(0, TAG_BUTTONS));
+    tags.forEach(function (t) {
+      var b = mark(chip('#' + t, 'tag', t), tagLang.get(t));
+      if (!top.has(t)) extraTags.push(b);
     });
+    if (extraTags.length) {
+      moreButton = el('button', 'more');
+      moreButton.type = 'button';
+      moreButton.addEventListener('click', function () { showAllTags = !showAllTags; refreshBar(); });
+      bar.appendChild(moreButton);
+    }
+    refreshBar();
   }
 
   var audioCtx = null;
@@ -243,7 +286,9 @@
     var shown = items.filter(function (it) {
       return (!filter.kind || it.kind === filter.kind) && (!filter.tag || tagsOf(it).value.indexOf(filter.tag) >= 0);
     });
-    shown.forEach(function (it) {
+    var pages = Math.max(1, Math.ceil(shown.length / PAGE_SIZE));
+    page = Math.min(page, pages - 1);
+    shown.slice(page * PAGE_SIZE, (page + 1) * PAGE_SIZE).forEach(function (it) {
       try {
         var c = card(it);
         grid.appendChild(c.el);
@@ -255,6 +300,26 @@
       } catch (e) { /* 壊れた作品は飛ばす */ }
     });
     countEl.textContent = shown.length + ' / ' + items.length + ' 件';
+    renderPager(pages);
+  }
+
+  var prev = el('button', '', '前へ'), next = el('button', '', '次へ'), pageLabel = el('span');
+  function turn(step) {
+    page += step;
+    render();
+    bar.scrollIntoView({ block: 'start' });
+  }
+  prev.type = next.type = 'button';
+  prev.addEventListener('click', function () { turn(-1); });
+  next.addEventListener('click', function () { turn(1); });
+  pager.appendChild(prev);
+  pager.appendChild(pageLabel);
+  pager.appendChild(next);
+  function renderPager(pages) {
+    pager.hidden = pages < 2;
+    prev.disabled = page === 0;
+    next.disabled = page >= pages - 1;
+    pageLabel.textContent = (page + 1) + ' / ' + pages + ' ページ';
   }
 
   if (location.protocol === 'file:') {
@@ -263,8 +328,8 @@
   }
   var loading = el('p', 'sub', '読み込み中…');
   grid.parentNode.insertBefore(loading, grid);
-  getJson('common/manifest.json').then(function (json) {
-    items = readManifest(json);
+  loadIndex().then(function (list) {
+    items = list;
     loading.remove();
     buildBar();
     render();

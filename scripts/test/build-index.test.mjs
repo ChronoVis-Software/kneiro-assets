@@ -2,11 +2,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync, spawnSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, symlinkSync, unlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { checkItem, checkManifestSize, collect, ITEM_MAX_BYTES, MANIFEST_MAX_BYTES, MANIFEST_MAX_ITEMS, listWorks, loadKit, makeHtml, makeManifest, verifyKit, GENRES, LANGS, ORIENTATION_WORDS } from '../lib.mjs';
+import { checkItem, checkManifestSize, collect, ITEM_MAX_BYTES, MANIFEST_MAX_BYTES, MANIFEST_MAX_ITEMS, listWorks, loadKit, makeHtml, makeManifest, verifyKit, GENRES, LANGS, ORIENTATION_WORDS, FIXED_IDS_FILE, FIXED_IDS_MAX, INDEX_PART_MAX_BYTES, MANIFEST_WARN_BYTES, checkIndexPartSize } from '../lib.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const kit = loadKit(ROOT);
@@ -22,6 +23,7 @@ const same = (w) => Object.fromEntries(LANGS.map((l) => [l, w]));
 /** 向きを持つ背景（composite の fixture を作り替える） */
 const portrait = () => ({ ...composite(), orientation: 'portrait', fit: 'cover', tags: tagDict(same('x'), ORIENTATION_WORDS.portrait) });
 const check = (item, genre = 'prop') => checkItem(item, item.id, kit, genre);
+const fixedIds = () => readFileSync(join(ROOT, 'manifest-ids.txt'), 'utf8').split('\n').filter(Boolean);
 
 const WORK_IDS = { peach: 'prop/peach.json', 'night-village-backdrop': 'backdrop/night-village-backdrop.json', 'sunrise-mountains-backdrop': 'backdrop/sunrise-mountains-backdrop.json', 'burning-castle-backdrop': 'backdrop/burning-castle-backdrop.json' };
 
@@ -33,7 +35,8 @@ test('収録作品がすべて合格し、初期の4件が決めた path にあ�
   assert.deepEqual(initial.filter((i) => i.fit !== undefined).map((i) => i.id).sort(), Object.keys(WORK_IDS).filter((id) => id !== 'peach').sort());
   for (const i of initial) assert.ok(i.tags.ja.includes('桃太郎'), i.id);
   const onDisk = GENRES.filter((g) => existsSync(join(ROOT, 'common', g))).flatMap((g) => readdirSync(join(ROOT, 'common', g)));
-  assert.equal(JSON.parse(readFileSync(join(ROOT, 'common/manifest.json'), 'utf8')).items.length, onDisk.length);
+  assert.equal(JSON.parse(readFileSync(join(ROOT, 'common/manifest.json'), 'utf8')).items.length, fixedIds().length);
+  assert.equal(JSON.parse(readFileSync(join(ROOT, 'index/index.json'), 'utf8')).count, onDisk.length);
 });
 
 test('タグは作品間で同じ語なら8言語の組も同じ（絞り込みボタンが言語によって増減しない）', () => {
@@ -204,7 +207,7 @@ test('意味検査は他の誤りがあっても省略されない（kind=shape�
 /** 作業用コピーで CLI を動かす（items と生成物を壊しても本物に影響しない） */
 function sandbox() {
   const dir = mkdtempSync(join(tmpdir(), 'kassets-'));
-  for (const f of ['common', 'viewer', 'scripts', 'index.html']) cpSync(join(ROOT, f), join(dir, f), { recursive: true });
+  for (const f of ['common', 'viewer', 'scripts', 'index', 'index.html', 'manifest-ids.txt']) cpSync(join(ROOT, f), join(dir, f), { recursive: true });
   return dir;
 }
 const put = (dir, path, item) => {
@@ -275,6 +278,7 @@ test('作品が0件でも common/manifest.json を出す', () => {
   const dir = sandbox();
   try {
     rmSync(join(dir, 'common'), { recursive: true });
+    put(dir, 'manifest-ids.txt', '');
     const r = run(dir);
     assert.equal(r.status, 0, r.stderr);
     assert.match(r.stdout, /OK 0 作品/);
@@ -294,7 +298,7 @@ test('index.html は作品を埋め込まない（作品を足して生成して
     const r = run(dir);
     assert.equal(r.status, 0, r.stderr);
     const after = readFileSync(join(dir, 'index.html'), 'utf8');
-    assert.ok(readFileSync(join(dir, 'common/manifest.json'), 'utf8').includes(it.id));
+    assert.ok(indexText(dir, 'ja').includes(it.id));
     assert.ok(!after.includes('zzqx'));
     assert.equal(after, before);
   } finally { rmSync(dir, { recursive: true, force: true }); }
@@ -304,8 +308,9 @@ test('manifest は id 昇順で、path と作品の欄を持つ（fit・orientat
   const { items, paths } = collect(ROOT, kit);
   const m = JSON.parse(readFileSync(join(ROOT, 'common/manifest.json'), 'utf8'));
   assert.equal(m.schema, 'kneiro-asset-manifest/1');
-  assert.deepEqual(m.items.map((i) => i.id), items.map((i) => i.id).sort());
-  assert.deepEqual(m, JSON.parse(JSON.stringify(makeManifest(items, paths, { sha256: m.kit_sha256 }))));
+  const listed = items.filter((i) => fixedIds().includes(i.id));
+  assert.deepEqual(m.items.map((i) => i.id), fixedIds().sort());
+  assert.deepEqual(m, JSON.parse(JSON.stringify(makeManifest(listed, paths, { sha256: m.kit_sha256 }))));
   const night = m.items.find((i) => i.id === 'night-village-backdrop');
   assert.equal(night.path, 'backdrop/night-village-backdrop.json');
   assert.deepEqual([night.fit, night.orientation, night.kind, night.license], ['cover', 'portrait', 'shape_composite', 'CC0-1.0']);
@@ -580,16 +585,172 @@ test('目録の上限はバイト数 1MB・1000件ちょうどまで合格', () 
   assert.deepEqual(checkManifestSize('あ'.repeat(Math.floor(MANIFEST_MAX_BYTES / 3) + 1), 1), ['manifest_too_large']);
 });
 
-test('目録が上限を超えると build-index は何も書かず失敗する（1001件）', () => {
+/** 生成物の内容（何も書かないことの確認に使う） */
+const outputsOf = (dir) => ['common/manifest.json', 'index.html', 'index/index.json', 'index/ja/1.json'].map((p) => readFileSync(join(dir, p), 'utf8'));
+/** ある言語の全分割ファイルの内容をつないだ文字列（作品が500件を超えると分割が増える） */
+const indexText = (dir, lang) => JSON.parse(readFileSync(join(dir, 'index/index.json'), 'utf8')).languages[lang].map((p) => readFileSync(join(dir, 'index', p.path), 'utf8')).join('');
+const addWorks = (dir, n) => {
+  const ids = Array.from({ length: n }, (_, i) => `zz-${String(i).padStart(4, '0')}`);
+  for (const id of ids) put(dir, `common/prop/${id}.json`, { ...peach(), id });
+  return ids;
+};
+
+test('旧一覧は manifest-ids.txt の id だけを載せ、全件は index/ に載せる', () => {
   const dir = sandbox();
   try {
     const before = readFileSync(join(dir, 'common/manifest.json'), 'utf8');
-    const have = listWorks(dir).files.length;
-    for (let n = have; n <= MANIFEST_MAX_ITEMS; n++) put(dir, `common/prop/zz-${n}.json`, { ...peach(), id: `zz-${n}` });
+    addWorks(dir, 1);
+    const r = run(dir);
+    assert.equal(r.status, 0, r.stderr);
+    assert.equal(readFileSync(join(dir, 'common/manifest.json'), 'utf8'), before);
+    assert.match(r.stdout, /旧一覧に載らない作品 \d+ 件/);
+    assert.equal(Number(/載らない作品 (\d+) 件/.exec(r.stdout)[1]), listWorks(dir).files.length - fixedIds().length);
+    assert.ok(indexText(dir, 'ja').includes('"zz-0000"'));
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('固定 id の一覧の誤りは何も書かず失敗し、書式の揺れと500件は通る', () => {
+  const dir = sandbox();
+  try {
+    assert.deepEqual([FIXED_IDS_MAX, FIXED_IDS_FILE], [500, 'manifest-ids.txt']);
+    const ids = addWorks(dir, FIXED_IDS_MAX + 1);
+    const before = outputsOf(dir);
+    const cases = [[ids.join('\n'), /too_many_ids/], [[ids[0], ids[0]].join('\n'), /duplicate/], ['no-such-work\n', /no_such_work no-such-work/], [undefined, /manifest-ids\.txt: not_found/]];
+    for (const [text, expected] of cases) {
+      if (text === undefined) unlinkSync(join(dir, 'manifest-ids.txt'));
+      else put(dir, 'manifest-ids.txt', text);
+      const r = run(dir);
+      assert.equal(r.status, 1, String(expected));
+      assert.match(r.stderr, expected);
+      assert.deepEqual(outputsOf(dir), before, String(expected));
+    }
+    // BOM・CRLF・空行・末尾改行なし
+    put(dir, 'manifest-ids.txt', '\uFEFF' + ids.slice(0, FIXED_IDS_MAX).join('\r\n\r\n'));
+    const ok = run(dir);
+    assert.equal(ok.status, 0, ok.stderr);
+    assert.equal(JSON.parse(readFileSync(join(dir, 'common/manifest.json'), 'utf8')).items.length, FIXED_IDS_MAX);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('index/ は言語ごとに id 順で500件ずつに分け、その言語と en の語だけを持つ', () => {
+  const dir = sandbox();
+  try {
+    addWorks(dir, 1001);
+    const r = run(dir);
+    assert.equal(r.status, 0, r.stderr);
+    const total = listWorks(dir).files.length;
+    const top = JSON.parse(readFileSync(join(dir, 'index/index.json'), 'utf8'));
+    assert.deepEqual([top.schema, top.count, Object.keys(top.languages)], ['kneiro-asset-index/1', total, LANGS]);
+    for (const l of LANGS) {
+      const parts = top.languages[l];
+      const counts = Array.from({ length: Math.ceil(total / 500) }, (_, n) => Math.min(500, total - n * 500));
+      assert.ok(counts.length >= 3);
+      assert.deepEqual(parts.map((p) => p.path), counts.map((_, n) => `${l}/${n + 1}.json`));
+      assert.deepEqual(parts.map((p) => p.count), counts);
+      const all = parts.flatMap((p) => {
+        const text = readFileSync(join(dir, 'index', p.path), 'utf8');
+        assert.equal(createHash('sha256').update(text).digest('hex'), p.sha256);
+        const json = JSON.parse(text);
+        assert.equal(json.schema, 'kneiro-asset-index-part/1');
+        assert.equal(json.items.length, p.count);
+        assert.equal(text.trimEnd().split('\n').length, p.count + 2); // 1項目1行
+        return json.items;
+      });
+      assert.deepEqual(all.map((i) => i.id), all.map((i) => i.id).sort());
+      const p = all.find((i) => i.id === 'peach');
+      const keys = l === 'en' ? ['en'] : [l, 'en'];
+      for (const field of ['title', 'tags', 'keywords']) assert.deepEqual(Object.keys(p[field]), keys, `${l} ${field}`);
+      assert.deepEqual([p.path, p.license], ['prop/peach.json', 'CC0-1.0']);
+    }
+    assert.equal(run(dir, ['--check']).status, 0);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('index/ の分割ファイルは 1MB ちょうどまで合格', () => {
+  assert.equal(INDEX_PART_MAX_BYTES, 1048576);
+  assert.deepEqual(checkIndexPartSize('a'.repeat(INDEX_PART_MAX_BYTES)), []);
+  assert.deepEqual(checkIndexPartSize('a'.repeat(INDEX_PART_MAX_BYTES + 1)), ['index_part_too_large']);
+});
+
+test('--check は index/ の古い・不足・余分を失敗にし、再生成で余分を消す', () => {
+  const dir = sandbox();
+  try {
+    assert.equal(run(dir, ['--check']).status, 0);
+    const breaks = [
+      [() => put(dir, 'index/ja/1.json', '{}'), /STALE index\/ja\/1\.json/],
+      [() => unlinkSync(join(dir, 'index/de/1.json')), /STALE index\/de\/1\.json/],
+      [() => put(dir, 'index/ja/99.json', '{}'), /STALE index\/ja\/99\.json（不要なファイル/],
+    ];
+    for (const [damage, expected] of breaks) {
+      damage();
+      const r = run(dir, ['--check']);
+      assert.equal(r.status, 1, String(expected));
+      assert.match(r.stderr, expected);
+      // --check は書きも消しもしない
+      if (String(expected).includes('ja\\/1')) assert.equal(readFileSync(join(dir, 'index/ja/1.json'), 'utf8'), '{}');
+      if (String(expected).includes('99')) assert.ok(existsSync(join(dir, 'index/ja/99.json')));
+      assert.equal(run(dir).status, 0);
+      assert.equal(run(dir, ['--check']).status, 0, String(expected));
+    }
+    assert.ok(!existsSync(join(dir, 'index/ja/99.json')));
+    // 生成物の名前でないファイルは消さずに失敗する
+    put(dir, 'index/ja/note.txt', 'x');
     const r = run(dir);
     assert.equal(r.status, 1);
-    assert.match(r.stderr, /manifest_too_many_items/);
-    assert.equal(readFileSync(join(dir, 'common/manifest.json'), 'utf8'), before);
+    assert.match(r.stderr, /index\/ja\/note\.txt: unexpected_file/);
+    assert.ok(existsSync(join(dir, 'index/ja/note.txt')));
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+/** 合成した作品だけを置く（実データの量に左右されない）。author は長さを検査しないので大きさの詰め物にする */
+const onlyWorks = (dir, n, pad) => {
+  rmSync(join(dir, 'common/prop'), { recursive: true });
+  for (const g of GENRES.filter((g) => g !== 'prop')) rmSync(join(dir, 'common', g), { recursive: true, force: true });
+  const ids = addWorks(dir, n);
+  for (const id of ids) put(dir, `common/prop/${id}.json`, { ...peach(), id, author: 'a'.repeat(pad) });
+  return ids;
+};
+
+test('旧一覧が90万バイトを超えると警告し、失敗にはしない', () => {
+  const dir = sandbox();
+  try {
+    assert.equal(MANIFEST_WARN_BYTES, 900000);
+    const ids = onlyWorks(dir, 6, 155_000);
+    put(dir, 'manifest-ids.txt', ids.slice(0, 5).join('\n'));
+    const quiet = run(dir);
+    assert.equal(quiet.status, 0, quiet.stderr);
+    assert.doesNotMatch(quiet.stderr, /WARN/);
+    put(dir, 'manifest-ids.txt', ids.join('\n'));
+    const warned = run(dir);
+    assert.equal(warned.status, 0, warned.stderr);
+    assert.match(warned.stderr, /WARN common\/manifest\.json/);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('分割ファイルが 1MB を超えると、build-index は何も書かず失敗する', () => {
+  const dir = sandbox();
+  try {
+    const before = outputsOf(dir);
+    onlyWorks(dir, 8, 140_000);
+    put(dir, 'manifest-ids.txt', '');
+    const r = run(dir);
+    assert.equal(r.status, 1);
+    assert.match(r.stderr, /index\/ja\/1\.json: index_part_too_large/);
+    assert.deepEqual(outputsOf(dir), before);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('旧一覧が 1MB を超えると、build-index は何も書かず失敗する', () => {
+  const dir = sandbox();
+  try {
+    const before = outputsOf(dir);
+    // 旧一覧は8言語の語を持つので、分割ファイル（その言語と en）より先に上限を超える
+    put(dir, 'manifest-ids.txt', onlyWorks(dir, 240, 3000).join('\n'));
+    const r = run(dir);
+    assert.equal(r.status, 1);
+    assert.match(r.stderr, /manifest_too_large/);
+    assert.doesNotMatch(r.stderr, /index_part_too_large/);
+    assert.deepEqual(outputsOf(dir), before);
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
 
@@ -623,7 +784,7 @@ test('index.html の先頭コメント（header）に権利表示とMIT全文が
   const html = makeHtml(ROOT, KIT_META());
   // フッターなど本文の文言で満たされないよう、<html> より前の header コメントだけを検査する
   const header = html.slice(0, html.indexOf('<html'));
-  for (const needle of ['Copyright (c) ChronoVis Software', 'LICENSE-VIEWER.txt', 'CC0-1.0', 'perfect-freehand', 'MIT License - Copyright (c) 2021 Stephen Ruiz Ltd', 'Permission is hereby granted', 'The above copyright notice and this permission notice shall be included', 'THE SOFTWARE IS PROVIDED "AS IS"']) {
+  for (const needle of ['Copyright (c) ChronoVis Software', 'LICENSE-VIEWER.txt', 'CC0-1.0', 'index/**', 'perfect-freehand', 'MIT License - Copyright (c) 2021 Stephen Ruiz Ltd', 'Permission is hereby granted', 'The above copyright notice and this permission notice shall be included', 'THE SOFTWARE IS PROVIDED "AS IS"']) {
     assert.ok(header.includes(needle), `header に無い: ${needle}`);
   }
   assert.doesNotMatch(html, /unreleased/);

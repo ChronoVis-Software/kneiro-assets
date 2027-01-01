@@ -7,7 +7,8 @@ The files in this repository are under different licenses, depending on the scop
 このリポジトリのファイルは、下の範囲ごとに異なるライセンスです。
 
 1. Works / 作品: CC0-1.0
-   common/**, scripts/test/fixtures/**
+   common/**, index/** (the catalog generated from the works / 作品から生成する目録),
+   manifest-ids.txt, scripts/test/fixtures/**
    Public domain dedication (CC0 1.0 Universal). Full text: LICENSES/CC0-1.0.txt
    パブリックドメイン相当の権利放棄（CC0 1.0）。全文は LICENSES/CC0-1.0.txt。
 

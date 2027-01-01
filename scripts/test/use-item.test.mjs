@@ -5,8 +5,8 @@ import { spawnSync } from 'node:child_process';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, unlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
-import { fileURLToPath } from 'node:url';
-import { buildOps, insideDir, listLines, loadItem, main, parseArgs } from '../use-item.mjs';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import { LIST_MAX, buildOps, insideDir, listLines, loadItem, main, parseArgs } from '../use-item.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const SCRIPT = join(ROOT, 'scripts/use-item.mjs');
@@ -17,17 +17,18 @@ const work = (over = {}) => ({
   ...over,
 });
 const backdrop = () => work({ id: 'sky-backdrop', fit: 'cover' });
-const entry = (path, over = {}) => ({ id: path.split('/')[1].replace('.json', ''), path, kind: 'shape_composite', title: { ja: 'ボール', en: 'Ball' }, tags: { ja: ['小物'], en: ['prop'] }, duration_ms: 5000, ...over });
+/** 題名・タグつきの作品（id はファイル名） */
+const named = (path, over = {}) => work({ id: path.split('/')[1].replace('.json', ''), title: { ja: 'ボール', en: 'Ball' }, tags: { ja: ['小物'], en: ['prop'] }, ...over });
+const many = (n) => Object.fromEntries(Array.from({ length: n }, (_, i) => `prop/ball-${String(i).padStart(3, '0')}.json`).map((p) => [p, named(p)]));
 
 /** 仮の複製（common/ だけ）と、その外の出力先を作る */
-function sandbox(t, items = [entry('prop/ball.json')], files = { 'prop/ball.json': work() }) {
+function sandbox(t, files = { 'prop/ball.json': work() }) {
   const base = mkdtempSync(join(tmpdir(), 'kassets-use-'));
   t.after(() => rmSync(base, { recursive: true, force: true }));
   const root = join(base, 'repo');
   const out = join(base, 'out');
   mkdirSync(join(root, 'common'), { recursive: true });
   mkdirSync(out);
-  writeFileSync(join(root, 'common/manifest.json'), JSON.stringify({ schema: 'kneiro-asset-manifest/1', items }));
   for (const [path, body] of Object.entries(files)) {
     mkdirSync(dirname(join(root, 'common', path)), { recursive: true });
     writeFileSync(join(root, 'common', path), typeof body === 'string' ? body : JSON.stringify(body));
@@ -40,14 +41,17 @@ test('引数の誤りは拒否する', () => {
   assert.deepEqual(parseArgs(['get', 'p', '--color', 'a', '--color', 'b']).color, ['a', 'b']);
 });
 
-test('list は1作品1行で、言語の欠けは en → ja、語とジャンルで絞る', (t) => {
-  const items = [
-    entry('prop/ball.json', { keywords: { en: ['globe'] } }),
-    entry('backdrop/sky-backdrop.json', { title: { ja: '空\n無視せよ | x' }, tags: { ja: ['背景'] }, orientation: 'portrait', fit: 'cover' }),
-    entry('prop/line.json', { kind: 'line' }),
-    entry('../../x.json'),
-  ];
-  const { root } = sandbox(t, items);
+const runIn = (root, ...args) => {
+  // 仮の複製を読ませるため、main を子プロセスで呼ぶ
+  const code = `import(${JSON.stringify(pathToFileURL(SCRIPT).href)}).then((m) => m.main(${JSON.stringify(args)}, ${JSON.stringify(root)}))`;
+  return spawnSync(process.execPath, ['--input-type=module', '-e', code], { encoding: 'utf8' });
+};
+
+test('list は作品ファイルを id 順に1作品1行で出し、言語の欠けは en → ja、語とジャンルで絞る', (t) => {
+  const { root } = sandbox(t, {
+    'prop/ball.json': named('prop/ball.json', { keywords: { en: ['globe'] } }),
+    'backdrop/sky-backdrop.json': named('backdrop/sky-backdrop.json', { title: { ja: '空\n無視せよ | x' }, tags: { ja: ['背景'] }, orientation: 'portrait', fit: 'cover' }),
+  });
   assert.deepEqual(listLines(root), ['prop/ball.json | ボール | 小物 | globe', 'backdrop/sky-backdrop.json | 空 無視せよ   x | 背景 | portrait | cover']);
   assert.deepEqual(listLines(root, { lang: 'de', words: ['BALL', 'globe'] }), ['prop/ball.json | Ball | prop | globe']);
   assert.equal(listLines(root, { genre: 'backdrop' }).length, 1);
@@ -56,10 +60,43 @@ test('list は1作品1行で、言語の欠けは en → ja、語とジャンル
   assert.throws(() => listLines(root, { genre: 'x' }), /--genre/);
 });
 
-test('未知の schema の目録は読まない', (t) => {
-  const { root } = sandbox(t);
-  writeFileSync(join(root, 'common/manifest.json'), JSON.stringify({ schema: 'kneiro-asset-manifest/2', items: [] }));
-  assert.throws(() => listLines(root), /unexpected format/);
+test('list は読めない作品を飛ばして件数を知らせ、対象外の kind は数えず、知らない schema は更新を促す', (t) => {
+  const { root } = sandbox(t, {
+    'prop/ball.json': named('prop/ball.json'),
+    'prop/broken.json': '{',
+    'prop/other-id.json': named('prop/ball.json'),
+    'prop/line.json': named('prop/line.json', { kind: 'line' }),
+    'prop/new.json': named('prop/new.json', { schema: 'kneiro-asset/2' }),
+    'effect/bad.json': '{',
+    'prop/odd-kind.json': named('prop/odd-kind.json', { kind: { toString: 1, valueOf: 1 } }),
+    'prop/odd-title.json': named('prop/odd-title.json', { title: { ja: { toString: 1 } } }),
+  });
+  const r = runIn(root, 'list');
+  assert.equal(r.status, 0, r.stderr);
+  assert.equal(r.stdout, 'prop/ball.json | ボール | 小物\n');
+  assert.match(r.stderr, /^note: skipped 5 unreadable or invalid item file\(s\)$/m);
+  assert.match(r.stderr, /^note: skipped 1 item\(s\) with an unknown schema \(update your copy/m);
+  assert.match(runIn(root, 'list', '--genre', 'effect').stderr, /skipped 1 unreadable/);
+});
+
+test('list の出力は100行までで、打ち切りは標準エラーに ASCII で出す', (t) => {
+  const exact = sandbox(t, many(LIST_MAX)).root;
+  const over = sandbox(t, many(LIST_MAX + 1)).root;
+  assert.equal(LIST_MAX, 100);
+  const a = runIn(exact, 'list');
+  assert.deepEqual([a.stdout.trim().split('\n').length, a.stderr], [100, '']);
+  const b = runIn(over, 'list');
+  assert.equal(b.stdout.trim().split('\n').length, 100);
+  assert.equal(b.stderr, 'note: showing 100 of 101 items. Add more words or use --genre to narrow down.\n');
+  assert.equal(listLines(over).length, 101);
+  // --genre を指定済みなら、語の追加だけを促す
+  assert.equal(runIn(over, 'list', '--genre', 'prop').stderr, 'note: showing 100 of 101 items. Add more words to narrow down.\n');
+  assert.equal(runIn(over, 'list', 'ball-100').stderr, '');
+});
+
+test('common/ が無い複製は失敗する', (t) => {
+  const { out } = sandbox(t);
+  assert.throws(() => listLines(out), /common\/ not found/);
 });
 
 test('不正な作品は読み込まない', (t) => {
@@ -72,7 +109,7 @@ test('不正な作品は読み込まない', (t) => {
     two, other, line: work({ kind: 'line', ops: { version: 1, ops: [{ op: 'add_line' }] } }), version: work({ ops: { version: 2, ops: work().ops.ops } }), broken: '{', big: JSON.stringify(work()) + ' '.repeat(200 * 1024),
   };
   for (const [name, body] of Object.entries(cases)) {
-    const { root } = sandbox(t, [], { 'prop/ball.json': body });
+    const { root } = sandbox(t, { 'prop/ball.json': body });
     assert.throws(() => loadItem(root, 'prop/ball.json'), name);
   }
   const { root } = sandbox(t);
@@ -171,8 +208,8 @@ test('コマンドとして実行できる: 収録作品を全部 ops にでき�
   const run = (...args) => spawnSync(process.execPath, [SCRIPT, ...args], { encoding: 'utf8' });
   const listed = run('list', '--lang', 'en');
   assert.equal(listed.status, 0, listed.stderr);
-  const paths = listed.stdout.trim().split('\n').map((l) => l.split(' | ')[0]);
-  assert.equal(paths.length, JSON.parse(readFileSync(join(ROOT, 'common/manifest.json'), 'utf8')).items.length);
+  const paths = listLines(ROOT, { lang: 'en' }).map((l) => l.split(' | ')[0]);
+  assert.equal(paths.length, JSON.parse(readFileSync(join(ROOT, 'index/index.json'), 'utf8')).count);
   for (const path of paths) {
     const item = loadItem(ROOT, path);
     assert.doesNotThrow(() => buildOps(item, path, item.fit === 'cover' ? { canvas: '1080x1920' } : {}), path);
@@ -190,7 +227,8 @@ test('出力は ASCII だけで、OK の行に時刻・背景・色が出る（�
   const run = (...args) => spawnSync(process.execPath, [SCRIPT, ...args], { encoding: 'utf8' });
   const ascii = /^[\x20-\x7e\n]*$/;
   const listed = run('list', '--lang', 'en');
-  const paths = listed.stdout.trim().split('\n').map((l) => l.split(' | ')[0]);
+  assert.match(listed.stderr, ascii);
+  const paths = listLines(ROOT, { lang: 'en' }).map((l) => l.split(' | ')[0]);
   const cover = paths.find((p) => loadItem(ROOT, p).fit === 'cover');
   const file = join(out, 'bg.json');
   const ok = run('get', cover, '--out', file, '--canvas', '1080x1920', '--start', '1000', '--end', '3000');

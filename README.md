@@ -10,7 +10,7 @@ KiraNeiro の CLI（`kneiro apply` / `kneiro shape`）で作った図形を、**
 
 | 範囲 | ライセンス |
 |---|---|
-| 作品（`common/**`）とテスト用の最小作品（`scripts/test/fixtures/**`） | **CC0-1.0**（[`LICENSES/CC0-1.0.txt`](LICENSES/CC0-1.0.txt)）。自由に使えます |
+| 作品（`common/**`）、作品から生成する目録（`index/**`）、`manifest-ids.txt`、テスト用の最小作品（`scripts/test/fixtures/**`） | **CC0-1.0**（[`LICENSES/CC0-1.0.txt`](LICENSES/CC0-1.0.txt)）。自由に使えます |
 | ビューア（`viewer/kit.js`・`index.html` など。KiraNeiro 本体コードの派生物） | [`LICENSE-VIEWER.txt`](LICENSE-VIEWER.txt)（閲覧・試聴・ローカル利用のみ。再配布・改変・リバース禁止） |
 | それ以外（`scripts/`〔fixtures を除く〕・`viewer/app.js` など） | MIT（`LICENSE`） |
 
@@ -22,15 +22,18 @@ KiraNeiro の CLI（`kneiro apply` / `kneiro shape`）で作った図形を、**
 
 ## 見る・聴く
 
-公開ページ <https://chronovis-software.github.io/kneiro-assets/> を開く。手元の複製を見るときは、このリポジトリのフォルダで `python -m http.server --bind 127.0.0.1` を実行して <http://127.0.0.1:8000/> を開く（`--bind` を指定しないと同じネットワークの他の端末にも公開される）。`index.html` を `file://` で直接開くと作品は読み込めない。ビューアは同じ配信元の `common/manifest.json` と作品ファイルを取得して表示し、ほかの配信元とは通信しない。図形は Canvas で表示する（効果音の作品があれば WebAudio で試聴できる）。kind・タグで絞り込み、ops JSON のコピーと CLI での取り込み例が出る。題名とタグはブラウザの言語（下の「言語」）で表示し、画面の文言は日本語。
+公開ページ <https://chronovis-software.github.io/kneiro-assets/> を開く。手元の複製を見るときは、このリポジトリのフォルダで `python -m http.server --bind 127.0.0.1` を実行して <http://127.0.0.1:8000/> を開く（`--bind` を指定しないと同じネットワークの他の端末にも公開される）。`index.html` を `file://` で直接開くと作品は読み込めない。ビューアは同じ配信元の目録 `index/` と作品ファイルを取得して表示し、ほかの配信元とは通信しない。図形は Canvas で表示する（効果音の作品があれば WebAudio で試聴できる）。kind・タグで絞り込み（タグのボタンは使用数の多い40語と「すべて表示」）、1ページ60件で表示し、ops JSON のコピーと CLI での取り込み例が出る。題名とタグはブラウザの言語（下の「言語」）で表示し、画面の文言は日本語。
 
 描画と音の生成は KiraNeiro 本体と**同じコード**（図形生成・効果音生成）をバンドルして使うので、CLI の `kneiro shape` が出す PNG と画素が一致する（最初の4件で確認）。
 
 ## 構成
 
 ```
-common/manifest.json            作品の一覧（生成物）
+common/manifest.json            旧一覧（生成物。manifest-ids.txt の作品だけ）
 common/<genre>/<id>.json        1作品＝1ファイル
+manifest-ids.txt                旧一覧に載せる作品の id（1行1id・500件まで）
+index/index.json                全件の目録の親（生成物）
+index/<言語>/<連番>.json        全件の目録の分割ファイル（生成物）
 ```
 
 `genre` は `backdrop`・`prop`・`character`・`effect`（迷うものは `prop`）。`common/` は言語に依存しない作品の置き場。言語に依存する作品はまだ無い（足すときは `LICENSE` の範囲と検査も直す）。
@@ -39,7 +42,7 @@ common/<genre>/<id>.json        1作品＝1ファイル
 
 作品ファイル `common/<genre>/<id>.json` の `ops` が、そのまま `kneiro apply --ops` に渡せる封筒（`{"version":1,"ops":[ちょうど1個の add_*]}`）。
 
-配布している KiraNeiro の CLI の AI-GUIDE がこのスクリプトを使うため、引数と出力の形は後方互換に保つ。
+配布している KiraNeiro の CLI の AI-GUIDE がこのスクリプトを使うため、引数と出力の行の形は後方互換に保つ。`list` は作品ファイルを直接読み、全作品を id 順に扱う。出力は100行までで、打ち切りと、読めずに飛ばした作品の件数は標準エラーに出る（語か `--genre` で絞る）。
 
 **探して取り出す（`scripts/use-item.mjs`。Node 標準のみ・通信なし。手元の複製の `common/` を読む）**:
 
@@ -78,6 +81,7 @@ node kneiro.mjs get objects my.kneiro                  # 2. 追加した図形�
 ### 利用側の約束
 
 - 一覧は `common/manifest.json`（`kneiro-asset-manifest/1`）から取得し、各項目の `path`（`common/` 内の相対パス。`..` と絶対 URL は拒否する）をたどる。作品ファイルの直接 URL は保証しない。
+- `common/manifest.json` に載るのは `manifest-ids.txt` の作品（500件まで）だけで、全作品ではない。全件の目録 `index/` は**内部用**で、形式を確定するまで互換を約束しない（読むのはこのリポジトリのビューアだけ）。
 - 知らない `schema` の manifest は、取得失敗と同じに扱う。不正な項目は1件ずつ飛ばす。
 
 **時刻は取り込み側で調整する**: 作品の時刻は正規化してある（`start_time_ms=0`、図形は `end_time_ms=duration_ms`、効果音は `end_time_ms` なし・`track: "main"`）。長さ 3 分近くの元の時刻をそのまま持たないので、通常のプロジェクト（既定 120 秒）では `time_invalid` にならない。ただし
@@ -116,7 +120,13 @@ node kneiro.mjs get objects my.kneiro                  # 2. 追加した図形�
 
 **言語**: `ja`・`en`・`ar`・`de`・`es`・`ko`・`pt-BR`・`zh-TW`。端末の言語は、(1) 完全一致 (2) 主言語が同じコード（`ja-JP`→`ja`、`es-419`→`es`、`zh-*`→`zh-TW`、`pt-*`→`pt-BR`） (3) どれでもなければ `en`、の順で寄せる（大文字・小文字は区別しない）。欠けた言語は `en` → `ja` で代える。
 
-`common/manifest.json` は生成物（`kit_sha256` と、各作品の id・`path`・kind・title・tags・keywords・orientation・author・created・license・duration_ms・fit。id 順。0件でも置く）。
+`common/manifest.json` は生成物（`kit_sha256` と、`manifest-ids.txt` の各作品の id・`path`・kind・title・tags・keywords・orientation・author・created・license・duration_ms・fit。id 順。0件でも置く）。
+
+### 全件の目録 `index/`（内部用）
+
+- 親 `index/index.json`（`kneiro-asset-index/1`）: `kit_sha256`・全件数 `count`・言語ごとの分割ファイルの `path`（`index/` からの相対）・`sha256`・`count`。
+- 分割 `index/<言語>/<連番>.json`（`kneiro-asset-index-part/1`）: `items`。id 順で1ファイル500件まで・1MB まで、1項目1行。欄は旧一覧と同じで、`title`・`tags`・`keywords` はその言語と `en` だけ（`en` は `en` のみ）。項目の `path` は `common/` からの相対。
+- 読む側は分割ファイルを `?v=<sha256>`（古いキャッシュを避ける指定。内容の照合はしない）で取得し、件数が親と違えば失敗とする。
 
 プレビュー: `shape`・`shape_composite`・`sound` は描画・試聴できる。`line` 系は JSON の検査（構造のみ）とコピーだけ（プレビュー未対応）。
 
@@ -126,10 +136,10 @@ node kneiro.mjs get objects my.kneiro                  # 2. 追加した図形�
 
 `apply` 用の ops（動画づくりで使ったもの・新しく作ったもの）から作る: `node scripts/add-item.mjs --from <ops.json> [--index N] --id <id> --genre <genre> --meta <meta.json> [--orientation portrait] [--fit cover]`（時刻を正規化して `common/<genre>/<id>.json` を作る。`license` は `CC0-1.0`）。`meta.json` は `{"title":{8言語},"tags":{8言語の配列},"keywords":{8言語の配列}}`（`keywords` は欄としては任意だが、収録する作品には付ける。無いとテストが落ちる）。同じ作品の絵を描き直すときは `node scripts/add-item.mjs --replace --from <ops.json> --id <id> --genre <genre> [--index N] [--duration-ms N]` で絵と尺だけを差し替える（題名・タグなど他の欄は既存のまま）。作ったあと・差し替えたあとに下を実行する。
 
-作品ファイルは 200KB まで、`common/manifest.json` は 1MB・1000件まで（アプリが読める上限。超えると検査が落ちる）。
+作品ファイルは 200KB まで、`common/manifest.json` は 1MB・1000件まで（アプリが読める上限。超えると検査が落ちる）。旧一覧に載せる id は `manifest-ids.txt` で固定し、500件まで（一覧が無い・重複・作品の無い id・501件以上は、何も書かず失敗する）。旧一覧が90万バイトを超えると警告する。作品を消すときは、先にその id を `manifest-ids.txt` から消す。
 
 ```sh
-node scripts/build-index.mjs          # common/ を検査 → common/manifest.json と index.html を生成
+node scripts/build-index.mjs          # common/ を検査 → common/manifest.json・index/・index.html を生成
 node scripts/build-index.mjs --check  # 生成物が最新か（古ければ失敗）
 node --test "scripts/test/*.test.mjs"
 ```
@@ -145,7 +155,7 @@ node --test "scripts/test/*.test.mjs"
 - **この検査に通っても、語の意味や固有名の確認は省けない**。拾えないもの: 意味の取り違え、固有名・商標、複合語・活用形（ドイツ語など）、接頭辞や母音記号の付いた形（アラビア語）、かな・カナなどの表記違い、他の言語に混じる英語の卑語のうち LDNOOBW の en に無いもの、記号で伏せた形（`a$$` など）に括弧・句読点・かなが接したもの。繁体字は V2 の一覧に頼る（LDNOOBW の zh は主に簡体字）。作品の `id`・`author` は検査しない。
 - 一覧はこのリポジトリに含めない（再配布しない）。出典: [LDNOOBW — List of Dirty, Naughty, Obscene, and Otherwise Bad Words](https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words)（CC BY 4.0）、[LDNOOBW V2](https://github.com/LDNOOBWV2/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words_V2)（CC0-1.0 の表記。元データには他の許諾のものが含まれる）。
 
-`index.html` は作品を埋め込まず、`common/manifest.json` で一覧を作り、作品ファイルはカードが画面に近づいたときに取得する。作品由来の文字列は `textContent` だけで表示する。
+`index.html` は作品を埋め込まず、`index/` で一覧を作り、作品ファイルはカードが画面に近づいたときに取得する。作品由来の文字列は `textContent` だけで表示する。
 
 ## 下見する（メンテナ専用）
 

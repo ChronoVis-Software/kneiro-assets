@@ -3,22 +3,25 @@
  *   node scripts/use-item.mjs list [語...] [--lang ja] [--genre <genre>]
  *   node scripts/use-item.mjs get <genre>/<id>.json --out <ops.json> [--start ms] [--end ms]
  *        [--cx N] [--cy N] [--size N] [--color <旧RRGGBB>=<新RRGGBB>]... [--canvas <W>x<H>] [--ref <名前>]
- * list は1作品1行で「path | 題名 | タグ | keywords | 向き | fit」（欄はある分だけ）。語はすべて含む作品に絞る。
+ * list は作品ファイルを直接読み、1作品1行で「path | 題名 | タグ | keywords | 向き | fit」（欄はある分だけ）。語はすべて含む作品に絞る。
+ * 出力は100行まで。打ち切りと、読めずに飛ばした作品の件数は標準エラーに出す。
  * get は検査に通った作品だけを書き出す。--out はこのリポジトリの外で、まだ無いファイルにする。
  * fit: "cover" の背景は --canvas が必須で、追加・拡大・最背面への移動を1ファイルにまとめる（1ファイル1背景。複数は --ops を分ける）。
  * fit のない backdrop/ の作品にも、アプリと同じく最背面への移動を足す（--ref も使える）。
  */
 import { createHash } from 'node:crypto';
-import { readFileSync, realpathSync, statSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, realpathSync, statSync, writeFileSync } from 'node:fs';
 import { basename, dirname, isAbsolute, join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { GENRES, ITEM_MAX_BYTES, KIND_OP, LANGS, MANIFEST_MAX_BYTES, MANIFEST_MAX_ITEMS, MANIFEST_SCHEMA, SCHEMA, startedDirectly } from './lib.mjs';
+import { GENRES, ITEM_MAX_BYTES, KIND_OP, LANGS, SCHEMA, listWorks, startedDirectly } from './lib.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const PATH_RE = /^[a-z]+\/[a-z0-9]+(-[a-z0-9]+)*\.json$/;
 const REF_RE = /^[A-Za-z][A-Za-z0-9_-]{0,31}$/;
 /** アプリのギャラリーが取り込む kind と同じ */
 const KINDS = ['shape', 'shape_composite'];
+/** list が出す行の上限 */
+export const LIST_MAX = 100;
 /** fit: "cover" の一辺は画面の高さのこの倍（アプリの assetGallery/importItem.ts と同じ） */
 const COVER_SIDE_RATIO = 1.03125;
 const FLAGS = { list: ['lang', 'genre'], get: ['out', 'start', 'end', 'cx', 'cy', 'size', 'color', 'canvas', 'ref'] };
@@ -57,35 +60,54 @@ function readJson(file, maxBytes, label) {
   try { return JSON.parse(readFileSync(file, 'utf8')); } catch { throw new Error(`${label} is not valid JSON`); }
 }
 
-export function listLines(root, { lang = 'ja', genre, words = [] } = {}) {
+/** 取り込めない理由。取り込めるなら null */
+function importError(item, path) {
+  if (!isRecord(item) || item.schema !== SCHEMA) return 'schema';
+  if (item.id !== basename(path, '.json')) return 'id';
+  if (!KINDS.includes(item.kind)) return 'kind';
+  if (!isPositiveInt(item.duration_ms)) return 'duration_ms';
+  const env = item.ops;
+  if (!isRecord(env) || env.version !== 1 || !Array.isArray(env.ops) || env.ops.length !== 1) return 'ops must hold exactly one op';
+  if (!isRecord(env.ops[0]) || env.ops[0].op !== KIND_OP[item.kind]) return 'op';
+  return null;
+}
+
+/** 作品ファイルを id 順に読んで一覧の行を作る。skipped は読めない・不正、unknownSchema は新しい版の作品の件数 */
+export function scanWorks(root, { lang = 'ja', genre, words = [] } = {}) {
   if (!LANGS.includes(lang)) throw new Error(`--lang must be one of: ${LANGS.join(', ')}`);
   if (genre !== undefined && !GENRES.includes(genre)) throw new Error(`--genre must be one of: ${GENRES.join(', ')}`);
-  const manifest = readJson(join(root, 'common/manifest.json'), MANIFEST_MAX_BYTES, 'common/manifest.json');
-  if (!isRecord(manifest) || manifest.schema !== MANIFEST_SCHEMA || !Array.isArray(manifest.items)) throw new Error('common/manifest.json has an unexpected format (update your copy of the repository)');
+  if (!existsSync(join(root, 'common'))) throw new Error('common/ not found');
   const needles = words.map((w) => w.toLowerCase());
   const lines = [];
-  for (const i of manifest.items.slice(0, MANIFEST_MAX_ITEMS)) {
-    if (!isRecord(i) || typeof i.path !== 'string' || !PATH_RE.test(i.path) || !KINDS.includes(i.kind)) continue;
-    if (genre !== undefined && !i.path.startsWith(`${genre}/`)) continue;
-    const fields = [i.path, oneLine(pickByLang(i.title, lang) ?? ''), wordList(i.tags, lang).join(','), wordList(i.keywords, lang).join(','), oneLine(i.orientation ?? ''), i.fit === 'cover' ? 'cover' : ''];
-    const line = fields.filter(Boolean).join(' | ');
+  let skipped = 0;
+  let unknownSchema = 0;
+  for (const f of listWorks(root).files) {
+    if (genre !== undefined && f.genre !== genre) continue;
+    let i;
+    try { i = readJson(f.abs, ITEM_MAX_BYTES, f.path); } catch { skipped++; continue; }
+    if (isRecord(i) && typeof i.schema === 'string' && i.schema !== SCHEMA && i.schema.startsWith('kneiro-asset/')) { unknownSchema++; continue; }
+    // 線・効果音は取り込みの対象外で、壊れた作品には数えない
+    if (isRecord(i) && i.schema === SCHEMA && typeof i.kind === 'string' && Object.hasOwn(KIND_OP, i.kind) && !KINDS.includes(i.kind)) continue;
+    if (importError(i, f.path) !== null) { skipped++; continue; }
+    let line;
+    // 題名などが文字列にできない形（{"toString":1} など）の作品も、一覧全体を止めずに飛ばす
+    try {
+      const fields = [f.path, oneLine(pickByLang(i.title, lang) ?? ''), wordList(i.tags, lang).join(','), wordList(i.keywords, lang).join(','), oneLine(i.orientation ?? ''), i.fit === 'cover' ? 'cover' : ''];
+      line = fields.filter(Boolean).join(' | ');
+    } catch { skipped++; continue; }
     if (needles.every((n) => line.toLowerCase().includes(n))) lines.push(line);
   }
-  return lines;
+  return { lines, skipped, unknownSchema };
 }
+
+export const listLines = (root, options) => scanWorks(root, options).lines;
 
 /** 作品を読んで検査する（アプリの assetGallery/data.ts の parseItem と同じ考え方） */
 export function loadItem(root, path) {
   if (typeof path !== 'string' || !PATH_RE.test(path) || !GENRES.includes(path.split('/')[0])) throw new Error('path must be <genre>/<id>.json as printed by list');
   const item = readJson(join(root, 'common', path), ITEM_MAX_BYTES, `common/${path}`);
-  const fail = (why) => new Error(`common/${path}: this item cannot be imported (${why})`);
-  if (!isRecord(item) || item.schema !== SCHEMA) throw fail('schema');
-  if (item.id !== basename(path, '.json')) throw fail('id');
-  if (!KINDS.includes(item.kind)) throw fail('kind');
-  if (!isPositiveInt(item.duration_ms)) throw fail('duration_ms');
-  const env = item.ops;
-  if (!isRecord(env) || env.version !== 1 || !Array.isArray(env.ops) || env.ops.length !== 1) throw fail('ops must hold exactly one op');
-  if (!isRecord(env.ops[0]) || env.ops[0].op !== KIND_OP[item.kind]) throw fail('op');
+  const why = importError(item, path);
+  if (why !== null) throw new Error(`common/${path}: this item cannot be imported (${why})`);
   return item;
 }
 
@@ -178,8 +200,12 @@ export function insideDir(root, out) {
 export function main(argv, root = ROOT) {
   const a = parseArgs(argv);
   if (a.command === 'list') {
-    const lines = listLines(root, a);
-    console.log(lines.join('\n') || 'no matching items');
+    const { lines, skipped, unknownSchema } = scanWorks(root, a);
+    console.log(lines.slice(0, LIST_MAX).join('\n') || 'no matching items');
+    // 通知は標準エラーへ（標準出力の行の形を変えない）
+    if (lines.length > LIST_MAX) console.error(`note: showing ${LIST_MAX} of ${lines.length} items. Add more words${a.genre === undefined ? ' or use --genre' : ''} to narrow down.`);
+    if (skipped) console.error(`note: skipped ${skipped} unreadable or invalid item file(s)`);
+    if (unknownSchema) console.error(`note: skipped ${unknownSchema} item(s) with an unknown schema (update your copy of the repository)`);
     return;
   }
   if (a.words.length !== 1) throw new Error('get takes exactly one path');

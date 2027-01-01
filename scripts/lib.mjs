@@ -27,6 +27,16 @@ export const KIND_OP = { shape: 'add_shape', shape_composite: 'add_shape_composi
 export const ITEM_MAX_BYTES = 200 * 1024;
 export const MANIFEST_MAX_BYTES = 1024 * 1024;
 export const MANIFEST_MAX_ITEMS = 1000;
+/** 旧一覧（common/manifest.json）に載せる作品の id の一覧。1行1id */
+export const FIXED_IDS_FILE = 'manifest-ids.txt';
+export const FIXED_IDS_MAX = 500;
+/** 旧一覧がこのバイト数を超えたら知らせる（上限 MANIFEST_MAX_BYTES の手前） */
+export const MANIFEST_WARN_BYTES = 900_000;
+/** 全件の目録 index/。形式を確定するまでは内部用（README） */
+export const INDEX_SCHEMA = 'kneiro-asset-index/1';
+export const INDEX_PART_SCHEMA = 'kneiro-asset-index-part/1';
+export const INDEX_PART_MAX_ITEMS = 500;
+export const INDEX_PART_MAX_BYTES = 1024 * 1024;
 const ID_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 const WIN_RESERVED = /^(con|prn|aux|nul|com[1-9]|lpt[1-9])$/;
@@ -168,12 +178,75 @@ export function collect(root, kit) {
   return { items, paths, problems };
 }
 
+/** 目録の1項目。欄の順は旧一覧と index/ で同じ */
+const entryOf = (i, paths) => ({ id: i.id, path: paths.get(i.id), kind: i.kind, title: i.title, tags: i.tags, keywords: i.keywords, orientation: i.orientation, author: i.author, created: i.created, license: i.license, duration_ms: i.duration_ms, fit: i.fit });
+
 export function makeManifest(items, paths, kitMeta) {
   return {
     schema: MANIFEST_SCHEMA,
     kit_sha256: kitMeta.sha256,
-    items: items.map((i) => ({ id: i.id, path: paths.get(i.id), kind: i.kind, title: i.title, tags: i.tags, keywords: i.keywords, orientation: i.orientation, author: i.author, created: i.created, license: i.license, duration_ms: i.duration_ms, fit: i.fit })),
+    items: items.map((i) => entryOf(i, paths)),
   };
+}
+
+/** manifest-ids.txt を読む。problems が空でないときは使わない。known は今ある作品の id */
+export function readFixedIds(root, known) {
+  const file = join(root, FIXED_IDS_FILE);
+  if (!existsSync(file)) return { ids: new Set(), problems: [`${FIXED_IDS_FILE}: not_found`] };
+  // BOM と CRLF は trim で落ちる
+  const list = readFileSync(file, 'utf8').split('\n').map((l) => l.trim()).filter(Boolean);
+  const ids = new Set();
+  const problems = [];
+  for (const id of list) {
+    if (ids.has(id)) problems.push(`${FIXED_IDS_FILE}: duplicate ${id}`);
+    else if (!known.has(id)) problems.push(`${FIXED_IDS_FILE}: no_such_work ${id}`);
+    ids.add(id);
+  }
+  if (list.length > FIXED_IDS_MAX) problems.push(`${FIXED_IDS_FILE}: too_many_ids（${list.length} > ${FIXED_IDS_MAX}）`);
+  return { ids, problems };
+}
+
+export const checkIndexPartSize = (text) => (Buffer.byteLength(text, 'utf8') > INDEX_PART_MAX_BYTES ? ['index_part_too_large'] : []);
+
+/** 全件の目録。files は リポジトリからの相対パス → 内容 */
+export function makeIndex(items, paths, kitMeta) {
+  const files = {};
+  const problems = [];
+  const languages = {};
+  for (const lang of LANGS) {
+    const only = (dict) => (dict === undefined ? undefined : lang === 'en' ? { en: dict.en } : { [lang]: dict[lang], en: dict.en });
+    const parts = [];
+    for (let at = 0; at < items.length; at += INDEX_PART_MAX_ITEMS) {
+      const chunk = items.slice(at, at + INDEX_PART_MAX_ITEMS);
+      const lines = chunk.map((i) => JSON.stringify({ ...entryOf(i, paths), title: only(i.title), tags: only(i.tags), keywords: only(i.keywords) }));
+      const text = `{"schema":${JSON.stringify(INDEX_PART_SCHEMA)},"items":[\n${lines.join(',\n')}\n]}\n`;
+      const path = `${lang}/${parts.length + 1}.json`;
+      for (const e of checkIndexPartSize(text)) problems.push(`index/${path}: ${e}`);
+      files[`index/${path}`] = text;
+      parts.push({ path, sha256: createHash('sha256').update(text).digest('hex'), count: chunk.length });
+    }
+    languages[lang] = parts;
+  }
+  files['index/index.json'] = JSON.stringify({ schema: INDEX_SCHEMA, kit_sha256: kitMeta.sha256, count: items.length, languages }, null, 1) + '\n';
+  return { files, problems };
+}
+
+/** index/ の中のファイル。生成物の名前でないものは problems に入れる（消さない） */
+export function listIndexFiles(root) {
+  const files = [];
+  const problems = [];
+  const dir = join(root, 'index');
+  if (!existsSync(dir)) return { files, problems };
+  for (const d of readdirSync(dir, { withFileTypes: true })) {
+    if (d.isFile() && d.name === 'index.json') files.push('index/index.json');
+    else if (d.isDirectory() && LANGS.includes(d.name)) {
+      for (const f of readdirSync(join(dir, d.name), { withFileTypes: true })) {
+        if (f.isFile() && /^[1-9]\d*\.json$/.test(f.name)) files.push(`index/${d.name}/${f.name}`);
+        else problems.push(`index/${d.name}/${f.name}: unexpected_file`);
+      }
+    } else problems.push(`index/${d.name}: unexpected_location`);
+  }
+  return { files, problems };
 }
 
 /** 目録がアプリの読める上限を超えていないか。超えた項目の配列を返す（空なら合格） */
@@ -194,7 +267,7 @@ export function makeHtml(root, kitMeta) {
 Copyright (c) ChronoVis Software. All rights reserved (the viewer, including the embedded viewer code).
 This file is governed as a whole by LICENSE-VIEWER.txt in https://github.com/ChronoVis-Software/kneiro-assets
 (viewing, auditioning and local use are permitted; redistribution, modification and reverse engineering of the viewer are not).
-Works shown by this viewer (common/**) are released under CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).
+Works shown by this viewer (common/**) and the catalog generated from them (index/**) are released under CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).
 
 The embedded viewer code includes perfect-freehand:
 MIT License - Copyright (c) 2021 Stephen Ruiz Ltd
