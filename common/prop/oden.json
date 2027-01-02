@@ -1,0 +1,458 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "oden",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "串のおでん",
+  "en": "Oden skewer",
+  "ar": "سيخ أودن",
+  "de": "Oden-Spieß",
+  "es": "Brocheta de oden",
+  "ko": "오뎅 꼬치",
+  "pt-BR": "Espetinho de oden",
+  "zh-TW": "關東煮串"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "おでん",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "oden",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "أودن",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Oden",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "oden",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "오뎅",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "oden",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "關東煮",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "煮物",
+   "具材",
+   "和食",
+   "日本料理",
+   "こんにゃく",
+   "ちくわ"
+  ],
+  "en": [
+   "meal",
+   "japanese hotpot",
+   "fish cake",
+   "japanese food",
+   "skewer",
+   "konjac"
+  ],
+  "ar": [
+   "أكل",
+   "مأكولات مسلوقة",
+   "مأكولات يابانية",
+   "سيخ"
+  ],
+  "de": [
+   "Speise",
+   "japanischer Eintopf",
+   "japanisch",
+   "Spieß"
+  ],
+  "es": [
+   "alimento",
+   "cocido japonés",
+   "comida japonesa",
+   "brocheta"
+  ],
+  "ko": [
+   "먹거리",
+   "어묵",
+   "일식",
+   "꼬치"
+  ],
+  "pt-BR": [
+   "alimento",
+   "cozido japonês",
+   "comida japonesa",
+   "espeto"
+  ],
+  "zh-TW": [
+   "餐點",
+   "黑輪",
+   "日本料理",
+   "蒟蒻"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2027-01-02",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 55,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        40
+       ],
+       [
+        500,
+        960
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#c99a5c",
+       "width": 10
+      },
+      "smooth": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        500,
+        122
+       ],
+       [
+        650,
+        364
+       ],
+       [
+        351,
+        364
+       ]
+      ],
+      "color": "#9a9a92",
+      "stroke": {
+       "color": "#4a4a42",
+       "width": 3
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 45,
+      "cy": 31,
+      "size_percent": 2,
+      "color": "#5a5a50",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 53,
+      "cy": 27,
+      "size_percent": 2,
+      "color": "#5a5a50",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 50,
+      "cy": 21,
+      "size_percent": 2,
+      "color": "#5a5a50",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 57,
+      "cy": 33,
+      "size_percent": 2,
+      "color": "#5a5a50",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 42,
+      "cy": 34,
+      "size_percent": 2,
+      "color": "#5a5a50",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        638,
+        500
+       ],
+       [
+        612,
+        571
+       ],
+       [
+        543,
+        615
+       ],
+       [
+        457,
+        615
+       ],
+       [
+        388,
+        571
+       ],
+       [
+        362,
+        500
+       ],
+       [
+        388,
+        429
+       ],
+       [
+        457,
+        385
+       ],
+       [
+        543,
+        385
+       ],
+       [
+        612,
+        429
+       ]
+      ],
+      "stroke": {
+       "color": "#7a4a0c",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#e8b050",
+       "to": "#b97a1c",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 45,
+      "cy": 48,
+      "size_percent": 3,
+      "color": "#f8dc9a",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 54,
+      "cy": 53,
+      "size_percent": 3,
+      "color": "#f8dc9a",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 52,
+      "cy": 45,
+      "size_percent": 3,
+      "color": "#f8dc9a",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 48,
+      "cy": 55,
+      "size_percent": 3,
+      "color": "#f8dc9a",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        411,
+        614
+       ],
+       [
+        589,
+        614
+       ],
+       [
+        589,
+        866
+       ],
+       [
+        411,
+        866
+       ]
+      ],
+      "color": "#f4d49a",
+      "stroke": {
+       "color": "#9a6a22",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        416,
+        677
+       ],
+       [
+        584,
+        661
+       ],
+       [
+        584,
+        761
+       ],
+       [
+        416,
+        777
+       ]
+      ],
+      "color": "#c98430",
+      "stroke": false,
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        574,
+        616
+       ],
+       [
+        559,
+        632
+       ],
+       [
+        523,
+        641
+       ],
+       [
+        477,
+        641
+       ],
+       [
+        441,
+        632
+       ],
+       [
+        427,
+        616
+       ],
+       [
+        441,
+        601
+       ],
+       [
+        477,
+        591
+       ],
+       [
+        523,
+        591
+       ],
+       [
+        559,
+        601
+       ]
+      ],
+      "color": "#fbeccb",
+      "stroke": {
+       "color": "#9a6a22",
+       "width": 2
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        526,
+        616
+       ],
+       [
+        519,
+        624
+       ],
+       [
+        500,
+        627
+       ],
+       [
+        481,
+        624
+       ],
+       [
+        474,
+        616
+       ],
+       [
+        481,
+        609
+       ],
+       [
+        500,
+        606
+       ],
+       [
+        519,
+        609
+       ]
+      ],
+      "color": "#9a6a22",
+      "stroke": false,
+      "smooth": true
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,400 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "butter",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "バター",
+  "en": "Butter",
+  "ar": "زبدة",
+  "de": "Butter",
+  "es": "Mantequilla",
+  "ko": "버터",
+  "pt-BR": "Manteiga",
+  "zh-TW": "奶油"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "バター",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "butter",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "زبدة",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Butter",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "mantequilla",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "버터",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "manteiga",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "奶油",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "ばたー",
+   "乳製品",
+   "食材",
+   "かたまり"
+  ],
+  "en": [
+   "meal",
+   "dairy",
+   "ingredient",
+   "butter block"
+  ],
+  "ar": [
+   "أكل",
+   "ألبان",
+   "مكونات",
+   "قالب زبدة"
+  ],
+  "de": [
+   "Speise",
+   "Milchprodukt",
+   "Zutat",
+   "Butterblock"
+  ],
+  "es": [
+   "alimento",
+   "lácteo",
+   "ingrediente",
+   "barra"
+  ],
+  "ko": [
+   "먹거리",
+   "유제품",
+   "식재료",
+   "버터 덩어리"
+  ],
+  "pt-BR": [
+   "alimento",
+   "laticínio",
+   "ingrediente",
+   "tablete"
+  ],
+  "zh-TW": [
+   "餐點",
+   "乳製品",
+   "食材",
+   "奶油塊"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2027-01-02",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 50,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        950,
+        760
+       ],
+       [
+        890,
+        825
+       ],
+       [
+        725,
+        873
+       ],
+       [
+        500,
+        890
+       ],
+       [
+        275,
+        873
+       ],
+       [
+        110,
+        825
+       ],
+       [
+        50,
+        760
+       ],
+       [
+        110,
+        695
+       ],
+       [
+        275,
+        647
+       ],
+       [
+        500,
+        630
+       ],
+       [
+        725,
+        647
+       ],
+       [
+        890,
+        695
+       ]
+      ],
+      "color": "#c9d2dc",
+      "stroke": {
+       "color": "#8d99a8",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        950,
+        740
+       ],
+       [
+        890,
+        805
+       ],
+       [
+        725,
+        853
+       ],
+       [
+        500,
+        870
+       ],
+       [
+        275,
+        853
+       ],
+       [
+        110,
+        805
+       ],
+       [
+        50,
+        740
+       ],
+       [
+        110,
+        675
+       ],
+       [
+        275,
+        627
+       ],
+       [
+        500,
+        610
+       ],
+       [
+        725,
+        627
+       ],
+       [
+        890,
+        675
+       ]
+      ],
+      "color": "#f7f9fc",
+      "stroke": {
+       "color": "#8d99a8",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        170,
+        500
+       ],
+       [
+        330,
+        388
+       ],
+       [
+        830,
+        388
+       ],
+       [
+        670,
+        500
+       ]
+      ],
+      "color": "#fff0a0",
+      "stroke": {
+       "color": "#a87c0c",
+       "width": 3
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        170,
+        500
+       ],
+       [
+        670,
+        500
+       ],
+       [
+        670,
+        750
+       ],
+       [
+        170,
+        750
+       ]
+      ],
+      "color": "#ffd94a",
+      "stroke": {
+       "color": "#a87c0c",
+       "width": 3
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        670,
+        500
+       ],
+       [
+        830,
+        388
+       ],
+       [
+        830,
+        638
+       ],
+       [
+        670,
+        750
+       ]
+      ],
+      "color": "#eebb2a",
+      "stroke": {
+       "color": "#a87c0c",
+       "width": 3
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        460,
+        545
+       ],
+       [
+        422,
+        558
+       ],
+       [
+        330,
+        563
+       ],
+       [
+        238,
+        558
+       ],
+       [
+        200,
+        545
+       ],
+       [
+        238,
+        532
+       ],
+       [
+        330,
+        527
+       ],
+       [
+        422,
+        532
+       ]
+      ],
+      "color": "#ffffff",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.6
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        280,
+        450
+       ],
+       [
+        600,
+        450
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#fff8cf",
+       "width": 5
+      },
+      "smooth": false
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,62 +1,62 @@
 {
  "schema": "kneiro-asset-index/1",
  "kit_sha256": "3147b6eae9a70cd360c6b5672999290354a7caf82d11f19aca7da7083bff977f",
- "count": 326,
+ "count": 382,
  "languages": {
   "ja": [
    {
     "path": "ja/1.json",
-    "sha256": "bf11d88b36b083b342a425974e99506c9783854358d1ac0cdb3f6026a6fa619e",
-    "count": 326
+    "sha256": "036ae1263210f189fd5680b48451084452906bd32a7f549bfd53f3a49d08b06b",
+    "count": 382
    }
   ],
   "en": [
    {
     "path": "en/1.json",
-    "sha256": "7ea795de6640e1806425dfe87dec43b517b9f7418efac9a18859f3e9dd987166",
-    "count": 326
+    "sha256": "758481cd3ac211d9336043f8585ebeb676874e3e12e2c2747f6c5e6583234dc6",
+    "count": 382
    }
   ],
   "ar": [
    {
     "path": "ar/1.json",
-    "sha256": "582a7fead4281e506eb3b1178417fa31c820d7f5569e766832121104fdcf90af",
-    "count": 326
+    "sha256": "db33ebbae1695bcae7e6cf74e4e94c6cee38ab60867dca3515a23c260835d163",
+    "count": 382
    }
   ],
   "de": [
    {
     "path": "de/1.json",
-    "sha256": "63b63dfaf2801096d8f496eeeec368dfb2e582d4c699ea5d857e847180120f65",
-    "count": 326
+    "sha256": "4fcfcf4fe58be7a5a1e8f02cbebd0fe0d8cb42d5275bdad409ec52b7fb3e4bd6",
+    "count": 382
    }
   ],
   "es": [
    {
     "path": "es/1.json",
-    "sha256": "9a28845b5eee810fbe8a3d441d3669d0e3318a9b40a29dd542b62ab1f420e302",
-    "count": 326
+    "sha256": "dd6ef5f9605649ef73ea4541392117646c5501e79513e81369f38b84a9880cb6",
+    "count": 382
    }
   ],
   "ko": [
    {
     "path": "ko/1.json",
-    "sha256": "c9b426f6993d8680f5db733e9c0e16518e6eae4da5d110f97f72bc261744e1c6",
-    "count": 326
+    "sha256": "170c1f76ee64b4ca45686f3148849ad5ce1548afd6c12c7e4d1579e56b9cf64b",
+    "count": 382
    }
   ],
   "pt-BR": [
    {
     "path": "pt-BR/1.json",
-    "sha256": "20142aac4a10dbdaa4d259a66494ddbd800c42fab33cd8e888d6d04535cfc695",
-    "count": 326
+    "sha256": "05b95f168695a2e34f978bafa1ff390d87a0317667dd639bc22dbfd44dfcc31b",
+    "count": 382
    }
   ],
   "zh-TW": [
    {
     "path": "zh-TW/1.json",
-    "sha256": "f235d912f889e36cd92de0f9a09d706a208c1a54cf6bb171ff1c85ab86f58153",
-    "count": 326
+    "sha256": "d07337ef38e6998c4452af5ea13c6b9ed4bd2116daf560cb91a62d0ac1ec5c4b",
+    "count": 382
    }
   ]
  }

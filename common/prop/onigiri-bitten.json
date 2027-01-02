@@ -1,0 +1,410 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "onigiri-bitten",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "ひと口食べたおにぎり",
+  "en": "Bitten rice ball",
+  "ar": "كرة أرز مقضومة",
+  "de": "Angebissenes Reisbällchen",
+  "es": "Onigiri mordido",
+  "ko": "한 입 베어 문 주먹밥",
+  "pt-BR": "Onigiri mordido",
+  "zh-TW": "咬一口的飯糰"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "おにぎり",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "onigiri",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "أونيغيري",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Onigiri",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "onigiri",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "주먹밥",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "onigiri",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "飯糰",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "おむすび",
+   "にぎりめし",
+   "和食",
+   "日本料理",
+   "鮭",
+   "具"
+  ],
+  "en": [
+   "meal",
+   "rice ball",
+   "japanese food",
+   "salmon",
+   "filling"
+  ],
+  "ar": [
+   "أكل",
+   "كرة أرز",
+   "مأكولات يابانية",
+   "حشوة"
+  ],
+  "de": [
+   "Speise",
+   "Reisbällchen",
+   "japanisch",
+   "Lachs",
+   "Füllung"
+  ],
+  "es": [
+   "alimento",
+   "bola de arroz",
+   "comida japonesa",
+   "salmón",
+   "relleno"
+  ],
+  "ko": [
+   "먹거리",
+   "일식",
+   "연어",
+   "속재료"
+  ],
+  "pt-BR": [
+   "alimento",
+   "bola de arroz",
+   "comida japonesa",
+   "salmão",
+   "recheio"
+  ],
+  "zh-TW": [
+   "餐點",
+   "日本料理",
+   "鮭魚",
+   "內餡"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2027-01-02",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 50,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        420,
+        190
+       ],
+       [
+        520,
+        180
+       ],
+       [
+        565,
+        250
+       ],
+       [
+        530,
+        300
+       ],
+       [
+        600,
+        340
+       ],
+       [
+        590,
+        400
+       ],
+       [
+        690,
+        420
+       ],
+       [
+        700,
+        480
+       ],
+       [
+        770,
+        520
+       ],
+       [
+        800,
+        570
+       ],
+       [
+        850,
+        650
+       ],
+       [
+        820,
+        780
+       ],
+       [
+        500,
+        830
+       ],
+       [
+        180,
+        780
+       ],
+       [
+        150,
+        650
+       ],
+       [
+        270,
+        420
+       ],
+       [
+        350,
+        260
+       ]
+      ],
+      "color": "#fffdf6",
+      "stroke": {
+       "color": "#a9a18a",
+       "width": 4
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        520,
+        310
+       ],
+       [
+        590,
+        370
+       ],
+       [
+        650,
+        440
+       ],
+       [
+        720,
+        510
+       ],
+       [
+        690,
+        600
+       ],
+       [
+        560,
+        600
+       ],
+       [
+        470,
+        500
+       ],
+       [
+        460,
+        380
+       ]
+      ],
+      "stroke": {
+       "color": "#a83c1c",
+       "width": 2
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#ff9a78",
+       "to": "#e4603c",
+       "angle": 90
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 54,
+      "cy": 42,
+      "size_percent": 3,
+      "color": "#ffc4ac",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 61,
+      "cy": 50,
+      "size_percent": 3,
+      "color": "#ffc4ac",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 64,
+      "cy": 56,
+      "size_percent": 3,
+      "color": "#ffc4ac",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 52,
+      "cy": 50,
+      "size_percent": 3,
+      "color": "#ffc4ac",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 33,
+      "cy": 38,
+      "size_percent": 3,
+      "color": "#e1d9c0",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 27,
+      "cy": 54,
+      "size_percent": 3,
+      "color": "#e1d9c0",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 40,
+      "cy": 30,
+      "size_percent": 3,
+      "color": "#e1d9c0",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 38,
+      "cy": 52,
+      "size_percent": 3,
+      "color": "#e1d9c0",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 76,
+      "cy": 70,
+      "size_percent": 3,
+      "color": "#e1d9c0",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        310,
+        630
+       ],
+       [
+        690,
+        630
+       ],
+       [
+        671,
+        840
+       ],
+       [
+        329,
+        840
+       ]
+      ],
+      "color": "#1f3327",
+      "stroke": {
+       "color": "#0b1710",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        367,
+        672
+       ],
+       [
+        377,
+        809
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#3f5a48",
+       "width": 5
+      },
+      "smooth": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 87,
+      "cy": 85,
+      "size_percent": 4,
+      "color": "#fffdf6",
+      "stroke": {
+       "color": "#a9a18a",
+       "width": 2
+      }
+     },
+     {
+      "shape_id": "circle",
+      "cx": 93,
+      "cy": 80,
+      "size_percent": 4,
+      "color": "#fffdf6",
+      "stroke": {
+       "color": "#a9a18a",
+       "width": 2
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

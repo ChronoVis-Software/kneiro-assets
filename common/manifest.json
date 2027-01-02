@@ -2703,6 +2703,125 @@
    "duration_ms": 5000
   },
   {
+   "id": "bento",
+   "path": "prop/bento.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "弁当",
+    "en": "Bento box",
+    "ar": "علبة بينتو",
+    "de": "Bentobox",
+    "es": "Caja bento",
+    "ko": "도시락",
+    "pt-BR": "Caixa de bentô",
+    "zh-TW": "便當"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "弁当",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "bento",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "بينتو",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Bento",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "bento",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "도시락",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "bento",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "便當",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "べんとう",
+     "お弁当",
+     "和食",
+     "日本料理",
+     "おかず",
+     "唐揚げ"
+    ],
+    "en": [
+     "meal",
+     "lunch box",
+     "packed lunch",
+     "japanese food",
+     "side dishes"
+    ],
+    "ar": [
+     "أكل",
+     "علبة غداء",
+     "مأكولات يابانية",
+     "مقبلات"
+    ],
+    "de": [
+     "Speise",
+     "Lunchbox",
+     "japanisch",
+     "Beilagen"
+    ],
+    "es": [
+     "alimento",
+     "fiambrera",
+     "almuerzo",
+     "comida japonesa",
+     "guarniciones"
+    ],
+    "ko": [
+     "먹거리",
+     "점심 도시락",
+     "일식",
+     "반찬"
+    ],
+    "pt-BR": [
+     "alimento",
+     "marmita",
+     "lancheira",
+     "comida japonesa",
+     "acompanhamentos"
+    ],
+    "zh-TW": [
+     "餐點",
+     "飯盒",
+     "日本料理",
+     "配菜"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-02",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "blue-book",
    "path": "prop/blue-book.json",
    "kind": "shape_composite",
@@ -12597,6 +12716,124 @@
      "速食",
      "輕食",
      "炸物"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-02",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "fried-egg",
+   "path": "prop/fried-egg.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "目玉焼き",
+    "en": "Fried egg",
+    "ar": "بيضة مقلية",
+    "de": "Spiegelei",
+    "es": "Huevo frito",
+    "ko": "계란 프라이",
+    "pt-BR": "Ovo frito",
+    "zh-TW": "荷包蛋"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "目玉焼き",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "fried-egg",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "بيض مقلي",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Spiegelei",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "huevo frito",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "계란 프라이",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "ovo frito",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "荷包蛋",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "めだまやき",
+     "卵",
+     "朝食",
+     "あさごはん",
+     "黄身",
+     "白身"
+    ],
+    "en": [
+     "meal",
+     "sunny side up",
+     "egg",
+     "breakfast",
+     "yolk"
+    ],
+    "ar": [
+     "أكل",
+     "بيضة",
+     "فطور",
+     "صفار"
+    ],
+    "de": [
+     "Speise",
+     "Setzei",
+     "Ei",
+     "Frühstück",
+     "Eigelb"
+    ],
+    "es": [
+     "alimento",
+     "huevos fritos",
+     "desayuno",
+     "yema"
+    ],
+    "ko": [
+     "먹거리",
+     "달걀 프라이",
+     "아침 식사",
+     "노른자"
+    ],
+    "pt-BR": [
+     "alimento",
+     "ovo estrelado",
+     "café da manhã",
+     "gema"
+    ],
+    "zh-TW": [
+     "餐點",
+     "煎蛋",
+     "早餐",
+     "蛋黃"
     ]
    },
    "author": "chronovis",
@@ -26008,6 +26245,129 @@
    "duration_ms": 5000
   },
   {
+   "id": "ramen",
+   "path": "prop/ramen.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ラーメン",
+    "en": "Ramen",
+    "ar": "رامن",
+    "de": "Ramen",
+    "es": "Ramen",
+    "ko": "라멘",
+    "pt-BR": "Lámen",
+    "zh-TW": "拉麵"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "ラーメン",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "ramen",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "رامن",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Ramen",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "ramen",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "라멘",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "lámen",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "拉麵",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "らーめん",
+     "麺",
+     "和食",
+     "日本料理",
+     "チャーシュー",
+     "なると"
+    ],
+    "en": [
+     "meal",
+     "noodles",
+     "noodle soup",
+     "japanese food",
+     "chashu",
+     "broth"
+    ],
+    "ar": [
+     "أكل",
+     "نودلز",
+     "مأكولات يابانية",
+     "مرق"
+    ],
+    "de": [
+     "Speise",
+     "Nudeln",
+     "Nudelsuppe",
+     "japanisch",
+     "Brühe"
+    ],
+    "es": [
+     "alimento",
+     "fideos",
+     "comida japonesa",
+     "caldo"
+    ],
+    "ko": [
+     "먹거리",
+     "면",
+     "국수",
+     "일식",
+     "차슈",
+     "국물"
+    ],
+    "pt-BR": [
+     "alimento",
+     "macarrão",
+     "comida japonesa",
+     "caldo"
+    ],
+    "zh-TW": [
+     "餐點",
+     "麵",
+     "湯麵",
+     "日本料理",
+     "叉燒",
+     "湯頭"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-02",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "red-flag",
    "path": "prop/red-flag.json",
    "kind": "shape_composite",
@@ -26232,6 +26592,128 @@
    },
    "author": "chronovis",
    "created": "2026-12-28",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "rice",
+   "path": "prop/rice.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "茶碗のごはん",
+    "en": "Bowl of rice",
+    "ar": "وعاء أرز",
+    "de": "Schale Reis",
+    "es": "Cuenco de arroz",
+    "ko": "밥 한 공기",
+    "pt-BR": "Tigela de arroz",
+    "zh-TW": "一碗白飯"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "ごはん",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "rice",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "أرز",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Reis",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "arroz",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "밥",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "arroz",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "米飯",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ご飯",
+     "白米",
+     "和食",
+     "日本料理",
+     "茶碗",
+     "炊きたて"
+    ],
+    "en": [
+     "meal",
+     "cooked rice",
+     "white rice",
+     "japanese food",
+     "rice bowl",
+     "steaming"
+    ],
+    "ar": [
+     "أكل",
+     "أرز أبيض",
+     "مأكولات يابانية",
+     "أرز ساخن"
+    ],
+    "de": [
+     "Speise",
+     "weißer Reis",
+     "japanisch",
+     "Reisschale",
+     "dampfend"
+    ],
+    "es": [
+     "alimento",
+     "arroz blanco",
+     "comida japonesa",
+     "recién hecho"
+    ],
+    "ko": [
+     "먹거리",
+     "쌀밥",
+     "흰밥",
+     "일식",
+     "공기밥",
+     "갓 지은 밥"
+    ],
+    "pt-BR": [
+     "alimento",
+     "arroz branco",
+     "comida japonesa",
+     "quentinho"
+    ],
+    "zh-TW": [
+     "餐點",
+     "白飯",
+     "日本料理",
+     "飯碗",
+     "熱騰騰"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-02",
    "license": "CC0-1.0",
    "duration_ms": 5000
   },
@@ -29136,6 +29618,123 @@
    "license": "CC0-1.0",
    "duration_ms": 5000,
    "fit": "cover"
+  },
+  {
+   "id": "sushi",
+   "path": "prop/sushi.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "まぐろのすし",
+    "en": "Tuna sushi",
+    "ar": "سوشي التونة",
+    "de": "Thunfisch-Sushi",
+    "es": "Sushi de atún",
+    "ko": "참치 초밥",
+    "pt-BR": "Sushi de atum",
+    "zh-TW": "鮪魚壽司"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "すし",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "sushi",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "سوشي",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Sushi",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "sushi",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "초밥",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "sushi",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "壽司",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "寿司",
+     "鮨",
+     "和食",
+     "日本料理",
+     "にぎり",
+     "マグロ"
+    ],
+    "en": [
+     "meal",
+     "nigiri",
+     "sushi bar",
+     "japanese food",
+     "tuna",
+     "nigiri sushi"
+    ],
+    "ar": [
+     "أكل",
+     "مأكولات يابانية",
+     "تونة"
+    ],
+    "de": [
+     "Speise",
+     "Nigiri",
+     "japanisch",
+     "Thunfisch"
+    ],
+    "es": [
+     "alimento",
+     "nigiri",
+     "comida japonesa",
+     "atún"
+    ],
+    "ko": [
+     "먹거리",
+     "스시",
+     "일식",
+     "참치"
+    ],
+    "pt-BR": [
+     "alimento",
+     "nigiri",
+     "comida japonesa",
+     "atum"
+    ],
+    "zh-TW": [
+     "餐點",
+     "握壽司",
+     "日本料理",
+     "鮪魚"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-02",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
   },
   {
    "id": "sweat-drops",

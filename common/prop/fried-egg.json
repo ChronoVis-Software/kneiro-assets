@@ -1,0 +1,286 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "fried-egg",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "目玉焼き",
+  "en": "Fried egg",
+  "ar": "بيضة مقلية",
+  "de": "Spiegelei",
+  "es": "Huevo frito",
+  "ko": "계란 프라이",
+  "pt-BR": "Ovo frito",
+  "zh-TW": "荷包蛋"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "目玉焼き",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "fried-egg",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "بيض مقلي",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Spiegelei",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "huevo frito",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "계란 프라이",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "ovo frito",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "荷包蛋",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "めだまやき",
+   "卵",
+   "朝食",
+   "あさごはん",
+   "黄身",
+   "白身"
+  ],
+  "en": [
+   "meal",
+   "sunny side up",
+   "egg",
+   "breakfast",
+   "yolk"
+  ],
+  "ar": [
+   "أكل",
+   "بيضة",
+   "فطور",
+   "صفار"
+  ],
+  "de": [
+   "Speise",
+   "Setzei",
+   "Ei",
+   "Frühstück",
+   "Eigelb"
+  ],
+  "es": [
+   "alimento",
+   "huevos fritos",
+   "desayuno",
+   "yema"
+  ],
+  "ko": [
+   "먹거리",
+   "달걀 프라이",
+   "아침 식사",
+   "노른자"
+  ],
+  "pt-BR": [
+   "alimento",
+   "ovo estrelado",
+   "café da manhã",
+   "gema"
+  ],
+  "zh-TW": [
+   "餐點",
+   "煎蛋",
+   "早餐",
+   "蛋黃"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2027-01-02",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 48,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        88,
+        475
+       ],
+       [
+        175,
+        250
+       ],
+       [
+        425,
+        188
+       ],
+       [
+        663,
+        250
+       ],
+       [
+        875,
+        300
+       ],
+       [
+        925,
+        550
+       ],
+       [
+        800,
+        750
+       ],
+       [
+        550,
+        788
+       ],
+       [
+        350,
+        838
+       ],
+       [
+        138,
+        713
+       ]
+      ],
+      "color": "#fffdf6",
+      "stroke": {
+       "color": "#c9a86a",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        681,
+        488
+       ],
+       [
+        651,
+        572
+       ],
+       [
+        573,
+        624
+       ],
+       [
+        477,
+        624
+       ],
+       [
+        399,
+        572
+       ],
+       [
+        369,
+        488
+       ],
+       [
+        399,
+        403
+       ],
+       [
+        477,
+        351
+       ],
+       [
+        573,
+        351
+       ],
+       [
+        651,
+        403
+       ]
+      ],
+      "stroke": {
+       "color": "#c9720c",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#ffc62e",
+       "to": "#f59011",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        513,
+        409
+       ],
+       [
+        511,
+        431
+       ],
+       [
+        488,
+        453
+       ],
+       [
+        457,
+        462
+       ],
+       [
+        437,
+        453
+       ],
+       [
+        439,
+        431
+       ],
+       [
+        463,
+        410
+       ],
+       [
+        493,
+        400
+       ]
+      ],
+      "color": "#ffffff",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.75
+     }
+    ]
+   }
+  ]
+ }
+}

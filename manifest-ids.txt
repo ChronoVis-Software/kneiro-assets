@@ -270,3 +270,8 @@ french-fries
 pizza
 sandwich
 egg
+fried-egg
+bento
+rice
+ramen
+sushi

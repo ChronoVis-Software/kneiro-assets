@@ -1,0 +1,437 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "fried-egg-toast",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "目玉焼きトースト",
+  "en": "Egg on toast",
+  "ar": "توست بالبيض",
+  "de": "Toast mit Spiegelei",
+  "es": "Tostada con huevo",
+  "ko": "계란 토스트",
+  "pt-BR": "Torrada com ovo",
+  "zh-TW": "荷包蛋吐司"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "目玉焼き",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "fried-egg",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "بيض مقلي",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Spiegelei",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "huevo frito",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "계란 프라이",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "ovo frito",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "荷包蛋",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "めだまやき",
+   "卵",
+   "朝食",
+   "あさごはん",
+   "パン",
+   "トースト"
+  ],
+  "en": [
+   "meal",
+   "sunny side up",
+   "egg",
+   "breakfast",
+   "toast",
+   "bread"
+  ],
+  "ar": [
+   "أكل",
+   "بيضة",
+   "فطور",
+   "خبز محمص"
+  ],
+  "de": [
+   "Speise",
+   "Setzei",
+   "Ei",
+   "Frühstück",
+   "Brot",
+   "Toast"
+  ],
+  "es": [
+   "alimento",
+   "huevos fritos",
+   "desayuno",
+   "pan tostado"
+  ],
+  "ko": [
+   "먹거리",
+   "달걀 프라이",
+   "아침 식사",
+   "빵",
+   "토스트"
+  ],
+  "pt-BR": [
+   "alimento",
+   "ovo estrelado",
+   "café da manhã",
+   "pão",
+   "torrada"
+  ],
+  "zh-TW": [
+   "餐點",
+   "煎蛋",
+   "早餐",
+   "吐司",
+   "麵包"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2027-01-02",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 52,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        150,
+        330
+       ],
+       [
+        180,
+        190
+       ],
+       [
+        360,
+        130
+       ],
+       [
+        640,
+        130
+       ],
+       [
+        820,
+        190
+       ],
+       [
+        850,
+        330
+       ],
+       [
+        790,
+        400
+       ],
+       [
+        800,
+        850
+       ],
+       [
+        200,
+        850
+       ],
+       [
+        210,
+        400
+       ]
+      ],
+      "stroke": {
+       "color": "#72400f",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#d28c3c",
+       "to": "#a9641f",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        205,
+        320
+       ],
+       [
+        240,
+        220
+       ],
+       [
+        380,
+        180
+       ],
+       [
+        620,
+        180
+       ],
+       [
+        760,
+        220
+       ],
+       [
+        795,
+        320
+       ],
+       [
+        740,
+        380
+       ],
+       [
+        750,
+        805
+       ],
+       [
+        250,
+        805
+       ],
+       [
+        260,
+        380
+       ]
+      ],
+      "stroke": {
+       "color": "#c58a3c",
+       "width": 2
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#fbe4ac",
+       "to": "#f1c878",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        251,
+        421
+       ],
+       [
+        334,
+        295
+       ],
+       [
+        495,
+        290
+       ],
+       [
+        632,
+        358
+       ],
+       [
+        755,
+        417
+       ],
+       [
+        753,
+        576
+       ],
+       [
+        651,
+        682
+       ],
+       [
+        493,
+        672
+       ],
+       [
+        365,
+        677
+       ],
+       [
+        251,
+        573
+       ]
+      ],
+      "color": "#fffdf6",
+      "stroke": {
+       "color": "#c9a86a",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        613,
+        482
+       ],
+       [
+        594,
+        535
+       ],
+       [
+        546,
+        568
+       ],
+       [
+        485,
+        568
+       ],
+       [
+        437,
+        535
+       ],
+       [
+        418,
+        482
+       ],
+       [
+        437,
+        429
+       ],
+       [
+        485,
+        397
+       ],
+       [
+        546,
+        397
+       ],
+       [
+        594,
+        429
+       ]
+      ],
+      "stroke": {
+       "color": "#c9720c",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#ffc62e",
+       "to": "#f59011",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        508,
+        433
+       ],
+       [
+        507,
+        447
+       ],
+       [
+        492,
+        461
+       ],
+       [
+        473,
+        466
+       ],
+       [
+        461,
+        461
+       ],
+       [
+        462,
+        447
+       ],
+       [
+        477,
+        434
+       ],
+       [
+        496,
+        428
+       ]
+      ],
+      "color": "#ffffff",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.75
+     },
+     {
+      "shape_id": "circle",
+      "cx": 30,
+      "cy": 73,
+      "size_percent": 2,
+      "color": "#c99042",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 69,
+      "cy": 75,
+      "size_percent": 2,
+      "color": "#c99042",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 64,
+      "cy": 25,
+      "size_percent": 2,
+      "color": "#c99042",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 33,
+      "cy": 26,
+      "size_percent": 2,
+      "color": "#c99042",
+      "stroke": false
+     }
+    ]
+   }
+  ]
+ }
+}

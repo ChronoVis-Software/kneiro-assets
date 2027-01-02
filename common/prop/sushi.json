@@ -1,0 +1,332 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "sushi",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "まぐろのすし",
+  "en": "Tuna sushi",
+  "ar": "سوشي التونة",
+  "de": "Thunfisch-Sushi",
+  "es": "Sushi de atún",
+  "ko": "참치 초밥",
+  "pt-BR": "Sushi de atum",
+  "zh-TW": "鮪魚壽司"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "すし",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "sushi",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "سوشي",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Sushi",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "sushi",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "초밥",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "sushi",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "壽司",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "寿司",
+   "鮨",
+   "和食",
+   "日本料理",
+   "にぎり",
+   "マグロ"
+  ],
+  "en": [
+   "meal",
+   "nigiri",
+   "sushi bar",
+   "japanese food",
+   "tuna",
+   "nigiri sushi"
+  ],
+  "ar": [
+   "أكل",
+   "مأكولات يابانية",
+   "تونة"
+  ],
+  "de": [
+   "Speise",
+   "Nigiri",
+   "japanisch",
+   "Thunfisch"
+  ],
+  "es": [
+   "alimento",
+   "nigiri",
+   "comida japonesa",
+   "atún"
+  ],
+  "ko": [
+   "먹거리",
+   "스시",
+   "일식",
+   "참치"
+  ],
+  "pt-BR": [
+   "alimento",
+   "nigiri",
+   "comida japonesa",
+   "atum"
+  ],
+  "zh-TW": [
+   "餐點",
+   "握壽司",
+   "日本料理",
+   "鮪魚"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2027-01-02",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 50,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        148,
+        558
+       ],
+       [
+        212,
+        462
+       ],
+       [
+        788,
+        462
+       ],
+       [
+        852,
+        558
+       ],
+       [
+        820,
+        718
+       ],
+       [
+        180,
+        718
+       ]
+      ],
+      "color": "#fffdf6",
+      "stroke": {
+       "color": "#a9a18a",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "shape_id": "circle",
+      "cx": 28,
+      "cy": 64,
+      "size_percent": 5,
+      "color": "#e1d9c0",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 40,
+      "cy": 67,
+      "size_percent": 5,
+      "color": "#e1d9c0",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 56,
+      "cy": 65,
+      "size_percent": 5,
+      "color": "#e1d9c0",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 71,
+      "cy": 66,
+      "size_percent": 5,
+      "color": "#e1d9c0",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        100,
+        542
+       ],
+       [
+        180,
+        382
+       ],
+       [
+        404,
+        302
+       ],
+       [
+        692,
+        318
+       ],
+       [
+        868,
+        414
+       ],
+       [
+        916,
+        574
+       ],
+       [
+        788,
+        542
+       ],
+       [
+        500,
+        478
+       ],
+       [
+        228,
+        526
+       ]
+      ],
+      "stroke": {
+       "color": "#8f1414",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#ff6a5a",
+       "to": "#d62c2c",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        276,
+        470
+       ],
+       [
+        324,
+        398
+       ],
+       [
+        372,
+        334
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#ff9c8c",
+       "width": 5
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        452,
+        470
+       ],
+       [
+        500,
+        398
+       ],
+       [
+        548,
+        334
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#ff9c8c",
+       "width": 5
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        628,
+        470
+       ],
+       [
+        676,
+        398
+       ],
+       [
+        724,
+        334
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#ff9c8c",
+       "width": 5
+      },
+      "smooth": true
+     }
+    ]
+   }
+  ]
+ }
+}
