@@ -82,8 +82,28 @@ test('出力先は git の管理外だけ（親のリポジトリの中も拒否
   for (const p of [dir, join(dir, 'repo-out'), tmpdir()]) assert.equal(insideRepo(p), false, p);
 }));
 
+/** @napi-rs/canvas の代わり。描いた命令を、PNG の代わりの JSON にして返す */
+const putFakeCanvas = (dir) => {
+  const pkg = join(dir, 'node_modules/@napi-rs/canvas');
+  mkdirSync(pkg, { recursive: true });
+  writeFileSync(join(pkg, 'index.js'), `
+const createCanvas = (width, height) => {
+  const calls = [];
+  const ctx = {
+    drawImage: (image, x, y) => calls.push(['drawImage', image.source, x, y]),
+    fillRect: (x, y, w, h) => calls.push(['fillRect', ctx.fillStyle, x, y, w, h]),
+    fillText: (text, x, y) => calls.push(['fillText', ctx.fillStyle, text, x, y, ctx.font, ctx.textAlign, ctx.textBaseline]),
+  };
+  return { getContext: () => ctx, toBuffer: () => Buffer.from(JSON.stringify({ width, height, calls })) };
+};
+const loadImage = async (buffer) => ({ ...JSON.parse(String(buffer)) });
+module.exports = { createCanvas, loadImage };
+`);
+};
+
 /** CLI の代わり。呼ばれた引数と ops を log に残し、本物と同じ形の JSON を返す。mode で失敗や非正方形の枠を作る */
 const fakeCli = (dir, mode = '') => {
+  putFakeCanvas(dir);
   const log = join(dir, 'calls.jsonl');
   const common = `import { appendFileSync, readFileSync, writeFileSync } from 'node:fs';
 const argv = process.argv.slice(2);
@@ -114,8 +134,14 @@ say({ ok: true, data: { objects: added.map((o, i) => ({ id: 'id' + i, geometry: 
 log({ cmd: 'render', proj: argv[1], atMs: at('--at-ms'), cols: at('--cols') });
 // 本物の失敗は標準出力が空で、標準エラーに1行
 if (mode === 'render-ng' || (mode === 'render-ng-2nd' && argv[1].endsWith('sheet1.kneiro'))) { process.stderr.write('kneiro-render: failed (reason: internal)\\n'); process.exit(1); }
-writeFileSync(at('-o'), 'png');
-say({ ok: true, data: {} });
+const count = at('--at-ms').split(',').length;
+const cols = Number(at('--cols'));
+const width = 270 * cols;
+const height = 480 * Math.ceil(count / cols);
+writeFileSync(at('-o'), JSON.stringify({ source: argv[1].split(/[\\\\/]/).pop(), width, height }));
+const warnings = mode === 'render-warn' ? [{ code: 'shape_failed', object_ids: ['id1', 'id2'] }, { code: 'unsupported_object', object_id: 'id0' }] : [];
+// 本物の出力と同じで data は無い
+say({ ok: true, outputs: [], cell_width: 270, cell_height: 480, cols, ...(mode.startsWith('no-') ? { [mode.slice(3)]: undefined } : {}), width, height, rows: height / 480, cells: [], warnings });
 `);
   return () => readFileSync(log, 'utf8').trim().split('\n').map(JSON.parse);
 };
@@ -196,6 +222,83 @@ test('CLI の失敗: 作品を特定できないときは、そのシートの�
   }
 });
 
+/** 下見の出力（偽 canvas が書いた命令の列）を読む */
+const drawn = (out, name) => JSON.parse(readFileSync(join(out, name), 'utf8'));
+const manyFiles = (dir, n) => Array.from({ length: n }, (_, i) => put(dir, `s${String(i).padStart(2, '0')}.json`, env(shapeOp)));
+
+test('番号: index.tsv の no を各コマの左上に描く（2行目と2シート目の続き番号を含む）', () => withTmp((dir) => {
+  fakeCli(dir);
+  const out = join(dir, 'out');
+  const r = preview([...manyFiles(dir, 17), '--out', out, '--cli', dir]);
+  assert.equal(r.status, 0, r.stderr);
+  const rows = readFileSync(join(out, 'index.tsv'), 'utf8').trim().split('\n').slice(1).map((l) => l.split('\t'));
+  assert.deepEqual(rows.map((c) => c[0]), Array.from({ length: 17 }, (_, i) => String(i + 1)));
+  for (const [name, source, first, count] of [['sheet-01.png', 'sheet0.kneiro', 1, 12], ['sheet-02.png', 'sheet1.kneiro', 13, 5]]) {
+    const sheet = drawn(out, name);
+    assert.deepEqual(sheet.calls[0], ['drawImage', source, 0, 0], name);
+    const expected = Array.from({ length: count }, (_, i) => {
+      const digits = String(first + i).length;
+      return ['fillText', '#ffffff', String(first + i), (i % 4) * 270 + 4 + (digits * 18 + 12) / 2, Math.floor(i / 4) * 480 + 4 + 17, 'bold 28px sans-serif', 'center', 'middle'];
+    });
+    assert.deepEqual(sheet.calls.filter((c) => c[0] === 'fillText'), expected, name);
+  }
+  // 5件のシートの2行目の先頭（番号17）: 黒と白の境界線、番号の下地、数字の順。空きコマには何も描かない
+  const calls = drawn(out, 'sheet-02.png').calls;
+  assert.deepEqual(calls.slice(-10), [
+    ['fillRect', '#000000', 0, 480, 270, 2], ['fillRect', '#000000', 0, 958, 270, 2], ['fillRect', '#000000', 0, 480, 2, 480], ['fillRect', '#000000', 268, 480, 2, 480],
+    ['fillRect', '#ffffff', 2, 482, 266, 2], ['fillRect', '#ffffff', 2, 956, 266, 2], ['fillRect', '#ffffff', 2, 482, 2, 476], ['fillRect', '#ffffff', 266, 482, 2, 476],
+    ['fillRect', '#000000', 4, 484, 48, 34],
+    ['fillText', '#ffffff', '17', 28, 501, 'bold 28px sans-serif', 'center', 'middle'],
+  ]);
+  assert.ok(calls.filter((c) => c[0] === 'fillRect').every(([, , x, y]) => y < 480 || x < 270));
+}));
+
+test('render の警告は、作品の id とシート名を付けて表示する', () => withTmp((dir) => {
+  fakeCli(dir, 'render-warn');
+  const r = preview([...manyFiles(dir, 13), '--out', join(dir, 'out'), '--cli', dir]);
+  assert.equal(r.status, 0, r.stderr);
+  assert.match(r.stderr, /warning: sheet-01: \{"code":"shape_failed","object_ids":\["s01","s02"\]\}/);
+  assert.match(r.stderr, /warning: sheet-02: \{"code":"unsupported_object","object_id":"s12"\}/);
+}));
+
+test('canvas を読み込めないときは非0で終わり、前回の出力を残す（祖先のフォルダは探さない）', () => withTmp((dir) => {
+  const cli = join(dir, 'cli');
+  mkdirSync(cli);
+  fakeCli(cli);
+  rmSync(join(cli, 'node_modules'), { recursive: true });
+  putFakeCanvas(dir); // 親のフォルダにあっても使わない
+  const out = join(dir, 'out');
+  mkdirSync(out);
+  for (const f of ['sheet-01.png', 'index.tsv']) writeFileSync(join(out, f), 'old');
+  const r = preview([...manyFiles(dir, 1), '--out', out, '--cli', cli]);
+  assert.equal(r.status, 1);
+  assert.match(r.stderr, /^NG 番号を描く @napi-rs\/canvas を読み込めません/);
+  assert.deepEqual(['sheet-01.png', 'index.tsv'].map((f) => readFileSync(join(out, f), 'utf8')), ['old', 'old']);
+}));
+
+test('コマの寸法・列数のどれかが出力に無いときは非0で終わり、番号の無い画像を残さない', () => {
+  for (const key of ['cell_width', 'cell_height', 'cols']) {
+    withTmp((dir) => {
+      fakeCli(dir, `no-${key}`);
+      const out = join(dir, 'out');
+      const r = preview([...manyFiles(dir, 2), '--out', out, '--cli', dir]);
+      assert.equal(r.status, 1, key);
+      assert.match(r.stderr, /^NG sheet-01 に番号を描けません: .*コマの寸法/, key);
+      assert.deepEqual(readdirSync(out), [], key);
+    });
+  }
+});
+
+test('中身の無い canvas は、出力先に触る前に失敗する', () => withTmp((dir) => {
+  fakeCli(dir);
+  writeFileSync(join(dir, 'node_modules/@napi-rs/canvas/index.js'), '');
+  const out = join(dir, 'out');
+  const r = preview([...manyFiles(dir, 1), '--out', out, '--cli', dir]);
+  assert.equal(r.status, 1);
+  assert.match(r.stderr, /^NG 番号を描く @napi-rs\/canvas を読み込めません/);
+  assert.ok(!existsSync(out));
+}));
+
 test('--meta はフォルダが要り、候補の題名が無ければエラー', () => withTmp((dir) => {
   const a = put(dir, 'a.json', env(shapeOp));
   const meta = mkdtempSync(join(dir, 'meta-'));
@@ -225,11 +328,28 @@ test('画像出力: 図形・線・拡大する背景を一覧画像と対応表
   const bg = join(ROOT, 'common/backdrop/night-village-backdrop.json');
   const line = put(dir, 'line.json', JSON.parse(readFileSync(join(ROOT, 'scripts/test/fixtures/line.json'), 'utf8')));
   const out = join(dir, 'out');
-  const r = spawnSync(process.execPath, [join(ROOT, 'scripts/preview.mjs'), star, bg, line, '--out', out, '--cli', CLI], { encoding: 'utf8' });
+  const more = ['heart', 'circle'].map((id) => put(dir, `${id}.json`, env({ ...shapeOp, shape_id: id })));
+  const r = spawnSync(process.execPath, [join(ROOT, 'scripts/preview.mjs'), star, bg, line, ...more, '--out', out, '--cli', CLI], { encoding: 'utf8' });
   assert.equal(r.status, 0, r.stderr);
   assert.ok(existsSync(join(out, 'sheet-01.png')));
   const rows = readFileSync(join(out, 'index.tsv'), 'utf8').trim().split('\n').map((l) => l.split('\t'));
-  assert.deepEqual(rows.slice(1).map((c) => c.slice(0, 3)), [['1', 'sheet-01.png', 'star'], ['2', 'sheet-01.png', 'night-village-backdrop'], ['3', 'sheet-01.png', 'line']]);
+  assert.deepEqual(rows.slice(1).map((c) => c.slice(0, 3)), [['1', 'sheet-01.png', 'star'], ['2', 'sheet-01.png', 'night-village-backdrop'], ['3', 'sheet-01.png', 'line'], ['4', 'sheet-01.png', 'heart'], ['5', 'sheet-01.png', 'circle']]);
+  // 数字が実際に描けていること: 番号の下地（境界線の内側）は黒地で、白い画素がある
+  const check = `
+    const { createRequire } = require('node:module');
+    const { loadImage, createCanvas } = createRequire(process.argv[1] + '/x.js')(process.argv[1] + '/node_modules/@napi-rs/canvas');
+    loadImage(require('node:fs').readFileSync(process.argv[2])).then((image) => {
+      const ctx = createCanvas(image.width, image.height).getContext('2d');
+      ctx.drawImage(image, 0, 0);
+      console.log(JSON.stringify([0, 1, 2, 3, 4].map((i) => {
+        const d = ctx.getImageData((i % 4) * 270 + 4, Math.floor(i / 4) * 480 + 4, 30, 34).data;
+        const count = (f) => d.filter((v, k) => k % 4 === 0 && f(v)).length;
+        return [count((v) => v > 200), count((v) => v < 40)];
+      })));
+    });`;
+  const pixels = spawnSync(process.execPath, ['-e', check, resolve(CLI), join(out, 'sheet-01.png')], { encoding: 'utf8' });
+  assert.equal(pixels.status, 0, pixels.stderr);
+  for (const [white, black] of JSON.parse(pixels.stdout)) assert.ok(white > 20 && black > 500, pixels.stdout);
 }));
 
 test('画像出力: 正方形でない枠に拡大を指定すると、id を示して非0で終わる', { skip, timeout: 120_000 }, () => withTmp((dir) => {

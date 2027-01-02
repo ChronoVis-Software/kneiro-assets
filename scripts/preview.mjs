@@ -6,10 +6,12 @@
  * --cover は背景の拡大（fit: "cover"）をして描く候補の id。作品 JSON は fit を読む。
  * 出力: <out>/sheet-01.png… と <out>/index.tsv（通し番号・シート・id・題名）。<out> は git の管理外に置く。
  * <out> に前回の sheet-NN.png・index.tsv があれば、始める前に消す。
+ * 一覧画像の各コマには、境界線と index.tsv の no と同じ通し番号（左上）を描き足す。
  * --cli のフォルダには kneiro.mjs・kneiro-render.mjs と node_modules の @napi-rs/canvas が要る。
  */
 import { spawnSync } from 'node:child_process';
-import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, realpathSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { createRequire } from 'node:module';
 import { tmpdir } from 'node:os';
 import { basename, dirname, join, resolve } from 'node:path';
 import { KIND_OP, SCHEMA, startedDirectly } from './lib.mjs';
@@ -22,6 +24,10 @@ const LINE_COMPOSITE_MAX = 10; // apply 1回の add_line_composite の上限
 const SLOT_MS = 1000;
 const SCALE = 0.25;
 const FLAGS = new Set(['out', 'cli', 'meta', 'cover']);
+const BORDER = 2; // 境界線は黒と白を1本ずつ、この太さで描く
+const BOX_HEIGHT = 34;
+const DIGIT_WIDTH = 18;
+const BOX_PADDING = 6;
 
 export function parseArgs(argv) {
   const a = { files: [] };
@@ -150,23 +156,88 @@ function inSheet(sheet, n, fn) {
   }
 }
 
-function runCli(script, args) {
+/**
+ * 番号を描く canvas を読み込む。CLI（cli/src/core/renderLoader.ts）と同じで、
+ * kneiro-render.mjs の実体のフォルダ直下の node_modules だけを見る（祖先のフォルダは探さない）。
+ */
+function loadCanvas(render) {
+  const dir = dirname(realpathSync(render));
+  const target = join(dir, 'node_modules', '@napi-rs', 'canvas');
+  let mod;
+  let cause = '';
+  try { mod = createRequire(join(dir, 'kneiro-render.mjs'))(target); } catch (e) { cause = `: ${e.message.split('\n')[0]}`; }
+  if (typeof mod?.createCanvas !== 'function' || typeof mod?.loadImage !== 'function') {
+    throw new Error(`番号を描く @napi-rs/canvas を読み込めません（${target}）${cause}`);
+  }
+  return mod;
+}
+
+/** 一覧画像の作品があるコマに、内側の境界線と左上の通し番号を描き足した PNG を返す */
+async function labelSheet(canvas, png, { cell_width: w, cell_height: h, cols }, numbers) {
+  if (![w, h, cols].every((v) => Number.isInteger(v) && v > 0)) throw new Error(`kneiro-render の出力にコマの寸法がありません: ${JSON.stringify({ cell_width: w, cell_height: h, cols })}`);
+  const image = await canvas.loadImage(png);
+  const sheet = canvas.createCanvas(image.width, image.height);
+  const ctx = sheet.getContext('2d');
+  ctx.drawImage(image, 0, 0);
+  numbers.forEach((no, i) => {
+    const x = (i % cols) * w;
+    const y = Math.floor(i / cols) * h;
+    ['#000000', '#ffffff'].forEach((color, ring) => {
+      const inset = ring * BORDER;
+      const left = x + inset;
+      const top = y + inset;
+      const width = w - inset * 2;
+      const height = h - inset * 2;
+      ctx.fillStyle = color;
+      ctx.fillRect(left, top, width, BORDER);
+      ctx.fillRect(left, top + height - BORDER, width, BORDER);
+      ctx.fillRect(left, top, BORDER, height);
+      ctx.fillRect(left + width - BORDER, top, BORDER, height);
+    });
+    const text = String(no);
+    const boxX = x + BORDER * 2;
+    const boxY = y + BORDER * 2;
+    const boxWidth = text.length * DIGIT_WIDTH + BOX_PADDING * 2;
+    ctx.fillStyle = '#000000';
+    ctx.fillRect(boxX, boxY, boxWidth, BOX_HEIGHT);
+    ctx.fillStyle = '#ffffff';
+    ctx.font = 'bold 28px sans-serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(text, boxX + boxWidth / 2, boxY + BOX_HEIGHT / 2);
+  });
+  return sheet.toBuffer('image/png');
+}
+
+/** 成功した CLI の出力の data を返す。data の無い出力（kneiro-render）はそのまま返す */
+function runCli(script, args, describe = (w) => JSON.stringify(w)) {
   const r = spawnSync(process.execPath, [script, ...args], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
   let out;
   try { out = JSON.parse(r.stdout); } catch { /* 下で失敗にする */ }
   if (r.status !== 0 || out?.ok !== true) throw new CliFailure(`CLI が失敗しました（${basename(script)} ${args[0]}）: ${(r.stdout || r.stderr || String(r.error)).trim().slice(0, 600)}`, out?.error?.op_index);
   if (r.stderr.trim()) console.warn(r.stderr.trim());
-  const warnings = [...(out.data?.warnings ?? []), ...(out.data?.diff?.entries ?? []).flatMap((e) => e.warnings ?? [])];
-  for (const w of warnings) console.warn('warning:', JSON.stringify(w));
-  return out.data;
+  const data = out.data ?? out;
+  const warnings = [...(data.warnings ?? []), ...(data.diff?.entries ?? []).flatMap((e) => e.warnings ?? [])];
+  for (const w of warnings) console.warn('warning:', describe(w));
+  return data;
 }
 
-export function main(argv) {
+/** render の警告が指すプロジェクト内の id を作品の id に直し、シート名を付ける */
+const describeRenderWarning = (sheet, n, newIds) => (warning) => {
+  const work = (id) => sheet.items[newIds.indexOf(id)]?.id ?? id;
+  const named = { ...warning };
+  if (Array.isArray(named.object_ids)) named.object_ids = named.object_ids.map(work);
+  if (named.object_id !== undefined) named.object_id = work(named.object_id);
+  return `${sheetName(n)}: ${JSON.stringify(named)}`;
+};
+
+export async function main(argv) {
   const a = parseArgs(argv);
   if (insideRepo(a.out)) throw new Error('--out は git の管理外にしてください（画像はリポジトリに置かない）');
   const kneiro = join(resolve(a.cli), 'kneiro.mjs');
   const render = join(resolve(a.cli), 'kneiro-render.mjs');
   for (const s of [kneiro, render]) if (!existsSync(s)) throw new Error(`${s} がありません`);
+  const canvas = loadCanvas(render); // 出力先に触る前に読み込む（失敗しても前回の出力が残る）
   const sheets = planSheets(loadInputs(a.files, { meta: a.meta, cover: a.cover }));
   const out = resolve(a.out);
   mkdirSync(out, { recursive: true });
@@ -201,15 +272,28 @@ export function main(argv) {
         rejected.push(...plan.rejected);
         if (plan.op) apply([plan.op]);
       }
-      return proj;
+      return { proj, newIds };
     }));
     if (rejected.length) throw new Error(`枠が正方形でないため拡大できません（アプリの取り込みでも拡大されません）: ${rejected.join(', ')}`);
+    // 番号の無い画像を --out に残さないよう、一時フォルダに描いて番号を付けたものだけを書く
+    const rendered = sheets.map((sheet, n) => inSheet(sheet, n, () => {
+      const { proj, newIds } = projects[n];
+      const png = join(tmp, `${sheetName(n)}.png`);
+      const layout = runCli(render, ['frame', proj, '--at-ms', sheet.atMs.join(','), '-o', png, '--sheet', '--cols', String(sheet.cols), '--scale', String(SCALE), '--force'], describeRenderWarning(sheet, n, newIds));
+      return { png, layout };
+    }));
     let no = 0;
-    sheets.forEach((sheet, n) => {
+    for (const [n, sheet] of sheets.entries()) {
       const name = `${sheetName(n)}.png`;
-      inSheet(sheet, n, () => runCli(render, ['frame', projects[n], '--at-ms', sheet.atMs.join(','), '-o', join(out, name), '--sheet', '--cols', String(sheet.cols), '--scale', String(SCALE), '--force']));
-      for (const input of sheet.items) rows.push([String(++no), name, input.id, input.title ?? '']);
-    });
+      const numbers = sheet.items.map(() => ++no);
+      try {
+        writeFileSync(join(out, name), await labelSheet(canvas, readFileSync(rendered[n].png), rendered[n].layout, numbers));
+      } catch (e) {
+        e.message = `${sheetName(n)} に番号を描けません: ${e.message}`;
+        throw e;
+      }
+      sheet.items.forEach((input, i) => rows.push([String(numbers[i]), name, input.id, input.title ?? '']));
+    }
   } finally { rmSync(tmp, { recursive: true, force: true }); }
   const table = rows.map((r) => r.join('\t')).join('\n') + '\n';
   writeFileSync(join(out, 'index.tsv'), table);
@@ -219,7 +303,7 @@ export function main(argv) {
 
 if (startedDirectly(import.meta.url)) {
   try {
-    main(process.argv.slice(2));
+    await main(process.argv.slice(2));
   } catch (e) {
     console.error('NG', e.message);
     process.exit(1);
