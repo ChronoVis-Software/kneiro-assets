@@ -1,0 +1,458 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "cheese-slice",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "スライスチーズ",
+  "en": "Cheese slice",
+  "ar": "شريحة جبن",
+  "de": "Käsescheibe",
+  "es": "Loncha de queso",
+  "ko": "슬라이스 치즈",
+  "pt-BR": "Fatia de queijo",
+  "zh-TW": "起司片"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "チーズ",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "cheese",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "جبن",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Käse",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "queso",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "치즈",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "queijo",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "起司",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "ちーず",
+   "乳製品",
+   "薄切り",
+   "四角"
+  ],
+  "en": [
+   "meal",
+   "cheeses",
+   "dairy",
+   "sliced",
+   "square"
+  ],
+  "ar": [
+   "أكل",
+   "جبنة",
+   "ألبان",
+   "مربع"
+  ],
+  "de": [
+   "Speise",
+   "Käsesorte",
+   "Milchprodukt",
+   "Scheibenkäse"
+  ],
+  "es": [
+   "alimento",
+   "quesos",
+   "lácteo",
+   "rebanada"
+  ],
+  "ko": [
+   "먹거리",
+   "유제품",
+   "얇은 치즈"
+  ],
+  "pt-BR": [
+   "alimento",
+   "queijos",
+   "laticínio",
+   "fatiado"
+  ],
+  "zh-TW": [
+   "餐點",
+   "乳酪",
+   "芝士",
+   "乳製品",
+   "薄片"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2027-01-02",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 50,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        130,
+        230
+       ],
+       [
+        790,
+        150
+       ],
+       [
+        880,
+        640
+       ],
+       [
+        700,
+        840
+       ],
+       [
+        200,
+        870
+       ]
+      ],
+      "color": "#ffd53a",
+      "stroke": {
+       "color": "#b98400",
+       "width": 3
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        880,
+        640
+       ],
+       [
+        700,
+        840
+       ],
+       [
+        690,
+        650
+       ]
+      ],
+      "stroke": {
+       "color": "#b98400",
+       "width": 3
+      },
+      "fill": {
+       "from": "#fff0a0",
+       "to": "#ffcf2a",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        405,
+        400
+       ],
+       [
+        383,
+        446
+       ],
+       [
+        330,
+        465
+       ],
+       [
+        277,
+        446
+       ],
+       [
+        255,
+        400
+       ],
+       [
+        277,
+        354
+       ],
+       [
+        330,
+        335
+       ],
+       [
+        383,
+        354
+       ]
+      ],
+      "color": "#f0ac12",
+      "stroke": {
+       "color": "#c98900",
+       "width": 2
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        660,
+        340
+       ],
+       [
+        645,
+        372
+       ],
+       [
+        610,
+        385
+       ],
+       [
+        575,
+        372
+       ],
+       [
+        560,
+        340
+       ],
+       [
+        575,
+        308
+       ],
+       [
+        610,
+        295
+       ],
+       [
+        645,
+        308
+       ]
+      ],
+      "color": "#f0ac12",
+      "stroke": {
+       "color": "#c98900",
+       "width": 2
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        550,
+        650
+       ],
+       [
+        521,
+        710
+       ],
+       [
+        450,
+        735
+       ],
+       [
+        379,
+        710
+       ],
+       [
+        350,
+        650
+       ],
+       [
+        379,
+        590
+       ],
+       [
+        450,
+        565
+       ],
+       [
+        521,
+        590
+       ]
+      ],
+      "color": "#f0ac12",
+      "stroke": {
+       "color": "#c98900",
+       "width": 2
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        740,
+        500
+       ],
+       [
+        728,
+        525
+       ],
+       [
+        700,
+        535
+       ],
+       [
+        672,
+        525
+       ],
+       [
+        660,
+        500
+       ],
+       [
+        672,
+        475
+       ],
+       [
+        700,
+        465
+       ],
+       [
+        728,
+        475
+       ]
+      ],
+      "color": "#f0ac12",
+      "stroke": {
+       "color": "#c98900",
+       "width": 2
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        298,
+        720
+       ],
+       [
+        287,
+        744
+       ],
+       [
+        260,
+        754
+       ],
+       [
+        233,
+        744
+       ],
+       [
+        222,
+        720
+       ],
+       [
+        233,
+        696
+       ],
+       [
+        260,
+        686
+       ],
+       [
+        287,
+        696
+       ]
+      ],
+      "color": "#f0ac12",
+      "stroke": {
+       "color": "#c98900",
+       "width": 2
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        339,
+        279
+       ],
+       [
+        318,
+        300
+       ],
+       [
+        263,
+        315
+       ],
+       [
+        206,
+        315
+       ],
+       [
+        181,
+        301
+       ],
+       [
+        202,
+        280
+       ],
+       [
+        257,
+        265
+       ],
+       [
+        314,
+        265
+       ]
+      ],
+      "color": "#ffffff",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.6
+     }
+    ]
+   }
+  ]
+ }
+}

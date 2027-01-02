@@ -1,0 +1,537 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "french-fries",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "フライドポテト",
+  "en": "French fries",
+  "ar": "بطاطس مقلية",
+  "de": "Pommes frites",
+  "es": "Patatas fritas",
+  "ko": "감자튀김",
+  "pt-BR": "Batata frita",
+  "zh-TW": "薯條"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "フライドポテト",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "french-fries",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "بطاطس مقلية",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Pommes frites",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "patatas fritas",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "감자튀김",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "batata frita",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "薯條",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "ポテト",
+   "ポテトフライ",
+   "軽食",
+   "ファストフード",
+   "揚げ物",
+   "容器"
+  ],
+  "en": [
+   "meal",
+   "fries",
+   "chips",
+   "fast food",
+   "snack",
+   "fried potatoes"
+  ],
+  "ar": [
+   "أكل",
+   "أصابع البطاطس",
+   "وجبة سريعة",
+   "بطاطا مقلية"
+  ],
+  "de": [
+   "Speise",
+   "Pommes",
+   "Fritten",
+   "Fastfood",
+   "Imbiss",
+   "Portion Pommes"
+  ],
+  "es": [
+   "alimento",
+   "papas fritas",
+   "comida rápida",
+   "ración"
+  ],
+  "ko": [
+   "먹거리",
+   "프렌치프라이",
+   "패스트푸드",
+   "간식",
+   "감자 스틱"
+  ],
+  "pt-BR": [
+   "alimento",
+   "fritas",
+   "lanche",
+   "fast food",
+   "porção"
+  ],
+  "zh-TW": [
+   "餐點",
+   "炸薯條",
+   "速食",
+   "輕食",
+   "炸物"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2027-01-02",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 55,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        145,
+        302
+       ],
+       [
+        199,
+        269
+       ],
+       [
+        372,
+        629
+       ],
+       [
+        304,
+        659
+       ]
+      ],
+      "color": "#ffd24a",
+      "stroke": {
+       "color": "#b97a08",
+       "width": 2
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        259,
+        180
+       ],
+       [
+        318,
+        158
+       ],
+       [
+        419,
+        544
+       ],
+       [
+        347,
+        561
+       ]
+      ],
+      "color": "#ffd24a",
+      "stroke": {
+       "color": "#b97a08",
+       "width": 2
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        381,
+        216
+       ],
+       [
+        443,
+        203
+       ],
+       [
+        481,
+        600
+       ],
+       [
+        408,
+        606
+       ]
+      ],
+      "color": "#ffd24a",
+      "stroke": {
+       "color": "#b97a08",
+       "width": 2
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        496,
+        130
+       ],
+       [
+        559,
+        126
+       ],
+       [
+        550,
+        525
+       ],
+       [
+        476,
+        521
+       ]
+      ],
+      "color": "#ffd24a",
+      "stroke": {
+       "color": "#b97a08",
+       "width": 2
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        613,
+        198
+       ],
+       [
+        676,
+        201
+       ],
+       [
+        617,
+        595
+       ],
+       [
+        545,
+        583
+       ]
+      ],
+      "color": "#ffd24a",
+      "stroke": {
+       "color": "#b97a08",
+       "width": 2
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        736,
+        177
+       ],
+       [
+        798,
+        189
+       ],
+       [
+        678,
+        570
+       ],
+       [
+        609,
+        546
+       ]
+      ],
+      "color": "#ffd24a",
+      "stroke": {
+       "color": "#b97a08",
+       "width": 2
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        820,
+        298
+       ],
+       [
+        880,
+        319
+       ],
+       [
+        709,
+        679
+       ],
+       [
+        643,
+        646
+       ]
+      ],
+      "color": "#ffd24a",
+      "stroke": {
+       "color": "#b97a08",
+       "width": 2
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        321,
+        312
+       ],
+       [
+        382,
+        295
+       ],
+       [
+        449,
+        688
+       ],
+       [
+        376,
+        699
+       ]
+      ],
+      "color": "#ffd24a",
+      "stroke": {
+       "color": "#b97a08",
+       "width": 2
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        553,
+        290
+       ],
+       [
+        616,
+        289
+       ],
+       [
+        585,
+        687
+       ],
+       [
+        512,
+        679
+       ]
+      ],
+      "color": "#ffd24a",
+      "stroke": {
+       "color": "#b97a08",
+       "width": 2
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        666,
+        313
+       ],
+       [
+        729,
+        318
+       ],
+       [
+        656,
+        710
+       ],
+       [
+        584,
+        695
+       ]
+      ],
+      "color": "#ffd24a",
+      "stroke": {
+       "color": "#b97a08",
+       "width": 2
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        167,
+        500
+       ],
+       [
+        339,
+        563
+       ],
+       [
+        500,
+        581
+       ],
+       [
+        661,
+        563
+       ],
+       [
+        834,
+        500
+       ],
+       [
+        742,
+        983
+       ],
+       [
+        259,
+        983
+       ]
+      ],
+      "stroke": {
+       "color": "#1c5652",
+       "width": 3
+      },
+      "fill": {
+       "from": "#4fb3ac",
+       "to": "#2d807a",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        281,
+        598
+       ],
+       [
+        345,
+        598
+       ],
+       [
+        378,
+        981
+       ],
+       [
+        323,
+        981
+       ]
+      ],
+      "color": "#eaf7f6",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        468,
+        598
+       ],
+       [
+        532,
+        598
+       ],
+       [
+        528,
+        981
+       ],
+       [
+        472,
+        981
+       ]
+      ],
+      "color": "#eaf7f6",
+      "stroke": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        655,
+        598
+       ],
+       [
+        719,
+        598
+       ],
+       [
+        677,
+        981
+       ],
+       [
+        622,
+        981
+       ]
+      ],
+      "color": "#eaf7f6",
+      "stroke": false
+     }
+    ]
+   }
+  ]
+ }
+}

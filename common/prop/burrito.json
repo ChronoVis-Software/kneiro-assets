@@ -1,0 +1,464 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "burrito",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "ブリトー",
+  "en": "Burrito",
+  "ar": "بوريتو",
+  "de": "Burrito",
+  "es": "Burrito",
+  "ko": "부리토",
+  "pt-BR": "Burrito",
+  "zh-TW": "墨西哥捲餅"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "ブリトー",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "burrito",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "بوريتو",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Burrito",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "burrito",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "부리토",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "burrito",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "墨西哥捲餅",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "ぶりとー",
+   "トルティーヤ",
+   "軽食",
+   "メキシコ料理",
+   "丸ごと"
+  ],
+  "en": [
+   "meal",
+   "burritos",
+   "wrap",
+   "mexican food",
+   "whole burrito"
+  ],
+  "ar": [
+   "أكل",
+   "لفافة تورتيلا",
+   "مأكولات مكسيكية",
+   "لفافة كاملة"
+  ],
+  "de": [
+   "Speise",
+   "Wrap",
+   "mexikanisch",
+   "gerollt"
+  ],
+  "es": [
+   "alimento",
+   "burritos",
+   "wrap",
+   "comida mexicana",
+   "enrollado"
+  ],
+  "ko": [
+   "먹거리",
+   "브리또",
+   "또띠아 랩",
+   "멕시코 음식",
+   "통부리토"
+  ],
+  "pt-BR": [
+   "alimento",
+   "wrap",
+   "comida mexicana",
+   "inteiro"
+  ],
+  "zh-TW": [
+   "餐點",
+   "捲餅",
+   "墨西哥料理",
+   "整捲"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2027-01-02",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 52,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        666,
+        105
+       ],
+       [
+        786,
+        151
+       ],
+       [
+        908,
+        307
+       ],
+       [
+        923,
+        434
+       ],
+       [
+        639,
+        678
+       ],
+       [
+        334,
+        895
+       ],
+       [
+        214,
+        849
+       ],
+       [
+        92,
+        693
+       ],
+       [
+        77,
+        566
+       ],
+       [
+        361,
+        322
+       ]
+      ],
+      "stroke": {
+       "color": "#95601c",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#f8deaa",
+       "to": "#e2b26a",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        600,
+        164
+       ],
+       [
+        683,
+        413
+       ],
+       [
+        509,
+        619
+       ],
+       [
+        203,
+        816
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#b87a34",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        638,
+        141
+       ],
+       [
+        737,
+        259
+       ],
+       [
+        865,
+        368
+       ],
+       [
+        882,
+        453
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#b87a34",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        118,
+        547
+       ],
+       [
+        169,
+        675
+       ],
+       [
+        255,
+        775
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#b87a34",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        709,
+        345
+       ],
+       [
+        680,
+        324
+       ],
+       [
+        655,
+        264
+       ],
+       [
+        652,
+        209
+       ],
+       [
+        674,
+        202
+       ],
+       [
+        704,
+        248
+       ],
+       [
+        719,
+        311
+       ]
+      ],
+      "color": "#a9692a",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.7
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        712,
+        530
+       ],
+       [
+        678,
+        539
+       ],
+       [
+        615,
+        519
+       ],
+       [
+        572,
+        486
+       ],
+       [
+        581,
+        465
+       ],
+       [
+        635,
+        471
+       ],
+       [
+        693,
+        500
+       ]
+      ],
+      "color": "#a9692a",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.7
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        417,
+        533
+       ],
+       [
+        387,
+        515
+       ],
+       [
+        357,
+        457
+       ],
+       [
+        349,
+        403
+       ],
+       [
+        370,
+        394
+       ],
+       [
+        404,
+        437
+       ],
+       [
+        425,
+        499
+       ]
+      ],
+      "color": "#a9692a",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.7
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        393,
+        731
+       ],
+       [
+        357,
+        733
+       ],
+       [
+        300,
+        703
+       ],
+       [
+        263,
+        663
+       ],
+       [
+        275,
+        644
+       ],
+       [
+        327,
+        660
+       ],
+       [
+        379,
+        698
+       ]
+      ],
+      "color": "#a9692a",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.7
+     },
+     {
+      "shape_id": "circle",
+      "cx": 42,
+      "cy": 42,
+      "size_percent": 2,
+      "color": "#c98a3c",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 56,
+      "cy": 56,
+      "size_percent": 2,
+      "color": "#c98a3c",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 33,
+      "cy": 60,
+      "size_percent": 2,
+      "color": "#c98a3c",
+      "stroke": false
+     },
+     {
+      "shape_id": "circle",
+      "cx": 66,
+      "cy": 42,
+      "size_percent": 2,
+      "color": "#c98a3c",
+      "stroke": false
+     }
+    ]
+   }
+  ]
+ }
+}

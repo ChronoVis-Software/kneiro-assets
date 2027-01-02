@@ -1,0 +1,360 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "bacon",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "ベーコン",
+  "en": "Bacon",
+  "ar": "لحم مقدد",
+  "de": "Speck",
+  "es": "Tocino",
+  "ko": "베이컨",
+  "pt-BR": "Bacon",
+  "zh-TW": "培根"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "ベーコン",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "bacon",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "لحم مقدد",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Speck",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "tocino",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "베이컨",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "bacon",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "培根",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "べーこん",
+   "肉料理",
+   "にく",
+   "朝食",
+   "カリカリ"
+  ],
+  "en": [
+   "meal",
+   "bacon strips",
+   "meat",
+   "dinner",
+   "breakfast",
+   "crispy"
+  ],
+  "ar": [
+   "أكل",
+   "بيكون",
+   "لحوم",
+   "وجبة العشاء",
+   "فطور",
+   "مقرمش"
+  ],
+  "de": [
+   "Speise",
+   "Frühstücksspeck",
+   "Fleisch",
+   "Abendessen",
+   "Frühstück",
+   "knusprig"
+  ],
+  "es": [
+   "alimento",
+   "beicon",
+   "panceta",
+   "carne",
+   "cena",
+   "desayuno",
+   "crujiente"
+  ],
+  "ko": [
+   "먹거리",
+   "삼겹 베이컨",
+   "고기",
+   "저녁 식사",
+   "아침 식사",
+   "바삭"
+  ],
+  "pt-BR": [
+   "alimento",
+   "toucinho",
+   "carne",
+   "jantar",
+   "café da manhã",
+   "crocante"
+  ],
+  "zh-TW": [
+   "餐點",
+   "煙肉",
+   "肉類",
+   "晚餐",
+   "早餐",
+   "酥脆"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2027-01-02",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 55,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        38,
+        399
+       ],
+       [
+        203,
+        322
+       ],
+       [
+        401,
+        410
+       ],
+       [
+        599,
+        333
+       ],
+       [
+        797,
+        410
+       ],
+       [
+        962,
+        344
+       ],
+       [
+        962,
+        586
+       ],
+       [
+        797,
+        652
+       ],
+       [
+        599,
+        575
+       ],
+       [
+        401,
+        652
+       ],
+       [
+        203,
+        564
+       ],
+       [
+        38,
+        641
+       ]
+      ],
+      "color": "#c2423a",
+      "stroke": {
+       "color": "#7a1f18",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        38,
+        449
+       ],
+       [
+        203,
+        372
+       ],
+       [
+        401,
+        460
+       ],
+       [
+        599,
+        383
+       ],
+       [
+        797,
+        460
+       ],
+       [
+        962,
+        394
+       ],
+       [
+        962,
+        438
+       ],
+       [
+        797,
+        504
+       ],
+       [
+        599,
+        427
+       ],
+       [
+        401,
+        504
+       ],
+       [
+        203,
+        416
+       ],
+       [
+        38,
+        493
+       ]
+      ],
+      "color": "#fbe0d0",
+      "stroke": false,
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        38,
+        559
+       ],
+       [
+        203,
+        482
+       ],
+       [
+        401,
+        570
+       ],
+       [
+        599,
+        493
+       ],
+       [
+        797,
+        570
+       ],
+       [
+        962,
+        504
+       ],
+       [
+        962,
+        537
+       ],
+       [
+        797,
+        603
+       ],
+       [
+        599,
+        526
+       ],
+       [
+        401,
+        603
+       ],
+       [
+        203,
+        515
+       ],
+       [
+        38,
+        592
+       ]
+      ],
+      "color": "#fbe0d0",
+      "stroke": false,
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        84,
+        526
+       ],
+       [
+        233,
+        449
+       ],
+       [
+        411,
+        537
+       ],
+       [
+        589,
+        460
+       ],
+       [
+        767,
+        537
+       ],
+       [
+        916,
+        471
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#8f2a22",
+       "width": 3
+      },
+      "smooth": true
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -10866,6 +10866,133 @@
    "duration_ms": 5000
   },
   {
+   "id": "egg",
+   "path": "prop/egg.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "卵",
+    "en": "Egg",
+    "ar": "بيضة",
+    "de": "Ei",
+    "es": "Huevo",
+    "ko": "달걀",
+    "pt-BR": "Ovo",
+    "zh-TW": "蛋"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "卵",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "egg",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "بيضة",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Ei",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "huevo",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "달걀",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "ovo",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "蛋",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "たまご",
+     "玉子",
+     "鶏卵",
+     "食材",
+     "朝食",
+     "1個",
+     "生卵"
+    ],
+    "en": [
+     "meal",
+     "eggs",
+     "hen egg",
+     "ingredient",
+     "breakfast",
+     "raw egg",
+     "single"
+    ],
+    "ar": [
+     "أكل",
+     "بيض",
+     "مكونات",
+     "فطور",
+     "بيضة نيئة"
+    ],
+    "de": [
+     "Speise",
+     "Hühnerei",
+     "Eier",
+     "Zutat",
+     "Frühstück",
+     "rohes Ei"
+    ],
+    "es": [
+     "alimento",
+     "huevos",
+     "ingrediente",
+     "desayuno",
+     "huevo crudo"
+    ],
+    "ko": [
+     "먹거리",
+     "계란",
+     "식재료",
+     "아침 식사",
+     "날달걀"
+    ],
+    "pt-BR": [
+     "alimento",
+     "ovos",
+     "ingrediente",
+     "café da manhã",
+     "ovo cru"
+    ],
+    "zh-TW": [
+     "餐點",
+     "雞蛋",
+     "食材",
+     "早餐",
+     "生蛋"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-02",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "eggplant",
    "path": "prop/eggplant.json",
    "kind": "shape_composite",
@@ -12351,6 +12478,129 @@
    },
    "author": "chronovis",
    "created": "2026-12-27",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "french-fries",
+   "path": "prop/french-fries.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "フライドポテト",
+    "en": "French fries",
+    "ar": "بطاطس مقلية",
+    "de": "Pommes frites",
+    "es": "Patatas fritas",
+    "ko": "감자튀김",
+    "pt-BR": "Batata frita",
+    "zh-TW": "薯條"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "フライドポテト",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "french-fries",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "بطاطس مقلية",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Pommes frites",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "patatas fritas",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "감자튀김",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "batata frita",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "薯條",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ポテト",
+     "ポテトフライ",
+     "軽食",
+     "ファストフード",
+     "揚げ物",
+     "容器"
+    ],
+    "en": [
+     "meal",
+     "fries",
+     "chips",
+     "fast food",
+     "snack",
+     "fried potatoes"
+    ],
+    "ar": [
+     "أكل",
+     "أصابع البطاطس",
+     "وجبة سريعة",
+     "بطاطا مقلية"
+    ],
+    "de": [
+     "Speise",
+     "Pommes",
+     "Fritten",
+     "Fastfood",
+     "Imbiss",
+     "Portion Pommes"
+    ],
+    "es": [
+     "alimento",
+     "papas fritas",
+     "comida rápida",
+     "ración"
+    ],
+    "ko": [
+     "먹거리",
+     "프렌치프라이",
+     "패스트푸드",
+     "간식",
+     "감자 스틱"
+    ],
+    "pt-BR": [
+     "alimento",
+     "fritas",
+     "lanche",
+     "fast food",
+     "porção"
+    ],
+    "zh-TW": [
+     "餐點",
+     "炸薯條",
+     "速食",
+     "輕食",
+     "炸物"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-02",
    "license": "CC0-1.0",
    "duration_ms": 5000
   },
@@ -24172,6 +24422,132 @@
    "duration_ms": 5000
   },
   {
+   "id": "pizza",
+   "path": "prop/pizza.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "ピザ",
+    "en": "Pizza",
+    "ar": "بيتزا",
+    "de": "Pizza",
+    "es": "Pizza",
+    "ko": "피자",
+    "pt-BR": "Pizza",
+    "zh-TW": "披薩"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "ピザ",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "pizza",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "بيتزا",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Pizza",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "pizza",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "피자",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "pizza",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "披薩",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "ぴざ",
+     "ピッツァ",
+     "軽食",
+     "ファストフード",
+     "まるごと",
+     "サラミ"
+    ],
+    "en": [
+     "meal",
+     "pizzas",
+     "fast food",
+     "snack",
+     "whole pizza",
+     "pepperoni"
+    ],
+    "ar": [
+     "أكل",
+     "البيتزا",
+     "وجبة سريعة",
+     "بيبروني"
+    ],
+    "de": [
+     "Speise",
+     "Pizzen",
+     "Fastfood",
+     "Imbiss",
+     "Salami",
+     "ganze Pizza"
+    ],
+    "es": [
+     "alimento",
+     "pizzas",
+     "comida rápida",
+     "pepperoni",
+     "pizza entera"
+    ],
+    "ko": [
+     "먹거리",
+     "패스트푸드",
+     "간식",
+     "페퍼로니",
+     "피자 한 판"
+    ],
+    "pt-BR": [
+     "alimento",
+     "pizzas",
+     "lanche",
+     "fast food",
+     "calabresa",
+     "pizza inteira"
+    ],
+    "zh-TW": [
+     "餐點",
+     "比薩",
+     "速食",
+     "輕食",
+     "義式臘腸",
+     "整個"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-02",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
    "id": "plum-blossom",
    "path": "prop/plum-blossom.json",
    "kind": "shape_composite",
@@ -26333,6 +26709,128 @@
    },
    "author": "chronovis",
    "created": "2026-12-27",
+   "license": "CC0-1.0",
+   "duration_ms": 5000
+  },
+  {
+   "id": "sandwich",
+   "path": "prop/sandwich.json",
+   "kind": "shape_composite",
+   "title": {
+    "ja": "サンドイッチ",
+    "en": "Sandwich",
+    "ar": "ساندويتش",
+    "de": "Sandwich",
+    "es": "Sándwich",
+    "ko": "샌드위치",
+    "pt-BR": "Sanduíche",
+    "zh-TW": "三明治"
+   },
+   "tags": {
+    "ja": [
+     "小物",
+     "サンドイッチ",
+     "食べ物"
+    ],
+    "en": [
+     "prop",
+     "sandwich",
+     "food"
+    ],
+    "ar": [
+     "غرض",
+     "ساندويتش",
+     "طعام"
+    ],
+    "de": [
+     "Requisite",
+     "Sandwich",
+     "Essen"
+    ],
+    "es": [
+     "accesorio",
+     "sándwich",
+     "comida"
+    ],
+    "ko": [
+     "소품",
+     "샌드위치",
+     "음식"
+    ],
+    "pt-BR": [
+     "objeto",
+     "sanduíche",
+     "comida"
+    ],
+    "zh-TW": [
+     "道具",
+     "三明治",
+     "食物"
+    ]
+   },
+   "keywords": {
+    "ja": [
+     "こもの",
+     "たべもの",
+     "料理",
+     "サンド",
+     "さんどいっち",
+     "軽食",
+     "ランチ",
+     "ハム",
+     "チーズ"
+    ],
+    "en": [
+     "meal",
+     "sarnie",
+     "lunch",
+     "light meal",
+     "ham and cheese"
+    ],
+    "ar": [
+     "أكل",
+     "شطيرة",
+     "غداء",
+     "وجبة خفيفة",
+     "جبن"
+    ],
+    "de": [
+     "Speise",
+     "belegtes Brot",
+     "Mittagessen",
+     "Snack",
+     "Schinkensandwich"
+    ],
+    "es": [
+     "alimento",
+     "emparedado",
+     "almuerzo",
+     "merienda",
+     "jamón y queso"
+    ],
+    "ko": [
+     "먹거리",
+     "샌드위치 빵",
+     "점심",
+     "간식",
+     "햄 치즈"
+    ],
+    "pt-BR": [
+     "alimento",
+     "sanduba",
+     "almoço",
+     "lanche",
+     "presunto e queijo"
+    ],
+    "zh-TW": [
+     "餐點",
+     "午餐",
+     "輕食",
+     "火腿起司"
+    ]
+   },
+   "author": "chronovis",
+   "created": "2027-01-02",
    "license": "CC0-1.0",
    "duration_ms": 5000
   },

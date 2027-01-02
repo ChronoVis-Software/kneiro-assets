@@ -1,0 +1,335 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "hot-dog-corndog",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "アメリカンドッグ",
+  "en": "Corn dog",
+  "ar": "كورن دوغ",
+  "de": "Corn Dog",
+  "es": "Salchicha rebozada",
+  "ko": "콘도그",
+  "pt-BR": "Salsicha empanada",
+  "zh-TW": "炸熱狗棒"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "ホットドッグ",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "hot-dog",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "هوت دوغ",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Hotdog",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "perrito caliente",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "핫도그",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "cachorro-quente",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "熱狗",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "ソーセージ",
+   "軽食",
+   "ファストフード",
+   "屋台",
+   "祭り"
+  ],
+  "en": [
+   "meal",
+   "sausage",
+   "frankfurter",
+   "fast food",
+   "snack",
+   "on a stick",
+   "festival"
+  ],
+  "ar": [
+   "أكل",
+   "نقانق",
+   "وجبة سريعة",
+   "على عود"
+  ],
+  "de": [
+   "Speise",
+   "Würstchen",
+   "Fastfood",
+   "Imbiss",
+   "am Stiel",
+   "Jahrmarkt"
+  ],
+  "es": [
+   "alimento",
+   "salchicha",
+   "comida rápida",
+   "en palito",
+   "feria"
+  ],
+  "ko": [
+   "먹거리",
+   "소시지",
+   "패스트푸드",
+   "간식",
+   "길거리 음식",
+   "축제"
+  ],
+  "pt-BR": [
+   "alimento",
+   "salsicha",
+   "lanche",
+   "fast food",
+   "no palito"
+  ],
+  "zh-TW": [
+   "餐點",
+   "香腸",
+   "速食",
+   "輕食",
+   "夜市",
+   "園遊會"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2027-01-02",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 52,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        330,
+        690
+       ],
+       [
+        170,
+        940
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#a8783c",
+       "width": 10
+      },
+      "smooth": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        330,
+        690
+       ],
+       [
+        170,
+        940
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#e8c48a",
+       "width": 6
+      },
+      "smooth": false
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        297,
+        694
+       ],
+       [
+        241,
+        598
+       ],
+       [
+        359,
+        389
+       ],
+       [
+        554,
+        98
+       ],
+       [
+        669,
+        30
+       ],
+       [
+        775,
+        69
+       ],
+       [
+        854,
+        150
+       ],
+       [
+        839,
+        283
+       ],
+       [
+        652,
+        579
+       ],
+       [
+        509,
+        772
+       ],
+       [
+        398,
+        760
+       ]
+      ],
+      "stroke": {
+       "color": "#7a4008",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#f0aa40",
+       "to": "#c0701a",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        363,
+        630
+       ],
+       [
+        490,
+        617
+       ],
+       [
+        433,
+        485
+       ],
+       [
+        583,
+        475
+       ],
+       [
+        531,
+        334
+       ],
+       [
+        681,
+        324
+       ],
+       [
+        638,
+        188
+       ],
+       [
+        749,
+        165
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#e0321e",
+       "width": 8
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        499,
+        319
+       ],
+       [
+        441,
+        391
+       ],
+       [
+        399,
+        409
+       ],
+       [
+        399,
+        364
+       ],
+       [
+        441,
+        281
+       ],
+       [
+        499,
+        209
+       ],
+       [
+        541,
+        191
+       ],
+       [
+        541,
+        236
+       ]
+      ],
+      "color": "#ffffff",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.45
+     }
+    ]
+   }
+  ]
+ }
+}

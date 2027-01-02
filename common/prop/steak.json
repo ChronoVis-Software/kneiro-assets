@@ -1,0 +1,443 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "steak",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "生肉（ステーキ用）",
+  "en": "Raw steak",
+  "ar": "شريحة لحم نيئة",
+  "de": "Rohes Steak",
+  "es": "Filete crudo",
+  "ko": "생고기 스테이크",
+  "pt-BR": "Bife cru",
+  "zh-TW": "生牛排"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "ステーキ",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "steak",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "ستيك",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Steak",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "filete",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "스테이크",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "bife",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "牛排",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "ビフテキ",
+   "牛肉",
+   "肉料理",
+   "にく",
+   "霜降り",
+   "食材"
+  ],
+  "en": [
+   "meal",
+   "beef",
+   "beefsteak",
+   "meat",
+   "dinner",
+   "raw meat",
+   "marbled"
+  ],
+  "ar": [
+   "أكل",
+   "شريحة لحم",
+   "لحوم",
+   "وجبة العشاء",
+   "لحم نيء"
+  ],
+  "de": [
+   "Speise",
+   "Rindfleisch",
+   "Fleisch",
+   "Abendessen",
+   "rohes Fleisch"
+  ],
+  "es": [
+   "alimento",
+   "bistec",
+   "carne",
+   "cena",
+   "carne cruda"
+  ],
+  "ko": [
+   "먹거리",
+   "소고기",
+   "고기",
+   "저녁 식사",
+   "생고기",
+   "고기 마블링"
+  ],
+  "pt-BR": [
+   "alimento",
+   "carne bovina",
+   "carne",
+   "jantar",
+   "carne crua"
+  ],
+  "zh-TW": [
+   "餐點",
+   "牛肉",
+   "肉類",
+   "晚餐",
+   "生肉"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2027-01-02",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 52,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        80,
+        455
+       ],
+       [
+        210,
+        265
+       ],
+       [
+        480,
+        235
+       ],
+       [
+        680,
+        315
+       ],
+       [
+        870,
+        305
+       ],
+       [
+        940,
+        505
+       ],
+       [
+        870,
+        715
+       ],
+       [
+        630,
+        825
+       ],
+       [
+        330,
+        795
+       ],
+       [
+        130,
+        675
+       ]
+      ],
+      "color": "#a8232c",
+      "stroke": {
+       "color": "#6e0f16",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        80,
+        415
+       ],
+       [
+        210,
+        225
+       ],
+       [
+        480,
+        195
+       ],
+       [
+        680,
+        275
+       ],
+       [
+        870,
+        265
+       ],
+       [
+        940,
+        465
+       ],
+       [
+        870,
+        675
+       ],
+       [
+        630,
+        785
+       ],
+       [
+        330,
+        755
+       ],
+       [
+        130,
+        635
+       ]
+      ],
+      "color": "#fbe6dc",
+      "stroke": {
+       "color": "#b8777a",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        162,
+        438
+       ],
+       [
+        271,
+        278
+       ],
+       [
+        498,
+        253
+       ],
+       [
+        666,
+        320
+       ],
+       [
+        826,
+        312
+       ],
+       [
+        885,
+        480
+       ],
+       [
+        826,
+        656
+       ],
+       [
+        624,
+        749
+       ],
+       [
+        372,
+        723
+       ],
+       [
+        204,
+        623
+       ]
+      ],
+      "stroke": {
+       "color": "#a8232c",
+       "width": 2
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#e8525a",
+       "to": "#c22e3a",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        395,
+        410
+       ],
+       [
+        383,
+        442
+       ],
+       [
+        350,
+        462
+       ],
+       [
+        310,
+        462
+       ],
+       [
+        277,
+        442
+       ],
+       [
+        265,
+        410
+       ],
+       [
+        277,
+        378
+       ],
+       [
+        310,
+        358
+       ],
+       [
+        350,
+        358
+       ],
+       [
+        383,
+        378
+       ]
+      ],
+      "color": "#fff0e6",
+      "stroke": {
+       "color": "#d9a8a0",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        420,
+        340
+       ],
+       [
+        500,
+        430
+       ],
+       [
+        470,
+        520
+       ],
+       [
+        560,
+        600
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#ffd9d2",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        640,
+        370
+       ],
+       [
+        600,
+        460
+       ],
+       [
+        700,
+        530
+       ],
+       [
+        690,
+        620
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#ffd9d2",
+       "width": 3
+      },
+      "smooth": true
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        280,
+        560
+       ],
+       [
+        360,
+        590
+       ],
+       [
+        420,
+        680
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#ffd9d2",
+       "width": 3
+      },
+      "smooth": true
+     }
+    ]
+   }
+  ]
+ }
+}

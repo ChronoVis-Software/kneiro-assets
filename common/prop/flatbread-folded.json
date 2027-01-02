@@ -1,0 +1,444 @@
+{
+ "schema": "kneiro-asset/1",
+ "id": "flatbread-folded",
+ "kind": "shape_composite",
+ "title": {
+  "ja": "平焼きパン（折り畳み）",
+  "en": "Folded flatbread",
+  "ar": "خبز مسطح مطوي",
+  "de": "Gefaltetes Fladenbrot",
+  "es": "Pan plano doblado",
+  "ko": "접은 플랫브레드",
+  "pt-BR": "Pão achatado dobrado",
+  "zh-TW": "對半折薄餅"
+ },
+ "tags": {
+  "ja": [
+   "小物",
+   "パン",
+   "平焼きパン",
+   "食べ物"
+  ],
+  "en": [
+   "prop",
+   "bread",
+   "flatbread",
+   "food"
+  ],
+  "ar": [
+   "غرض",
+   "خبز",
+   "خبز مسطح",
+   "طعام"
+  ],
+  "de": [
+   "Requisite",
+   "Brot",
+   "Fladenbrot",
+   "Essen"
+  ],
+  "es": [
+   "accesorio",
+   "pan",
+   "pan plano",
+   "comida"
+  ],
+  "ko": [
+   "소품",
+   "빵",
+   "플랫브레드",
+   "음식"
+  ],
+  "pt-BR": [
+   "objeto",
+   "pão",
+   "pão achatado",
+   "comida"
+  ],
+  "zh-TW": [
+   "道具",
+   "麵包",
+   "薄餅",
+   "食物"
+  ]
+ },
+ "keywords": {
+  "ja": [
+   "こもの",
+   "たべもの",
+   "料理",
+   "ひらやきぱん",
+   "ナン",
+   "ぱん",
+   "朝食",
+   "二つ折り"
+  ],
+  "en": [
+   "meal",
+   "naan",
+   "tortilla",
+   "bakery",
+   "breakfast",
+   "folded"
+  ],
+  "ar": [
+   "أكل",
+   "خبز رقاق",
+   "مخبز",
+   "فطور",
+   "مطوي"
+  ],
+  "de": [
+   "Speise",
+   "Naan",
+   "Fladen",
+   "Bäckerei",
+   "Frühstück",
+   "gefaltet"
+  ],
+  "es": [
+   "alimento",
+   "tortilla",
+   "naan",
+   "panadería",
+   "desayuno"
+  ],
+  "ko": [
+   "먹거리",
+   "납작한 빵",
+   "베이커리",
+   "아침 식사",
+   "반으로 접은"
+  ],
+  "pt-BR": [
+   "alimento",
+   "naan",
+   "tortilha",
+   "padaria",
+   "café da manhã",
+   "dobrado"
+  ],
+  "zh-TW": [
+   "餐點",
+   "烤餅",
+   "烘焙",
+   "早餐",
+   "對半折"
+  ]
+ },
+ "author": "chronovis",
+ "license": "CC0-1.0",
+ "created": "2027-01-02",
+ "duration_ms": 5000,
+ "ops": {
+  "version": 1,
+  "ops": [
+   {
+    "op": "add_shape_composite",
+    "start_time_ms": 0,
+    "end_time_ms": 5000,
+    "size_percent": 52,
+    "cx_percent": 50,
+    "cy_percent": 50,
+    "parts": [
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        80,
+        420
+       ],
+       [
+        300,
+        330
+       ],
+       [
+        500,
+        310
+       ],
+       [
+        700,
+        330
+       ],
+       [
+        920,
+        420
+       ],
+       [
+        860,
+        520
+       ],
+       [
+        500,
+        560
+       ],
+       [
+        140,
+        520
+       ]
+      ],
+      "stroke": {
+       "color": "#9a6422",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#fbe6b4",
+       "to": "#e9bd72",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        80,
+        420
+       ],
+       [
+        300,
+        470
+       ],
+       [
+        500,
+        485
+       ],
+       [
+        700,
+        470
+       ],
+       [
+        920,
+        420
+       ],
+       [
+        850,
+        650
+       ],
+       [
+        690,
+        770
+       ],
+       [
+        500,
+        810
+       ],
+       [
+        310,
+        770
+       ],
+       [
+        150,
+        650
+       ]
+      ],
+      "stroke": {
+       "color": "#9a6422",
+       "width": 3
+      },
+      "smooth": true,
+      "fill": {
+       "from": "#f6d592",
+       "to": "#dc9f4e",
+       "angle": 90
+      }
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        354,
+        575
+       ],
+       [
+        347,
+        613
+       ],
+       [
+        304,
+        641
+       ],
+       [
+        258,
+        639
+       ],
+       [
+        244,
+        607
+       ],
+       [
+        271,
+        570
+       ],
+       [
+        321,
+        556
+       ]
+      ],
+      "color": "#a9692a",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.75
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        600,
+        697
+       ],
+       [
+        567,
+        729
+       ],
+       [
+        498,
+        732
+       ],
+       [
+        446,
+        703
+       ],
+       [
+        450,
+        664
+       ],
+       [
+        506,
+        645
+       ],
+       [
+        573,
+        659
+       ]
+      ],
+      "color": "#a9692a",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.75
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        750,
+        603
+       ],
+       [
+        719,
+        621
+       ],
+       [
+        673,
+        608
+       ],
+       [
+        648,
+        574
+       ],
+       [
+        662,
+        544
+       ],
+       [
+        705,
+        541
+       ],
+       [
+        744,
+        568
+       ]
+      ],
+      "color": "#a9692a",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.75
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        550,
+        400
+       ],
+       [
+        531,
+        417
+       ],
+       [
+        489,
+        421
+       ],
+       [
+        455,
+        410
+       ],
+       [
+        455,
+        390
+       ],
+       [
+        489,
+        379
+       ],
+       [
+        531,
+        383
+       ]
+      ],
+      "color": "#a9692a",
+      "stroke": false,
+      "smooth": true,
+      "opacity": 0.75
+     },
+     {
+      "cx": 50,
+      "cy": 50,
+      "size_percent": 100,
+      "path": [
+       [
+        130,
+        445
+       ],
+       [
+        330,
+        490
+       ],
+       [
+        500,
+        502
+       ],
+       [
+        670,
+        490
+       ],
+       [
+        870,
+        445
+       ]
+      ],
+      "closed": false,
+      "fill": false,
+      "stroke": {
+       "color": "#b87a34",
+       "width": 3
+      },
+      "smooth": true
+     }
+    ]
+   }
+  ]
+ }
+}
